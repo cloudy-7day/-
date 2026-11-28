@@ -1,0 +1,322 @@
+{
+  "issueDate": "2026-11-28",
+  "updateStatus": "complete",
+  "contentFingerprint": "a6bb4981a50b782ba0d8580ffc635e5949f1c727294b8b181b3d97df2f1638fa",
+  "notes": [
+    "Real news view counts are usually not public; this version uses open RSS sources and avoids paywalled links.",
+    "Add comma-separated RSS URLs to NEWS_FEED_URLS in .env.local to include TLDR-style newsletters or other readable feeds.",
+    "AI items must pass freshness and evidence-chain gates; application items need at least two anchors with one primary anchor.",
+    "First-read summaries and AI application risk analysis use DeepSeek only, not GPT; traceable source extracts are used when DeepSeek is unavailable."
+  ],
+  "articles": [
+    {
+      "id": "news-cf200a05d1104379809dbd0580c303d9",
+      "category": "domestic",
+      "title": "2027国考今日开考：345万人报名过审，报录比97：1",
+      "source": "中国新闻网国内",
+      "url": "https://www.chinanews.com.cn/gn/2026/11-29/10739467.shtml",
+      "publishedAt": "2026-11-28T16:29:54.0000000+00:00",
+      "scoreLabel": "Official RSS source",
+      "selectionReason": "Domestic priority: 5",
+      "highlight": "中央机关及其直属机构2027年度考试录用公务员公共科目笔试今日举行。",
+      "summary": "该条国内新闻称，中央机关及其直属机构2027年度考试录用公务员公共科目笔试今日举行。标题信息显示，本次国考有345万人报名过审，报录比为97：1。它提供了一个观察公务员考试规模与竞争程度的公开数据点。",
+      "failureAnalysis": "关键看点是报名过审人数与报录比，它们直观反映国考竞争强度。现有信息未展开岗位结构、地区差异或招录政策变化，因此不宜据此推断更多趋势。",
+      "summarySource": "deepseek",
+      "sourceExcerpt": "中新网北京11月29日电(记者 李京统)中央机关及其直属机构2027年度考试录用公务员公共科目笔试今日举行。",
+      "translations": {
+        "zh": {
+          "title": "2027国考今日开考：345万人报名过审，报录比97：1",
+          "highlight": "中央机关及其直属机构2027年度考试录用公务员公共科目笔试今日举行。",
+          "summary": "该条国内新闻称，中央机关及其直属机构2027年度考试录用公务员公共科目笔试今日举行。标题信息显示，本次国考有345万人报名过审，报录比为97：1。它提供了一个观察公务员考试规模与竞争程度的公开数据点。",
+          "failureAnalysis": "关键看点是报名过审人数与报录比，它们直观反映国考竞争强度。现有信息未展开岗位结构、地区差异或招录政策变化，因此不宜据此推断更多趋势。"
+        },
+        "en": {
+          "highlight": "The public-subject written exam for the 2027 central and state civil service recruitment is held today.",
+          "summary": "This China News domestic item reports that the public-subject written test for the 2027 national civil service exam takes place today. Its headline says 3.45 million applicants passed review, with a 97:1 application-to-position ratio. It offers a public data point for gauging the scale and competitiveness of the civil service exam.",
+          "failureAnalysis": "The key takeaway is the reported number of applicants and the application-to-position ratio, which indicate competitive intensity. The available content does not show position structure, regional differences, or recruitment policy changes.",
+          "title": "2027 National Civil Service Exam Opens Today: 3.45 Million Applicants Passed Review, 97:1 Application-to-Position Ratio"
+        }
+      }
+    },
+    {
+      "id": "news-5f99dd4e2ce44c1db2efce78a86462a2",
+      "category": "domestic",
+      "title": "美国媒体人：中国电动汽车何以领跑全球？",
+      "source": "中国新闻网财经",
+      "url": "https://www.chinanews.com.cn/cj/2026/11-28/10739448.shtml",
+      "publishedAt": "2026-11-28T14:01:09.0000000+00:00",
+      "scoreLabel": "Official RSS source",
+      "selectionReason": "Domestic priority: 5",
+      "highlight": "中国相关产业的竞争优势不仅来自技术创新，更离不开长期发展规划所释放的政策红利，以及由此形成的产业协同效应。",
+      "summary": "文章援引彭博商业周刊编辑布拉德·斯通参观中国电动汽车工厂后的观点，指出中国新能源汽车产业在智能化配置、续航能力和自动化生产等方面快速发展，并引发国际关注。斯通认为，中国相关产业的竞争优势不仅源于技术创新，也来自长期发展规划释放的政策红利和由此形成的产业协同效应。",
+      "failureAnalysis": "可验证的关键要点是：中国电动汽车的竞争力被归因于技术创新、政策红利与产业协同的共同作用，而非单一因素。",
+      "summarySource": "deepseek",
+      "sourceExcerpt": "从智能化配置、续航能力到自动化生产，中国新能源汽车产业近年来的快速发展引发国际关注。近日，彭博商业周刊编辑布拉德·斯通在参观了中国电动汽车工厂后表示，中国相关产业的竞争优势不仅来自技术创新，更离不开长期发展规划所释放的政策红利，以及由此形成的产业协同效应。",
+      "translations": {
+        "zh": {
+          "title": "美国媒体人：中国电动汽车何以领跑全球？",
+          "highlight": "中国相关产业的竞争优势不仅来自技术创新，更离不开长期发展规划所释放的政策红利，以及由此形成的产业协同效应。",
+          "summary": "文章援引彭博商业周刊编辑布拉德·斯通参观中国电动汽车工厂后的观点，指出中国新能源汽车产业在智能化配置、续航能力和自动化生产等方面快速发展，并引发国际关注。斯通认为，中国相关产业的竞争优势不仅源于技术创新，也来自长期发展规划释放的政策红利和由此形成的产业协同效应。",
+          "failureAnalysis": "可验证的关键要点是：中国电动汽车的竞争力被归因于技术创新、政策红利与产业协同的共同作用，而非单一因素。"
+        },
+        "en": {
+          "highlight": "The competitive advantage of relevant Chinese industries comes not only from technological innovation, but also from the policy dividends released by long-term development planning and the industrial synergy thus formed.",
+          "summary": "The article cites Bloomberg Businessweek editor Brad Stone's view after visiting a Chinese electric vehicle factory, noting that China's new energy vehicle industry has developed rapidly in intelligent features, range, and automated production, attracting international attention. Stone argues that the competitive advantage of relevant Chinese industries stems not only from technological innovation but also from policy dividends released by long-term development planning and the industrial synergy thus formed.",
+          "failureAnalysis": "The verifiable key takeaway is that China's EV competitiveness is attributed to a combination of technological innovation, policy support, and industrial synergy, rather than a single factor.",
+          "title": "US Media Figure: Why Is China's EV Industry Leading the World?"
+        }
+      }
+    },
+    {
+      "id": "news-15455bce672d4be689ba55c9dbb5cce1",
+      "category": "domestic",
+      "title": "中央文献翻译与研究研讨会专家谈：以“译”为桥，融通中外",
+      "source": "中国新闻网国内",
+      "url": "https://www.chinanews.com.cn/gn/2026/11-28/10739436.shtml",
+      "publishedAt": "2026-11-28T13:23:49.0000000+00:00",
+      "scoreLabel": "Official RSS source",
+      "selectionReason": "Domestic priority: 5",
+      "highlight": "第十届中央文献翻译与研究研讨会28日在天津外国语大学开幕，与会专家学者共同探讨中央文献对外翻译与国际传播。",
+      "summary": "报道聚焦在天津外国语大学开幕的第十届中央文献翻译与研究研讨会，与会专家学者围绕中央文献的对外翻译与国际传播交流研讨。会议主题被概括为“以‘译’为桥，融通中外”，强调翻译在对外表达中的桥梁作用。对关心对外传播、政策话语如何转换为外语表达的读者，这是一条能了解相关领域讨论方向的行业动态。",
+      "failureAnalysis": "中央文献翻译既是语言转换，也是对外传播能力的一部分，其标准与口径的形成过程值得持续关注。阅读此类会议报道时，可留意会议讨论的议题范围，而不必把开幕消息当作结论。",
+      "summarySource": "deepseek",
+      "sourceExcerpt": "中新网天津11月28日电 (记者 周昕)第十届中央文献翻译与研究研讨会28日在天津外国语大学开幕，与会专家学者共同探讨中央文献对外翻译与国际传播。",
+      "translations": {
+        "zh": {
+          "title": "中央文献翻译与研究研讨会专家谈：以“译”为桥，融通中外",
+          "highlight": "第十届中央文献翻译与研究研讨会28日在天津外国语大学开幕，与会专家学者共同探讨中央文献对外翻译与国际传播。",
+          "summary": "报道聚焦在天津外国语大学开幕的第十届中央文献翻译与研究研讨会，与会专家学者围绕中央文献的对外翻译与国际传播交流研讨。会议主题被概括为“以‘译’为桥，融通中外”，强调翻译在对外表达中的桥梁作用。对关心对外传播、政策话语如何转换为外语表达的读者，这是一条能了解相关领域讨论方向的行业动态。",
+          "failureAnalysis": "中央文献翻译既是语言转换，也是对外传播能力的一部分，其标准与口径的形成过程值得持续关注。阅读此类会议报道时，可留意会议讨论的议题范围，而不必把开幕消息当作结论。"
+        },
+        "en": {
+          "highlight": "The 10th Symposium on Translation and Research of Central Literature opened on November 28 at Tianjin Foreign Studies University, where experts discussed translating central documents and international communication.",
+          "summary": "The report covers the opening of the 10th Symposium on Translation and Research of Central Literature at Tianjin Foreign Studies University, where scholars and experts gathered to discuss the translation of central documents and their international communication. The meeting's theme is summed up as using translation as a bridge to connect China and the world. For readers interested in external communication and how policy language is rendered into foreign languages, it offers a useful signal of where the field's discussion is heading.",
+          "failureAnalysis": "Translating central documents is not only a linguistic task but also part of external communication capacity, so how standards and wording are formed deserves continued attention. When reading such conference reports, note the scope of the topics discussed rather than treating an opening announcement as a conclusion.",
+          "title": "Experts at Central Literature Translation and Research Symposium: Bridging China and the World Through Translation"
+        }
+      }
+    },
+    {
+      "id": "news-f4b64d1a4b044916badfd03abc681a95",
+      "category": "international",
+      "title": "Sudan's lost generation: War is stealing the childhood of millions",
+      "source": "NPR World",
+      "url": "https://www.npr.org/2026/11/27/nx-s1-6053049/sudans-lost-generation-war-is-stealing-a-generation-of-childhood",
+      "publishedAt": "2026-11-27T22:54:53.0000000+00:00",
+      "scoreLabel": "Official RSS source",
+      "selectionReason": "International class: politics",
+      "highlight": "三年战争夺走了苏丹数百万儿童的童年，使他们流离失所、忍饥挨饿，为生存而挣扎，而不是在教室里学习。",
+      "summary": "这篇 NPR 国际报道关注持续三年的苏丹战争如何影响儿童：数百万儿童失去童年，被迫流离失所、忍受饥饿，并为生存挣扎而无法上学。它值得阅读，因为报道把宏观战争后果落到一代人的成长与教育损失上。",
+      "failureAnalysis": "关键要点：长期冲突对儿童的影响不止于当下伤亡，更在于教育中断和成长机会被系统性剥夺。",
+      "summarySource": "deepseek",
+      "sourceExcerpt": "Three years of war have stolen childhood from millions of children in Sudan, leaving them displaced, hungry and fighting for survival instead of learning in a classroom.",
+      "translations": {
+        "zh": {
+          "title": "苏丹失落的一代：战争正在夺走数百万儿童的童年",
+          "highlight": "三年战争夺走了苏丹数百万儿童的童年，使他们流离失所、忍饥挨饿，为生存而挣扎，而不是在教室里学习。",
+          "summary": "这篇 NPR 国际报道关注持续三年的苏丹战争如何影响儿童：数百万儿童失去童年，被迫流离失所、忍受饥饿，并为生存挣扎而无法上学。它值得阅读，因为报道把宏观战争后果落到一代人的成长与教育损失上。",
+          "failureAnalysis": "关键要点：长期冲突对儿童的影响不止于当下伤亡，更在于教育中断和成长机会被系统性剥夺。"
+        },
+        "en": {
+          "highlight": "Three years of war have stolen childhood from millions of children in Sudan, leaving them displaced, hungry and fighting for survival instead of learning in a classroom.",
+          "summary": "This NPR international report focuses on how three years of war in Sudan have affected children: millions have lost their childhood, been displaced, gone hungry and struggled to survive instead of attending school. It is worth reading because it connects the broader consequences of war to a generation's lost education and development.",
+          "failureAnalysis": "The key takeaway is that prolonged conflict harms children not only through immediate violence but also by systematically cutting off education and normal development.",
+          "title": "Sudan's Lost Generation: War Is Stealing the Childhood of Millions"
+        }
+      }
+    },
+    {
+      "id": "news-f2a54346708c4ae79f4650894e688991",
+      "category": "international",
+      "title": "Argentina fails to block oil drilling off Falkland Islands",
+      "source": "The Guardian World",
+      "url": "https://www.theguardian.com/uk-news/2026/nov/28/argentina-oil-drilling-falkland-islands-international-tribunal",
+      "publishedAt": "2026-11-28T13:22:10.0000000+00:00",
+      "scoreLabel": "Official RSS source",
+      "selectionReason": "International class: finance",
+      "highlight": "国际海洋法法庭以不属于其管辖范围为由，驳回了阿根廷要求暂停“海狮”海上石油项目的申请。",
+      "summary": "英国政府要求阿根廷停止对福克兰群岛的经济施压，此前阿根廷试图终止一项对这片英国海外领地未来至关重要的海上石油项目。国际海洋法法庭驳回了阿根廷暂停“海狮”项目的申请，理由是此事不在其管辖范围内。这则报道呈现了国际司法裁决、英阿争端与能源开发之间的直接关联。",
+      "failureAnalysis": "关键点在于，国际海洋法法庭的拒绝受理属于管辖权判断，并未就“海狮”项目的实质争议作出裁决。",
+      "summarySource": "deepseek",
+      "sourceExcerpt": "UK government calls on Buenos Aires to end ‘economic pressure’ on islands after international tribunal’s ruling The UK has called on Argentina to stop its economic warfare on the Falkland islands after Buenos Aires failed in a legal attempt to terminate an offshore oil project vital to the future of the British overseas territory. An application by the South American country for suspension of the Sea Lion project was rejected on Saturday by the international tribunal for the law of the sea (Itlos) on the grounds that the issue lay outside its jurisdiction.",
+      "translations": {
+        "zh": {
+          "title": "阿根廷未能阻止福克兰群岛附近的海上石油钻探",
+          "highlight": "国际海洋法法庭以不属于其管辖范围为由，驳回了阿根廷要求暂停“海狮”海上石油项目的申请。",
+          "summary": "英国政府要求阿根廷停止对福克兰群岛的经济施压，此前阿根廷试图终止一项对这片英国海外领地未来至关重要的海上石油项目。国际海洋法法庭驳回了阿根廷暂停“海狮”项目的申请，理由是此事不在其管辖范围内。这则报道呈现了国际司法裁决、英阿争端与能源开发之间的直接关联。",
+          "failureAnalysis": "关键点在于，国际海洋法法庭的拒绝受理属于管辖权判断，并未就“海狮”项目的实质争议作出裁决。"
+        },
+        "en": {
+          "highlight": "The international tribunal for the law of the sea rejected Argentina’s application to suspend the Sea Lion project, saying the issue was outside its jurisdiction.",
+          "summary": "The UK government called on Buenos Aires to stop economic pressure on the Falkland Islands after Argentina failed to halt an offshore oil project. The international tribunal for the law of the sea rejected Argentina’s request to suspend the Sea Lion project, ruling that the matter fell outside its jurisdiction. The report is worth reading for how a jurisdictional ruling shapes a dispute over an offshore energy project.",
+          "failureAnalysis": "The key takeaway is that a jurisdictional rejection is not a merits ruling on the Sea Lion project; it leaves the underlying dispute to diplomacy and broader energy politics.",
+          "title": "Argentina Fails to Block Offshore Oil Drilling Near the Falkland Islands"
+        }
+      }
+    },
+    {
+      "id": "life-f28ca76200d54c8fa957d50228994609",
+      "category": "international",
+      "title": "The Pain in You and the God in You: Carl Jung on the Relationship Between Psychological Suffering and Creativity",
+      "source": "The Marginalian",
+      "url": "https://www.themarginalian.org/2026/11/27/carl-jung-neurosis-creativity/",
+      "publishedAt": "2026-11-27T21:51:07.0000000+00:00",
+      "scoreLabel": "Life-skills RSS source",
+      "selectionReason": "Life-skills match score: 3",
+      "highlight": "真正有意思的问题，是把诗歌本身弄错——这个问题直指我们为何写诗、作画或写小说的核心。",
+      "summary": "文章从AI模仿惠特曼写日食诗、却只产出押韵的陈词滥调谈起，区分‘形式错误’与‘把诗歌本身弄错’，由此引出荣格关于心理痛苦与创造力关系的主题。它值得读，因为它把创作问题从技巧层面拉回到人为何表达、为何创作的层面。",
+      "failureAnalysis": "关键提醒：判断创作不能只看形式是否正确，更要看它是否触及表达的根本动机；AI可以快速修正格式，却未必回答‘为何创作’。",
+      "summarySource": "deepseek",
+      "sourceExcerpt": "When AI first began colonizing language — which is still our best instrument for bridging the abyss between us, a container for thought and feeling that shapes the contents — I asked chatGPT to compose a poem about a solar eclipse in the style of Walt Whitman. It returned a ledger of cliches in rhymed couplets. Getting the form wrong — Whitman did not rhyme — seemed like an easy correction by a line of code.",
+      "translations": {
+        "zh": {
+          "title": "你之中的痛苦与你之中的神：荣格论心理苦难与创造力的关系",
+          "highlight": "真正有意思的问题，是把诗歌本身弄错——这个问题直指我们为何写诗、作画或写小说的核心。",
+          "summary": "文章从AI模仿惠特曼写日食诗、却只产出押韵的陈词滥调谈起，区分‘形式错误’与‘把诗歌本身弄错’，由此引出荣格关于心理痛苦与创造力关系的主题。它值得读，因为它把创作问题从技巧层面拉回到人为何表达、为何创作的层面。",
+          "failureAnalysis": "关键提醒：判断创作不能只看形式是否正确，更要看它是否触及表达的根本动机；AI可以快速修正格式，却未必回答‘为何创作’。"
+        },
+        "en": {
+          "highlight": "Getting poetry itself wrong was the interesting question, the question that gets at the heart of why we make poems.",
+          "summary": "The article begins with AI writing a Whitman-style eclipse poem that produced rhymed clichés, then separates a fixable error of form from the deeper error of getting poetry itself wrong. It uses this contrast to introduce Carl Jung’s theme of psychological suffering and creativity. It is worth reading because it moves the question of creation from technique back to why we express ourselves at all.",
+          "failureAnalysis": "The key takeaway is to judge creation by whether it reaches the underlying motive for expression, not only by correct form; AI can fix format quickly but may not answer why we create.",
+          "title": "The Pain in You and the God in You: Carl Jung on Psychological Suffering and Creativity"
+        }
+      }
+    },
+    {
+      "id": "ai-github-1453006141",
+      "category": "ai",
+      "title": "XinaTian/MROffice",
+      "source": "GitHub Search",
+      "url": "https://github.com/XinaTian/MROffice",
+      "abstractUrl": null,
+      "publishedAt": "2026-11-10T17:54:07.0000000Z",
+      "scoreLabel": "GitHub 5479 stars",
+      "aiArticleType": "application_innovation",
+      "evidenceAnchors": [
+        {
+          "label": "GitHub",
+          "kind": "primary"
+        },
+        {
+          "label": "Community signal",
+          "kind": "secondary"
+        }
+      ],
+      "evidenceLabel": "GitHub + Community signal",
+      "hasPrimaryAnchor": true,
+      "requiresRiskAnalysis": true,
+      "selectionReason": "AI source passed freshness and evidence-chain gate: GitHub + Community signal",
+      "summary": "这是 GitHub 上获 5479 星的开源项目，定位为最接近微软 Office 的 AI 办公套件编辑器层，覆盖文档、表格、演示、PDF 与代码，全部运行在浏览器中。它把 Copilot 嵌进每个编辑器，并通过 MCP 服务器让 Claude、ChatGPT、Cursor、Codex 直接创建和编辑真实 Office 文件，还支持用一行代码嵌入自有应用。值得关注的是，它给出了一条让 AI 直接操作真实文件格式的落地路径，以及把外部大模型接入办公场景的接口设计。",
+      "failureAnalysis": "与微软 Office 文件格式和渲染效果保持一致是一场持久战，细节兼容很难靠开源社区追平；浏览器端编辑器的性能、协作稳定性，以及 Copilot 的调用成本，都是工程和成本上的硬性约束。价值能否被验证，很大程度取决于用户是否愿意把真实文档交给第三方 AI 与 MCP 通道；企业数据合规与权限管控会构成准入门槛。此外，微软、Google、WPS 等自带 AI 的巨头会挤压空间，而从 5479 星到可持续的用户留存和商业化路径仍不清晰。",
+      "aiSelectionScore": 5479,
+      "highlight": "每个编辑器都内置 Copilot，能在浏览器中与你共同编辑真实的 Word、Excel 和 PowerPoint 文件，MCP 服务器让外部 AI 直接读写这些文件。",
+      "summarySource": "deepseek",
+      "sourceExcerpt": "GitHub repository with 5479 stars and recent public activity. Description: MR Office — the open-source editors of the AI office suite closest to Microsoft Office: documents, spreadsheets, presentations, PDF and code in the browser. Copilot in every editor edits real Word, Excel and PowerPoint files with you; an MCP server lets Claude, ChatGPT, Cursor and Codex create and edit them; embed it in your app with one line.",
+      "translations": {
+        "zh": {
+          "title": "开源 AI 办公套件 MROffice：对标微软 Office 的浏览器编辑器",
+          "highlight": "每个编辑器都内置 Copilot，能在浏览器中与你共同编辑真实的 Word、Excel 和 PowerPoint 文件，MCP 服务器让外部 AI 直接读写这些文件。",
+          "summary": "这是 GitHub 上获 5479 星的开源项目，定位为最接近微软 Office 的 AI 办公套件编辑器层，覆盖文档、表格、演示、PDF 与代码，全部运行在浏览器中。它把 Copilot 嵌进每个编辑器，并通过 MCP 服务器让 Claude、ChatGPT、Cursor、Codex 直接创建和编辑真实 Office 文件，还支持用一行代码嵌入自有应用。值得关注的是，它给出了一条让 AI 直接操作真实文件格式的落地路径，以及把外部大模型接入办公场景的接口设计。",
+          "failureAnalysis": "与微软 Office 文件格式和渲染效果保持一致是一场持久战，细节兼容很难靠开源社区追平；浏览器端编辑器的性能、协作稳定性，以及 Copilot 的调用成本，都是工程和成本上的硬性约束。价值能否被验证，很大程度取决于用户是否愿意把真实文档交给第三方 AI 与 MCP 通道；企业数据合规与权限管控会构成准入门槛。此外，微软、Google、WPS 等自带 AI 的巨头会挤压空间，而从 5479 星到可持续的用户留存和商业化路径仍不清晰。"
+        },
+        "en": {
+          "highlight": "Copilot in every editor edits real Word, Excel and PowerPoint files with you, while an MCP server lets Claude, ChatGPT, Cursor and Codex create and edit them.",
+          "summary": "A 5,479-star GitHub project positioning itself as the open-source editor layer of an AI office suite closest to Microsoft Office, covering documents, spreadsheets, presentations, PDF and code in the browser. Copilot is embedded in each editor and an MCP server lets external models work on real Office files, with one-line embedding into other apps. It is worth reading as a concrete deployment path for AI that manipulates real file formats rather than only producing chat text.",
+          "failureAnalysis": "Matching Microsoft file formats and rendering fidelity is a long attrition war that community effort may not win, and browser-side performance plus Copilot inference costs stay hard constraints. Adoption also hinges on enterprises trusting a third-party AI and MCP channel with real documents, while incumbents already bundle their own AI.",
+          "title": "Open-source AI office suite MROffice: browser editors that mirror Microsoft Office"
+        }
+      }
+    },
+    {
+      "id": "ai-feed-41fd7b2abd5e439e9da9dc3282b07d05",
+      "category": "ai",
+      "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
+      "source": "Simon Willison",
+      "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+      "abstractUrl": null,
+      "publishedAt": "2026-11-28T17:45:40.0000000Z",
+      "scoreLabel": "Curated engineering feed",
+      "aiArticleType": "concept_explanation",
+      "evidenceAnchors": [
+        {
+          "label": "Demo",
+          "kind": "primary"
+        },
+        {
+          "label": "Case study",
+          "kind": "primary"
+        }
+      ],
+      "evidenceLabel": "Demo + Case study",
+      "hasPrimaryAnchor": true,
+      "requiresRiskAnalysis": false,
+      "selectionReason": "AI source passed freshness and evidence-chain gate: Demo + Case study",
+      "summary": "前沿文本大模型在 2026 年下半年显著增强了视觉推理与“设计”能力，让它们用 SVG、HTML/CSS、Canvas、Blender 脚本等代码形式产出图像，往往就能得到可用的结果。相比位图图像模型，代码生成的图像每一层、每个元素都能直接修改，用 Inkscape 或 Illustrator 即可编辑，还能避免细节放大后出现瑕疵、文字排版不一致、整体扁平难以局部控制等问题。作者由此认为，Anthropic 缺少专用图像模型并不构成产品缺口：纯文本模型写代码就足以覆盖设计需求，这像是“苦涩教训”的又一次重演。",
+      "failureAnalysis": "关键区别在用途：要做照片级真实图像，专用图像模型仍有不可替代的位置；而解释性示意图、可编辑海报、UI 组件、可视化和游戏素材，代码驱动的方式更可控、更易复用。",
+      "aiSelectionScore": 100,
+      "highlight": "这些图像由代码定义，因此你或模型都能继续编辑，不必忍受文本输入、图像输出模型反复迭代带来的怪异感。",
+      "summarySource": "deepseek",
+      "sourceExcerpt": "An interesting trend in frontier LLMs released in the second half of 2026 is that they tend to be much better at visual reasoning and creative \"design\" than their predecessors. If you ask these text-output models to create a 2D image (or a 3D model, as discussed here previously ), you're very likely to get a useful result, and you may even get one that's aesthetically impressive. Most importantly, because these images are defined using code you (or the model) can make further edits to them without any of the weirdness that comes from iterating with a text-input, image-output model.",
+      "translations": {
+        "zh": {
+          "title": "代码驱动的 AI 插图，比专用图像模型生成的图片更有用",
+          "highlight": "这些图像由代码定义，因此你或模型都能继续编辑，不必忍受文本输入、图像输出模型反复迭代带来的怪异感。",
+          "summary": "前沿文本大模型在 2026 年下半年显著增强了视觉推理与“设计”能力，让它们用 SVG、HTML/CSS、Canvas、Blender 脚本等代码形式产出图像，往往就能得到可用的结果。相比位图图像模型，代码生成的图像每一层、每个元素都能直接修改，用 Inkscape 或 Illustrator 即可编辑，还能避免细节放大后出现瑕疵、文字排版不一致、整体扁平难以局部控制等问题。作者由此认为，Anthropic 缺少专用图像模型并不构成产品缺口：纯文本模型写代码就足以覆盖设计需求，这像是“苦涩教训”的又一次重演。",
+          "failureAnalysis": "关键区别在用途：要做照片级真实图像，专用图像模型仍有不可替代的位置；而解释性示意图、可编辑海报、UI 组件、可视化和游戏素材，代码驱动的方式更可控、更易复用。"
+        },
+        "en": {
+          "highlight": "Because these images are defined using code, you or the model can make further edits without the weirdness that comes from iterating with a text-input, image-output model.",
+          "summary": "Frontier text-output LLMs released in late 2026 have become much better at visual reasoning and design, so asking them to produce images as code — SVG, HTML/CSS, Canvas, Blender scripts — often yields usable, even impressive, results. Unlike bitmap image models, code-defined images are fully editable element by element, avoiding zoom-in glitches, inconsistent typography, and flat, hard-to-control output. The author argues Anthropic's lack of a dedicated image model is not a real gap: code-writing text models now cover visual design, another case of the bitter lesson.",
+          "failureAnalysis": "The practical split is by use case: dedicated image models still win for photorealistic output, while explanatory diagrams, editable posters, UI components, visualizations and game assets are better served by code-driven generation because they stay controllable and reusable.",
+          "title": "Code-driven AI illustrations are more useful than images from dedicated image models"
+        }
+      }
+    },
+    {
+      "id": "ai-github-1471624301",
+      "category": "ai",
+      "title": "nexu-io/opengame",
+      "source": "GitHub Search",
+      "url": "https://github.com/nexu-io/opengame",
+      "abstractUrl": null,
+      "publishedAt": "2026-11-25T10:35:45.0000000Z",
+      "scoreLabel": "GitHub 2931 stars",
+      "aiArticleType": "application_innovation",
+      "evidenceAnchors": [
+        {
+          "label": "GitHub",
+          "kind": "primary"
+        },
+        {
+          "label": "Community signal",
+          "kind": "secondary"
+        }
+      ],
+      "evidenceLabel": "GitHub + Community signal",
+      "hasPrimaryAnchor": true,
+      "requiresRiskAnalysis": true,
+      "selectionReason": "AI source passed freshness and evidence-chain gate: GitHub + Community signal",
+      "summary": "该GitHub项目自称“超级游戏智能体”，定位为AI智能体的Unity与Unreal，提供100多个可二创的爆款游戏，并宣称可把Claude Code、Codex、DeepSeek等20多个编程智能体组织成全栈AI游戏工作室。它值得关注，是因为它把智能体编排、游戏制作和多平台发布串成一条可演示的产品路径；但目前可确认的信息主要是仓库描述与2931颗星，实际能力仍需验证。",
+      "failureAnalysis": "“全栈AI游戏工作室”的承诺很宽，真正难点在于把20多个编程智能体、游戏引擎、资产管线和多平台发布稳定整合，工程复杂度可能被低估。爆款游戏二创还涉及知识产权、素材授权和平台审核，微信、抖音、TikTok等渠道的合规与运营成本也不低。游戏质量、用户留存和变现能力尚未被2931颗星证明，星标更多是关注度而非产品验证。若只能生成演示级小游戏，难以形成持续需求。",
+      "aiSelectionScore": 2931,
+      "highlight": "把20多个编程智能体变成全栈AI游戏工作室，并构建、发布3D和小游戏到微信、抖音、TikTok、Telegram、itch.io等平台。",
+      "summarySource": "deepseek",
+      "sourceExcerpt": "GitHub repository with 2931 stars and recent public activity. Description: The Super Game Agent — the Unity & Unreal for AI agents, with 100+ viral games to remix. Turn 20+ coding agents (Claude Code, Codex, DeepSeek, etc.) into a full-stack AI game studio.",
+      "translations": {
+        "zh": {
+          "title": "OpenGame：将20多个编程智能体变成AI游戏工作室",
+          "highlight": "把20多个编程智能体变成全栈AI游戏工作室，并构建、发布3D和小游戏到微信、抖音、TikTok、Telegram、itch.io等平台。",
+          "summary": "该GitHub项目自称“超级游戏智能体”，定位为AI智能体的Unity与Unreal，提供100多个可二创的爆款游戏，并宣称可把Claude Code、Codex、DeepSeek等20多个编程智能体组织成全栈AI游戏工作室。它值得关注，是因为它把智能体编排、游戏制作和多平台发布串成一条可演示的产品路径；但目前可确认的信息主要是仓库描述与2931颗星，实际能力仍需验证。",
+          "failureAnalysis": "“全栈AI游戏工作室”的承诺很宽，真正难点在于把20多个编程智能体、游戏引擎、资产管线和多平台发布稳定整合，工程复杂度可能被低估。爆款游戏二创还涉及知识产权、素材授权和平台审核，微信、抖音、TikTok等渠道的合规与运营成本也不低。游戏质量、用户留存和变现能力尚未被2931颗星证明，星标更多是关注度而非产品验证。若只能生成演示级小游戏，难以形成持续需求。"
+        },
+        "en": {
+          "highlight": "Turn 20+ coding agents (Claude Code, Codex, DeepSeek, etc.) into a full-stack AI game studio.",
+          "summary": "This GitHub repository presents itself as a “Super Game Agent” and the Unity & Unreal for AI agents, with 100+ viral games to remix. It is worth watching because it packages agent orchestration, game creation, and multi-platform publishing into one workflow, though the public signal is mainly 2,931 stars and repository metadata.",
+          "failureAnalysis": "The promise may fail if stitching 20+ coding agents and game engines into reliable full-stack production proves too complex, or if remixed viral games raise IP, platform-review, and regulatory issues. Star count is not proof of retention, monetization, or real user demand.",
+          "title": "OpenGame: Turning 20+ Coding Agents Into an AI Game Studio"
+        }
+      }
+    }
+  ]
+}
