@@ -1,0 +1,317 @@
+{
+  "issueDate": "2026-11-29",
+  "updateStatus": "complete",
+  "contentFingerprint": "61b19ffddf84434dd30a8f5906f3dcaa2459860b5d1ee69d8ce2f9f98b480e96",
+  "notes": [
+    "Real news view counts are usually not public; this version uses open RSS sources and avoids paywalled links.",
+    "Add comma-separated RSS URLs to NEWS_FEED_URLS in .env.local to include TLDR-style newsletters or other readable feeds.",
+    "AI items must pass freshness and evidence-chain gates; application items need at least two anchors with one primary anchor.",
+    "First-read summaries and AI application risk analysis use DeepSeek only, not GPT; traceable source extracts are used when DeepSeek is unavailable."
+  ],
+  "articles": [
+    {
+      "id": "news-d3e764db7802435ebc14981faa6ecfab",
+      "category": "domestic",
+      "title": "良法善治·回响｜把法律交给人民",
+      "source": "中国新闻网国内",
+      "url": "https://www.chinanews.com.cn/gn/2026/11-29/10739750.shtml",
+      "publishedAt": "2026-11-29T13:19:58.0000000+00:00",
+      "scoreLabel": "Official RSS source",
+      "selectionReason": "Domestic priority: 5",
+      "highlight": "良法善治·回响｜把法律交给人民：定格两个瞬间，读懂一堂大课。",
+      "summary": "该报道以“把法律交给人民”为题，并用“定格两个瞬间，读懂一堂大课”作为已知内容线索，呈现良法善治的传播表达。它来自中国新闻网国内官方RSS源，适合用来观察法治主题如何通过具体瞬间转化为公共叙事。已知信息未展开两个瞬间的具体事件细节，因此可确认的是主题与表达方式，而非更多事实。",
+      "failureAnalysis": "关键看点是传播方式：用具体瞬间承载法治理念，而不是只给抽象口号。对非技术管理者而言，应把已呈现的公共表达与尚未提供的具体事实分开判断。",
+      "summarySource": "deepseek",
+      "sourceExcerpt": "定格两个瞬间，读懂一堂大课。",
+      "translations": {
+        "zh": {
+          "title": "良法善治·回响：把法律交给人民",
+          "highlight": "良法善治·回响｜把法律交给人民：定格两个瞬间，读懂一堂大课。",
+          "summary": "该报道以“把法律交给人民”为题，并用“定格两个瞬间，读懂一堂大课”作为已知内容线索，呈现良法善治的传播表达。它来自中国新闻网国内官方RSS源，适合用来观察法治主题如何通过具体瞬间转化为公共叙事。已知信息未展开两个瞬间的具体事件细节，因此可确认的是主题与表达方式，而非更多事实。",
+          "failureAnalysis": "关键看点是传播方式：用具体瞬间承载法治理念，而不是只给抽象口号。对非技术管理者而言，应把已呈现的公共表达与尚未提供的具体事实分开判断。"
+        },
+        "en": {
+          "highlight": "Good law and good governance echo: freeze two moments and understand one major lesson—giving law to the people.",
+          "summary": "This domestic China News report frames “giving law to the people” through two frozen moments that are meant to convey a major lesson in rule-of-law education. It comes from an official RSS source, so it is useful for seeing how good-law and good-governance ideas are presented to the public. The known excerpt does not provide event details beyond that framing.",
+          "failureAnalysis": "The practical takeaway is to watch how concrete moments carry a governance message rather than abstract slogans. For a non-technical reader, separate the public framing from factual details that are not yet available.",
+          "title": "Good Law and Good Governance: Giving Law to the People"
+        }
+      }
+    },
+    {
+      "id": "news-72bac47ffcf244678bdad3cb2e971998",
+      "category": "domestic",
+      "title": "广西河池推出AI“数字三姐”开展精准普法",
+      "source": "中国新闻网社会",
+      "url": "https://www.chinanews.com.cn/sh/2026/11-29/10739753.shtml",
+      "publishedAt": "2026-11-29T13:18:44.0000000+00:00",
+      "scoreLabel": "Official RSS source",
+      "selectionReason": "Domestic priority: 5",
+      "highlight": "河池市将法治宣传与山歌、民俗活动相结合，借助“数字三姐”AI普法等新形式拓展传播渠道。",
+      "summary": "中新网报道称，广西河池市挖掘民族文化资源，把法治宣传与山歌、民俗活动结合，并通过“数字三姐”AI普法等新形式拓展传播渠道。当地还推动普法融入校园教育和基层矛盾纠纷化解，以回应不同群体的法律需求。已知内容显示的可验证公共影响主要是普法形式和传播渠道的拓展，具体覆盖规模与效果尚未披露。",
+      "failureAnalysis": "该项目的关键约束在于法律内容准确性、民族文化表达与基层场景的匹配度。已知信息只说明普法形式和渠道拓展，覆盖人数与实际成效仍需后续数据验证。",
+      "summarySource": "deepseek",
+      "sourceExcerpt": "中新网河池11月29日电 (覃宏克)广西壮族自治区司法厅29日介绍，河池市充分挖掘民族文化资源，将法治宣传与山歌、民俗活动相结合，借助“数字三姐”AI普法等新形式拓展传播渠道，同时推动普法融入校园教育和基层矛盾纠纷化解，回应不同群体的法律需求。",
+      "translations": {
+        "zh": {
+          "title": "广西河池推出AI“数字三姐”开展精准普法",
+          "highlight": "河池市将法治宣传与山歌、民俗活动相结合，借助“数字三姐”AI普法等新形式拓展传播渠道。",
+          "summary": "中新网报道称，广西河池市挖掘民族文化资源，把法治宣传与山歌、民俗活动结合，并通过“数字三姐”AI普法等新形式拓展传播渠道。当地还推动普法融入校园教育和基层矛盾纠纷化解，以回应不同群体的法律需求。已知内容显示的可验证公共影响主要是普法形式和传播渠道的拓展，具体覆盖规模与效果尚未披露。",
+          "failureAnalysis": "该项目的关键约束在于法律内容准确性、民族文化表达与基层场景的匹配度。已知信息只说明普法形式和渠道拓展，覆盖人数与实际成效仍需后续数据验证。"
+        },
+        "en": {
+          "highlight": "Hechi combines legal publicity with folk songs and folk activities, using new forms such as 'Digital Third Sister' AI legal education to expand outreach channels.",
+          "summary": "China News Service reports that Hechi in Guangxi is drawing on ethnic cultural resources to link legal publicity with folk songs and folk activities, and to expand outreach through AI-powered 'Digital Third Sister' legal education. The city is also integrating legal education into school teaching and grassroots dispute resolution to meet different groups' legal needs. The verifiable public impact described is mainly the expansion of formats and channels, while specific reach and results are not disclosed in the known content.",
+          "failureAnalysis": "The key constraints are the accuracy of legal content and how well the ethnic-cultural expression fits real school and grassroots dispute-resolution scenarios. The known information shows only expanded formats and channels; reach and actual results still need later data verification.",
+          "title": "Guangxi Hechi Launches AI 'Digital Third Sister' for Targeted Legal Education"
+        }
+      }
+    },
+    {
+      "id": "news-33e1776b8ae24073a6800b4d421c4ed0",
+      "category": "domestic",
+      "title": "神舟二十三号载人飞船返回舱成功着陆",
+      "source": "中国新闻网国内",
+      "url": "https://www.chinanews.com.cn/gn/2026/11-30/10739792.shtml",
+      "publishedAt": "2026-11-29T21:52:16.0000000+00:00",
+      "scoreLabel": "Official RSS source",
+      "selectionReason": "Domestic priority: 3",
+      "highlight": "北京时间11月30日5时21分，神舟二十三号载人飞船返回舱在东风着陆场成功着陆，航天员身体状态良好。",
+      "summary": "报道援引中国载人航天工程办公室消息称，神舟二十三号载人飞船返回舱于11月30日凌晨在东风着陆场成功着陆，现场医监医保人员确认张志远、黎家盈、穆罕默德·齐尚·阿里三名航天员身体状态良好，任务取得圆满成功。报道同时点明这次任务完成了首次中外航天员联合飞行，是可通过官方渠道核实的时间、地点、人员与结论都明确的公开信息。",
+      "failureAnalysis": "这类官方发布的关键信息集中在时间、地点、乘组人员与任务结论，都是可核验的事实，引用时应以官方口径为准。阅读时可留意“首次中外航天员联合飞行”这一表述背后的合作范围与性质，避免自行延伸未经证实的细节。",
+      "summarySource": "deepseek",
+      "sourceExcerpt": "中新网北京11月30日电 (记者 马帅莎)据中国载人航天工程办公室消息，北京时间11月30日5时21分，神舟二十三号载人飞船返回舱在东风着陆场成功着陆，现场医监医保人员确认航天员张志远、黎家盈、穆罕默德·齐尚·阿里身体状态良好，神舟二十三号载人飞行任务取得圆满成功，首次中外航天员联合飞行顺利完成。",
+      "translations": {
+        "zh": {
+          "title": "神舟二十三号返回舱在东风着陆场成功着陆，首次中外航天员联合飞行完成",
+          "highlight": "北京时间11月30日5时21分，神舟二十三号载人飞船返回舱在东风着陆场成功着陆，航天员身体状态良好。",
+          "summary": "报道援引中国载人航天工程办公室消息称，神舟二十三号载人飞船返回舱于11月30日凌晨在东风着陆场成功着陆，现场医监医保人员确认张志远、黎家盈、穆罕默德·齐尚·阿里三名航天员身体状态良好，任务取得圆满成功。报道同时点明这次任务完成了首次中外航天员联合飞行，是可通过官方渠道核实的时间、地点、人员与结论都明确的公开信息。",
+          "failureAnalysis": "这类官方发布的关键信息集中在时间、地点、乘组人员与任务结论，都是可核验的事实，引用时应以官方口径为准。阅读时可留意“首次中外航天员联合飞行”这一表述背后的合作范围与性质，避免自行延伸未经证实的细节。"
+        },
+        "en": {
+          "highlight": "At 5:21 a.m. Beijing time on November 30, the Shenzhou-23 crewed spacecraft's return capsule landed successfully at the Dongfeng landing site, with the astronauts in good physical condition.",
+          "summary": "Citing the China Manned Space Engineering Office, the report says the Shenzhou-23 return capsule landed successfully at the Dongfeng landing site in the early hours of November 30; on-site medical staff confirmed that astronauts Zhang Zhiyuan, Li Jiaying and Muhammad Qishan Ali were in good health, and the mission was a complete success. The report also notes that the mission completed the first joint flight with Chinese and foreign astronauts, with verifiable facts limited to the stated time, place, crew and official conclusion.",
+          "failureAnalysis": "The verifiable content here is the time, location, crew and official mission conclusion, all attributable to an official source, so citations should follow the official wording. Worth noting is what exactly the \"first joint China-foreign crewed flight\" covers, without extending into details that have not been confirmed.",
+          "title": "Shenzhou-23 return capsule lands safely at Dongfeng, completing first joint China-foreign crewed flight"
+        }
+      }
+    },
+    {
+      "id": "news-4c2388b0853c4253ab1539ce3df03b3c",
+      "category": "international",
+      "title": "Israel's Netanyahu and Eisenkot met to discuss forming 'national unity government'",
+      "source": "NPR World",
+      "url": "https://www.npr.org/2026/11/29/nx-s1-6057115/israels-netanyahu-and-eisenkot-meet-to-discuss-forming-unity-government",
+      "publishedAt": "2026-11-29T11:46:08.0000000+00:00",
+      "scoreLabel": "Official RSS source",
+      "selectionReason": "International class: politics",
+      "highlight": "双方政党周日发表联合声明称，他们已讨论“组建民族团结政府”，并寻求弥合彼此间的重大分歧。",
+      "summary": "以色列的内塔尼亚胡与艾森科特举行会面，双方政党周日发表联合声明，称已讨论组建民族团结政府。声明还表示，双方正寻求弥合彼此间的重大分歧。这值得关注，因为它显示以色列政治联盟可能出现调整，但已知信息并未说明协议已经达成。",
+      "failureAnalysis": "关键看点是双方公开承认存在重大分歧、仍在尝试弥合，而不是已经达成组阁协议；后续应关注是否出现正式的民族团结政府安排。",
+      "summarySource": "deepseek",
+      "sourceExcerpt": "A joint statement by their parties Sunday said they had discussed \"the formation of a national unity government,\" with \"both sides seeking to bridge the substantial differences between them.\"",
+      "translations": {
+        "zh": {
+          "title": "以色列：内塔尼亚胡与艾森科特讨论组建民族团结政府",
+          "highlight": "双方政党周日发表联合声明称，他们已讨论“组建民族团结政府”，并寻求弥合彼此间的重大分歧。",
+          "summary": "以色列的内塔尼亚胡与艾森科特举行会面，双方政党周日发表联合声明，称已讨论组建民族团结政府。声明还表示，双方正寻求弥合彼此间的重大分歧。这值得关注，因为它显示以色列政治联盟可能出现调整，但已知信息并未说明协议已经达成。",
+          "failureAnalysis": "关键看点是双方公开承认存在重大分歧、仍在尝试弥合，而不是已经达成组阁协议；后续应关注是否出现正式的民族团结政府安排。"
+        },
+        "en": {
+          "highlight": "A joint statement by their parties Sunday said they had discussed \"the formation of a national unity government,\" with \"both sides seeking to bridge the substantial differences between them.\"",
+          "summary": "Israel's Netanyahu and Eisenkot met, and their parties said in a joint statement Sunday that they had discussed forming a national unity government. The statement said both sides were seeking to bridge substantial differences. The development is worth watching because it points to a possible shift in Israel's political coalition, though the known information does not say a deal has been reached.",
+          "failureAnalysis": "The key takeaway is that the two sides publicly acknowledge substantial differences and are still trying to bridge them, not that a coalition deal has been reached. Watch for whether a formal national unity government arrangement follows.",
+          "title": "Israel: Netanyahu and Eisenkot discuss forming a national unity government"
+        }
+      }
+    },
+    {
+      "id": "news-c8abd1e50c30450c92f1bb6d2a57816f",
+      "category": "international",
+      "title": "Margaret Atwood joins fight against construction of ‘bird sushi tower’ on Canadian island",
+      "source": "The Guardian World",
+      "url": "https://www.theguardian.com/environment/2026/nov/29/margaret-atwood-communications-tower-canada-pelee-island-migratory-birds",
+      "publishedAt": "2026-11-29T15:00:12.0000000+00:00",
+      "scoreLabel": "Official RSS source",
+      "selectionReason": "International class: finance",
+      "highlight": "著名作家兼环保人士玛格丽特·阿特伍德与数千人一起，反对在北美候鸟重要停歇地皮利岛建造183米通信塔。",
+      "summary": "据已知内容，玛格丽特·阿特伍德等数千人反对在皮利岛建造一座183米高的通信塔，而皮利岛是北美候鸟最重要的停歇地之一。拟建塔由芝加哥金融交易公司DRW提出，目的是让股市数据传输快几分之一秒，从而为高频交易者带来数百万美元额外利润。值得读在于，它把生态保护与金融速度利益之间的冲突摆到同一个基础设施决策中。",
+      "failureAnalysis": "关键取舍是：几分之一秒的金融速度优势，可能以候鸟关键停歇地的生态风险为代价；基础设施选址应把这类外部成本纳入决策。",
+      "summarySource": "deepseek",
+      "sourceExcerpt": "Huge structure on Pelee Island – a vital stopover for migratory birds – would transmit stock market data fractions of a second faster The acclaimed writer and conservationist Margaret Atwood has joined thousands of people opposing plans for a 183-metre (600ft) communications tower on a small Canadian island that serves as one of North America’s most important stopovers for migratory birds. The tower, proposed by the Chicago-based financial trading firm DRW, would transmit stock market data fractions of a second faster, potentially generating millions of dollars in extra profits for high-frequency traders.",
+      "translations": {
+        "zh": {
+          "title": "阿特伍德加入反对加拿大皮利岛“鸟类寿司塔”建设",
+          "highlight": "著名作家兼环保人士玛格丽特·阿特伍德与数千人一起，反对在北美候鸟重要停歇地皮利岛建造183米通信塔。",
+          "summary": "据已知内容，玛格丽特·阿特伍德等数千人反对在皮利岛建造一座183米高的通信塔，而皮利岛是北美候鸟最重要的停歇地之一。拟建塔由芝加哥金融交易公司DRW提出，目的是让股市数据传输快几分之一秒，从而为高频交易者带来数百万美元额外利润。值得读在于，它把生态保护与金融速度利益之间的冲突摆到同一个基础设施决策中。",
+          "failureAnalysis": "关键取舍是：几分之一秒的金融速度优势，可能以候鸟关键停歇地的生态风险为代价；基础设施选址应把这类外部成本纳入决策。"
+        },
+        "en": {
+          "highlight": "Margaret Atwood has joined thousands opposing a 183-metre communications tower on a Canadian island that is a vital stopover for migratory birds.",
+          "summary": "According to the known content, Margaret Atwood and thousands of others oppose a 183-metre communications tower on Pelee Island, one of North America's most important stopovers for migratory birds. The tower is proposed by Chicago-based trading firm DRW to transmit stock market data fractions of a second faster, potentially generating millions in extra profits for high-frequency traders. It is worth reading because it frames ecological protection and financial-speed interests as competing claims in one infrastructure decision.",
+          "failureAnalysis": "The key trade-off is that a fraction-of-a-second financial speed advantage may come at the cost of ecological risk to a vital migratory bird stopover; infrastructure siting should account for such external costs.",
+          "title": "Margaret Atwood Joins Fight Against 'Bird Sushi Tower' on Canadian Island"
+        }
+      }
+    },
+    {
+      "id": "life-de7a4686b90b42489b0b14bf077b027e",
+      "category": "international",
+      "title": "There and back",
+      "source": "Psyche",
+      "url": "https://psyche.co/notes-to-self/im-moving-back-where-i-grew-up-i-know-it-wont-be-the-same",
+      "publishedAt": "2026-11-26T11:00:00.0000000+00:00",
+      "scoreLabel": "Life-skills RSS source",
+      "selectionReason": "Life-skills match score: 1",
+      "highlight": "失去的家园仍在喜悦与思念的阵阵涌动中延续，随人生变化在记忆里变形，却永远不再相同。",
+      "summary": "这是一篇关于搬回成长之地的个人笔记：失去的家园会在喜悦与思念中延续，并随人生变化在记忆中变形，但回去后它已不会和从前一样。它值得读，是因为它诚实呈现了“回家”这一普遍经验中的情感张力与记忆的不稳定性。",
+      "failureAnalysis": "关键提醒：故乡与家园是记忆中的版本，重返时不要把“和从前一样”当作预期；理解记忆会变，反而更能看清当下。",
+      "summarySource": "deepseek",
+      "sourceExcerpt": "A lost home lives on in spikes of joy and longing; it shifts in memory as life changes. But it’s never the same - by Pam Weintraub Read on Psyche",
+      "translations": {
+        "zh": {
+          "title": "归去来：故乡已非记忆中的原样",
+          "highlight": "失去的家园仍在喜悦与思念的阵阵涌动中延续，随人生变化在记忆里变形，却永远不再相同。",
+          "summary": "这是一篇关于搬回成长之地的个人笔记：失去的家园会在喜悦与思念中延续，并随人生变化在记忆中变形，但回去后它已不会和从前一样。它值得读，是因为它诚实呈现了“回家”这一普遍经验中的情感张力与记忆的不稳定性。",
+          "failureAnalysis": "关键提醒：故乡与家园是记忆中的版本，重返时不要把“和从前一样”当作预期；理解记忆会变，反而更能看清当下。"
+        },
+        "en": {
+          "highlight": "A lost home lives on in spikes of joy and longing; it shifts in memory as life changes, but it is never the same.",
+          "summary": "This is a personal note about moving back to the place where the author grew up. It says that a lost home persists in moments of joy and longing, changes in memory over time, and is never identical upon return. It is worth reading for its honest account of the emotional tension in going home.",
+          "failureAnalysis": "Key takeaway: home is a version held in memory, so returning is better approached without expecting it to be exactly as before.",
+          "title": "There and Back: Home Is Never the Same"
+        }
+      }
+    },
+    {
+      "id": "ai-github-1387586059",
+      "category": "ai",
+      "title": "n8n-io/nod",
+      "source": "GitHub Search",
+      "url": "https://github.com/n8n-io/nod",
+      "abstractUrl": null,
+      "publishedAt": "2026-09-25T13:46:42.0000000Z",
+      "scoreLabel": "GitHub 5222 stars",
+      "aiArticleType": "application_innovation",
+      "evidenceAnchors": [
+        {
+          "label": "GitHub",
+          "kind": "primary"
+        },
+        {
+          "label": "Community signal",
+          "kind": "secondary"
+        }
+      ],
+      "evidenceLabel": "GitHub + Community signal",
+      "hasPrimaryAnchor": true,
+      "requiresRiskAnalysis": true,
+      "selectionReason": "AI source passed freshness and evidence-chain gate: GitHub + Community signal",
+      "summary": "n8n 在 GitHub 上开源了一个个人 AI 代理项目，目前有 5222 stars。核心卖点在于：它不只是聊天，而是能操作真实网站上的真实业务，例如追发票、准备通话内容和取消自动续费试用；同时在每次行动前都先征得你的同意。它运行在你自己的机器上，模型也可以自行选择，因此值得关注的点在于，它以“本地部署、用户自有模型、行动前确认”为路径，去实现代理式的日常事务自动化。",
+      "failureAnalysis": "最大的难点在执行层的稳定性：真实网站经常改版、需要登录验证和验证码，自动填表和点击很容易出错或者需要反复维护。其次，这类代理需要访问账号和支付相关的敏感操作，用户对“替我取消试用、替我追发票”的信任门槛很高，所以授权和审计设计如果不够清楚，就很难真正投入使用。另外，在本地运行加上由用户自选模型，意味着体验和成本会随模型质量而波动，推理调用和长时间网页操作的稳定性，也都还没有经过大规模验证。",
+      "aiSelectionScore": 5222,
+      "highlight": "这是一个开源的个人代理，它有自己的电脑，可以在真实网站上追发票、帮你准备通话、取消试用，并且在动手之前先问你。",
+      "summarySource": "deepseek",
+      "sourceExcerpt": "GitHub repository with 5222 stars and recent public activity. Description: Open source personal agent with its own computer. It chases invoices, preps your calls and cancels trials on real websites, and asks before it acts.",
+      "translations": {
+        "zh": {
+          "title": "n8n 开源个人 AI 代理：自带一台电脑，替你追发票、准备会议、取消试用",
+          "highlight": "这是一个开源的个人代理，它有自己的电脑，可以在真实网站上追发票、帮你准备通话、取消试用，并且在动手之前先问你。",
+          "summary": "n8n 在 GitHub 上开源了一个个人 AI 代理项目，目前有 5222 stars。核心卖点在于：它不只是聊天，而是能操作真实网站上的真实业务，例如追发票、准备通话内容和取消自动续费试用；同时在每次行动前都先征得你的同意。它运行在你自己的机器上，模型也可以自行选择，因此值得关注的点在于，它以“本地部署、用户自有模型、行动前确认”为路径，去实现代理式的日常事务自动化。",
+          "failureAnalysis": "最大的难点在执行层的稳定性：真实网站经常改版、需要登录验证和验证码，自动填表和点击很容易出错或者需要反复维护。其次，这类代理需要访问账号和支付相关的敏感操作，用户对“替我取消试用、替我追发票”的信任门槛很高，所以授权和审计设计如果不够清楚，就很难真正投入使用。另外，在本地运行加上由用户自选模型，意味着体验和成本会随模型质量而波动，推理调用和长时间网页操作的稳定性，也都还没有经过大规模验证。"
+        },
+        "en": {
+          "highlight": "An open source personal agent with its own computer that chases invoices, preps your calls and cancels trials on real websites, and asks before it acts.",
+          "summary": "n8n open-sourced a personal AI agent project on GitHub, currently at 5,222 stars. Rather than just chatting, it performs real tasks on real websites such as chasing invoices, prepping calls and cancelling trial subscriptions, confirming with the user before acting. It runs locally on your own machine with the model of your choice, making it worth a look as a privacy-oriented take on agentic task automation.",
+          "failureAnalysis": "The main risks are brittle web automation (logins, captchas, site changes) and user trust around delegating sensitive account and billing actions, with local-model quality adding further variance to the experience.",
+          "title": "n8n's open-source personal AI agent with its own computer"
+        }
+      }
+    },
+    {
+      "id": "ai-feed-3ff3b39ffa09416a9416861651b25dc7",
+      "category": "ai",
+      "title": "[AINews] Inside the exploding Coding Data Market",
+      "source": "Latent Space",
+      "url": "https://latent.space/p/ainews-inside-the-exploding-coding-data-market/",
+      "abstractUrl": null,
+      "publishedAt": "2026-11-28T03:45:59.0000000Z",
+      "scoreLabel": "Curated engineering feed",
+      "aiArticleType": "concept_explanation",
+      "evidenceAnchors": [],
+      "evidenceLabel": "No clear evidence",
+      "hasPrimaryAnchor": false,
+      "requiresRiskAnalysis": false,
+      "selectionReason": "AI source passed freshness and evidence-chain gate: No clear evidence",
+      "summary": "这篇文章把视角放在“编程数据”这个正在快速膨胀的供给市场上，讨论前沿 AI 实验室如何购买用于训练的代码数据。它值得一读，因为数据采购已经从技术问题变成影响模型能力、成本与合规的现实商业环节。对非技术管理者而言，理解这条供应链有助于判断模型能力的来源与风险边界。",
+      "failureAnalysis": "关键点在于：模型能力的差距不只来自算法，也来自能否稳定拿到高质量、可合法使用的数据。把训练数据当作需要谈判和采购的战略资源来看待，是这条赛道的基本常识。",
+      "aiSelectionScore": 100,
+      "highlight": "2026年11月27日的内容聚焦一个问题：前沿实验室究竟如何采购训练数据。",
+      "summarySource": "deepseek",
+      "sourceExcerpt": "November 27, 2026 — How frontier labs buy training data.",
+      "translations": {
+        "zh": {
+          "title": "[AINews] 揭秘正在爆发的编程数据市场",
+          "highlight": "2026年11月27日的内容聚焦一个问题：前沿实验室究竟如何采购训练数据。",
+          "summary": "这篇文章把视角放在“编程数据”这个正在快速膨胀的供给市场上，讨论前沿 AI 实验室如何购买用于训练的代码数据。它值得一读，因为数据采购已经从技术问题变成影响模型能力、成本与合规的现实商业环节。对非技术管理者而言，理解这条供应链有助于判断模型能力的来源与风险边界。",
+          "failureAnalysis": "关键点在于：模型能力的差距不只来自算法，也来自能否稳定拿到高质量、可合法使用的数据。把训练数据当作需要谈判和采购的战略资源来看待，是这条赛道的基本常识。"
+        },
+        "en": {
+          "highlight": "November 27, 2026 — how frontier labs buy training data.",
+          "summary": "The article looks at the fast-growing market for coding data and how frontier AI labs purchase code data for training. It is worth reading because data sourcing has become a commercial and compliance-critical link that shapes model capability and cost, not just a technical detail. For non-technical leaders, understanding this supply chain helps frame where model strength and risk actually come from.",
+          "failureAnalysis": "The key takeaway: capability gaps come not only from algorithms but from reliable access to high-quality, legally usable data. Treating training data as a strategic resource to be negotiated and purchased is the baseline assumption in this market.",
+          "title": "[AINews] Inside the Exploding Coding Data Market"
+        }
+      }
+    },
+    {
+      "id": "ai-hn-50676390",
+      "category": "ai",
+      "title": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
+      "source": "Hacker News",
+      "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+      "abstractUrl": null,
+      "publishedAt": "2026-11-28T10:37:40.0000000Z",
+      "scoreLabel": "979 points / 390 comments",
+      "aiArticleType": "application_innovation",
+      "evidenceAnchors": [
+        {
+          "label": "GitHub",
+          "kind": "primary"
+        },
+        {
+          "label": "HN discussion",
+          "kind": "secondary"
+        },
+        {
+          "label": "Expert analysis",
+          "kind": "secondary"
+        }
+      ],
+      "evidenceLabel": "GitHub + HN discussion + Expert analysis",
+      "hasPrimaryAnchor": true,
+      "requiresRiskAnalysis": true,
+      "selectionReason": "AI source passed freshness and evidence-chain gate: GitHub + HN discussion + Expert analysis",
+      "summary": "文章标题抛出的是一个很实际的问题：给 Claude Code 的任务表述方式（task framing）不同，会不会改变它的实际行为与产出质量。它被定位为“初步研究”，说明结论还在早期，但 Hacker News 上 979 分、390 条评论的讨论热度表明，开发者对 AI 编码代理的可控性非常在意。值得读的价值在于：它把“提示与任务框架”从经验技巧变成一个可被提问、可被检验的工程变量。",
+      "failureAnalysis": "作为“初步研究”，它很可能样本量小、缺少对照与可复现的实验设计，结论容易被个别案例带偏。Claude Code 这类工具随模型与产品版本快速迭代，今天测出的行为差异可能几周后就失效，难以沉淀为稳定实践。即便框架确实影响输出，从“有差异”到“能低成本、可重复地提升交付质量”之间还缺关键证据。此外，390 条评论多是个体轶事，讨论热度不等于结论可靠，读者应把注意力放在它的实验方法与可复现性上。",
+      "aiSelectionScore": 1759,
+      "highlight": "任务框架是否真的改变了 Claude Code 的工作方式？这只是一项初步研究，却在 Hacker News 上拿到 979 分和 390 条评论。",
+      "summarySource": "deepseek",
+      "sourceExcerpt": "HN candidate with public discussion metrics.",
+      "translations": {
+        "zh": {
+          "title": "任务框架会改变 Claude Code 的工作方式吗？一项初步研究",
+          "highlight": "任务框架是否真的改变了 Claude Code 的工作方式？这只是一项初步研究，却在 Hacker News 上拿到 979 分和 390 条评论。",
+          "summary": "文章标题抛出的是一个很实际的问题：给 Claude Code 的任务表述方式（task framing）不同，会不会改变它的实际行为与产出质量。它被定位为“初步研究”，说明结论还在早期，但 Hacker News 上 979 分、390 条评论的讨论热度表明，开发者对 AI 编码代理的可控性非常在意。值得读的价值在于：它把“提示与任务框架”从经验技巧变成一个可被提问、可被检验的工程变量。",
+          "failureAnalysis": "作为“初步研究”，它很可能样本量小、缺少对照与可复现的实验设计，结论容易被个别案例带偏。Claude Code 这类工具随模型与产品版本快速迭代，今天测出的行为差异可能几周后就失效，难以沉淀为稳定实践。即便框架确实影响输出，从“有差异”到“能低成本、可重复地提升交付质量”之间还缺关键证据。此外，390 条评论多是个体轶事，讨论热度不等于结论可靠，读者应把注意力放在它的实验方法与可复现性上。"
+        },
+        "en": {
+          "highlight": "Does task framing actually change how Claude Code works? This is only a preliminary study, yet it drew 979 points and 390 comments on Hacker News.",
+          "summary": "The piece asks a practical question: does the way a task is framed change Claude Code's actual behavior and output quality. It is presented as a preliminary study, so the findings are early-stage, but the 979-point, 390-comment Hacker News discussion shows how much developers care about controlling AI coding agents. Its value is turning prompt and task framing from folklore into a testable engineering variable.",
+          "failureAnalysis": "As a preliminary study it likely has a small sample, weak controls and limited reproducibility, so anecdotal cases can skew conclusions. Claude Code's behavior shifts with every model and product release, which dates any finding quickly. Even if framing matters, evidence that it reliably and cheaply improves delivery quality is still missing.",
+          "title": "Does Task Framing Change How Claude Code Works? A Preliminary Study"
+        }
+      }
+    }
+  ]
+}

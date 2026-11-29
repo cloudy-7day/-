@@ -1,7 +1,7 @@
 {
-  "issueDate": "2026-11-28",
+  "issueDate": "2026-11-29",
   "updateStatus": "complete",
-  "contentFingerprint": "a6bb4981a50b782ba0d8580ffc635e5949f1c727294b8b181b3d97df2f1638fa",
+  "contentFingerprint": "61b19ffddf84434dd30a8f5906f3dcaa2459860b5d1ee69d8ce2f9f98b480e96",
   "notes": [
     "Real news view counts are usually not public; this version uses open RSS sources and avoids paywalled links.",
     "Add comma-separated RSS URLs to NEWS_FEED_URLS in .env.local to include TLDR-style newsletters or other readable feeds.",
@@ -10,188 +10,188 @@
   ],
   "articles": [
     {
-      "id": "news-cf200a05d1104379809dbd0580c303d9",
+      "id": "news-d3e764db7802435ebc14981faa6ecfab",
       "category": "domestic",
-      "title": "2027国考今日开考：345万人报名过审，报录比97：1",
+      "title": "良法善治·回响｜把法律交给人民",
       "source": "中国新闻网国内",
-      "url": "https://www.chinanews.com.cn/gn/2026/11-29/10739467.shtml",
-      "publishedAt": "2026-11-28T16:29:54.0000000+00:00",
+      "url": "https://www.chinanews.com.cn/gn/2026/11-29/10739750.shtml",
+      "publishedAt": "2026-11-29T13:19:58.0000000+00:00",
       "scoreLabel": "Official RSS source",
       "selectionReason": "Domestic priority: 5",
-      "highlight": "中央机关及其直属机构2027年度考试录用公务员公共科目笔试今日举行。",
-      "summary": "该条国内新闻称，中央机关及其直属机构2027年度考试录用公务员公共科目笔试今日举行。标题信息显示，本次国考有345万人报名过审，报录比为97：1。它提供了一个观察公务员考试规模与竞争程度的公开数据点。",
-      "failureAnalysis": "关键看点是报名过审人数与报录比，它们直观反映国考竞争强度。现有信息未展开岗位结构、地区差异或招录政策变化，因此不宜据此推断更多趋势。",
+      "highlight": "良法善治·回响｜把法律交给人民：定格两个瞬间，读懂一堂大课。",
+      "summary": "该报道以“把法律交给人民”为题，并用“定格两个瞬间，读懂一堂大课”作为已知内容线索，呈现良法善治的传播表达。它来自中国新闻网国内官方RSS源，适合用来观察法治主题如何通过具体瞬间转化为公共叙事。已知信息未展开两个瞬间的具体事件细节，因此可确认的是主题与表达方式，而非更多事实。",
+      "failureAnalysis": "关键看点是传播方式：用具体瞬间承载法治理念，而不是只给抽象口号。对非技术管理者而言，应把已呈现的公共表达与尚未提供的具体事实分开判断。",
       "summarySource": "deepseek",
-      "sourceExcerpt": "中新网北京11月29日电(记者 李京统)中央机关及其直属机构2027年度考试录用公务员公共科目笔试今日举行。",
+      "sourceExcerpt": "定格两个瞬间，读懂一堂大课。",
       "translations": {
         "zh": {
-          "title": "2027国考今日开考：345万人报名过审，报录比97：1",
-          "highlight": "中央机关及其直属机构2027年度考试录用公务员公共科目笔试今日举行。",
-          "summary": "该条国内新闻称，中央机关及其直属机构2027年度考试录用公务员公共科目笔试今日举行。标题信息显示，本次国考有345万人报名过审，报录比为97：1。它提供了一个观察公务员考试规模与竞争程度的公开数据点。",
-          "failureAnalysis": "关键看点是报名过审人数与报录比，它们直观反映国考竞争强度。现有信息未展开岗位结构、地区差异或招录政策变化，因此不宜据此推断更多趋势。"
+          "title": "良法善治·回响：把法律交给人民",
+          "highlight": "良法善治·回响｜把法律交给人民：定格两个瞬间，读懂一堂大课。",
+          "summary": "该报道以“把法律交给人民”为题，并用“定格两个瞬间，读懂一堂大课”作为已知内容线索，呈现良法善治的传播表达。它来自中国新闻网国内官方RSS源，适合用来观察法治主题如何通过具体瞬间转化为公共叙事。已知信息未展开两个瞬间的具体事件细节，因此可确认的是主题与表达方式，而非更多事实。",
+          "failureAnalysis": "关键看点是传播方式：用具体瞬间承载法治理念，而不是只给抽象口号。对非技术管理者而言，应把已呈现的公共表达与尚未提供的具体事实分开判断。"
         },
         "en": {
-          "highlight": "The public-subject written exam for the 2027 central and state civil service recruitment is held today.",
-          "summary": "This China News domestic item reports that the public-subject written test for the 2027 national civil service exam takes place today. Its headline says 3.45 million applicants passed review, with a 97:1 application-to-position ratio. It offers a public data point for gauging the scale and competitiveness of the civil service exam.",
-          "failureAnalysis": "The key takeaway is the reported number of applicants and the application-to-position ratio, which indicate competitive intensity. The available content does not show position structure, regional differences, or recruitment policy changes.",
-          "title": "2027 National Civil Service Exam Opens Today: 3.45 Million Applicants Passed Review, 97:1 Application-to-Position Ratio"
+          "highlight": "Good law and good governance echo: freeze two moments and understand one major lesson—giving law to the people.",
+          "summary": "This domestic China News report frames “giving law to the people” through two frozen moments that are meant to convey a major lesson in rule-of-law education. It comes from an official RSS source, so it is useful for seeing how good-law and good-governance ideas are presented to the public. The known excerpt does not provide event details beyond that framing.",
+          "failureAnalysis": "The practical takeaway is to watch how concrete moments carry a governance message rather than abstract slogans. For a non-technical reader, separate the public framing from factual details that are not yet available.",
+          "title": "Good Law and Good Governance: Giving Law to the People"
         }
       }
     },
     {
-      "id": "news-5f99dd4e2ce44c1db2efce78a86462a2",
+      "id": "news-72bac47ffcf244678bdad3cb2e971998",
       "category": "domestic",
-      "title": "美国媒体人：中国电动汽车何以领跑全球？",
-      "source": "中国新闻网财经",
-      "url": "https://www.chinanews.com.cn/cj/2026/11-28/10739448.shtml",
-      "publishedAt": "2026-11-28T14:01:09.0000000+00:00",
+      "title": "广西河池推出AI“数字三姐”开展精准普法",
+      "source": "中国新闻网社会",
+      "url": "https://www.chinanews.com.cn/sh/2026/11-29/10739753.shtml",
+      "publishedAt": "2026-11-29T13:18:44.0000000+00:00",
       "scoreLabel": "Official RSS source",
       "selectionReason": "Domestic priority: 5",
-      "highlight": "中国相关产业的竞争优势不仅来自技术创新，更离不开长期发展规划所释放的政策红利，以及由此形成的产业协同效应。",
-      "summary": "文章援引彭博商业周刊编辑布拉德·斯通参观中国电动汽车工厂后的观点，指出中国新能源汽车产业在智能化配置、续航能力和自动化生产等方面快速发展，并引发国际关注。斯通认为，中国相关产业的竞争优势不仅源于技术创新，也来自长期发展规划释放的政策红利和由此形成的产业协同效应。",
-      "failureAnalysis": "可验证的关键要点是：中国电动汽车的竞争力被归因于技术创新、政策红利与产业协同的共同作用，而非单一因素。",
+      "highlight": "河池市将法治宣传与山歌、民俗活动相结合，借助“数字三姐”AI普法等新形式拓展传播渠道。",
+      "summary": "中新网报道称，广西河池市挖掘民族文化资源，把法治宣传与山歌、民俗活动结合，并通过“数字三姐”AI普法等新形式拓展传播渠道。当地还推动普法融入校园教育和基层矛盾纠纷化解，以回应不同群体的法律需求。已知内容显示的可验证公共影响主要是普法形式和传播渠道的拓展，具体覆盖规模与效果尚未披露。",
+      "failureAnalysis": "该项目的关键约束在于法律内容准确性、民族文化表达与基层场景的匹配度。已知信息只说明普法形式和渠道拓展，覆盖人数与实际成效仍需后续数据验证。",
       "summarySource": "deepseek",
-      "sourceExcerpt": "从智能化配置、续航能力到自动化生产，中国新能源汽车产业近年来的快速发展引发国际关注。近日，彭博商业周刊编辑布拉德·斯通在参观了中国电动汽车工厂后表示，中国相关产业的竞争优势不仅来自技术创新，更离不开长期发展规划所释放的政策红利，以及由此形成的产业协同效应。",
+      "sourceExcerpt": "中新网河池11月29日电 (覃宏克)广西壮族自治区司法厅29日介绍，河池市充分挖掘民族文化资源，将法治宣传与山歌、民俗活动相结合，借助“数字三姐”AI普法等新形式拓展传播渠道，同时推动普法融入校园教育和基层矛盾纠纷化解，回应不同群体的法律需求。",
       "translations": {
         "zh": {
-          "title": "美国媒体人：中国电动汽车何以领跑全球？",
-          "highlight": "中国相关产业的竞争优势不仅来自技术创新，更离不开长期发展规划所释放的政策红利，以及由此形成的产业协同效应。",
-          "summary": "文章援引彭博商业周刊编辑布拉德·斯通参观中国电动汽车工厂后的观点，指出中国新能源汽车产业在智能化配置、续航能力和自动化生产等方面快速发展，并引发国际关注。斯通认为，中国相关产业的竞争优势不仅源于技术创新，也来自长期发展规划释放的政策红利和由此形成的产业协同效应。",
-          "failureAnalysis": "可验证的关键要点是：中国电动汽车的竞争力被归因于技术创新、政策红利与产业协同的共同作用，而非单一因素。"
+          "title": "广西河池推出AI“数字三姐”开展精准普法",
+          "highlight": "河池市将法治宣传与山歌、民俗活动相结合，借助“数字三姐”AI普法等新形式拓展传播渠道。",
+          "summary": "中新网报道称，广西河池市挖掘民族文化资源，把法治宣传与山歌、民俗活动结合，并通过“数字三姐”AI普法等新形式拓展传播渠道。当地还推动普法融入校园教育和基层矛盾纠纷化解，以回应不同群体的法律需求。已知内容显示的可验证公共影响主要是普法形式和传播渠道的拓展，具体覆盖规模与效果尚未披露。",
+          "failureAnalysis": "该项目的关键约束在于法律内容准确性、民族文化表达与基层场景的匹配度。已知信息只说明普法形式和渠道拓展，覆盖人数与实际成效仍需后续数据验证。"
         },
         "en": {
-          "highlight": "The competitive advantage of relevant Chinese industries comes not only from technological innovation, but also from the policy dividends released by long-term development planning and the industrial synergy thus formed.",
-          "summary": "The article cites Bloomberg Businessweek editor Brad Stone's view after visiting a Chinese electric vehicle factory, noting that China's new energy vehicle industry has developed rapidly in intelligent features, range, and automated production, attracting international attention. Stone argues that the competitive advantage of relevant Chinese industries stems not only from technological innovation but also from policy dividends released by long-term development planning and the industrial synergy thus formed.",
-          "failureAnalysis": "The verifiable key takeaway is that China's EV competitiveness is attributed to a combination of technological innovation, policy support, and industrial synergy, rather than a single factor.",
-          "title": "US Media Figure: Why Is China's EV Industry Leading the World?"
+          "highlight": "Hechi combines legal publicity with folk songs and folk activities, using new forms such as 'Digital Third Sister' AI legal education to expand outreach channels.",
+          "summary": "China News Service reports that Hechi in Guangxi is drawing on ethnic cultural resources to link legal publicity with folk songs and folk activities, and to expand outreach through AI-powered 'Digital Third Sister' legal education. The city is also integrating legal education into school teaching and grassroots dispute resolution to meet different groups' legal needs. The verifiable public impact described is mainly the expansion of formats and channels, while specific reach and results are not disclosed in the known content.",
+          "failureAnalysis": "The key constraints are the accuracy of legal content and how well the ethnic-cultural expression fits real school and grassroots dispute-resolution scenarios. The known information shows only expanded formats and channels; reach and actual results still need later data verification.",
+          "title": "Guangxi Hechi Launches AI 'Digital Third Sister' for Targeted Legal Education"
         }
       }
     },
     {
-      "id": "news-15455bce672d4be689ba55c9dbb5cce1",
+      "id": "news-33e1776b8ae24073a6800b4d421c4ed0",
       "category": "domestic",
-      "title": "中央文献翻译与研究研讨会专家谈：以“译”为桥，融通中外",
+      "title": "神舟二十三号载人飞船返回舱成功着陆",
       "source": "中国新闻网国内",
-      "url": "https://www.chinanews.com.cn/gn/2026/11-28/10739436.shtml",
-      "publishedAt": "2026-11-28T13:23:49.0000000+00:00",
+      "url": "https://www.chinanews.com.cn/gn/2026/11-30/10739792.shtml",
+      "publishedAt": "2026-11-29T21:52:16.0000000+00:00",
       "scoreLabel": "Official RSS source",
-      "selectionReason": "Domestic priority: 5",
-      "highlight": "第十届中央文献翻译与研究研讨会28日在天津外国语大学开幕，与会专家学者共同探讨中央文献对外翻译与国际传播。",
-      "summary": "报道聚焦在天津外国语大学开幕的第十届中央文献翻译与研究研讨会，与会专家学者围绕中央文献的对外翻译与国际传播交流研讨。会议主题被概括为“以‘译’为桥，融通中外”，强调翻译在对外表达中的桥梁作用。对关心对外传播、政策话语如何转换为外语表达的读者，这是一条能了解相关领域讨论方向的行业动态。",
-      "failureAnalysis": "中央文献翻译既是语言转换，也是对外传播能力的一部分，其标准与口径的形成过程值得持续关注。阅读此类会议报道时，可留意会议讨论的议题范围，而不必把开幕消息当作结论。",
+      "selectionReason": "Domestic priority: 3",
+      "highlight": "北京时间11月30日5时21分，神舟二十三号载人飞船返回舱在东风着陆场成功着陆，航天员身体状态良好。",
+      "summary": "报道援引中国载人航天工程办公室消息称，神舟二十三号载人飞船返回舱于11月30日凌晨在东风着陆场成功着陆，现场医监医保人员确认张志远、黎家盈、穆罕默德·齐尚·阿里三名航天员身体状态良好，任务取得圆满成功。报道同时点明这次任务完成了首次中外航天员联合飞行，是可通过官方渠道核实的时间、地点、人员与结论都明确的公开信息。",
+      "failureAnalysis": "这类官方发布的关键信息集中在时间、地点、乘组人员与任务结论，都是可核验的事实，引用时应以官方口径为准。阅读时可留意“首次中外航天员联合飞行”这一表述背后的合作范围与性质，避免自行延伸未经证实的细节。",
       "summarySource": "deepseek",
-      "sourceExcerpt": "中新网天津11月28日电 (记者 周昕)第十届中央文献翻译与研究研讨会28日在天津外国语大学开幕，与会专家学者共同探讨中央文献对外翻译与国际传播。",
+      "sourceExcerpt": "中新网北京11月30日电 (记者 马帅莎)据中国载人航天工程办公室消息，北京时间11月30日5时21分，神舟二十三号载人飞船返回舱在东风着陆场成功着陆，现场医监医保人员确认航天员张志远、黎家盈、穆罕默德·齐尚·阿里身体状态良好，神舟二十三号载人飞行任务取得圆满成功，首次中外航天员联合飞行顺利完成。",
       "translations": {
         "zh": {
-          "title": "中央文献翻译与研究研讨会专家谈：以“译”为桥，融通中外",
-          "highlight": "第十届中央文献翻译与研究研讨会28日在天津外国语大学开幕，与会专家学者共同探讨中央文献对外翻译与国际传播。",
-          "summary": "报道聚焦在天津外国语大学开幕的第十届中央文献翻译与研究研讨会，与会专家学者围绕中央文献的对外翻译与国际传播交流研讨。会议主题被概括为“以‘译’为桥，融通中外”，强调翻译在对外表达中的桥梁作用。对关心对外传播、政策话语如何转换为外语表达的读者，这是一条能了解相关领域讨论方向的行业动态。",
-          "failureAnalysis": "中央文献翻译既是语言转换，也是对外传播能力的一部分，其标准与口径的形成过程值得持续关注。阅读此类会议报道时，可留意会议讨论的议题范围，而不必把开幕消息当作结论。"
+          "title": "神舟二十三号返回舱在东风着陆场成功着陆，首次中外航天员联合飞行完成",
+          "highlight": "北京时间11月30日5时21分，神舟二十三号载人飞船返回舱在东风着陆场成功着陆，航天员身体状态良好。",
+          "summary": "报道援引中国载人航天工程办公室消息称，神舟二十三号载人飞船返回舱于11月30日凌晨在东风着陆场成功着陆，现场医监医保人员确认张志远、黎家盈、穆罕默德·齐尚·阿里三名航天员身体状态良好，任务取得圆满成功。报道同时点明这次任务完成了首次中外航天员联合飞行，是可通过官方渠道核实的时间、地点、人员与结论都明确的公开信息。",
+          "failureAnalysis": "这类官方发布的关键信息集中在时间、地点、乘组人员与任务结论，都是可核验的事实，引用时应以官方口径为准。阅读时可留意“首次中外航天员联合飞行”这一表述背后的合作范围与性质，避免自行延伸未经证实的细节。"
         },
         "en": {
-          "highlight": "The 10th Symposium on Translation and Research of Central Literature opened on November 28 at Tianjin Foreign Studies University, where experts discussed translating central documents and international communication.",
-          "summary": "The report covers the opening of the 10th Symposium on Translation and Research of Central Literature at Tianjin Foreign Studies University, where scholars and experts gathered to discuss the translation of central documents and their international communication. The meeting's theme is summed up as using translation as a bridge to connect China and the world. For readers interested in external communication and how policy language is rendered into foreign languages, it offers a useful signal of where the field's discussion is heading.",
-          "failureAnalysis": "Translating central documents is not only a linguistic task but also part of external communication capacity, so how standards and wording are formed deserves continued attention. When reading such conference reports, note the scope of the topics discussed rather than treating an opening announcement as a conclusion.",
-          "title": "Experts at Central Literature Translation and Research Symposium: Bridging China and the World Through Translation"
+          "highlight": "At 5:21 a.m. Beijing time on November 30, the Shenzhou-23 crewed spacecraft's return capsule landed successfully at the Dongfeng landing site, with the astronauts in good physical condition.",
+          "summary": "Citing the China Manned Space Engineering Office, the report says the Shenzhou-23 return capsule landed successfully at the Dongfeng landing site in the early hours of November 30; on-site medical staff confirmed that astronauts Zhang Zhiyuan, Li Jiaying and Muhammad Qishan Ali were in good health, and the mission was a complete success. The report also notes that the mission completed the first joint flight with Chinese and foreign astronauts, with verifiable facts limited to the stated time, place, crew and official conclusion.",
+          "failureAnalysis": "The verifiable content here is the time, location, crew and official mission conclusion, all attributable to an official source, so citations should follow the official wording. Worth noting is what exactly the \"first joint China-foreign crewed flight\" covers, without extending into details that have not been confirmed.",
+          "title": "Shenzhou-23 return capsule lands safely at Dongfeng, completing first joint China-foreign crewed flight"
         }
       }
     },
     {
-      "id": "news-f4b64d1a4b044916badfd03abc681a95",
+      "id": "news-4c2388b0853c4253ab1539ce3df03b3c",
       "category": "international",
-      "title": "Sudan's lost generation: War is stealing the childhood of millions",
+      "title": "Israel's Netanyahu and Eisenkot met to discuss forming 'national unity government'",
       "source": "NPR World",
-      "url": "https://www.npr.org/2026/11/27/nx-s1-6053049/sudans-lost-generation-war-is-stealing-a-generation-of-childhood",
-      "publishedAt": "2026-11-27T22:54:53.0000000+00:00",
+      "url": "https://www.npr.org/2026/11/29/nx-s1-6057115/israels-netanyahu-and-eisenkot-meet-to-discuss-forming-unity-government",
+      "publishedAt": "2026-11-29T11:46:08.0000000+00:00",
       "scoreLabel": "Official RSS source",
       "selectionReason": "International class: politics",
-      "highlight": "三年战争夺走了苏丹数百万儿童的童年，使他们流离失所、忍饥挨饿，为生存而挣扎，而不是在教室里学习。",
-      "summary": "这篇 NPR 国际报道关注持续三年的苏丹战争如何影响儿童：数百万儿童失去童年，被迫流离失所、忍受饥饿，并为生存挣扎而无法上学。它值得阅读，因为报道把宏观战争后果落到一代人的成长与教育损失上。",
-      "failureAnalysis": "关键要点：长期冲突对儿童的影响不止于当下伤亡，更在于教育中断和成长机会被系统性剥夺。",
+      "highlight": "双方政党周日发表联合声明称，他们已讨论“组建民族团结政府”，并寻求弥合彼此间的重大分歧。",
+      "summary": "以色列的内塔尼亚胡与艾森科特举行会面，双方政党周日发表联合声明，称已讨论组建民族团结政府。声明还表示，双方正寻求弥合彼此间的重大分歧。这值得关注，因为它显示以色列政治联盟可能出现调整，但已知信息并未说明协议已经达成。",
+      "failureAnalysis": "关键看点是双方公开承认存在重大分歧、仍在尝试弥合，而不是已经达成组阁协议；后续应关注是否出现正式的民族团结政府安排。",
       "summarySource": "deepseek",
-      "sourceExcerpt": "Three years of war have stolen childhood from millions of children in Sudan, leaving them displaced, hungry and fighting for survival instead of learning in a classroom.",
+      "sourceExcerpt": "A joint statement by their parties Sunday said they had discussed \"the formation of a national unity government,\" with \"both sides seeking to bridge the substantial differences between them.\"",
       "translations": {
         "zh": {
-          "title": "苏丹失落的一代：战争正在夺走数百万儿童的童年",
-          "highlight": "三年战争夺走了苏丹数百万儿童的童年，使他们流离失所、忍饥挨饿，为生存而挣扎，而不是在教室里学习。",
-          "summary": "这篇 NPR 国际报道关注持续三年的苏丹战争如何影响儿童：数百万儿童失去童年，被迫流离失所、忍受饥饿，并为生存挣扎而无法上学。它值得阅读，因为报道把宏观战争后果落到一代人的成长与教育损失上。",
-          "failureAnalysis": "关键要点：长期冲突对儿童的影响不止于当下伤亡，更在于教育中断和成长机会被系统性剥夺。"
+          "title": "以色列：内塔尼亚胡与艾森科特讨论组建民族团结政府",
+          "highlight": "双方政党周日发表联合声明称，他们已讨论“组建民族团结政府”，并寻求弥合彼此间的重大分歧。",
+          "summary": "以色列的内塔尼亚胡与艾森科特举行会面，双方政党周日发表联合声明，称已讨论组建民族团结政府。声明还表示，双方正寻求弥合彼此间的重大分歧。这值得关注，因为它显示以色列政治联盟可能出现调整，但已知信息并未说明协议已经达成。",
+          "failureAnalysis": "关键看点是双方公开承认存在重大分歧、仍在尝试弥合，而不是已经达成组阁协议；后续应关注是否出现正式的民族团结政府安排。"
         },
         "en": {
-          "highlight": "Three years of war have stolen childhood from millions of children in Sudan, leaving them displaced, hungry and fighting for survival instead of learning in a classroom.",
-          "summary": "This NPR international report focuses on how three years of war in Sudan have affected children: millions have lost their childhood, been displaced, gone hungry and struggled to survive instead of attending school. It is worth reading because it connects the broader consequences of war to a generation's lost education and development.",
-          "failureAnalysis": "The key takeaway is that prolonged conflict harms children not only through immediate violence but also by systematically cutting off education and normal development.",
-          "title": "Sudan's Lost Generation: War Is Stealing the Childhood of Millions"
+          "highlight": "A joint statement by their parties Sunday said they had discussed \"the formation of a national unity government,\" with \"both sides seeking to bridge the substantial differences between them.\"",
+          "summary": "Israel's Netanyahu and Eisenkot met, and their parties said in a joint statement Sunday that they had discussed forming a national unity government. The statement said both sides were seeking to bridge substantial differences. The development is worth watching because it points to a possible shift in Israel's political coalition, though the known information does not say a deal has been reached.",
+          "failureAnalysis": "The key takeaway is that the two sides publicly acknowledge substantial differences and are still trying to bridge them, not that a coalition deal has been reached. Watch for whether a formal national unity government arrangement follows.",
+          "title": "Israel: Netanyahu and Eisenkot discuss forming a national unity government"
         }
       }
     },
     {
-      "id": "news-f2a54346708c4ae79f4650894e688991",
+      "id": "news-c8abd1e50c30450c92f1bb6d2a57816f",
       "category": "international",
-      "title": "Argentina fails to block oil drilling off Falkland Islands",
+      "title": "Margaret Atwood joins fight against construction of ‘bird sushi tower’ on Canadian island",
       "source": "The Guardian World",
-      "url": "https://www.theguardian.com/uk-news/2026/nov/28/argentina-oil-drilling-falkland-islands-international-tribunal",
-      "publishedAt": "2026-11-28T13:22:10.0000000+00:00",
+      "url": "https://www.theguardian.com/environment/2026/nov/29/margaret-atwood-communications-tower-canada-pelee-island-migratory-birds",
+      "publishedAt": "2026-11-29T15:00:12.0000000+00:00",
       "scoreLabel": "Official RSS source",
       "selectionReason": "International class: finance",
-      "highlight": "国际海洋法法庭以不属于其管辖范围为由，驳回了阿根廷要求暂停“海狮”海上石油项目的申请。",
-      "summary": "英国政府要求阿根廷停止对福克兰群岛的经济施压，此前阿根廷试图终止一项对这片英国海外领地未来至关重要的海上石油项目。国际海洋法法庭驳回了阿根廷暂停“海狮”项目的申请，理由是此事不在其管辖范围内。这则报道呈现了国际司法裁决、英阿争端与能源开发之间的直接关联。",
-      "failureAnalysis": "关键点在于，国际海洋法法庭的拒绝受理属于管辖权判断，并未就“海狮”项目的实质争议作出裁决。",
+      "highlight": "著名作家兼环保人士玛格丽特·阿特伍德与数千人一起，反对在北美候鸟重要停歇地皮利岛建造183米通信塔。",
+      "summary": "据已知内容，玛格丽特·阿特伍德等数千人反对在皮利岛建造一座183米高的通信塔，而皮利岛是北美候鸟最重要的停歇地之一。拟建塔由芝加哥金融交易公司DRW提出，目的是让股市数据传输快几分之一秒，从而为高频交易者带来数百万美元额外利润。值得读在于，它把生态保护与金融速度利益之间的冲突摆到同一个基础设施决策中。",
+      "failureAnalysis": "关键取舍是：几分之一秒的金融速度优势，可能以候鸟关键停歇地的生态风险为代价；基础设施选址应把这类外部成本纳入决策。",
       "summarySource": "deepseek",
-      "sourceExcerpt": "UK government calls on Buenos Aires to end ‘economic pressure’ on islands after international tribunal’s ruling The UK has called on Argentina to stop its economic warfare on the Falkland islands after Buenos Aires failed in a legal attempt to terminate an offshore oil project vital to the future of the British overseas territory. An application by the South American country for suspension of the Sea Lion project was rejected on Saturday by the international tribunal for the law of the sea (Itlos) on the grounds that the issue lay outside its jurisdiction.",
+      "sourceExcerpt": "Huge structure on Pelee Island – a vital stopover for migratory birds – would transmit stock market data fractions of a second faster The acclaimed writer and conservationist Margaret Atwood has joined thousands of people opposing plans for a 183-metre (600ft) communications tower on a small Canadian island that serves as one of North America’s most important stopovers for migratory birds. The tower, proposed by the Chicago-based financial trading firm DRW, would transmit stock market data fractions of a second faster, potentially generating millions of dollars in extra profits for high-frequency traders.",
       "translations": {
         "zh": {
-          "title": "阿根廷未能阻止福克兰群岛附近的海上石油钻探",
-          "highlight": "国际海洋法法庭以不属于其管辖范围为由，驳回了阿根廷要求暂停“海狮”海上石油项目的申请。",
-          "summary": "英国政府要求阿根廷停止对福克兰群岛的经济施压，此前阿根廷试图终止一项对这片英国海外领地未来至关重要的海上石油项目。国际海洋法法庭驳回了阿根廷暂停“海狮”项目的申请，理由是此事不在其管辖范围内。这则报道呈现了国际司法裁决、英阿争端与能源开发之间的直接关联。",
-          "failureAnalysis": "关键点在于，国际海洋法法庭的拒绝受理属于管辖权判断，并未就“海狮”项目的实质争议作出裁决。"
+          "title": "阿特伍德加入反对加拿大皮利岛“鸟类寿司塔”建设",
+          "highlight": "著名作家兼环保人士玛格丽特·阿特伍德与数千人一起，反对在北美候鸟重要停歇地皮利岛建造183米通信塔。",
+          "summary": "据已知内容，玛格丽特·阿特伍德等数千人反对在皮利岛建造一座183米高的通信塔，而皮利岛是北美候鸟最重要的停歇地之一。拟建塔由芝加哥金融交易公司DRW提出，目的是让股市数据传输快几分之一秒，从而为高频交易者带来数百万美元额外利润。值得读在于，它把生态保护与金融速度利益之间的冲突摆到同一个基础设施决策中。",
+          "failureAnalysis": "关键取舍是：几分之一秒的金融速度优势，可能以候鸟关键停歇地的生态风险为代价；基础设施选址应把这类外部成本纳入决策。"
         },
         "en": {
-          "highlight": "The international tribunal for the law of the sea rejected Argentina’s application to suspend the Sea Lion project, saying the issue was outside its jurisdiction.",
-          "summary": "The UK government called on Buenos Aires to stop economic pressure on the Falkland Islands after Argentina failed to halt an offshore oil project. The international tribunal for the law of the sea rejected Argentina’s request to suspend the Sea Lion project, ruling that the matter fell outside its jurisdiction. The report is worth reading for how a jurisdictional ruling shapes a dispute over an offshore energy project.",
-          "failureAnalysis": "The key takeaway is that a jurisdictional rejection is not a merits ruling on the Sea Lion project; it leaves the underlying dispute to diplomacy and broader energy politics.",
-          "title": "Argentina Fails to Block Offshore Oil Drilling Near the Falkland Islands"
+          "highlight": "Margaret Atwood has joined thousands opposing a 183-metre communications tower on a Canadian island that is a vital stopover for migratory birds.",
+          "summary": "According to the known content, Margaret Atwood and thousands of others oppose a 183-metre communications tower on Pelee Island, one of North America's most important stopovers for migratory birds. The tower is proposed by Chicago-based trading firm DRW to transmit stock market data fractions of a second faster, potentially generating millions in extra profits for high-frequency traders. It is worth reading because it frames ecological protection and financial-speed interests as competing claims in one infrastructure decision.",
+          "failureAnalysis": "The key trade-off is that a fraction-of-a-second financial speed advantage may come at the cost of ecological risk to a vital migratory bird stopover; infrastructure siting should account for such external costs.",
+          "title": "Margaret Atwood Joins Fight Against 'Bird Sushi Tower' on Canadian Island"
         }
       }
     },
     {
-      "id": "life-f28ca76200d54c8fa957d50228994609",
+      "id": "life-de7a4686b90b42489b0b14bf077b027e",
       "category": "international",
-      "title": "The Pain in You and the God in You: Carl Jung on the Relationship Between Psychological Suffering and Creativity",
-      "source": "The Marginalian",
-      "url": "https://www.themarginalian.org/2026/11/27/carl-jung-neurosis-creativity/",
-      "publishedAt": "2026-11-27T21:51:07.0000000+00:00",
+      "title": "There and back",
+      "source": "Psyche",
+      "url": "https://psyche.co/notes-to-self/im-moving-back-where-i-grew-up-i-know-it-wont-be-the-same",
+      "publishedAt": "2026-11-26T11:00:00.0000000+00:00",
       "scoreLabel": "Life-skills RSS source",
-      "selectionReason": "Life-skills match score: 3",
-      "highlight": "真正有意思的问题，是把诗歌本身弄错——这个问题直指我们为何写诗、作画或写小说的核心。",
-      "summary": "文章从AI模仿惠特曼写日食诗、却只产出押韵的陈词滥调谈起，区分‘形式错误’与‘把诗歌本身弄错’，由此引出荣格关于心理痛苦与创造力关系的主题。它值得读，因为它把创作问题从技巧层面拉回到人为何表达、为何创作的层面。",
-      "failureAnalysis": "关键提醒：判断创作不能只看形式是否正确，更要看它是否触及表达的根本动机；AI可以快速修正格式，却未必回答‘为何创作’。",
+      "selectionReason": "Life-skills match score: 1",
+      "highlight": "失去的家园仍在喜悦与思念的阵阵涌动中延续，随人生变化在记忆里变形，却永远不再相同。",
+      "summary": "这是一篇关于搬回成长之地的个人笔记：失去的家园会在喜悦与思念中延续，并随人生变化在记忆中变形，但回去后它已不会和从前一样。它值得读，是因为它诚实呈现了“回家”这一普遍经验中的情感张力与记忆的不稳定性。",
+      "failureAnalysis": "关键提醒：故乡与家园是记忆中的版本，重返时不要把“和从前一样”当作预期；理解记忆会变，反而更能看清当下。",
       "summarySource": "deepseek",
-      "sourceExcerpt": "When AI first began colonizing language — which is still our best instrument for bridging the abyss between us, a container for thought and feeling that shapes the contents — I asked chatGPT to compose a poem about a solar eclipse in the style of Walt Whitman. It returned a ledger of cliches in rhymed couplets. Getting the form wrong — Whitman did not rhyme — seemed like an easy correction by a line of code.",
+      "sourceExcerpt": "A lost home lives on in spikes of joy and longing; it shifts in memory as life changes. But it’s never the same - by Pam Weintraub Read on Psyche",
       "translations": {
         "zh": {
-          "title": "你之中的痛苦与你之中的神：荣格论心理苦难与创造力的关系",
-          "highlight": "真正有意思的问题，是把诗歌本身弄错——这个问题直指我们为何写诗、作画或写小说的核心。",
-          "summary": "文章从AI模仿惠特曼写日食诗、却只产出押韵的陈词滥调谈起，区分‘形式错误’与‘把诗歌本身弄错’，由此引出荣格关于心理痛苦与创造力关系的主题。它值得读，因为它把创作问题从技巧层面拉回到人为何表达、为何创作的层面。",
-          "failureAnalysis": "关键提醒：判断创作不能只看形式是否正确，更要看它是否触及表达的根本动机；AI可以快速修正格式，却未必回答‘为何创作’。"
+          "title": "归去来：故乡已非记忆中的原样",
+          "highlight": "失去的家园仍在喜悦与思念的阵阵涌动中延续，随人生变化在记忆里变形，却永远不再相同。",
+          "summary": "这是一篇关于搬回成长之地的个人笔记：失去的家园会在喜悦与思念中延续，并随人生变化在记忆中变形，但回去后它已不会和从前一样。它值得读，是因为它诚实呈现了“回家”这一普遍经验中的情感张力与记忆的不稳定性。",
+          "failureAnalysis": "关键提醒：故乡与家园是记忆中的版本，重返时不要把“和从前一样”当作预期；理解记忆会变，反而更能看清当下。"
         },
         "en": {
-          "highlight": "Getting poetry itself wrong was the interesting question, the question that gets at the heart of why we make poems.",
-          "summary": "The article begins with AI writing a Whitman-style eclipse poem that produced rhymed clichés, then separates a fixable error of form from the deeper error of getting poetry itself wrong. It uses this contrast to introduce Carl Jung’s theme of psychological suffering and creativity. It is worth reading because it moves the question of creation from technique back to why we express ourselves at all.",
-          "failureAnalysis": "The key takeaway is to judge creation by whether it reaches the underlying motive for expression, not only by correct form; AI can fix format quickly but may not answer why we create.",
-          "title": "The Pain in You and the God in You: Carl Jung on Psychological Suffering and Creativity"
+          "highlight": "A lost home lives on in spikes of joy and longing; it shifts in memory as life changes, but it is never the same.",
+          "summary": "This is a personal note about moving back to the place where the author grew up. It says that a lost home persists in moments of joy and longing, changes in memory over time, and is never identical upon return. It is worth reading for its honest account of the emotional tension in going home.",
+          "failureAnalysis": "Key takeaway: home is a version held in memory, so returning is better approached without expecting it to be exactly as before.",
+          "title": "There and Back: Home Is Never the Same"
         }
       }
     },
     {
-      "id": "ai-github-1453006141",
+      "id": "ai-github-1387586059",
       "category": "ai",
-      "title": "XinaTian/MROffice",
+      "title": "n8n-io/nod",
       "source": "GitHub Search",
-      "url": "https://github.com/XinaTian/MROffice",
+      "url": "https://github.com/n8n-io/nod",
       "abstractUrl": null,
-      "publishedAt": "2026-11-10T17:54:07.0000000Z",
-      "scoreLabel": "GitHub 5479 stars",
+      "publishedAt": "2026-09-25T13:46:42.0000000Z",
+      "scoreLabel": "GitHub 5222 stars",
       "aiArticleType": "application_innovation",
       "evidenceAnchors": [
         {
@@ -207,81 +207,72 @@
       "hasPrimaryAnchor": true,
       "requiresRiskAnalysis": true,
       "selectionReason": "AI source passed freshness and evidence-chain gate: GitHub + Community signal",
-      "summary": "这是 GitHub 上获 5479 星的开源项目，定位为最接近微软 Office 的 AI 办公套件编辑器层，覆盖文档、表格、演示、PDF 与代码，全部运行在浏览器中。它把 Copilot 嵌进每个编辑器，并通过 MCP 服务器让 Claude、ChatGPT、Cursor、Codex 直接创建和编辑真实 Office 文件，还支持用一行代码嵌入自有应用。值得关注的是，它给出了一条让 AI 直接操作真实文件格式的落地路径，以及把外部大模型接入办公场景的接口设计。",
-      "failureAnalysis": "与微软 Office 文件格式和渲染效果保持一致是一场持久战，细节兼容很难靠开源社区追平；浏览器端编辑器的性能、协作稳定性，以及 Copilot 的调用成本，都是工程和成本上的硬性约束。价值能否被验证，很大程度取决于用户是否愿意把真实文档交给第三方 AI 与 MCP 通道；企业数据合规与权限管控会构成准入门槛。此外，微软、Google、WPS 等自带 AI 的巨头会挤压空间，而从 5479 星到可持续的用户留存和商业化路径仍不清晰。",
-      "aiSelectionScore": 5479,
-      "highlight": "每个编辑器都内置 Copilot，能在浏览器中与你共同编辑真实的 Word、Excel 和 PowerPoint 文件，MCP 服务器让外部 AI 直接读写这些文件。",
+      "summary": "n8n 在 GitHub 上开源了一个个人 AI 代理项目，目前有 5222 stars。核心卖点在于：它不只是聊天，而是能操作真实网站上的真实业务，例如追发票、准备通话内容和取消自动续费试用；同时在每次行动前都先征得你的同意。它运行在你自己的机器上，模型也可以自行选择，因此值得关注的点在于，它以“本地部署、用户自有模型、行动前确认”为路径，去实现代理式的日常事务自动化。",
+      "failureAnalysis": "最大的难点在执行层的稳定性：真实网站经常改版、需要登录验证和验证码，自动填表和点击很容易出错或者需要反复维护。其次，这类代理需要访问账号和支付相关的敏感操作，用户对“替我取消试用、替我追发票”的信任门槛很高，所以授权和审计设计如果不够清楚，就很难真正投入使用。另外，在本地运行加上由用户自选模型，意味着体验和成本会随模型质量而波动，推理调用和长时间网页操作的稳定性，也都还没有经过大规模验证。",
+      "aiSelectionScore": 5222,
+      "highlight": "这是一个开源的个人代理，它有自己的电脑，可以在真实网站上追发票、帮你准备通话、取消试用，并且在动手之前先问你。",
       "summarySource": "deepseek",
-      "sourceExcerpt": "GitHub repository with 5479 stars and recent public activity. Description: MR Office — the open-source editors of the AI office suite closest to Microsoft Office: documents, spreadsheets, presentations, PDF and code in the browser. Copilot in every editor edits real Word, Excel and PowerPoint files with you; an MCP server lets Claude, ChatGPT, Cursor and Codex create and edit them; embed it in your app with one line.",
+      "sourceExcerpt": "GitHub repository with 5222 stars and recent public activity. Description: Open source personal agent with its own computer. It chases invoices, preps your calls and cancels trials on real websites, and asks before it acts.",
       "translations": {
         "zh": {
-          "title": "开源 AI 办公套件 MROffice：对标微软 Office 的浏览器编辑器",
-          "highlight": "每个编辑器都内置 Copilot，能在浏览器中与你共同编辑真实的 Word、Excel 和 PowerPoint 文件，MCP 服务器让外部 AI 直接读写这些文件。",
-          "summary": "这是 GitHub 上获 5479 星的开源项目，定位为最接近微软 Office 的 AI 办公套件编辑器层，覆盖文档、表格、演示、PDF 与代码，全部运行在浏览器中。它把 Copilot 嵌进每个编辑器，并通过 MCP 服务器让 Claude、ChatGPT、Cursor、Codex 直接创建和编辑真实 Office 文件，还支持用一行代码嵌入自有应用。值得关注的是，它给出了一条让 AI 直接操作真实文件格式的落地路径，以及把外部大模型接入办公场景的接口设计。",
-          "failureAnalysis": "与微软 Office 文件格式和渲染效果保持一致是一场持久战，细节兼容很难靠开源社区追平；浏览器端编辑器的性能、协作稳定性，以及 Copilot 的调用成本，都是工程和成本上的硬性约束。价值能否被验证，很大程度取决于用户是否愿意把真实文档交给第三方 AI 与 MCP 通道；企业数据合规与权限管控会构成准入门槛。此外，微软、Google、WPS 等自带 AI 的巨头会挤压空间，而从 5479 星到可持续的用户留存和商业化路径仍不清晰。"
+          "title": "n8n 开源个人 AI 代理：自带一台电脑，替你追发票、准备会议、取消试用",
+          "highlight": "这是一个开源的个人代理，它有自己的电脑，可以在真实网站上追发票、帮你准备通话、取消试用，并且在动手之前先问你。",
+          "summary": "n8n 在 GitHub 上开源了一个个人 AI 代理项目，目前有 5222 stars。核心卖点在于：它不只是聊天，而是能操作真实网站上的真实业务，例如追发票、准备通话内容和取消自动续费试用；同时在每次行动前都先征得你的同意。它运行在你自己的机器上，模型也可以自行选择，因此值得关注的点在于，它以“本地部署、用户自有模型、行动前确认”为路径，去实现代理式的日常事务自动化。",
+          "failureAnalysis": "最大的难点在执行层的稳定性：真实网站经常改版、需要登录验证和验证码，自动填表和点击很容易出错或者需要反复维护。其次，这类代理需要访问账号和支付相关的敏感操作，用户对“替我取消试用、替我追发票”的信任门槛很高，所以授权和审计设计如果不够清楚，就很难真正投入使用。另外，在本地运行加上由用户自选模型，意味着体验和成本会随模型质量而波动，推理调用和长时间网页操作的稳定性，也都还没有经过大规模验证。"
         },
         "en": {
-          "highlight": "Copilot in every editor edits real Word, Excel and PowerPoint files with you, while an MCP server lets Claude, ChatGPT, Cursor and Codex create and edit them.",
-          "summary": "A 5,479-star GitHub project positioning itself as the open-source editor layer of an AI office suite closest to Microsoft Office, covering documents, spreadsheets, presentations, PDF and code in the browser. Copilot is embedded in each editor and an MCP server lets external models work on real Office files, with one-line embedding into other apps. It is worth reading as a concrete deployment path for AI that manipulates real file formats rather than only producing chat text.",
-          "failureAnalysis": "Matching Microsoft file formats and rendering fidelity is a long attrition war that community effort may not win, and browser-side performance plus Copilot inference costs stay hard constraints. Adoption also hinges on enterprises trusting a third-party AI and MCP channel with real documents, while incumbents already bundle their own AI.",
-          "title": "Open-source AI office suite MROffice: browser editors that mirror Microsoft Office"
+          "highlight": "An open source personal agent with its own computer that chases invoices, preps your calls and cancels trials on real websites, and asks before it acts.",
+          "summary": "n8n open-sourced a personal AI agent project on GitHub, currently at 5,222 stars. Rather than just chatting, it performs real tasks on real websites such as chasing invoices, prepping calls and cancelling trial subscriptions, confirming with the user before acting. It runs locally on your own machine with the model of your choice, making it worth a look as a privacy-oriented take on agentic task automation.",
+          "failureAnalysis": "The main risks are brittle web automation (logins, captchas, site changes) and user trust around delegating sensitive account and billing actions, with local-model quality adding further variance to the experience.",
+          "title": "n8n's open-source personal AI agent with its own computer"
         }
       }
     },
     {
-      "id": "ai-feed-41fd7b2abd5e439e9da9dc3282b07d05",
+      "id": "ai-feed-3ff3b39ffa09416a9416861651b25dc7",
       "category": "ai",
-      "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
-      "source": "Simon Willison",
-      "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+      "title": "[AINews] Inside the exploding Coding Data Market",
+      "source": "Latent Space",
+      "url": "https://latent.space/p/ainews-inside-the-exploding-coding-data-market/",
       "abstractUrl": null,
-      "publishedAt": "2026-11-28T17:45:40.0000000Z",
+      "publishedAt": "2026-11-28T03:45:59.0000000Z",
       "scoreLabel": "Curated engineering feed",
       "aiArticleType": "concept_explanation",
-      "evidenceAnchors": [
-        {
-          "label": "Demo",
-          "kind": "primary"
-        },
-        {
-          "label": "Case study",
-          "kind": "primary"
-        }
-      ],
-      "evidenceLabel": "Demo + Case study",
-      "hasPrimaryAnchor": true,
+      "evidenceAnchors": [],
+      "evidenceLabel": "No clear evidence",
+      "hasPrimaryAnchor": false,
       "requiresRiskAnalysis": false,
-      "selectionReason": "AI source passed freshness and evidence-chain gate: Demo + Case study",
-      "summary": "前沿文本大模型在 2026 年下半年显著增强了视觉推理与“设计”能力，让它们用 SVG、HTML/CSS、Canvas、Blender 脚本等代码形式产出图像，往往就能得到可用的结果。相比位图图像模型，代码生成的图像每一层、每个元素都能直接修改，用 Inkscape 或 Illustrator 即可编辑，还能避免细节放大后出现瑕疵、文字排版不一致、整体扁平难以局部控制等问题。作者由此认为，Anthropic 缺少专用图像模型并不构成产品缺口：纯文本模型写代码就足以覆盖设计需求，这像是“苦涩教训”的又一次重演。",
-      "failureAnalysis": "关键区别在用途：要做照片级真实图像，专用图像模型仍有不可替代的位置；而解释性示意图、可编辑海报、UI 组件、可视化和游戏素材，代码驱动的方式更可控、更易复用。",
+      "selectionReason": "AI source passed freshness and evidence-chain gate: No clear evidence",
+      "summary": "这篇文章把视角放在“编程数据”这个正在快速膨胀的供给市场上，讨论前沿 AI 实验室如何购买用于训练的代码数据。它值得一读，因为数据采购已经从技术问题变成影响模型能力、成本与合规的现实商业环节。对非技术管理者而言，理解这条供应链有助于判断模型能力的来源与风险边界。",
+      "failureAnalysis": "关键点在于：模型能力的差距不只来自算法，也来自能否稳定拿到高质量、可合法使用的数据。把训练数据当作需要谈判和采购的战略资源来看待，是这条赛道的基本常识。",
       "aiSelectionScore": 100,
-      "highlight": "这些图像由代码定义，因此你或模型都能继续编辑，不必忍受文本输入、图像输出模型反复迭代带来的怪异感。",
+      "highlight": "2026年11月27日的内容聚焦一个问题：前沿实验室究竟如何采购训练数据。",
       "summarySource": "deepseek",
-      "sourceExcerpt": "An interesting trend in frontier LLMs released in the second half of 2026 is that they tend to be much better at visual reasoning and creative \"design\" than their predecessors. If you ask these text-output models to create a 2D image (or a 3D model, as discussed here previously ), you're very likely to get a useful result, and you may even get one that's aesthetically impressive. Most importantly, because these images are defined using code you (or the model) can make further edits to them without any of the weirdness that comes from iterating with a text-input, image-output model.",
+      "sourceExcerpt": "November 27, 2026 — How frontier labs buy training data.",
       "translations": {
         "zh": {
-          "title": "代码驱动的 AI 插图，比专用图像模型生成的图片更有用",
-          "highlight": "这些图像由代码定义，因此你或模型都能继续编辑，不必忍受文本输入、图像输出模型反复迭代带来的怪异感。",
-          "summary": "前沿文本大模型在 2026 年下半年显著增强了视觉推理与“设计”能力，让它们用 SVG、HTML/CSS、Canvas、Blender 脚本等代码形式产出图像，往往就能得到可用的结果。相比位图图像模型，代码生成的图像每一层、每个元素都能直接修改，用 Inkscape 或 Illustrator 即可编辑，还能避免细节放大后出现瑕疵、文字排版不一致、整体扁平难以局部控制等问题。作者由此认为，Anthropic 缺少专用图像模型并不构成产品缺口：纯文本模型写代码就足以覆盖设计需求，这像是“苦涩教训”的又一次重演。",
-          "failureAnalysis": "关键区别在用途：要做照片级真实图像，专用图像模型仍有不可替代的位置；而解释性示意图、可编辑海报、UI 组件、可视化和游戏素材，代码驱动的方式更可控、更易复用。"
+          "title": "[AINews] 揭秘正在爆发的编程数据市场",
+          "highlight": "2026年11月27日的内容聚焦一个问题：前沿实验室究竟如何采购训练数据。",
+          "summary": "这篇文章把视角放在“编程数据”这个正在快速膨胀的供给市场上，讨论前沿 AI 实验室如何购买用于训练的代码数据。它值得一读，因为数据采购已经从技术问题变成影响模型能力、成本与合规的现实商业环节。对非技术管理者而言，理解这条供应链有助于判断模型能力的来源与风险边界。",
+          "failureAnalysis": "关键点在于：模型能力的差距不只来自算法，也来自能否稳定拿到高质量、可合法使用的数据。把训练数据当作需要谈判和采购的战略资源来看待，是这条赛道的基本常识。"
         },
         "en": {
-          "highlight": "Because these images are defined using code, you or the model can make further edits without the weirdness that comes from iterating with a text-input, image-output model.",
-          "summary": "Frontier text-output LLMs released in late 2026 have become much better at visual reasoning and design, so asking them to produce images as code — SVG, HTML/CSS, Canvas, Blender scripts — often yields usable, even impressive, results. Unlike bitmap image models, code-defined images are fully editable element by element, avoiding zoom-in glitches, inconsistent typography, and flat, hard-to-control output. The author argues Anthropic's lack of a dedicated image model is not a real gap: code-writing text models now cover visual design, another case of the bitter lesson.",
-          "failureAnalysis": "The practical split is by use case: dedicated image models still win for photorealistic output, while explanatory diagrams, editable posters, UI components, visualizations and game assets are better served by code-driven generation because they stay controllable and reusable.",
-          "title": "Code-driven AI illustrations are more useful than images from dedicated image models"
+          "highlight": "November 27, 2026 — how frontier labs buy training data.",
+          "summary": "The article looks at the fast-growing market for coding data and how frontier AI labs purchase code data for training. It is worth reading because data sourcing has become a commercial and compliance-critical link that shapes model capability and cost, not just a technical detail. For non-technical leaders, understanding this supply chain helps frame where model strength and risk actually come from.",
+          "failureAnalysis": "The key takeaway: capability gaps come not only from algorithms but from reliable access to high-quality, legally usable data. Treating training data as a strategic resource to be negotiated and purchased is the baseline assumption in this market.",
+          "title": "[AINews] Inside the Exploding Coding Data Market"
         }
       }
     },
     {
-      "id": "ai-github-1471624301",
+      "id": "ai-hn-50676390",
       "category": "ai",
-      "title": "nexu-io/opengame",
-      "source": "GitHub Search",
-      "url": "https://github.com/nexu-io/opengame",
+      "title": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
+      "source": "Hacker News",
+      "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
       "abstractUrl": null,
-      "publishedAt": "2026-11-25T10:35:45.0000000Z",
-      "scoreLabel": "GitHub 2931 stars",
+      "publishedAt": "2026-11-28T10:37:40.0000000Z",
+      "scoreLabel": "979 points / 390 comments",
       "aiArticleType": "application_innovation",
       "evidenceAnchors": [
         {
@@ -289,32 +280,36 @@
           "kind": "primary"
         },
         {
-          "label": "Community signal",
+          "label": "HN discussion",
+          "kind": "secondary"
+        },
+        {
+          "label": "Expert analysis",
           "kind": "secondary"
         }
       ],
-      "evidenceLabel": "GitHub + Community signal",
+      "evidenceLabel": "GitHub + HN discussion + Expert analysis",
       "hasPrimaryAnchor": true,
       "requiresRiskAnalysis": true,
-      "selectionReason": "AI source passed freshness and evidence-chain gate: GitHub + Community signal",
-      "summary": "该GitHub项目自称“超级游戏智能体”，定位为AI智能体的Unity与Unreal，提供100多个可二创的爆款游戏，并宣称可把Claude Code、Codex、DeepSeek等20多个编程智能体组织成全栈AI游戏工作室。它值得关注，是因为它把智能体编排、游戏制作和多平台发布串成一条可演示的产品路径；但目前可确认的信息主要是仓库描述与2931颗星，实际能力仍需验证。",
-      "failureAnalysis": "“全栈AI游戏工作室”的承诺很宽，真正难点在于把20多个编程智能体、游戏引擎、资产管线和多平台发布稳定整合，工程复杂度可能被低估。爆款游戏二创还涉及知识产权、素材授权和平台审核，微信、抖音、TikTok等渠道的合规与运营成本也不低。游戏质量、用户留存和变现能力尚未被2931颗星证明，星标更多是关注度而非产品验证。若只能生成演示级小游戏，难以形成持续需求。",
-      "aiSelectionScore": 2931,
-      "highlight": "把20多个编程智能体变成全栈AI游戏工作室，并构建、发布3D和小游戏到微信、抖音、TikTok、Telegram、itch.io等平台。",
+      "selectionReason": "AI source passed freshness and evidence-chain gate: GitHub + HN discussion + Expert analysis",
+      "summary": "文章标题抛出的是一个很实际的问题：给 Claude Code 的任务表述方式（task framing）不同，会不会改变它的实际行为与产出质量。它被定位为“初步研究”，说明结论还在早期，但 Hacker News 上 979 分、390 条评论的讨论热度表明，开发者对 AI 编码代理的可控性非常在意。值得读的价值在于：它把“提示与任务框架”从经验技巧变成一个可被提问、可被检验的工程变量。",
+      "failureAnalysis": "作为“初步研究”，它很可能样本量小、缺少对照与可复现的实验设计，结论容易被个别案例带偏。Claude Code 这类工具随模型与产品版本快速迭代，今天测出的行为差异可能几周后就失效，难以沉淀为稳定实践。即便框架确实影响输出，从“有差异”到“能低成本、可重复地提升交付质量”之间还缺关键证据。此外，390 条评论多是个体轶事，讨论热度不等于结论可靠，读者应把注意力放在它的实验方法与可复现性上。",
+      "aiSelectionScore": 1759,
+      "highlight": "任务框架是否真的改变了 Claude Code 的工作方式？这只是一项初步研究，却在 Hacker News 上拿到 979 分和 390 条评论。",
       "summarySource": "deepseek",
-      "sourceExcerpt": "GitHub repository with 2931 stars and recent public activity. Description: The Super Game Agent — the Unity & Unreal for AI agents, with 100+ viral games to remix. Turn 20+ coding agents (Claude Code, Codex, DeepSeek, etc.) into a full-stack AI game studio.",
+      "sourceExcerpt": "HN candidate with public discussion metrics.",
       "translations": {
         "zh": {
-          "title": "OpenGame：将20多个编程智能体变成AI游戏工作室",
-          "highlight": "把20多个编程智能体变成全栈AI游戏工作室，并构建、发布3D和小游戏到微信、抖音、TikTok、Telegram、itch.io等平台。",
-          "summary": "该GitHub项目自称“超级游戏智能体”，定位为AI智能体的Unity与Unreal，提供100多个可二创的爆款游戏，并宣称可把Claude Code、Codex、DeepSeek等20多个编程智能体组织成全栈AI游戏工作室。它值得关注，是因为它把智能体编排、游戏制作和多平台发布串成一条可演示的产品路径；但目前可确认的信息主要是仓库描述与2931颗星，实际能力仍需验证。",
-          "failureAnalysis": "“全栈AI游戏工作室”的承诺很宽，真正难点在于把20多个编程智能体、游戏引擎、资产管线和多平台发布稳定整合，工程复杂度可能被低估。爆款游戏二创还涉及知识产权、素材授权和平台审核，微信、抖音、TikTok等渠道的合规与运营成本也不低。游戏质量、用户留存和变现能力尚未被2931颗星证明，星标更多是关注度而非产品验证。若只能生成演示级小游戏，难以形成持续需求。"
+          "title": "任务框架会改变 Claude Code 的工作方式吗？一项初步研究",
+          "highlight": "任务框架是否真的改变了 Claude Code 的工作方式？这只是一项初步研究，却在 Hacker News 上拿到 979 分和 390 条评论。",
+          "summary": "文章标题抛出的是一个很实际的问题：给 Claude Code 的任务表述方式（task framing）不同，会不会改变它的实际行为与产出质量。它被定位为“初步研究”，说明结论还在早期，但 Hacker News 上 979 分、390 条评论的讨论热度表明，开发者对 AI 编码代理的可控性非常在意。值得读的价值在于：它把“提示与任务框架”从经验技巧变成一个可被提问、可被检验的工程变量。",
+          "failureAnalysis": "作为“初步研究”，它很可能样本量小、缺少对照与可复现的实验设计，结论容易被个别案例带偏。Claude Code 这类工具随模型与产品版本快速迭代，今天测出的行为差异可能几周后就失效，难以沉淀为稳定实践。即便框架确实影响输出，从“有差异”到“能低成本、可重复地提升交付质量”之间还缺关键证据。此外，390 条评论多是个体轶事，讨论热度不等于结论可靠，读者应把注意力放在它的实验方法与可复现性上。"
         },
         "en": {
-          "highlight": "Turn 20+ coding agents (Claude Code, Codex, DeepSeek, etc.) into a full-stack AI game studio.",
-          "summary": "This GitHub repository presents itself as a “Super Game Agent” and the Unity & Unreal for AI agents, with 100+ viral games to remix. It is worth watching because it packages agent orchestration, game creation, and multi-platform publishing into one workflow, though the public signal is mainly 2,931 stars and repository metadata.",
-          "failureAnalysis": "The promise may fail if stitching 20+ coding agents and game engines into reliable full-stack production proves too complex, or if remixed viral games raise IP, platform-review, and regulatory issues. Star count is not proof of retention, monetization, or real user demand.",
-          "title": "OpenGame: Turning 20+ Coding Agents Into an AI Game Studio"
+          "highlight": "Does task framing actually change how Claude Code works? This is only a preliminary study, yet it drew 979 points and 390 comments on Hacker News.",
+          "summary": "The piece asks a practical question: does the way a task is framed change Claude Code's actual behavior and output quality. It is presented as a preliminary study, so the findings are early-stage, but the 979-point, 390-comment Hacker News discussion shows how much developers care about controlling AI coding agents. Its value is turning prompt and task framing from folklore into a testable engineering variable.",
+          "failureAnalysis": "As a preliminary study it likely has a small sample, weak controls and limited reproducibility, so anecdotal cases can skew conclusions. Claude Code's behavior shifts with every model and product release, which dates any finding quickly. Even if framing matters, evidence that it reliably and cheaply improves delivery quality is still missing.",
+          "title": "Does Task Framing Change How Claude Code Works? A Preliminary Study"
         }
       }
     }
