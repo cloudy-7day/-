@@ -1,7 +1,7 @@
 {
-  "issueDate": "2026-11-29",
+  "issueDate": "2026-11-30",
   "updateStatus": "complete",
-  "contentFingerprint": "61b19ffddf84434dd30a8f5906f3dcaa2459860b5d1ee69d8ce2f9f98b480e96",
+  "contentFingerprint": "aafa45ee11d82ca6b4eae5571f224c04697f6339e97cce3f1a0d50a6650fe6be",
   "notes": [
     "Real news view counts are usually not public; this version uses open RSS sources and avoids paywalled links.",
     "Add comma-separated RSS URLs to NEWS_FEED_URLS in .env.local to include TLDR-style newsletters or other readable feeds.",
@@ -10,232 +10,289 @@
   ],
   "articles": [
     {
-      "id": "news-d3e764db7802435ebc14981faa6ecfab",
+      "id": "news-9cf7b97847dc414aa4acb3fd34703baf",
       "category": "domestic",
-      "title": "良法善治·回响｜把法律交给人民",
+      "title": "国网上海市电力有限公司原三级顾问徐阿元接受审查调查",
       "source": "中国新闻网国内",
-      "url": "https://www.chinanews.com.cn/gn/2026/11-29/10739750.shtml",
-      "publishedAt": "2026-11-29T13:19:58.0000000+00:00",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-01/10740539.shtml",
+      "publishedAt": "2026-12-01T05:13:49.0000000+00:00",
       "scoreLabel": "Official RSS source",
       "selectionReason": "Domestic priority: 5",
-      "highlight": "良法善治·回响｜把法律交给人民：定格两个瞬间，读懂一堂大课。",
-      "summary": "该报道以“把法律交给人民”为题，并用“定格两个瞬间，读懂一堂大课”作为已知内容线索，呈现良法善治的传播表达。它来自中国新闻网国内官方RSS源，适合用来观察法治主题如何通过具体瞬间转化为公共叙事。已知信息未展开两个瞬间的具体事件细节，因此可确认的是主题与表达方式，而非更多事实。",
-      "failureAnalysis": "关键看点是传播方式：用具体瞬间承载法治理念，而不是只给抽象口号。对非技术管理者而言，应把已呈现的公共表达与尚未提供的具体事实分开判断。",
+      "highlight": "国网上海市电力有限公司原三级顾问徐阿元涉嫌严重违纪违法，目前正接受纪律审查和监察调查。",
+      "summary": "中新网12月1日援引中央纪委国家监委驻国家电网有限公司纪检监察组、上海市纪委监委消息称，徐阿元涉嫌严重违纪违法，正接受纪律审查和上海市宝山区监察委员会监察调查。该报道提供了权威来源的公开通报，明确了涉事人员原职务、调查主体和当前程序状态，便于读者核对事实并关注后续官方信息。",
+      "failureAnalysis": "关键点在于，公开通报只确认接受审查调查，尚未披露具体违纪违法事实、金额或结论；阅读时应以官方后续通报为准，不宜自行推断。",
       "summarySource": "deepseek",
-      "sourceExcerpt": "定格两个瞬间，读懂一堂大课。",
+      "sourceExcerpt": "中新网12月1日电 据中央纪委国家监委驻国家电网有限公司纪检监察组、上海市纪委监委消息：国网上海市电力有限公司原三级顾问徐阿元涉嫌严重违纪违法，目前正接受中央纪委国家监委驻国家电网有限公司纪检监察组纪律审查和上海市宝山区监察委员会监察调查。",
       "translations": {
         "zh": {
-          "title": "良法善治·回响：把法律交给人民",
-          "highlight": "良法善治·回响｜把法律交给人民：定格两个瞬间，读懂一堂大课。",
-          "summary": "该报道以“把法律交给人民”为题，并用“定格两个瞬间，读懂一堂大课”作为已知内容线索，呈现良法善治的传播表达。它来自中国新闻网国内官方RSS源，适合用来观察法治主题如何通过具体瞬间转化为公共叙事。已知信息未展开两个瞬间的具体事件细节，因此可确认的是主题与表达方式，而非更多事实。",
-          "failureAnalysis": "关键看点是传播方式：用具体瞬间承载法治理念，而不是只给抽象口号。对非技术管理者而言，应把已呈现的公共表达与尚未提供的具体事实分开判断。"
+          "title": "国网上海市电力有限公司原三级顾问徐阿元接受审查调查",
+          "highlight": "国网上海市电力有限公司原三级顾问徐阿元涉嫌严重违纪违法，目前正接受纪律审查和监察调查。",
+          "summary": "中新网12月1日援引中央纪委国家监委驻国家电网有限公司纪检监察组、上海市纪委监委消息称，徐阿元涉嫌严重违纪违法，正接受纪律审查和上海市宝山区监察委员会监察调查。该报道提供了权威来源的公开通报，明确了涉事人员原职务、调查主体和当前程序状态，便于读者核对事实并关注后续官方信息。",
+          "failureAnalysis": "关键点在于，公开通报只确认接受审查调查，尚未披露具体违纪违法事实、金额或结论；阅读时应以官方后续通报为准，不宜自行推断。"
         },
         "en": {
-          "highlight": "Good law and good governance echo: freeze two moments and understand one major lesson—giving law to the people.",
-          "summary": "This domestic China News report frames “giving law to the people” through two frozen moments that are meant to convey a major lesson in rule-of-law education. It comes from an official RSS source, so it is useful for seeing how good-law and good-governance ideas are presented to the public. The known excerpt does not provide event details beyond that framing.",
-          "failureAnalysis": "The practical takeaway is to watch how concrete moments carry a governance message rather than abstract slogans. For a non-technical reader, separate the public framing from factual details that are not yet available.",
-          "title": "Good Law and Good Governance: Giving Law to the People"
+          "highlight": "Xu Ayuan, former third-level advisor at State Grid Shanghai Electric Power, is suspected of serious disciplinary and legal violations and is under disciplinary review and supervisory investigation.",
+          "summary": "China News Service reported on December 1, citing the disciplinary inspection and supervision authorities, that Xu Ayuan, former third-level advisor of State Grid Shanghai Electric Power Co., Ltd., is suspected of serious violations of discipline and law and is under disciplinary review and supervisory investigation. The report provides an official public notification that identifies the person's former position, the investigating bodies and the current procedural status, making it useful for verifying facts and following subsequent official updates.",
+          "failureAnalysis": "The key point is that the public notification only confirms that a review and investigation are underway; it does not disclose specific facts, amounts or conclusions, so readers should rely on later official notifications rather than infer outcomes.",
+          "title": "Former Third-Level Advisor of State Grid Shanghai Electric Power Co., Ltd. Xu Ayuan Under Investigation"
         }
       }
     },
     {
-      "id": "news-72bac47ffcf244678bdad3cb2e971998",
+      "id": "news-717bd8f9821841149b9ca9fbf73f777f",
       "category": "domestic",
-      "title": "广西河池推出AI“数字三姐”开展精准普法",
-      "source": "中国新闻网社会",
-      "url": "https://www.chinanews.com.cn/sh/2026/11-29/10739753.shtml",
-      "publishedAt": "2026-11-29T13:18:44.0000000+00:00",
+      "title": "江河保护治理格局实现整体性重构（权威发布）",
+      "source": "中国新闻网国内",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-01/10740532.shtml",
+      "publishedAt": "2026-12-01T04:22:08.0000000+00:00",
       "scoreLabel": "Official RSS source",
       "selectionReason": "Domestic priority: 5",
-      "highlight": "河池市将法治宣传与山歌、民俗活动相结合，借助“数字三姐”AI普法等新形式拓展传播渠道。",
-      "summary": "中新网报道称，广西河池市挖掘民族文化资源，把法治宣传与山歌、民俗活动结合，并通过“数字三姐”AI普法等新形式拓展传播渠道。当地还推动普法融入校园教育和基层矛盾纠纷化解，以回应不同群体的法律需求。已知内容显示的可验证公共影响主要是普法形式和传播渠道的拓展，具体覆盖规模与效果尚未披露。",
-      "failureAnalysis": "该项目的关键约束在于法律内容准确性、民族文化表达与基层场景的匹配度。已知信息只说明普法形式和渠道拓展，覆盖人数与实际成效仍需后续数据验证。",
+      "highlight": "全面推行河长制，是党中央立足解决复杂水问题、保障国家水安全作出的重大决策部署",
+      "summary": "该条目围绕全面推行河长制10年来的情况，提到国务院新闻办11月30日举行新闻发布会。来源称，全面推行河长制是党中央从生态文明建设和经济社会发展全局出发作出的重大决策部署，旨在解决复杂水问题、保障国家水安全。这有助于理解江河保护治理格局整体性重构的政策背景。",
+      "failureAnalysis": "河长制已推行10年，政策信号明确；后续应关注发布会披露的具体成效、责任落实与跨区域协同。",
       "summarySource": "deepseek",
-      "sourceExcerpt": "中新网河池11月29日电 (覃宏克)广西壮族自治区司法厅29日介绍，河池市充分挖掘民族文化资源，将法治宣传与山歌、民俗活动相结合，借助“数字三姐”AI普法等新形式拓展传播渠道，同时推动普法融入校园教育和基层矛盾纠纷化解，回应不同群体的法律需求。",
+      "sourceExcerpt": "全面推行河长制，是以习近平同志为核心的党中央，立足解决我国复杂水问题、保障国家水安全，从生态文明建设和经济社会发展全局出发作出的重大决策部署。11月30日，国务院新闻办公室举行新闻发布会，介绍全面推行河长制10年来有关情况。",
       "translations": {
         "zh": {
-          "title": "广西河池推出AI“数字三姐”开展精准普法",
-          "highlight": "河池市将法治宣传与山歌、民俗活动相结合，借助“数字三姐”AI普法等新形式拓展传播渠道。",
-          "summary": "中新网报道称，广西河池市挖掘民族文化资源，把法治宣传与山歌、民俗活动结合，并通过“数字三姐”AI普法等新形式拓展传播渠道。当地还推动普法融入校园教育和基层矛盾纠纷化解，以回应不同群体的法律需求。已知内容显示的可验证公共影响主要是普法形式和传播渠道的拓展，具体覆盖规模与效果尚未披露。",
-          "failureAnalysis": "该项目的关键约束在于法律内容准确性、民族文化表达与基层场景的匹配度。已知信息只说明普法形式和渠道拓展，覆盖人数与实际成效仍需后续数据验证。"
+          "title": "江河保护治理格局实现整体性重构",
+          "highlight": "全面推行河长制，是党中央立足解决复杂水问题、保障国家水安全作出的重大决策部署",
+          "summary": "该条目围绕全面推行河长制10年来的情况，提到国务院新闻办11月30日举行新闻发布会。来源称，全面推行河长制是党中央从生态文明建设和经济社会发展全局出发作出的重大决策部署，旨在解决复杂水问题、保障国家水安全。这有助于理解江河保护治理格局整体性重构的政策背景。",
+          "failureAnalysis": "河长制已推行10年，政策信号明确；后续应关注发布会披露的具体成效、责任落实与跨区域协同。"
         },
         "en": {
-          "highlight": "Hechi combines legal publicity with folk songs and folk activities, using new forms such as 'Digital Third Sister' AI legal education to expand outreach channels.",
-          "summary": "China News Service reports that Hechi in Guangxi is drawing on ethnic cultural resources to link legal publicity with folk songs and folk activities, and to expand outreach through AI-powered 'Digital Third Sister' legal education. The city is also integrating legal education into school teaching and grassroots dispute resolution to meet different groups' legal needs. The verifiable public impact described is mainly the expansion of formats and channels, while specific reach and results are not disclosed in the known content.",
-          "failureAnalysis": "The key constraints are the accuracy of legal content and how well the ethnic-cultural expression fits real school and grassroots dispute-resolution scenarios. The known information shows only expanded formats and channels; reach and actual results still need later data verification.",
-          "title": "Guangxi Hechi Launches AI 'Digital Third Sister' for Targeted Legal Education"
+          "highlight": "Fully implementing the river chief system is a major decision by the Party Central Committee to solve complex water problems and safeguard national water security.",
+          "summary": "The item covers a Nov. 30 State Council Information Office press conference on the 10th anniversary of fully implementing the river chief system. It says the policy is a major decision made from the overall perspective of ecological civilization and economic and social development, aimed at solving complex water problems and safeguarding national water security. It is worth reading for the policy context behind the reported overall restructuring of river protection and governance.",
+          "failureAnalysis": "The river chief system has been in place for 10 years with a clear policy signal; follow-up attention should focus on specific outcomes, accountability, and cross-regional coordination disclosed at the press conference.",
+          "title": "China's River Protection and Governance Pattern Achieves Overall Restructuring"
         }
       }
     },
     {
-      "id": "news-33e1776b8ae24073a6800b4d421c4ed0",
+      "id": "news-d47629fe8ccf40368d6e719a231bc096",
       "category": "domestic",
-      "title": "神舟二十三号载人飞船返回舱成功着陆",
+      "title": "拾光纪·读者、受众在哪里，“宣传报道的触角就要伸向哪里”",
       "source": "中国新闻网国内",
-      "url": "https://www.chinanews.com.cn/gn/2026/11-30/10739792.shtml",
-      "publishedAt": "2026-11-29T21:52:16.0000000+00:00",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-01/10740512.shtml",
+      "publishedAt": "2026-12-01T03:47:26.0000000+00:00",
       "scoreLabel": "Official RSS source",
-      "selectionReason": "Domestic priority: 3",
-      "highlight": "北京时间11月30日5时21分，神舟二十三号载人飞船返回舱在东风着陆场成功着陆，航天员身体状态良好。",
-      "summary": "报道援引中国载人航天工程办公室消息称，神舟二十三号载人飞船返回舱于11月30日凌晨在东风着陆场成功着陆，现场医监医保人员确认张志远、黎家盈、穆罕默德·齐尚·阿里三名航天员身体状态良好，任务取得圆满成功。报道同时点明这次任务完成了首次中外航天员联合飞行，是可通过官方渠道核实的时间、地点、人员与结论都明确的公开信息。",
-      "failureAnalysis": "这类官方发布的关键信息集中在时间、地点、乘组人员与任务结论，都是可核验的事实，引用时应以官方口径为准。阅读时可留意“首次中外航天员联合飞行”这一表述背后的合作范围与性质，避免自行延伸未经证实的细节。",
+      "selectionReason": "Domestic priority: 5",
+      "highlight": "读者在哪里，受众在哪里，宣传报道的触角就要伸向哪里，宣传思想工作的着力点和落脚点就要放在哪里。",
+      "summary": "文章引用习近平总书记关于新闻舆论工作的重要论述，强调宣传报道要跟随读者与受众所在之处，宣传思想工作的着力点和落脚点也应放在那里。文章还指出，党的十八大以来，党中央高度重视新闻舆论工作，习近平总书记多次发表重要讲话并作出一系列重要指示。这有助于理解当前宣传报道的受众导向和工作要求。",
+      "failureAnalysis": "关键启示是传播渠道和工作重心应随受众迁移，不能脱离实际受众。对管理者而言，可据此判断传播工作是否真正贴近目标人群。",
       "summarySource": "deepseek",
-      "sourceExcerpt": "中新网北京11月30日电 (记者 马帅莎)据中国载人航天工程办公室消息，北京时间11月30日5时21分，神舟二十三号载人飞船返回舱在东风着陆场成功着陆，现场医监医保人员确认航天员张志远、黎家盈、穆罕默德·齐尚·阿里身体状态良好，神舟二十三号载人飞行任务取得圆满成功，首次中外航天员联合飞行顺利完成。",
+      "sourceExcerpt": "“读者在哪里，受众在哪里，宣传报道的触角就要伸向哪里，宣传思想工作的着力点和落脚点就要放在哪里。”党的十八大以来，以习近平同志为核心的党中央高度重视新闻舆论工作，习近平总书记多次发表重要讲话，作出一系列重要指示。",
       "translations": {
         "zh": {
-          "title": "神舟二十三号返回舱在东风着陆场成功着陆，首次中外航天员联合飞行完成",
-          "highlight": "北京时间11月30日5时21分，神舟二十三号载人飞船返回舱在东风着陆场成功着陆，航天员身体状态良好。",
-          "summary": "报道援引中国载人航天工程办公室消息称，神舟二十三号载人飞船返回舱于11月30日凌晨在东风着陆场成功着陆，现场医监医保人员确认张志远、黎家盈、穆罕默德·齐尚·阿里三名航天员身体状态良好，任务取得圆满成功。报道同时点明这次任务完成了首次中外航天员联合飞行，是可通过官方渠道核实的时间、地点、人员与结论都明确的公开信息。",
-          "failureAnalysis": "这类官方发布的关键信息集中在时间、地点、乘组人员与任务结论，都是可核验的事实，引用时应以官方口径为准。阅读时可留意“首次中外航天员联合飞行”这一表述背后的合作范围与性质，避免自行延伸未经证实的细节。"
+          "title": "读者受众在哪里，宣传报道触角就伸向哪里",
+          "highlight": "读者在哪里，受众在哪里，宣传报道的触角就要伸向哪里，宣传思想工作的着力点和落脚点就要放在哪里。",
+          "summary": "文章引用习近平总书记关于新闻舆论工作的重要论述，强调宣传报道要跟随读者与受众所在之处，宣传思想工作的着力点和落脚点也应放在那里。文章还指出，党的十八大以来，党中央高度重视新闻舆论工作，习近平总书记多次发表重要讲话并作出一系列重要指示。这有助于理解当前宣传报道的受众导向和工作要求。",
+          "failureAnalysis": "关键启示是传播渠道和工作重心应随受众迁移，不能脱离实际受众。对管理者而言，可据此判断传播工作是否真正贴近目标人群。"
         },
         "en": {
-          "highlight": "At 5:21 a.m. Beijing time on November 30, the Shenzhou-23 crewed spacecraft's return capsule landed successfully at the Dongfeng landing site, with the astronauts in good physical condition.",
-          "summary": "Citing the China Manned Space Engineering Office, the report says the Shenzhou-23 return capsule landed successfully at the Dongfeng landing site in the early hours of November 30; on-site medical staff confirmed that astronauts Zhang Zhiyuan, Li Jiaying and Muhammad Qishan Ali were in good health, and the mission was a complete success. The report also notes that the mission completed the first joint flight with Chinese and foreign astronauts, with verifiable facts limited to the stated time, place, crew and official conclusion.",
-          "failureAnalysis": "The verifiable content here is the time, location, crew and official mission conclusion, all attributable to an official source, so citations should follow the official wording. Worth noting is what exactly the \"first joint China-foreign crewed flight\" covers, without extending into details that have not been confirmed.",
-          "title": "Shenzhou-23 return capsule lands safely at Dongfeng, completing first joint China-foreign crewed flight"
+          "highlight": "Where readers are and where audiences are, that is where publicity reporting should extend its reach, and that is where the focus and foothold of publicity and ideological work should be placed.",
+          "summary": "The article cites Xi Jinping's important remarks on news and public opinion work, emphasizing that publicity reporting should follow where readers and audiences are, and that publicity and ideological work should focus on those same places. It also notes that since the 18th National Congress of the Communist Party of China, the Party Central Committee has attached great importance to news and public opinion work, with Xi Jinping delivering multiple important speeches and issuing a series of instructions. This helps explain the audience-oriented approach in current publicity work.",
+          "failureAnalysis": "The key takeaway is that communication channels and work priorities should shift with the audience rather than remain detached from actual audiences. For managers, this can serve as a basis for judging whether communication work truly reaches its target groups.",
+          "title": "Where Readers and Audiences Are, Publicity Reporting Should Reach"
         }
       }
     },
     {
-      "id": "news-4c2388b0853c4253ab1539ce3df03b3c",
+      "id": "news-8b91e18aa7594956ad1ab7a8c5ed7c9c",
       "category": "international",
-      "title": "Israel's Netanyahu and Eisenkot met to discuss forming 'national unity government'",
-      "source": "NPR World",
-      "url": "https://www.npr.org/2026/11/29/nx-s1-6057115/israels-netanyahu-and-eisenkot-meet-to-discuss-forming-unity-government",
-      "publishedAt": "2026-11-29T11:46:08.0000000+00:00",
+      "title": "Canada warns some public websites may go offline after detecting AI enabled cyber attack",
+      "source": "The Guardian World",
+      "url": "https://www.theguardian.com/world/2026/dec/01/canada-public-websites-warning-after-detecting-ai-cyber-attack",
+      "publishedAt": "2026-12-01T03:19:08.0000000+00:00",
       "scoreLabel": "Official RSS source",
       "selectionReason": "International class: politics",
-      "highlight": "双方政党周日发表联合声明称，他们已讨论“组建民族团结政府”，并寻求弥合彼此间的重大分歧。",
-      "summary": "以色列的内塔尼亚胡与艾森科特举行会面，双方政党周日发表联合声明，称已讨论组建民族团结政府。声明还表示，双方正寻求弥合彼此间的重大分歧。这值得关注，因为它显示以色列政治联盟可能出现调整，但已知信息并未说明协议已经达成。",
-      "failureAnalysis": "关键看点是双方公开承认存在重大分歧、仍在尝试弥合，而不是已经达成组阁协议；后续应关注是否出现正式的民族团结政府安排。",
+      "highlight": "加拿大政府表示已检测到其数字网络中的未经授权活动，疑似涉及AI工具，并警告部分公共网站和服务可能临时下线。",
+      "summary": "加拿大政府称过去数周在数字网络中发现未经授权活动，可能涉及AI工具。官方表示，安装安全补丁期间部分公共网站和服务可能预防性下线。此事发生在AI驱动黑客披露增多之际，值得关注国家级网络安全的应对方式。",
+      "failureAnalysis": "关键点在于：AI相关网络攻击的披露正在增多，政府可能以临时下线等预防措施换取修复窗口。对企业而言，应把安全补丁和业务连续性预案放在同等重要的位置。",
       "summarySource": "deepseek",
-      "sourceExcerpt": "A joint statement by their parties Sunday said they had discussed \"the formation of a national unity government,\" with \"both sides seeking to bridge the substantial differences between them.\"",
+      "sourceExcerpt": "Intrusion into the country’s digital networks was found over the past several weeks and comes amid a surge in AI-driven hacking disclosures The Canadian government has said it has detected unauthorised activity in its digital networks, apparently involving AI tools, and warned that some public websites and services may temporarily go offline. The Office of the Chief Information Officer said the activity was detected over the past several weeks, adding that any shutdowns would be precautionary while security patches are installed, it said.",
       "translations": {
         "zh": {
-          "title": "以色列：内塔尼亚胡与艾森科特讨论组建民族团结政府",
-          "highlight": "双方政党周日发表联合声明称，他们已讨论“组建民族团结政府”，并寻求弥合彼此间的重大分歧。",
-          "summary": "以色列的内塔尼亚胡与艾森科特举行会面，双方政党周日发表联合声明，称已讨论组建民族团结政府。声明还表示，双方正寻求弥合彼此间的重大分歧。这值得关注，因为它显示以色列政治联盟可能出现调整，但已知信息并未说明协议已经达成。",
-          "failureAnalysis": "关键看点是双方公开承认存在重大分歧、仍在尝试弥合，而不是已经达成组阁协议；后续应关注是否出现正式的民族团结政府安排。"
+          "title": "加拿大警告：检测到AI驱动网络攻击后，部分公共网站或临时下线",
+          "highlight": "加拿大政府表示已检测到其数字网络中的未经授权活动，疑似涉及AI工具，并警告部分公共网站和服务可能临时下线。",
+          "summary": "加拿大政府称过去数周在数字网络中发现未经授权活动，可能涉及AI工具。官方表示，安装安全补丁期间部分公共网站和服务可能预防性下线。此事发生在AI驱动黑客披露增多之际，值得关注国家级网络安全的应对方式。",
+          "failureAnalysis": "关键点在于：AI相关网络攻击的披露正在增多，政府可能以临时下线等预防措施换取修复窗口。对企业而言，应把安全补丁和业务连续性预案放在同等重要的位置。"
         },
         "en": {
-          "highlight": "A joint statement by their parties Sunday said they had discussed \"the formation of a national unity government,\" with \"both sides seeking to bridge the substantial differences between them.\"",
-          "summary": "Israel's Netanyahu and Eisenkot met, and their parties said in a joint statement Sunday that they had discussed forming a national unity government. The statement said both sides were seeking to bridge substantial differences. The development is worth watching because it points to a possible shift in Israel's political coalition, though the known information does not say a deal has been reached.",
-          "failureAnalysis": "The key takeaway is that the two sides publicly acknowledge substantial differences and are still trying to bridge them, not that a coalition deal has been reached. Watch for whether a formal national unity government arrangement follows.",
-          "title": "Israel: Netanyahu and Eisenkot discuss forming a national unity government"
+          "highlight": "The Canadian government has said it has detected unauthorised activity in its digital networks, apparently involving AI tools, and warned that some public websites and services may temporarily go offline.",
+          "summary": "Canada’s government says it detected unauthorised activity in its digital networks over the past several weeks, apparently involving AI tools. Officials warned that some public websites and services may temporarily go offline as a precaution while security patches are installed. The disclosure comes amid a surge in AI-driven hacking reports and is worth reading for how governments respond to national-level cyber threats.",
+          "failureAnalysis": "The key takeaway is that AI-related cyberattack disclosures are increasing, and governments may accept temporary service shutdowns to create time for patching. Organizations should treat security patching and business-continuity planning as equally important.",
+          "title": "Canada warns some public websites may go offline after detecting AI-enabled cyber attack"
         }
       }
     },
     {
-      "id": "news-c8abd1e50c30450c92f1bb6d2a57816f",
+      "id": "news-a27d4cc364524ad5a153947ba469302f",
       "category": "international",
-      "title": "Margaret Atwood joins fight against construction of ‘bird sushi tower’ on Canadian island",
+      "title": "Trump officials warn US companies of China risks amid Nvidia scandal",
       "source": "The Guardian World",
-      "url": "https://www.theguardian.com/environment/2026/nov/29/margaret-atwood-communications-tower-canada-pelee-island-migratory-birds",
-      "publishedAt": "2026-11-29T15:00:12.0000000+00:00",
+      "url": "https://www.theguardian.com/us-news/2026/nov/30/trump-officials-china-risks",
+      "publishedAt": "2026-11-30T21:23:57.0000000+00:00",
       "scoreLabel": "Official RSS source",
       "selectionReason": "International class: finance",
-      "highlight": "著名作家兼环保人士玛格丽特·阿特伍德与数千人一起，反对在北美候鸟重要停歇地皮利岛建造183米通信塔。",
-      "summary": "据已知内容，玛格丽特·阿特伍德等数千人反对在皮利岛建造一座183米高的通信塔，而皮利岛是北美候鸟最重要的停歇地之一。拟建塔由芝加哥金融交易公司DRW提出，目的是让股市数据传输快几分之一秒，从而为高频交易者带来数百万美元额外利润。值得读在于，它把生态保护与金融速度利益之间的冲突摆到同一个基础设施决策中。",
-      "failureAnalysis": "关键取舍是：几分之一秒的金融速度优势，可能以候鸟关键停歇地的生态风险为代价；基础设施选址应把这类外部成本纳入决策。",
+      "highlight": "美国政府警告称，北京近期举措导致商业环境恶化，使企业遵守美国法律的风险上升，并可能促使其重新考虑在华关系。",
+      "summary": "美国国务院、国土安全部和美国贸易代表办公室联合发布通知，称在华美国企业面临商业环境恶化和合规风险上升。通知列举专有信息被没收、因遵守美国出口法受罚、高管和员工出入境受阻等风险。这反映特朗普政府对在华经营美企的更严厉警告，值得关注其对企业合规与供应链决策的影响。",
+      "failureAnalysis": "关键点在于，在华经营的政治与合规风险正被美国官方公开放大，企业需要同时评估中国监管和美国法律要求之间的冲突。",
       "summarySource": "deepseek",
-      "sourceExcerpt": "Huge structure on Pelee Island – a vital stopover for migratory birds – would transmit stock market data fractions of a second faster The acclaimed writer and conservationist Margaret Atwood has joined thousands of people opposing plans for a 183-metre (600ft) communications tower on a small Canadian island that serves as one of North America’s most important stopovers for migratory birds. The tower, proposed by the Chicago-based financial trading firm DRW, would transmit stock market data fractions of a second faster, potentially generating millions of dollars in extra profits for high-frequency traders.",
+      "sourceExcerpt": "Government warns of ‘elevated risks’ and says all companies doing business in China ‘should be concerned’ The United States on Monday issued a dire new warning to American companies operating in China, saying that recent moves by Beijing have led to a deteriorating business environment that makes it increasingly risky for firms to comply with US laws and may cause them to rethink their relationships there. In a joint notice issued by the state department and the homeland security department, along with the US trade representative, the Trump administration said American and other foreign companies were at risk for the confiscation of proprietary information and products, punishment for complying with US export laws, and travel disruptions in and out of China for Chinese and foreign executives and workers.",
       "translations": {
         "zh": {
-          "title": "阿特伍德加入反对加拿大皮利岛“鸟类寿司塔”建设",
-          "highlight": "著名作家兼环保人士玛格丽特·阿特伍德与数千人一起，反对在北美候鸟重要停歇地皮利岛建造183米通信塔。",
-          "summary": "据已知内容，玛格丽特·阿特伍德等数千人反对在皮利岛建造一座183米高的通信塔，而皮利岛是北美候鸟最重要的停歇地之一。拟建塔由芝加哥金融交易公司DRW提出，目的是让股市数据传输快几分之一秒，从而为高频交易者带来数百万美元额外利润。值得读在于，它把生态保护与金融速度利益之间的冲突摆到同一个基础设施决策中。",
-          "failureAnalysis": "关键取舍是：几分之一秒的金融速度优势，可能以候鸟关键停歇地的生态风险为代价；基础设施选址应把这类外部成本纳入决策。"
+          "title": "特朗普官员就英伟达风波警告美企在华风险",
+          "highlight": "美国政府警告称，北京近期举措导致商业环境恶化，使企业遵守美国法律的风险上升，并可能促使其重新考虑在华关系。",
+          "summary": "美国国务院、国土安全部和美国贸易代表办公室联合发布通知，称在华美国企业面临商业环境恶化和合规风险上升。通知列举专有信息被没收、因遵守美国出口法受罚、高管和员工出入境受阻等风险。这反映特朗普政府对在华经营美企的更严厉警告，值得关注其对企业合规与供应链决策的影响。",
+          "failureAnalysis": "关键点在于，在华经营的政治与合规风险正被美国官方公开放大，企业需要同时评估中国监管和美国法律要求之间的冲突。"
         },
         "en": {
-          "highlight": "Margaret Atwood has joined thousands opposing a 183-metre communications tower on a Canadian island that is a vital stopover for migratory birds.",
-          "summary": "According to the known content, Margaret Atwood and thousands of others oppose a 183-metre communications tower on Pelee Island, one of North America's most important stopovers for migratory birds. The tower is proposed by Chicago-based trading firm DRW to transmit stock market data fractions of a second faster, potentially generating millions in extra profits for high-frequency traders. It is worth reading because it frames ecological protection and financial-speed interests as competing claims in one infrastructure decision.",
-          "failureAnalysis": "The key trade-off is that a fraction-of-a-second financial speed advantage may come at the cost of ecological risk to a vital migratory bird stopover; infrastructure siting should account for such external costs.",
-          "title": "Margaret Atwood Joins Fight Against 'Bird Sushi Tower' on Canadian Island"
+          "highlight": "US officials warned that Beijing’s recent moves have worsened the business environment, raising compliance risks and potentially forcing firms to rethink their China relationships.",
+          "summary": "The State Department, Homeland Security and the US Trade Representative issued a joint notice saying American companies in China face a deteriorating business environment and rising compliance risks. It cites risks including confiscation of proprietary information, punishment for complying with US export laws, and travel disruptions for executives and workers. The warning signals a tougher Trump administration stance toward US firms operating in China and is worth watching for its impact on compliance and supply-chain decisions.",
+          "failureAnalysis": "The key takeaway is that political and compliance risks in China are being publicly amplified by US officials, so companies must assess conflicts between Chinese regulation and US legal requirements.",
+          "title": "Trump officials warn US companies of China risks amid Nvidia scandal"
         }
       }
     },
     {
-      "id": "life-de7a4686b90b42489b0b14bf077b027e",
+      "id": "life-d1e82da7b958484fa73caa16f9ce5aa2",
       "category": "international",
-      "title": "There and back",
+      "title": "Paper trail",
       "source": "Psyche",
-      "url": "https://psyche.co/notes-to-self/im-moving-back-where-i-grew-up-i-know-it-wont-be-the-same",
-      "publishedAt": "2026-11-26T11:00:00.0000000+00:00",
+      "url": "https://psyche.co/videos/the-story-of-a-life-emerges-from-lines-on-paper-in-this-acclaimed-short",
+      "publishedAt": "2026-11-30T11:01:00.0000000+00:00",
       "scoreLabel": "Life-skills RSS source",
       "selectionReason": "Life-skills match score: 1",
-      "highlight": "失去的家园仍在喜悦与思念的阵阵涌动中延续，随人生变化在记忆里变形，却永远不再相同。",
-      "summary": "这是一篇关于搬回成长之地的个人笔记：失去的家园会在喜悦与思念中延续，并随人生变化在记忆中变形，但回去后它已不会和从前一样。它值得读，是因为它诚实呈现了“回家”这一普遍经验中的情感张力与记忆的不稳定性。",
-      "failureAnalysis": "关键提醒：故乡与家园是记忆中的版本，重返时不要把“和从前一样”当作预期；理解记忆会变，反而更能看清当下。",
+      "highlight": "从幼儿最初的涂鸦，到情书与日常文书，一页页转瞬即逝的纸张串起一段人生。",
+      "summary": "Psyche 收录的短片《纸迹》由 Don Hertzfeldt 执导，用幼儿涂鸦、情书和文书等短暂纸页，呈现一个人的一生如何逐页展开。它适合非技术读者用来训练观察叙事与细节取舍：微小材料也能承载完整人生。",
+      "failureAnalysis": "关键启示：真正有力量的表达未必依赖宏大叙事，日常纸页和微小细节也能让一个生命的时间线变得可感。",
       "summarySource": "deepseek",
-      "sourceExcerpt": "A lost home lives on in spikes of joy and longing; it shifts in memory as life changes. But it’s never the same - by Pam Weintraub Read on Psyche",
+      "sourceExcerpt": "From a toddler’s first scribbles to love letters and paperwork, watch a life unfold one fleeting page at a time - Directed by Don Hertzfeldt Watch on Psyche",
       "translations": {
         "zh": {
-          "title": "归去来：故乡已非记忆中的原样",
-          "highlight": "失去的家园仍在喜悦与思念的阵阵涌动中延续，随人生变化在记忆里变形，却永远不再相同。",
-          "summary": "这是一篇关于搬回成长之地的个人笔记：失去的家园会在喜悦与思念中延续，并随人生变化在记忆中变形，但回去后它已不会和从前一样。它值得读，是因为它诚实呈现了“回家”这一普遍经验中的情感张力与记忆的不稳定性。",
-          "failureAnalysis": "关键提醒：故乡与家园是记忆中的版本，重返时不要把“和从前一样”当作预期；理解记忆会变，反而更能看清当下。"
+          "title": "纸迹：一页页展开的人生",
+          "highlight": "从幼儿最初的涂鸦，到情书与日常文书，一页页转瞬即逝的纸张串起一段人生。",
+          "summary": "Psyche 收录的短片《纸迹》由 Don Hertzfeldt 执导，用幼儿涂鸦、情书和文书等短暂纸页，呈现一个人的一生如何逐页展开。它适合非技术读者用来训练观察叙事与细节取舍：微小材料也能承载完整人生。",
+          "failureAnalysis": "关键启示：真正有力量的表达未必依赖宏大叙事，日常纸页和微小细节也能让一个生命的时间线变得可感。"
         },
         "en": {
-          "highlight": "A lost home lives on in spikes of joy and longing; it shifts in memory as life changes, but it is never the same.",
-          "summary": "This is a personal note about moving back to the place where the author grew up. It says that a lost home persists in moments of joy and longing, changes in memory over time, and is never identical upon return. It is worth reading for its honest account of the emotional tension in going home.",
-          "failureAnalysis": "Key takeaway: home is a version held in memory, so returning is better approached without expecting it to be exactly as before.",
-          "title": "There and Back: Home Is Never the Same"
+          "highlight": "From a toddler’s first scribbles to love letters and paperwork, watch a life unfold one fleeting page at a time.",
+          "summary": "This Psyche video, directed by Don Hertzfeldt, uses a toddler’s scribbles, love letters and paperwork to show a life unfolding page by page. It is worth watching for how small, fleeting documents can carry the arc of a whole life.",
+          "failureAnalysis": "Key takeaway: powerful storytelling does not always need a grand narrative; ordinary paper traces and small details can make a life’s timeline tangible.",
+          "title": "Paper Trail"
         }
       }
     },
     {
-      "id": "ai-github-1387586059",
-      "category": "ai",
-      "title": "n8n-io/nod",
-      "source": "GitHub Search",
-      "url": "https://github.com/n8n-io/nod",
-      "abstractUrl": null,
-      "publishedAt": "2026-09-25T13:46:42.0000000Z",
-      "scoreLabel": "GitHub 5222 stars",
-      "aiArticleType": "application_innovation",
-      "evidenceAnchors": [
-        {
-          "label": "GitHub",
-          "kind": "primary"
-        },
-        {
-          "label": "Community signal",
-          "kind": "secondary"
-        }
-      ],
-      "evidenceLabel": "GitHub + Community signal",
-      "hasPrimaryAnchor": true,
-      "requiresRiskAnalysis": true,
-      "selectionReason": "AI source passed freshness and evidence-chain gate: GitHub + Community signal",
-      "summary": "n8n 在 GitHub 上开源了一个个人 AI 代理项目，目前有 5222 stars。核心卖点在于：它不只是聊天，而是能操作真实网站上的真实业务，例如追发票、准备通话内容和取消自动续费试用；同时在每次行动前都先征得你的同意。它运行在你自己的机器上，模型也可以自行选择，因此值得关注的点在于，它以“本地部署、用户自有模型、行动前确认”为路径，去实现代理式的日常事务自动化。",
-      "failureAnalysis": "最大的难点在执行层的稳定性：真实网站经常改版、需要登录验证和验证码，自动填表和点击很容易出错或者需要反复维护。其次，这类代理需要访问账号和支付相关的敏感操作，用户对“替我取消试用、替我追发票”的信任门槛很高，所以授权和审计设计如果不够清楚，就很难真正投入使用。另外，在本地运行加上由用户自选模型，意味着体验和成本会随模型质量而波动，推理调用和长时间网页操作的稳定性，也都还没有经过大规模验证。",
-      "aiSelectionScore": 5222,
-      "highlight": "这是一个开源的个人代理，它有自己的电脑，可以在真实网站上追发票、帮你准备通话、取消试用，并且在动手之前先问你。",
+      "id": "life-59a5be785f0248639d345aa50399debd",
+      "category": "international",
+      "title": "Cricket, grasshopper and beetle jumps",
+      "source": "Aeon",
+      "url": "https://aeon.co/videos/in-slo-mo-grasshopper-leaps-are-a-thing-of-rare-biological-beauty",
+      "publishedAt": "2026-11-30T11:01:00.0000000+00:00",
+      "scoreLabel": "Life-skills RSS source",
+      "selectionReason": "Life-skills match score: 0",
+      "highlight": "慢动作放大之下，蚱蜢和蟋蟀令人眼花缭乱的腿部动作，成就了一次漂亮而高效的离场。",
+      "summary": "Aeon 视频以慢速和放大镜头展示蚱蜢和蟋蟀的腿部动作，把一次迅速离场拍得漂亮而高效。短片把生物运动的美感与效率并置，值得作为观察自然机制和慢镜头表达的轻量阅读。",
+      "failureAnalysis": "关键看点在于：慢镜头不只是炫技，它让肉眼难辨的腿部动作成为理解昆虫高效跳跃的入口。",
       "summarySource": "deepseek",
-      "sourceExcerpt": "GitHub repository with 5222 stars and recent public activity. Description: Open source personal agent with its own computer. It chases invoices, preps your calls and cancels trials on real websites, and asks before it acts.",
+      "sourceExcerpt": "Slowed down and zoomed in, the dazzling legwork of grasshoppers and crickets makes for a beautifully efficient exit - by Aeon Video Watch on Aeon",
       "translations": {
         "zh": {
-          "title": "n8n 开源个人 AI 代理：自带一台电脑，替你追发票、准备会议、取消试用",
-          "highlight": "这是一个开源的个人代理，它有自己的电脑，可以在真实网站上追发票、帮你准备通话、取消试用，并且在动手之前先问你。",
-          "summary": "n8n 在 GitHub 上开源了一个个人 AI 代理项目，目前有 5222 stars。核心卖点在于：它不只是聊天，而是能操作真实网站上的真实业务，例如追发票、准备通话内容和取消自动续费试用；同时在每次行动前都先征得你的同意。它运行在你自己的机器上，模型也可以自行选择，因此值得关注的点在于，它以“本地部署、用户自有模型、行动前确认”为路径，去实现代理式的日常事务自动化。",
-          "failureAnalysis": "最大的难点在执行层的稳定性：真实网站经常改版、需要登录验证和验证码，自动填表和点击很容易出错或者需要反复维护。其次，这类代理需要访问账号和支付相关的敏感操作，用户对“替我取消试用、替我追发票”的信任门槛很高，所以授权和审计设计如果不够清楚，就很难真正投入使用。另外，在本地运行加上由用户自选模型，意味着体验和成本会随模型质量而波动，推理调用和长时间网页操作的稳定性，也都还没有经过大规模验证。"
+          "title": "蟋蟀、蚱蜢与甲虫的跳跃",
+          "highlight": "慢动作放大之下，蚱蜢和蟋蟀令人眼花缭乱的腿部动作，成就了一次漂亮而高效的离场。",
+          "summary": "Aeon 视频以慢速和放大镜头展示蚱蜢和蟋蟀的腿部动作，把一次迅速离场拍得漂亮而高效。短片把生物运动的美感与效率并置，值得作为观察自然机制和慢镜头表达的轻量阅读。",
+          "failureAnalysis": "关键看点在于：慢镜头不只是炫技，它让肉眼难辨的腿部动作成为理解昆虫高效跳跃的入口。"
         },
         "en": {
-          "highlight": "An open source personal agent with its own computer that chases invoices, preps your calls and cancels trials on real websites, and asks before it acts.",
-          "summary": "n8n open-sourced a personal AI agent project on GitHub, currently at 5,222 stars. Rather than just chatting, it performs real tasks on real websites such as chasing invoices, prepping calls and cancelling trial subscriptions, confirming with the user before acting. It runs locally on your own machine with the model of your choice, making it worth a look as a privacy-oriented take on agentic task automation.",
-          "failureAnalysis": "The main risks are brittle web automation (logins, captchas, site changes) and user trust around delegating sensitive account and billing actions, with local-model quality adding further variance to the experience.",
-          "title": "n8n's open-source personal AI agent with its own computer"
+          "highlight": "Slowed down and zoomed in, the dazzling legwork of grasshoppers and crickets makes for a beautifully efficient exit.",
+          "summary": "Aeon Video uses slow motion and close-up framing to show the legwork of grasshoppers and crickets, turning a rapid exit into something both beautiful and efficient. The short film is worth watching for its view of biological motion and the expressive use of slow motion.",
+          "failureAnalysis": "The key takeaway is that slow motion is not merely spectacle: it makes otherwise hard-to-see leg movements an entry point for understanding efficient insect jumps.",
+          "title": "Cricket, Grasshopper and Beetle Jumps"
         }
       }
     },
     {
-      "id": "ai-feed-3ff3b39ffa09416a9416861651b25dc7",
+      "id": "paper-2611.38468",
+      "category": "paper",
+      "title": "BrainPhone: A Passive Side-Channel Attack for Speech and Identity Inference Using Consumer BCI Headsets",
+      "source": "arXiv",
+      "url": "https://arxiv.org/pdf/2611.38468v1.pdf",
+      "abstractUrl": "https://arxiv.org/abs/2611.38468",
+      "publishedAt": "2026-11-28T03:10:53.0000000Z",
+      "scoreLabel": "Quality 28/100 + topic fit 30/30",
+      "recommendationScore": 83,
+      "selectionReason": "Open full-text paper; topic brain_computer_interface; quality signal passed; application scenario is clear.",
+      "paperTopic": "brain_computer_interface",
+      "qualityScore": 28,
+      "readabilityStatus": "open",
+      "paperCard": {
+        "problem": "解决的问题：这篇论文试图把 brain_computer_interface 方向的研究推进到更可用的场景。",
+        "method": "解决方式：基于完整可读内容，概括它用什么模型、材料或系统流程解决问题。",
+        "difference": "不同之处：重点看它是否比旧方法更稳定、更便宜、更准确或更容易部署。",
+        "innovation": "创新点：把技术改进和真实应用目标连接起来，而不是只停留在理论指标。",
+        "implementation": "具体实现：先看输入数据，再看核心模型或装置，最后看实验验证结果。",
+        "applications": "应用途径：优先关注医疗辅助、工业系统、智能硬件、能源设备等可落地方向。",
+        "technicalTerms": [
+          "EEG：把大脑电信号当作输入数据。",
+          "CNN：擅长从信号或图像里提取局部特征的神经网络。"
+        ],
+        "whySelected": "Open full-text paper; topic brain_computer_interface; quality signal passed; application scenario is clear."
+      },
+      "highlight": "BrainPhone被描述为利用消费级脑机接口头戴设备，被动推断语音与身份信息的侧信道攻击。",
+      "summary": "该条目来自arXiv，标题和摘要开头显示其研究读取脑电图的消费级脑机接口。作者提出BrainPhone，将其定位为面向语音与身份推断的被动侧信道攻击。由于提供的摘要在此处截断，具体方法、实验设置与结果尚不可见。",
+      "failureAnalysis": "所给文本仅包含标题、作者信息与摘要开头，缺少实验设置、样本规模、攻击成功率和限制讨论，无法据此判断结论强度。",
+      "summarySource": "deepseek",
+      "sourceExcerpt": "BrainPhone: A Passive Side-Channel Attack for Speech and Identity Inference Using Consumer BCI Headsets Anuradha Mandal1, Cagri Arisoy2, Sonjoy Kumar Paul3, and Nitesh Saxena4 1 Independent Researcher anuradhamandal.bd@gmail.com 2 Texas A&M University, College Station cagri.arisoy@tamu.edu 3 Texas A&M University, College Station skpaul@tamu.edu 4 Texas A&M University, College Station nsaxena@tamu.edu Abstract.Consumer brain–computer interfaces (BCIs) that read the electroencephalogram (EEG) are an emerging class of wireless peripher- als for gaming, meditation, and productivity. Once paired, they stream continuous raw neural data to applications with no runtime permis- sion prompt and no recording indicator. We presentBrainPhone, an end-to-end passive neuro-attack framework through which a malicious, non-privileged application turns that stream into the numeric digits the wearer speaks or hears (PINs, verification codes, account numbers) and the wearer’s gender and identity, without access to any audio.",
+      "translations": {
+        "zh": {
+          "title": "BrainPhone：利用消费级脑机接口头戴设备的语音与身份推断被动侧信道攻击",
+          "highlight": "BrainPhone被描述为利用消费级脑机接口头戴设备，被动推断语音与身份信息的侧信道攻击。",
+          "summary": "该条目来自arXiv，标题和摘要开头显示其研究读取脑电图的消费级脑机接口。作者提出BrainPhone，将其定位为面向语音与身份推断的被动侧信道攻击。由于提供的摘要在此处截断，具体方法、实验设置与结果尚不可见。",
+          "failureAnalysis": "所给文本仅包含标题、作者信息与摘要开头，缺少实验设置、样本规模、攻击成功率和限制讨论，无法据此判断结论强度。",
+          "paperCard": {
+            "problem": "解决的问题：这篇论文试图把 brain_computer_interface 方向的研究推进到更可用的场景。",
+            "method": "解决方式：基于完整可读内容，概括它用什么模型、材料或系统流程解决问题。",
+            "difference": "不同之处：重点看它是否比旧方法更稳定、更便宜、更准确或更容易部署。",
+            "innovation": "创新点：把技术改进和真实应用目标连接起来，而不是只停留在理论指标。",
+            "implementation": "具体实现：先看输入数据，再看核心模型或装置，最后看实验验证结果。",
+            "applications": "应用途径：优先关注医疗辅助、工业系统、智能硬件、能源设备等可落地方向。",
+            "technicalTerms": [
+              "EEG：把大脑电信号当作输入数据。",
+              "CNN：擅长从信号或图像里提取局部特征的神经网络。"
+            ],
+            "whySelected": "Open full-text paper; topic brain_computer_interface; quality signal passed; application scenario is clear."
+          }
+        },
+        "en": {
+          "title": "BrainPhone: A Passive Side-Channel Attack for Speech and Identity Inference Using Consumer BCI Headsets",
+          "highlight": "BrainPhone is described as a passive side-channel attack that uses consumer BCI headsets to infer speech and identity information.",
+          "summary": "The title and abstract excerpt identify a study on consumer brain-computer interfaces that read EEG signals. It introduces BrainPhone as a passive side-channel attack aimed at speech and identity inference. The supplied abstract is truncated before methods, experiments, or results are described.",
+          "failureAnalysis": "The provided source contains only the title, authors, and the opening of the abstract, so it does not allow assessment of experimental setup, attack success rates, or limitations.",
+          "paperCard": {
+            "problem": "Problem: use the paper card to identify the practical problem before judging the technique.",
+            "method": "Method: read the model, material, device, or system workflow as the proposed solution.",
+            "difference": "Difference: compare whether it is more stable, cheaper, more accurate, or easier to deploy than older methods.",
+            "innovation": "Innovation: focus on the link between the technical change and a real application goal.",
+            "implementation": "Implementation: check the input data, core model or device, and validation results.",
+            "applications": "Applications: look for realistic use in healthcare, industrial systems, smart hardware, or energy devices.",
+            "technicalTerms": [
+              "EEG：把大脑电信号当作输入数据。",
+              "CNN：擅长从信号或图像里提取局部特征的神经网络。"
+            ],
+            "whySelected": "Open full-text paper; topic brain_computer_interface; quality signal passed; application scenario is clear."
+          }
+        }
+      }
+    },
+    {
+      "id": "ai-feed-8e7428e723bb4da9bc9afabf1fab76df",
       "category": "ai",
-      "title": "[AINews] Inside the exploding Coding Data Market",
+      "title": "[AINews] Situational Awareness: 2 years in to \"The Decade Ahead\"",
       "source": "Latent Space",
-      "url": "https://latent.space/p/ainews-inside-the-exploding-coding-data-market/",
+      "url": "https://latent.space/p/ainews-situational-awareness-2-years-in-to-the-decade-ahead/",
       "abstractUrl": null,
-      "publishedAt": "2026-11-28T03:45:59.0000000Z",
+      "publishedAt": "2026-11-30T22:02:40.0000000Z",
       "scoreLabel": "Curated engineering feed",
       "aiArticleType": "concept_explanation",
       "evidenceAnchors": [],
@@ -243,73 +300,24 @@
       "hasPrimaryAnchor": false,
       "requiresRiskAnalysis": false,
       "selectionReason": "AI source passed freshness and evidence-chain gate: No clear evidence",
-      "summary": "这篇文章把视角放在“编程数据”这个正在快速膨胀的供给市场上，讨论前沿 AI 实验室如何购买用于训练的代码数据。它值得一读，因为数据采购已经从技术问题变成影响模型能力、成本与合规的现实商业环节。对非技术管理者而言，理解这条供应链有助于判断模型能力的来源与风险边界。",
-      "failureAnalysis": "关键点在于：模型能力的差距不只来自算法，也来自能否稳定拿到高质量、可合法使用的数据。把训练数据当作需要谈判和采购的战略资源来看待，是这条赛道的基本常识。",
+      "summary": "Latent Space 的 AINews 栏目在2026年11月30日回看《情境意识》(Situational Awareness)系列发布两年后的进展，梳理它早期说对了什么、为何预计2027年变化会更迅速，以及投资者之间的分歧所在。对关心 AI 趋势判断与实际进展如何对照的读者，这是一份便于校准的回顾。",
+      "failureAnalysis": "趋势预测的价值不只在结论，更在于事后回看：弄清预测者当初的逻辑和分歧点，比记住某个判断更有用。",
       "aiSelectionScore": 100,
-      "highlight": "2026年11月27日的内容聚焦一个问题：前沿实验室究竟如何采购训练数据。",
+      "highlight": "《情境意识》早早预判了什么，为何预期2027年会更快，以及投资者在哪些问题上存在分歧。",
       "summarySource": "deepseek",
-      "sourceExcerpt": "November 27, 2026 — How frontier labs buy training data.",
+      "sourceExcerpt": "November 30, 2026 — What Situational Awareness called early, why it expects a faster 2027, and where investors disagree.",
       "translations": {
         "zh": {
-          "title": "[AINews] 揭秘正在爆发的编程数据市场",
-          "highlight": "2026年11月27日的内容聚焦一个问题：前沿实验室究竟如何采购训练数据。",
-          "summary": "这篇文章把视角放在“编程数据”这个正在快速膨胀的供给市场上，讨论前沿 AI 实验室如何购买用于训练的代码数据。它值得一读，因为数据采购已经从技术问题变成影响模型能力、成本与合规的现实商业环节。对非技术管理者而言，理解这条供应链有助于判断模型能力的来源与风险边界。",
-          "failureAnalysis": "关键点在于：模型能力的差距不只来自算法，也来自能否稳定拿到高质量、可合法使用的数据。把训练数据当作需要谈判和采购的战略资源来看待，是这条赛道的基本常识。"
+          "title": "情境意识两周年：回望《未来十年》的预判",
+          "highlight": "《情境意识》早早预判了什么，为何预期2027年会更快，以及投资者在哪些问题上存在分歧。",
+          "summary": "Latent Space 的 AINews 栏目在2026年11月30日回看《情境意识》(Situational Awareness)系列发布两年后的进展，梳理它早期说对了什么、为何预计2027年变化会更迅速，以及投资者之间的分歧所在。对关心 AI 趋势判断与实际进展如何对照的读者，这是一份便于校准的回顾。",
+          "failureAnalysis": "趋势预测的价值不只在结论，更在于事后回看：弄清预测者当初的逻辑和分歧点，比记住某个判断更有用。"
         },
         "en": {
-          "highlight": "November 27, 2026 — how frontier labs buy training data.",
-          "summary": "The article looks at the fast-growing market for coding data and how frontier AI labs purchase code data for training. It is worth reading because data sourcing has become a commercial and compliance-critical link that shapes model capability and cost, not just a technical detail. For non-technical leaders, understanding this supply chain helps frame where model strength and risk actually come from.",
-          "failureAnalysis": "The key takeaway: capability gaps come not only from algorithms but from reliable access to high-quality, legally usable data. Treating training data as a strategic resource to be negotiated and purchased is the baseline assumption in this market.",
-          "title": "[AINews] Inside the Exploding Coding Data Market"
-        }
-      }
-    },
-    {
-      "id": "ai-hn-50676390",
-      "category": "ai",
-      "title": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
-      "source": "Hacker News",
-      "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
-      "abstractUrl": null,
-      "publishedAt": "2026-11-28T10:37:40.0000000Z",
-      "scoreLabel": "979 points / 390 comments",
-      "aiArticleType": "application_innovation",
-      "evidenceAnchors": [
-        {
-          "label": "GitHub",
-          "kind": "primary"
-        },
-        {
-          "label": "HN discussion",
-          "kind": "secondary"
-        },
-        {
-          "label": "Expert analysis",
-          "kind": "secondary"
-        }
-      ],
-      "evidenceLabel": "GitHub + HN discussion + Expert analysis",
-      "hasPrimaryAnchor": true,
-      "requiresRiskAnalysis": true,
-      "selectionReason": "AI source passed freshness and evidence-chain gate: GitHub + HN discussion + Expert analysis",
-      "summary": "文章标题抛出的是一个很实际的问题：给 Claude Code 的任务表述方式（task framing）不同，会不会改变它的实际行为与产出质量。它被定位为“初步研究”，说明结论还在早期，但 Hacker News 上 979 分、390 条评论的讨论热度表明，开发者对 AI 编码代理的可控性非常在意。值得读的价值在于：它把“提示与任务框架”从经验技巧变成一个可被提问、可被检验的工程变量。",
-      "failureAnalysis": "作为“初步研究”，它很可能样本量小、缺少对照与可复现的实验设计，结论容易被个别案例带偏。Claude Code 这类工具随模型与产品版本快速迭代，今天测出的行为差异可能几周后就失效，难以沉淀为稳定实践。即便框架确实影响输出，从“有差异”到“能低成本、可重复地提升交付质量”之间还缺关键证据。此外，390 条评论多是个体轶事，讨论热度不等于结论可靠，读者应把注意力放在它的实验方法与可复现性上。",
-      "aiSelectionScore": 1759,
-      "highlight": "任务框架是否真的改变了 Claude Code 的工作方式？这只是一项初步研究，却在 Hacker News 上拿到 979 分和 390 条评论。",
-      "summarySource": "deepseek",
-      "sourceExcerpt": "HN candidate with public discussion metrics.",
-      "translations": {
-        "zh": {
-          "title": "任务框架会改变 Claude Code 的工作方式吗？一项初步研究",
-          "highlight": "任务框架是否真的改变了 Claude Code 的工作方式？这只是一项初步研究，却在 Hacker News 上拿到 979 分和 390 条评论。",
-          "summary": "文章标题抛出的是一个很实际的问题：给 Claude Code 的任务表述方式（task framing）不同，会不会改变它的实际行为与产出质量。它被定位为“初步研究”，说明结论还在早期，但 Hacker News 上 979 分、390 条评论的讨论热度表明，开发者对 AI 编码代理的可控性非常在意。值得读的价值在于：它把“提示与任务框架”从经验技巧变成一个可被提问、可被检验的工程变量。",
-          "failureAnalysis": "作为“初步研究”，它很可能样本量小、缺少对照与可复现的实验设计，结论容易被个别案例带偏。Claude Code 这类工具随模型与产品版本快速迭代，今天测出的行为差异可能几周后就失效，难以沉淀为稳定实践。即便框架确实影响输出，从“有差异”到“能低成本、可重复地提升交付质量”之间还缺关键证据。此外，390 条评论多是个体轶事，讨论热度不等于结论可靠，读者应把注意力放在它的实验方法与可复现性上。"
-        },
-        "en": {
-          "highlight": "Does task framing actually change how Claude Code works? This is only a preliminary study, yet it drew 979 points and 390 comments on Hacker News.",
-          "summary": "The piece asks a practical question: does the way a task is framed change Claude Code's actual behavior and output quality. It is presented as a preliminary study, so the findings are early-stage, but the 979-point, 390-comment Hacker News discussion shows how much developers care about controlling AI coding agents. Its value is turning prompt and task framing from folklore into a testable engineering variable.",
-          "failureAnalysis": "As a preliminary study it likely has a small sample, weak controls and limited reproducibility, so anecdotal cases can skew conclusions. Claude Code's behavior shifts with every model and product release, which dates any finding quickly. Even if framing matters, evidence that it reliably and cheaply improves delivery quality is still missing.",
-          "title": "Does Task Framing Change How Claude Code Works? A Preliminary Study"
+          "highlight": "What Situational Awareness called early, why it expects a faster 2027, and where investors disagree.",
+          "summary": "On November 30, 2026, Latent Space's AINews revisits the Situational Awareness series two years on, reviewing what it got right early, why it expects 2027 to move faster, and where investors diverge. It is a useful checkpoint for anyone comparing AI forecasts against actual progress.",
+          "failureAnalysis": "The value of a forecast lies as much in reviewing it later as in its conclusions: understanding the original reasoning and points of disagreement beats memorizing any single prediction.",
+          "title": "Situational Awareness at Two Years: Revisiting \"The Decade Ahead\""
         }
       }
     }
