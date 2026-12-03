@@ -1,6 +1,10 @@
 {
-  "updatedAt": "2026-12-01T05:50:41.1300126Z",
+  "updatedAt": "2026-12-03T17:19:06.4754899Z",
   "archives": [
+    {
+      "date": "2026-12-03",
+      "path": "data/archive/2026-12-03.json"
+    },
     {
       "date": "2026-11-30",
       "path": "data/archive/2026-11-30.json"

@@ -1,0 +1,331 @@
+{
+  "issueDate": "2026-12-03",
+  "updateStatus": "complete",
+  "contentFingerprint": "24fece85330ac84f58d8fa665a7a231f6a6ae9b48161496439dfc99ec653a880",
+  "notes": [
+    "Real news view counts are usually not public; this version uses open RSS sources and avoids paywalled links.",
+    "Add comma-separated RSS URLs to NEWS_FEED_URLS in .env.local to include TLDR-style newsletters or other readable feeds.",
+    "AI items must pass freshness and evidence-chain gates; application items need at least two anchors with one primary anchor.",
+    "First-read summaries and AI application risk analysis use DeepSeek only, not GPT; traceable source extracts are used when DeepSeek is unavailable."
+  ],
+  "articles": [
+    {
+      "id": "news-915744b24c324ae89a57238c9689dd0f",
+      "category": "domestic",
+      "title": "【2026打卡中国】一域见东方 ！外国博主探寻中国古典园林里的传承智慧（视频）",
+      "source": "中国新闻网社会",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-04/10742405.shtml",
+      "publishedAt": "2026-12-03T16:50:58.0000000+00:00",
+      "scoreLabel": "Official RSS source",
+      "selectionReason": "Domestic priority: 5",
+      "highlight": "2026打卡中国：一域见东方！外国博主探寻中国古典园林里的传承智慧（视频）",
+      "summary": "该条为中国新闻网社会频道发布的视频报道，标题显示“2026打卡中国”活动邀请外国博主探访中国古典园林，关注园林中的传承智慧。由于目前仅掌握标题与来源信息，可确认的是报道以视频和外国博主视角切入；其价值在于用外部视角呈现中国古典园林文化，来源为官方RSS。",
+      "failureAnalysis": "可确认的要点是报道以视频形式和外国博主视角聚焦古典园林传承智慧；实际公共影响仍需播放量、互动量或转载情况等数据支撑，不能仅凭标题推断。",
+      "summarySource": "deepseek",
+      "sourceExcerpt": "视频：【2026打卡中国】一域见东方 ！外国博主探寻中国古典园林里的传承智慧来源：中央广电总台国际在线",
+      "translations": {
+        "zh": {
+          "title": "外国博主探寻中国古典园林里的传承智慧（视频）",
+          "highlight": "2026打卡中国：一域见东方！外国博主探寻中国古典园林里的传承智慧（视频）",
+          "summary": "该条为中国新闻网社会频道发布的视频报道，标题显示“2026打卡中国”活动邀请外国博主探访中国古典园林，关注园林中的传承智慧。由于目前仅掌握标题与来源信息，可确认的是报道以视频和外国博主视角切入；其价值在于用外部视角呈现中国古典园林文化，来源为官方RSS。",
+          "failureAnalysis": "可确认的要点是报道以视频形式和外国博主视角聚焦古典园林传承智慧；实际公共影响仍需播放量、互动量或转载情况等数据支撑，不能仅凭标题推断。"
+        },
+        "en": {
+          "highlight": "Under the 2026 China Check-in campaign, foreign bloggers visit classical Chinese gardens to explore the wisdom passed down within them.",
+          "summary": "This is a video report from China News Service's society channel; according to its title, foreign bloggers visit classical Chinese gardens as part of the “2026 China Check-in” campaign and focus on the heritage wisdom embodied there. Only the title and source are known, but the item is worth noting for its outside-in view of classical Chinese garden culture and its official RSS provenance.",
+          "failureAnalysis": "The confirmed takeaway is the video's framing around foreign bloggers and garden heritage; its public impact still requires viewership, engagement, or syndication data rather than inference from the headline.",
+          "title": "2026 China Check-in: Foreign Bloggers Explore the Heritage Wisdom of Classical Chinese Gardens (Video)"
+        }
+      }
+    },
+    {
+      "id": "news-a5efa422255c4373a035107ba4eacdd5",
+      "category": "domestic",
+      "title": "温建飞任浙江义乌市委书记 张锡锋任义乌市代市长",
+      "source": "中国新闻网国内",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-03/10742391.shtml",
+      "publishedAt": "2026-12-03T15:24:19.0000000+00:00",
+      "scoreLabel": "Official RSS source",
+      "selectionReason": "Domestic priority: 5",
+      "highlight": "浙江省委日前决定：温建飞任中共金华市委常委、义乌市委书记。",
+      "summary": "中新网援引“义乌发布”消息称，浙江省委决定温建飞任中共金华市委常委、义乌市委书记。12月3日，义乌市人大常委会决定，金华市副市长张锡锋任义乌市副市长、代理市长。该消息来自官方信息发布平台，可用于观察义乌市委、市政府主要负责人调整。",
+      "failureAnalysis": "这是一则官方人事任免信息，核心影响在于义乌市委、市政府主要负责人调整；后续施政重点需以官方发布为准。",
+      "summarySource": "deepseek",
+      "sourceExcerpt": "中新网义乌12月3日电(董易鑫)据浙江省义乌市政府新闻办公室信息发布平台“义乌发布”3日晚消息，浙江省委日前决定：温建飞任中共金华市委常委、义乌市委书记。12月3日，义乌市十六届人大常委会第四十二次会议决定，金华市人民政府副市长张锡锋任义乌市人民政府副市长、代理义乌市人民政府市长职务。",
+      "translations": {
+        "zh": {
+          "title": "温建飞任义乌市委书记 张锡锋任义乌市代市长",
+          "highlight": "浙江省委日前决定：温建飞任中共金华市委常委、义乌市委书记。",
+          "summary": "中新网援引“义乌发布”消息称，浙江省委决定温建飞任中共金华市委常委、义乌市委书记。12月3日，义乌市人大常委会决定，金华市副市长张锡锋任义乌市副市长、代理市长。该消息来自官方信息发布平台，可用于观察义乌市委、市政府主要负责人调整。",
+          "failureAnalysis": "这是一则官方人事任免信息，核心影响在于义乌市委、市政府主要负责人调整；后续施政重点需以官方发布为准。"
+        },
+        "en": {
+          "highlight": "The Zhejiang Provincial Party Committee has decided that Wen Jianfei will serve as a member of the Jinhua Municipal Party Standing Committee and secretary of the Yiwu Municipal Party Committee.",
+          "summary": "China News Service, citing the official \"Yiwu Release\" platform, reported that the Zhejiang Provincial Party Committee decided Wen Jianfei will serve as a member of the Jinhua Municipal Party Standing Committee and secretary of the Yiwu Municipal Party Committee. On December 3, the Yiwu People's Congress Standing Committee decided that Jinhua Vice Mayor Zhang Xifeng will serve as vice mayor of Yiwu and acting mayor. The item is based on official information and is relevant for tracking leadership changes in Yiwu's Party committee and municipal government.",
+          "failureAnalysis": "This is an official personnel appointment item; its main impact is the leadership change in Yiwu's Party committee and municipal government. Further policy priorities should be checked against official releases.",
+          "title": "Wen Jianfei appointed Yiwu Party secretary; Zhang Xifeng acting mayor"
+        }
+      }
+    },
+    {
+      "id": "news-3e3e4ae6f09c4b2a97237660c9a29ed8",
+      "category": "domestic",
+      "title": "国家宪法日到来前夕 鸡西多部门联动开展边境普法宣传",
+      "source": "中国新闻网社会",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-03/10742386.shtml",
+      "publishedAt": "2026-12-03T15:03:01.0000000+00:00",
+      "scoreLabel": "Official RSS source",
+      "selectionReason": "Domestic priority: 5",
+      "highlight": "鸡西边境管理支队联动属地党委、司法所、综治中心、人民法庭等，同步开展多场宪法宣传，向边境群众普及法律知识。",
+      "summary": "报道显示，在国家宪法日到来前夕，鸡西边境管理支队联合属地党委、司法所、综治中心、人民法庭等机构，在边境沿线同步开展多场宪法宣传活动。文章呈现了多部门联动普法的公开行动，可作为了解基层法治宣传组织方式的简短样本。",
+      "failureAnalysis": "这类报道的可核查信息主要在于时间、参与机构和活动形式，阅读时要区分公开事实与宣传效果。多部门联动是基层普法常见组织方式，效果判断仍需更多公开数据。",
+      "summarySource": "deepseek",
+      "sourceExcerpt": "中新网鸡西12月3日电 (张方洲 骆子洋)3日，在国家宪法日到来前夕，黑龙江出入境边防检查总站鸡西边境管理支队联动属地党委、司法所、综治中心、人民法庭等多方机构，同步开展多场宪法宣传活动，向边境沿线群众普及法律知识。",
+      "translations": {
+        "zh": {
+          "title": "国家宪法日前夕 鸡西多部门联动开展边境普法宣传",
+          "highlight": "鸡西边境管理支队联动属地党委、司法所、综治中心、人民法庭等，同步开展多场宪法宣传，向边境群众普及法律知识。",
+          "summary": "报道显示，在国家宪法日到来前夕，鸡西边境管理支队联合属地党委、司法所、综治中心、人民法庭等机构，在边境沿线同步开展多场宪法宣传活动。文章呈现了多部门联动普法的公开行动，可作为了解基层法治宣传组织方式的简短样本。",
+          "failureAnalysis": "这类报道的可核查信息主要在于时间、参与机构和活动形式，阅读时要区分公开事实与宣传效果。多部门联动是基层普法常见组织方式，效果判断仍需更多公开数据。"
+        },
+        "en": {
+          "highlight": "The Jixi Border Management Detachment, together with local Party committees, judicial offices, comprehensive governance centers and people’s tribunals, carried out multiple Constitution publicity activities for border residents.",
+          "summary": "The report says that ahead of National Constitution Day, multiple agencies in Jixi coordinated to hold Constitution publicity activities along the border and to spread legal knowledge among local residents. It is worth reading as a brief public record of how grassroots, multi-agency legal education is organized.",
+          "failureAnalysis": "The verifiable details here are mainly the timing, participating agencies and activity format; public impact should be distinguished from publicity claims and would require more data.",
+          "title": "Jixi Agencies Jointly Carry Out Border Legal Education Ahead of National Constitution Day"
+        }
+      }
+    },
+    {
+      "id": "news-a10016543bfe4ba7872be5c81ae0525b",
+      "category": "international",
+      "title": "Detention of Nigerian journalists under cyberstalking law prompts outrage",
+      "source": "The Guardian World",
+      "url": "https://www.theguardian.com/world/2026/dec/03/detention-nigerian-journalists-cyberstalking-law-daniel-ojukwu-fisayo-soyombo",
+      "publishedAt": "2026-12-03T16:13:15.0000000+00:00",
+      "scoreLabel": "Official RSS source",
+      "selectionReason": "International class: politics",
+      "highlight": "两名报道政府腐败指控的尼日利亚记者依据有争议的网络跟踪法被拘留，在1月关键选举前夕引发愤怒。",
+      "summary": "文章报道，调查涉嫌政府腐败的记者 Daniel Ojukwu 与其主编 Fisayo Soyombo 因网络跟踪和诽谤相关指控被还押候审，二人均不认罪。事件在1月大选前引发强烈反弹，凸显记者在选举周期中面临的法律与政治压力。",
+      "failureAnalysis": "关键看点在于，有争议的网络跟踪法可能被用来压缩调查报道空间，尤其在选举敏感期；判断此类事件应关注指控依据、司法程序与新闻自由影响。",
+      "summarySource": "deepseek",
+      "sourceExcerpt": "Daniel Ojukwu and Fisayo Soyombo, who investigated alleged government corruption, remanded in custody in run-up to general elections The detention under a controversial cyberstalking law of two Nigerian journalists who reported on alleged government corruption has sparked outrage in the run-up to crucial elections in January. Daniel Ojukwu, a reporter with the Foundation for Investigative Journalism (FIJ), and his editor-in-chief Fisayo Soyombo were this week remanded in custody over charges related to cyberstalking and defamation. Both men pleaded not guilty.",
+      "translations": {
+        "zh": {
+          "title": "尼日利亚记者因网络跟踪法被拘留引发众怒",
+          "highlight": "两名报道政府腐败指控的尼日利亚记者依据有争议的网络跟踪法被拘留，在1月关键选举前夕引发愤怒。",
+          "summary": "文章报道，调查涉嫌政府腐败的记者 Daniel Ojukwu 与其主编 Fisayo Soyombo 因网络跟踪和诽谤相关指控被还押候审，二人均不认罪。事件在1月大选前引发强烈反弹，凸显记者在选举周期中面临的法律与政治压力。",
+          "failureAnalysis": "关键看点在于，有争议的网络跟踪法可能被用来压缩调查报道空间，尤其在选举敏感期；判断此类事件应关注指控依据、司法程序与新闻自由影响。"
+        },
+        "en": {
+          "highlight": "The detention under a controversial cyberstalking law of two Nigerian journalists who reported on alleged government corruption has sparked outrage in the run-up to crucial elections in January.",
+          "summary": "The Guardian World reports that Daniel Ojukwu of the Foundation for Investigative Journalism and his editor-in-chief Fisayo Soyombo were remanded in custody over cyberstalking and defamation charges; both pleaded not guilty. Their detention has sparked outrage ahead of January elections, highlighting pressure on journalists investigating alleged government corruption.",
+          "failureAnalysis": "The key takeaway is that controversial cyberstalking laws can narrow space for investigative reporting, especially around elections; assess such cases by the charges, judicial process, and press-freedom impact.",
+          "title": "Detention of Nigerian Journalists Under Cyberstalking Law Sparks Outrage"
+        }
+      }
+    },
+    {
+      "id": "news-0fa8f6c93dc74b558b90f6f9c280d4e6",
+      "category": "international",
+      "title": "China proposes ‘emotions kill switch’ for robot companions",
+      "source": "The Guardian World",
+      "url": "https://www.theguardian.com/technology/2026/dec/03/china-proposes-emotions-kill-switch-for-robot-companions",
+      "publishedAt": "2026-12-03T15:37:09.0000000+00:00",
+      "scoreLabel": "Official RSS source",
+      "selectionReason": "International class: finance",
+      "highlight": "中国提出人形机器人新伦理标准，旨在防止用户对机器产生情感依赖，包括在机器人充当伴侣时为其“情感模式”安装关闭开关。",
+      "summary": "英国《卫报》报道，中国正为人形机器人拟定新的伦理规范，重点是划清人机互动的边界，避免用户对机器产生情感依赖，其中一项措施是为机器人的“情感模式”设置关闭开关。这一动向的背景是政府大力投入机器人产业，既视其为未来经济增长引擎，也视其为应对人口结构危机的潜在方案——由机器人填补劳动力缺口并照护老年人。值得一读，因为它呈现了产业政策与伦理约束同步推进的治理思路。",
+      "failureAnalysis": "关键看点在于：情感陪伴类产品的能力越强，监管就越会介入“情感边界”与可退出机制；做这类产品时，需预先考虑可被一键关闭的边界设计。",
+      "summarySource": "deepseek",
+      "sourceExcerpt": "Proposed new rules set boundaries around human-computer interactions, amid concerns about users becoming emotionally dependent China has proposed new ethical standards for humanoid robots aimed at stopping users becoming emotionally dependent on the machines, including installing a kill switch for robots’ “emotional mode” when acting as a companion. The government has poured large resources into the country’s robotics sector, which it sees not just as a future engine of economic growth but as a potential solution to its looming demographic crisis, a vision in which robots replace the dwindling workforce and take care of ageing citizens.",
+      "translations": {
+        "zh": {
+          "title": "中国拟为陪伴型机器人设“情感关闭开关”",
+          "highlight": "中国提出人形机器人新伦理标准，旨在防止用户对机器产生情感依赖，包括在机器人充当伴侣时为其“情感模式”安装关闭开关。",
+          "summary": "英国《卫报》报道，中国正为人形机器人拟定新的伦理规范，重点是划清人机互动的边界，避免用户对机器产生情感依赖，其中一项措施是为机器人的“情感模式”设置关闭开关。这一动向的背景是政府大力投入机器人产业，既视其为未来经济增长引擎，也视其为应对人口结构危机的潜在方案——由机器人填补劳动力缺口并照护老年人。值得一读，因为它呈现了产业政策与伦理约束同步推进的治理思路。",
+          "failureAnalysis": "关键看点在于：情感陪伴类产品的能力越强，监管就越会介入“情感边界”与可退出机制；做这类产品时，需预先考虑可被一键关闭的边界设计。"
+        },
+        "en": {
+          "highlight": "China has proposed new ethical standards for humanoid robots aimed at stopping users from becoming emotionally dependent on the machines, including installing a kill switch for robots' \"emotional mode\" when acting as a companion.",
+          "summary": "The Guardian reports that China is drafting ethical standards for humanoid robots that would set boundaries around human-computer interaction, notably by letting a robot's \"emotional mode\" be switched off to prevent emotional dependence. The move sits alongside heavy state investment in robotics, which Beijing sees both as a future growth engine and as a possible answer to its demographic crisis, with robots filling workforce gaps and caring for the elderly. It is worth reading as an example of industrial policy and ethical guardrails advancing together.",
+          "failureAnalysis": "The key takeaway: the more capable emotional-companion products become, the more regulators will focus on emotional boundaries and an exit mechanism, so such products should be designed with a switchable off-ramp from the start.",
+          "title": "China Proposes an 'Emotions Kill Switch' for Robot Companions"
+        }
+      }
+    },
+    {
+      "id": "life-243732c1c4b14e9681bc621a342e056e",
+      "category": "international",
+      "title": "Sleep and the Meaning of Life: Fernando Pessoa on the Existential Dimension of the Horizontal Hours",
+      "source": "The Marginalian",
+      "url": "https://www.themarginalian.org/2026/11/30/fernando-pessoa-sleep/",
+      "publishedAt": "2026-11-30T14:38:51.0000000+00:00",
+      "scoreLabel": "Life-skills RSS source",
+      "selectionReason": "Life-skills match score: 8",
+      "highlight": "关于生活，我学到的最重要的事情之一是：任何有目标与创造活力的生活，都必须像对待工作一样虔诚而自律地对待睡眠。",
+      "summary": "文章借佩索阿谈睡眠，指出有目标与创造力的生活需要把睡眠当作工作一样虔诚自律。它批评把缺觉当作成就徽章的文化，认为生产力崇拜牺牲了临在，也牺牲了恢复、重置与重新校准所需的夜间无意识时段。值得读，因为它把睡眠从效率议题提升为生命意义与创作活力的条件。",
+      "failureAnalysis": "关键提醒：睡眠不是工作的对立面，而是维持目标感、创造力与在场能力的基础；把缺觉当荣誉，短期像自律，长期是在透支判断力与生命力。",
+      "summarySource": "deepseek",
+      "sourceExcerpt": "One of the most important things I have learned about living is that, in any life of purpose and creative vitality, you must be as religious and disciplined about your sleep as about your work. And yet one of the great self-betrayals of our culture is the way it wears the lack of sleep as a badge of honor on the lapel of the ego of achievement — the cult of productivity gone past the sacrifice of presence, sacrificing even that precious nightly absence of conscious thought and metabolic urgency necessary to recover, to reset, to recalibrate so that we… read article",
+      "translations": {
+        "zh": {
+          "title": "睡眠与生命的意义：佩索阿论水平时光的存在维度",
+          "highlight": "关于生活，我学到的最重要的事情之一是：任何有目标与创造活力的生活，都必须像对待工作一样虔诚而自律地对待睡眠。",
+          "summary": "文章借佩索阿谈睡眠，指出有目标与创造力的生活需要把睡眠当作工作一样虔诚自律。它批评把缺觉当作成就徽章的文化，认为生产力崇拜牺牲了临在，也牺牲了恢复、重置与重新校准所需的夜间无意识时段。值得读，因为它把睡眠从效率议题提升为生命意义与创作活力的条件。",
+          "failureAnalysis": "关键提醒：睡眠不是工作的对立面，而是维持目标感、创造力与在场能力的基础；把缺觉当荣誉，短期像自律，长期是在透支判断力与生命力。"
+        },
+        "en": {
+          "highlight": "A life of purpose and creative vitality requires being as religious and disciplined about sleep as about work.",
+          "summary": "Drawing on Pessoa, the piece argues that a purposeful, creative life demands as much discipline around sleep as around work. It criticizes a culture that treats sleep deprivation as a badge of achievement, sacrificing presence and the nightly reset needed for recovery and recalibration. It is worth reading because it reframes sleep as a condition for meaning and creative vitality, not merely an efficiency issue.",
+          "failureAnalysis": "Key takeaway: sleep is not the opposite of work but a foundation for purpose, creativity, and presence; treating sleeplessness as an honor trades short-term discipline for long-term judgment and vitality.",
+          "title": "Sleep and the Meaning of Life: Pessoa on the Existential Dimension of the Horizontal Hours"
+        }
+      }
+    },
+    {
+      "id": "life-6fd6a0f7f12847328153ac71fd3161bd",
+      "category": "international",
+      "title": "Podcast #1,143: End the Chaos — Systems and Habits That Bring Order, Joy, and Connection to Your Family Life",
+      "source": "The Art of Manliness",
+      "url": "https://www.artofmanliness.com/social/marriage/podcast-1143-end-the-chaos-systems-and-habits-that-bring-order-joy-and-connection-to-your-family-life/",
+      "publishedAt": "2026-12-01T15:55:42.0000000+00:00",
+      "scoreLabel": "Life-skills RSS source",
+      "selectionReason": "Life-skills match score: 7",
+      "highlight": "家庭生活本可带来巨大的快乐与意义，但对不少人而言，它带来的压力多于蓬勃生长。",
+      "summary": "这期播客聚焦家庭生活中的混乱：日程失控、婚姻关系紧张，以及孩子似乎没有吸收父母想传递的价值观。它提出，家庭也应像其他组织一样，引入有意识的实践、系统与习惯，来恢复秩序、快乐和连接。对管理者有借鉴意义：稳定的家庭体验同样需要刻意设计和持续维护，而不能只靠临时应对。",
+      "failureAnalysis": "关键提醒是：家庭生活的秩序与连接不会自动出现，需要像管理组织一样有意识地建立系统与习惯。",
+      "summarySource": "deepseek",
+      "sourceExcerpt": "Family life can be a source of great joy and meaning. But for a lot of people, it feels more stressful than flourishing. Maybe your family schedule feels chaotic, your marriage is full of tension, or your kids don’t seem to be absorbing the values you’d like to teach them.",
+      "translations": {
+        "zh": {
+          "title": "终结混乱：用系统与习惯为家庭生活带来秩序、快乐与连接",
+          "highlight": "家庭生活本可带来巨大的快乐与意义，但对不少人而言，它带来的压力多于蓬勃生长。",
+          "summary": "这期播客聚焦家庭生活中的混乱：日程失控、婚姻关系紧张，以及孩子似乎没有吸收父母想传递的价值观。它提出，家庭也应像其他组织一样，引入有意识的实践、系统与习惯，来恢复秩序、快乐和连接。对管理者有借鉴意义：稳定的家庭体验同样需要刻意设计和持续维护，而不能只靠临时应对。",
+          "failureAnalysis": "关键提醒是：家庭生活的秩序与连接不会自动出现，需要像管理组织一样有意识地建立系统与习惯。"
+        },
+        "en": {
+          "highlight": "Family life can be a source of great joy and meaning, but for many people it feels more stressful than flourishing.",
+          "summary": "This podcast episode examines why family life often feels chaotic and tense—schedules spin out of control, marriages become strained, and children may not absorb the values parents want to pass on. It argues that families, like other organizations, need intentional practices, systems, and habits to restore order, joy, and connection. The practical value is that a stable family experience must be deliberately designed and maintained, not left to improvisation.",
+          "failureAnalysis": "The key takeaway is that order and connection in family life do not emerge automatically; they require intentionally designed systems and habits, much like organizational management.",
+          "title": "End the Chaos: Systems and Habits for Family Order, Joy, and Connection"
+        }
+      }
+    },
+    {
+      "id": "paper-2611.40965",
+      "category": "paper",
+      "title": "The Sodium-Metal Interface to Na$_5$RSi$_4$O$_{12}$: Stability, Kinetics and Current-Constriction",
+      "source": "arXiv",
+      "url": "https://arxiv.org/pdf/2611.40965v1.pdf",
+      "abstractUrl": "https://arxiv.org/abs/2611.40965",
+      "publishedAt": "2026-11-30T11:41:55.0000000Z",
+      "scoreLabel": "Quality 28/100 + topic fit 30/30",
+      "recommendationScore": 83,
+      "selectionReason": "Open full-text paper; topic energy; quality signal passed; application scenario is clear.",
+      "paperTopic": "energy",
+      "qualityScore": 28,
+      "readabilityStatus": "open",
+      "paperCard": {
+        "problem": "解决的问题：这篇论文试图把 energy 方向的研究推进到更可用的场景。",
+        "method": "解决方式：基于完整可读内容，概括它用什么模型、材料或系统流程解决问题。",
+        "difference": "不同之处：重点看它是否比旧方法更稳定、更便宜、更准确或更容易部署。",
+        "innovation": "创新点：把技术改进和真实应用目标连接起来，而不是只停留在理论指标。",
+        "implementation": "具体实现：先看输入数据，再看核心模型或装置，最后看实验验证结果。",
+        "applications": "应用途径：优先关注医疗辅助、工业系统、智能硬件、能源设备等可落地方向。",
+        "technicalTerms": [
+          "关键技术词：保留原论文术语，并用白话解释其作用。"
+        ],
+        "whySelected": "Open full-text paper; topic energy; quality signal passed; application scenario is clear."
+      },
+      "highlight": "钠金属与Na5RSi4O12稀土硅酸盐界面涉及稳定性、动力学与电流收缩三方面。",
+      "summary": "来源标题显示，论文研究钠金属与Na5RSi4O12稀土硅酸盐之间的界面。摘要仅以稀土硅酸盐Na5RSi4O12（NaRSiO）开头，未给出后续实验、数据或结论。标题所列的稳定性、动力学和电流收缩是界面评估的核心问题，但现有片段不足以说明具体结果。",
+      "failureAnalysis": "可获得的摘要只写到“reach”，没有提供方法、数据或结论。因此无法评估稳定性、动力学和电流收缩的具体证据与可靠性。",
+      "summarySource": "deepseek",
+      "sourceExcerpt": "The Sodium-Metal Interface to Na5RSi4O12: Stability, Kinetics and Current-Constriction Ansgar Lowacka,b,∗, Rafael Antonb, Kristian Nikolowskib and Alexander Michaelisa,b aInstitute of Material Science, Dresden University of Technology, Helmholtzstraße 7, 01069 Dresden, Germany bFraunhofer Institute for Ceramic Technologies and Systems (IKTS), Winterbergstraße 28, 01277 Dresden, Germany ∗Corresponding author: ansgar.lowack@tu-dresden.de Abstract The rare-earth silicates Na5RSi4O12 (NaRSiO) reach room-temperature Na + conductivities above2 mS cm−1. That makes them promising solid electrolytes for sodium batteries based on oxide-ceramicionconductors. Therangeofpossiblecellsrunsinprinciplefromhigh-temperature Na–NiCl2 cells to room-temperature solid-state batteries (SSBs).",
+      "translations": {
+        "zh": {
+          "title": "钠金属与Na5RSi4O12稀土硅酸盐界面：稳定性、动力学与电流收缩",
+          "highlight": "钠金属与Na5RSi4O12稀土硅酸盐界面涉及稳定性、动力学与电流收缩三方面。",
+          "summary": "来源标题显示，论文研究钠金属与Na5RSi4O12稀土硅酸盐之间的界面。摘要仅以稀土硅酸盐Na5RSi4O12（NaRSiO）开头，未给出后续实验、数据或结论。标题所列的稳定性、动力学和电流收缩是界面评估的核心问题，但现有片段不足以说明具体结果。",
+          "failureAnalysis": "可获得的摘要只写到“reach”，没有提供方法、数据或结论。因此无法评估稳定性、动力学和电流收缩的具体证据与可靠性。",
+          "paperCard": {
+            "problem": "解决的问题：这篇论文试图把 energy 方向的研究推进到更可用的场景。",
+            "method": "解决方式：基于完整可读内容，概括它用什么模型、材料或系统流程解决问题。",
+            "difference": "不同之处：重点看它是否比旧方法更稳定、更便宜、更准确或更容易部署。",
+            "innovation": "创新点：把技术改进和真实应用目标连接起来，而不是只停留在理论指标。",
+            "implementation": "具体实现：先看输入数据，再看核心模型或装置，最后看实验验证结果。",
+            "applications": "应用途径：优先关注医疗辅助、工业系统、智能硬件、能源设备等可落地方向。",
+            "technicalTerms": [
+              "关键技术词：保留原论文术语，并用白话解释其作用。"
+            ],
+            "whySelected": "Open full-text paper; topic energy; quality signal passed; application scenario is clear."
+          }
+        },
+        "en": {
+          "title": "The Sodium-Metal Interface to Na5RSi4O12: Stability, Kinetics and Current-Constriction",
+          "highlight": "The study addresses stability, kinetics and current constriction at the interface between sodium metal and Na5RSi4O12 rare-earth silicate.",
+          "summary": "The source title indicates a study of the sodium-metal interface with Na5RSi4O12 rare-earth silicate. The supplied abstract only begins by naming Na5RSi4O12 (NaRSiO) and then cuts off, so no methods, data, or findings are available. The interface's stability, kinetics, and current-constriction behavior are the stated focus, but the excerpt is insufficient to judge the results.",
+          "failureAnalysis": "The available abstract stops at reach and provides no experimental details, quantitative results, or conclusions. Consequently, the specific evidence for stability, kinetics, and current-constriction claims cannot be assessed.",
+          "paperCard": {
+            "problem": "Problem: use the paper card to identify the practical problem before judging the technique.",
+            "method": "Method: read the model, material, device, or system workflow as the proposed solution.",
+            "difference": "Difference: compare whether it is more stable, cheaper, more accurate, or easier to deploy than older methods.",
+            "innovation": "Innovation: focus on the link between the technical change and a real application goal.",
+            "implementation": "Implementation: check the input data, core model or device, and validation results.",
+            "applications": "Applications: look for realistic use in healthcare, industrial systems, smart hardware, or energy devices.",
+            "technicalTerms": [
+              "关键技术词：保留原论文术语，并用白话解释其作用。"
+            ],
+            "whySelected": "Open full-text paper; topic energy; quality signal passed; application scenario is clear."
+          }
+        }
+      }
+    },
+    {
+      "id": "ai-github-1452175380",
+      "category": "ai",
+      "title": "simplexai-labs/linger",
+      "source": "GitHub Search",
+      "url": "https://github.com/simplexai-labs/linger",
+      "abstractUrl": null,
+      "publishedAt": "2026-11-10T03:50:38.0000000Z",
+      "scoreLabel": "GitHub 5979 stars",
+      "aiArticleType": "application_innovation",
+      "evidenceAnchors": [
+        {
+          "label": "GitHub",
+          "kind": "primary"
+        },
+        {
+          "label": "Community signal",
+          "kind": "secondary"
+        }
+      ],
+      "evidenceLabel": "GitHub + Community signal",
+      "hasPrimaryAnchor": true,
+      "requiresRiskAnalysis": true,
+      "selectionReason": "AI source passed freshness and evidence-chain gate: GitHub + Community signal",
+      "summary": "该仓库称 Linger 是完全运行在个人电脑上的开源个人智能体，强调本地 AI 与模型—运行框架协同设计。它值得关注，因为 5979 星和近期公开活动说明本地化、可自托管的个人 AI 有一定开发者关注度。现有信息仅来自仓库简介和公开信号，尚不足以判断实际能力与成熟度。",
+      "failureAnalysis": "本地个人智能体面临算力与模型效率约束：普通 PC 硬件差异大，若体验依赖高性能显卡或复杂配置，用户留存会受挫。开源项目还需证明真实需求：“在自己电脑上跑 AI”有隐私吸引力，但多数用户是否愿意承担部署、维护和能耗成本仍待验证。此外，商业化与分发困难，本地运行也不自动解决模型质量、数据权限、安全与合规责任；5979 星只能说明关注度，不能证明产品市场匹配。",
+      "aiSelectionScore": 5979,
+      "highlight": "目标是通过模型与运行框架协同设计，把强大的本地 AI 带到普通电脑，打破大科技公司对 AI 的控制。",
+      "summarySource": "deepseek",
+      "sourceExcerpt": "GitHub repository with 5979 stars and recent public activity. Description: Linger is An Open-Source Personal Agent That Runs Fully on Your PC. We aim to break Big Tech’s grip on AI by bringing powerful local AI to everyday computers through efficient model–harness co-design, so everyone can run their own.",
+      "translations": {
+        "zh": {
+          "title": "Linger：完全运行在个人电脑上的开源个人智能体",
+          "highlight": "目标是通过模型与运行框架协同设计，把强大的本地 AI 带到普通电脑，打破大科技公司对 AI 的控制。",
+          "summary": "该仓库称 Linger 是完全运行在个人电脑上的开源个人智能体，强调本地 AI 与模型—运行框架协同设计。它值得关注，因为 5979 星和近期公开活动说明本地化、可自托管的个人 AI 有一定开发者关注度。现有信息仅来自仓库简介和公开信号，尚不足以判断实际能力与成熟度。",
+          "failureAnalysis": "本地个人智能体面临算力与模型效率约束：普通 PC 硬件差异大，若体验依赖高性能显卡或复杂配置，用户留存会受挫。开源项目还需证明真实需求：“在自己电脑上跑 AI”有隐私吸引力，但多数用户是否愿意承担部署、维护和能耗成本仍待验证。此外，商业化与分发困难，本地运行也不自动解决模型质量、数据权限、安全与合规责任；5979 星只能说明关注度，不能证明产品市场匹配。"
+        },
+        "en": {
+          "highlight": "By co-designing efficient models and harnesses, Linger aims to bring powerful local AI to everyday computers and break Big Tech’s grip on AI.",
+          "summary": "The repository describes Linger as an open-source personal agent that runs entirely on a personal computer, with local AI and model–harness co-design as its focus. Its 5,979 stars and recent public activity suggest developer interest in local, self-hosted personal AI. This information comes only from the repository description and public signals, not a full review.",
+          "failureAnalysis": "Local agents must prove real demand while coping with heterogeneous PC hardware, deployment and maintenance costs, and model quality, security, and compliance risks; stars alone do not validate product-market fit.",
+          "title": "Linger: An Open-Source Personal Agent That Runs Fully on Your PC"
+        }
+      }
+    }
+  ]
+}
