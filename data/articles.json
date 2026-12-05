@@ -1,7 +1,7 @@
 {
-  "issueDate": "2026-12-04",
+  "issueDate": "2026-12-05",
   "updateStatus": "complete",
-  "contentFingerprint": "da40efb15a1a76372917f0af5bb3837aad168d8326f75e92141fd6ddcab80f4d",
+  "contentFingerprint": "f3a3590a107cc4c3e81e9fc2b0885aa9cbfce2f6f1e45019042b88041230899f",
   "notes": [
     "Real news view counts are usually not public; this version uses open RSS sources and avoids paywalled links.",
     "Add comma-separated RSS URLs to NEWS_FEED_URLS in .env.local to include TLDR-style newsletters or other readable feeds.",
@@ -10,216 +10,216 @@
   ],
   "articles": [
     {
-      "id": "news-e12a318ff53742ed98be814db418b890",
+      "id": "news-863ee497d8654a3da35d4ad519d8dc6a",
       "category": "domestic",
-      "title": "“我的铁路风景”主题宣传“家国季”活动圆满结束",
-      "source": "中国新闻网社会",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-05/10743128.shtml",
-      "publishedAt": "2026-12-04T16:08:16.0000000+00:00",
-      "scoreLabel": "Official RSS source",
-      "selectionReason": "Domestic priority: 5",
-      "highlight": "活动自9月24日启动，共征集原创作品32万余个，遴选展示2.2万余个，取得了良好的传播效果。",
-      "summary": "该活动由多部门联合举办，自9月24日启动至11月30日结束，共征集原创作品32万余个并遴选展示2.2万余个。报道呈现了官方主题宣传的参与规模与传播效果，适合了解国内铁路文化宣传的组织方式。",
-      "failureAnalysis": "可核验的公共影响主要是作品征集与展示规模，以及多部门联合传播；解读时应区分征集数量与实际行动成效。",
-      "summarySource": "deepseek",
-      "sourceExcerpt": "11月30日，由中宣部文明创建局、中央网信办网络传播局、广电总局宣传司、文化和旅游部资源开发司、中国文联国内联络部、中国作协创作联络部、中国国家铁路集团有限公司党组宣传部联合举办的“我的铁路风景”主题宣传“家国季”活动圆满结束。活动自9月24日启动，共征集原创作品32万余个，遴选展示2.2万余个，取得了良好的传播效果。",
-      "translations": {
-        "zh": {
-          "title": "“我的铁路风景”主题宣传“家国季”活动圆满结束",
-          "highlight": "活动自9月24日启动，共征集原创作品32万余个，遴选展示2.2万余个，取得了良好的传播效果。",
-          "summary": "该活动由多部门联合举办，自9月24日启动至11月30日结束，共征集原创作品32万余个并遴选展示2.2万余个。报道呈现了官方主题宣传的参与规模与传播效果，适合了解国内铁路文化宣传的组织方式。",
-          "failureAnalysis": "可核验的公共影响主要是作品征集与展示规模，以及多部门联合传播；解读时应区分征集数量与实际行动成效。"
-        },
-        "en": {
-          "highlight": "Launched on September 24, the campaign collected over 320,000 original works and selected more than 22,000 for display, achieving strong communication results.",
-          "summary": "The campaign was jointly organized by multiple central departments and ran from September 24 to November 30. It collected more than 320,000 original works and selected over 22,000 for display, illustrating the scale and reach of an official railway-themed cultural campaign.",
-          "failureAnalysis": "The verifiable public impact is mainly the volume of works collected and displayed and the multi-department joint promotion; readers should distinguish participation metrics from actual audience effects.",
-          "title": "'My Railway Landscape' Themed 'Home and Country Season' Campaign Concludes"
-        }
-      }
-    },
-    {
-      "id": "news-957cdbfbf74c41b38d2e8aaf8b342a70",
-      "category": "domestic",
-      "title": "广东出台政策性银行与地方法人机构深化同业合作实施方案",
-      "source": "中国新闻网财经",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-04/10743109.shtml",
-      "publishedAt": "2026-12-04T14:34:04.0000000+00:00",
-      "scoreLabel": "Official RSS source",
-      "selectionReason": "Domestic priority: 5",
-      "highlight": "构建政策赋能、优势互补、资源共享、风险共防、互利共赢的常态化合作格局，全面激活区域金融服务潜能",
-      "summary": "据广东金融监管局通报，该局与广东省发展改革委联合印发《实施方案》，引导辖内政策性银行与地方法人机构深化同业合作。方案提出构建政策赋能、优势互补、资源共享、风险共防、互利共赢的常态化合作格局，目标是全面激活区域金融服务潜能。目前可核查的公开信息主要是文件出台与官方表述，具体合作规模与落地效果尚未披露。",
-      "failureAnalysis": "这是一份框架性政策文件，信号清晰但细节有限；判断其真实价值，应看后续是否出现可量化的授信投放、风险分担与成本下降数据。",
-      "summarySource": "deepseek",
-      "sourceExcerpt": "中新网广州12月4日电 (记者 郭军)据广东金融监管局4日通报，近日，该局与广东省发展改革委联合印发《辖内政策性银行与地方法人机构深化同业合作拓展金融服务助力广东经济金融高质量发展实施方案》(以下简称《实施方案》)，通过引导辖内政策性银行与地方法人机构深化合作，构建政策赋能、优势互补、资源共享、风险共防、互利共赢的常态化合作格局，全面激活区域金融服务潜能。",
-      "translations": {
-        "zh": {
-          "title": "广东出台政策性银行与地方法人机构深化同业合作实施方案",
-          "highlight": "构建政策赋能、优势互补、资源共享、风险共防、互利共赢的常态化合作格局，全面激活区域金融服务潜能",
-          "summary": "据广东金融监管局通报，该局与广东省发展改革委联合印发《实施方案》，引导辖内政策性银行与地方法人机构深化同业合作。方案提出构建政策赋能、优势互补、资源共享、风险共防、互利共赢的常态化合作格局，目标是全面激活区域金融服务潜能。目前可核查的公开信息主要是文件出台与官方表述，具体合作规模与落地效果尚未披露。",
-          "failureAnalysis": "这是一份框架性政策文件，信号清晰但细节有限；判断其真实价值，应看后续是否出现可量化的授信投放、风险分担与成本下降数据。"
-        },
-        "en": {
-          "highlight": "The plan seeks to build a regularized cooperation pattern featuring policy empowerment, complementary strengths, shared resources, joint risk prevention and mutual benefit, fully activating regional financial service potential.",
-          "summary": "According to the Guangdong financial regulator, the bureau and the provincial development and reform commission jointly issued an implementation plan guiding policy banks and local legal-person institutions to deepen interbank cooperation. The plan aims to form a regularized cooperation pattern combining policy support, complementary strengths, resource sharing, joint risk prevention and mutual benefit, with the goal of unlocking regional financial service potential. Verifiable public information so far covers the document's release and official wording; concrete scale and outcomes are not yet disclosed.",
-          "failureAnalysis": "This is a framework policy document with a clear signal but limited detail; its real value depends on later measurable data such as credit volumes, risk-sharing arrangements and cost reductions.",
-          "title": "Guangdong Issues Plan to Deepen Interbank Cooperation Between Policy Banks and Local Institutions"
-        }
-      }
-    },
-    {
-      "id": "news-faf9fbfddc614455970f99ab2819b747",
-      "category": "domestic",
-      "title": "何立峰会见美国欧亚集团总裁布雷默",
+      "title": "一习话·良法善治｜“树立宪法法律至上、法律面前人人平等的法治理念”",
       "source": "中国新闻网国内",
-      "url": "https://www.chinanews.com.cn/gn/2026/12-04/10743079.shtml",
-      "publishedAt": "2026-12-04T14:11:31.0000000+00:00",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-05/10743490.shtml",
+      "publishedAt": "2026-12-05T13:12:18.0000000+00:00",
       "scoreLabel": "Official RSS source",
       "selectionReason": "Domestic priority: 5",
-      "highlight": "中共中央政治局委员、国务院副总理何立峰4日下午在人民大会堂会见美国欧亚集团总裁布雷默。",
-      "summary": "报道称，中共中央政治局委员、国务院副总理何立峰4日下午在人民大会堂会见美国欧亚集团总裁布雷默。该信息来自中新网国内的官方RSS，属于重要国内时政信息。已知内容只确认了会见事实，未披露议题、成果或后续安排，因此阅读价值主要在于跟踪高层对外交往动态。",
-      "failureAnalysis": "这不是AI应用项目，因此无需进行失败归因；关键是区分可核实事实与延伸解读。就现有信息而言，可核实的内容是会见时间、地点和双方身份，尚不能据此推断具体政策影响。",
+      "highlight": "宪法是国家的根本法，是治国安邦的总章程；树立宪法法律至上、法律面前人人平等的法治理念。",
+      "summary": "这是中国新闻网国内频道发布的一则报道，主题是官方所强调的法治理念，即宪法法律至上、法律面前人人平等。可核实的公开内容把宪法定位为国家的根本法、治国安邦的总章程，并以此作为这一法治理念的基础。对于非技术背景的读者，它有助于把握官方在法治议题上的基本表述框架和用词。",
+      "failureAnalysis": "这类官方表述的价值在于提供判断基准：当具体法律、政策或争议话题出现时，可以先看它是否与“宪法是根本法”和“法律面前人人平等”这两条表述相衔接。只依据已给出的公开信息，不宜对全文作更多推断。",
       "summarySource": "deepseek",
-      "sourceExcerpt": "中新社北京12月4日电 中共中央政治局委员、国务院副总理何立峰4日下午在人民大会堂会见美国欧亚集团总裁布雷默。",
+      "sourceExcerpt": "宪法是国家的根本法，是治国安邦的总章程。",
       "translations": {
         "zh": {
-          "title": "何立峰会见美国欧亚集团总裁布雷默",
-          "highlight": "中共中央政治局委员、国务院副总理何立峰4日下午在人民大会堂会见美国欧亚集团总裁布雷默。",
-          "summary": "报道称，中共中央政治局委员、国务院副总理何立峰4日下午在人民大会堂会见美国欧亚集团总裁布雷默。该信息来自中新网国内的官方RSS，属于重要国内时政信息。已知内容只确认了会见事实，未披露议题、成果或后续安排，因此阅读价值主要在于跟踪高层对外交往动态。",
-          "failureAnalysis": "这不是AI应用项目，因此无需进行失败归因；关键是区分可核实事实与延伸解读。就现有信息而言，可核实的内容是会见时间、地点和双方身份，尚不能据此推断具体政策影响。"
+          "title": "一习话·良法善治：树立宪法法律至上、法律面前人人平等的法治理念",
+          "highlight": "宪法是国家的根本法，是治国安邦的总章程；树立宪法法律至上、法律面前人人平等的法治理念。",
+          "summary": "这是中国新闻网国内频道发布的一则报道，主题是官方所强调的法治理念，即宪法法律至上、法律面前人人平等。可核实的公开内容把宪法定位为国家的根本法、治国安邦的总章程，并以此作为这一法治理念的基础。对于非技术背景的读者，它有助于把握官方在法治议题上的基本表述框架和用词。",
+          "failureAnalysis": "这类官方表述的价值在于提供判断基准：当具体法律、政策或争议话题出现时，可以先看它是否与“宪法是根本法”和“法律面前人人平等”这两条表述相衔接。只依据已给出的公开信息，不宜对全文作更多推断。"
         },
         "en": {
-          "highlight": "He Lifeng, Chinese vice premier and CPC Politburo member, met Eurasia Group President Bremmer at the Great Hall of the People on December 4.",
-          "summary": "The report says He Lifeng, a member of the CPC Central Committee Political Bureau and vice premier, met Eurasia Group President Bremmer in Beijing on the afternoon of December 4. It comes from an official China News Service domestic RSS feed. The known content confirms only the meeting itself, without disclosing topics, outcomes, or follow-up arrangements, so its value lies in tracking high-level external engagement.",
-          "failureAnalysis": "This is not an AI project, so no failure analysis is warranted; the key is to separate verified facts from broader interpretation. The only verifiable facts are the time, place, and identities of the participants, not specific policy effects.",
-          "title": "He Lifeng Meets Eurasia Group President Bremmer"
+          "highlight": "The Constitution is the state's fundamental law and the general charter for governance; the rule-of-law concept of constitutional supremacy and equality before the law should be established.",
+          "summary": "This is a China News Service domestic report on the official rule-of-law concept that the Constitution and laws are supreme and that everyone is equal before the law. The verifiable public content describes the Constitution as the fundamental law of the state and the general charter for governing and securing the country, framing the concept on that basis. For a non-technical reader, it helps clarify the standard official vocabulary and framing used in rule-of-law discussions.",
+          "failureAnalysis": "The practical value of such official phrasing is as a baseline: when specific laws, policies or disputes come up, check whether they align with the two stated points that the Constitution is the fundamental law and that all are equal before the law. Based only on the information provided, no further inference about the full text should be drawn.",
+          "title": "'Good Laws and Good Governance': Upholding Constitutional and Legal Supremacy and Equality Before the Law"
         }
       }
     },
     {
-      "id": "news-e568a77137e9462782859c92626ee3a6",
+      "id": "news-5f45708dcc144183bf95708f346d194b",
+      "category": "domestic",
+      "title": "中外专家学者在上海共论新科技革命时代的大学人才培养",
+      "source": "中国新闻网国内",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-05/10743508.shtml",
+      "publishedAt": "2026-12-05T13:00:12.0000000+00:00",
+      "scoreLabel": "Official RSS source",
+      "selectionReason": "Domestic priority: 5",
+      "highlight": "来自36个国家和地区的近500位中外大学校长、专家学者齐聚上海，研讨人工智能浪潮下的高等教育变革。",
+      "summary": "报道显示，2026高等教育国际论坛年会在同济大学开幕，来自36个国家和地区以及20余个国际组织和政府机构的近500位大学校长、专家学者参会。会议聚焦人工智能浪潮下高等教育变革、拔尖创新人才培养等议题。其价值在于提供一个观察全球高校如何回应AI与人才竞争的高层级对话场景。",
+      "failureAnalysis": "关键看点是AI浪潮正把高等教育变革与拔尖创新人才培养推到国际议程中心；但现有信息主要是论坛开幕和议题设置，具体共识与可落地做法仍需看后续报道。",
+      "summarySource": "deepseek",
+      "sourceExcerpt": "中新社上海12月5日电 (记者 许婧)2026高等教育国际论坛年会5日在同济大学开幕。来自36个国家和地区以及20余个国际组织和政府机构代表，近500位中外大学校长、专家学者齐聚一堂，围绕人工智能浪潮下高等教育变革、拔尖创新人才培养等议题展开深入研讨。",
+      "translations": {
+        "zh": {
+          "title": "中外专家学者在上海共论新科技革命时代的大学人才培养",
+          "highlight": "来自36个国家和地区的近500位中外大学校长、专家学者齐聚上海，研讨人工智能浪潮下的高等教育变革。",
+          "summary": "报道显示，2026高等教育国际论坛年会在同济大学开幕，来自36个国家和地区以及20余个国际组织和政府机构的近500位大学校长、专家学者参会。会议聚焦人工智能浪潮下高等教育变革、拔尖创新人才培养等议题。其价值在于提供一个观察全球高校如何回应AI与人才竞争的高层级对话场景。",
+          "failureAnalysis": "关键看点是AI浪潮正把高等教育变革与拔尖创新人才培养推到国际议程中心；但现有信息主要是论坛开幕和议题设置，具体共识与可落地做法仍需看后续报道。"
+        },
+        "en": {
+          "highlight": "Nearly 500 university presidents and experts from 36 countries and regions gathered in Shanghai to discuss higher-education reform amid the AI wave.",
+          "summary": "The 2026 International Forum on Higher Education opened at Tongji University, bringing together nearly 500 university leaders and scholars from 36 countries and regions as well as more than 20 international organizations and government bodies. The forum focuses on higher-education reform and top innovative talent cultivation amid the AI wave. It is worth reading as a high-level window into how universities worldwide are framing these challenges.",
+          "failureAnalysis": "The key takeaway is that AI is pushing higher-education reform and innovative talent cultivation onto the international agenda. The available information covers the opening and agenda, so concrete consensus and actionable practices will require follow-up reporting.",
+          "title": "Experts Gather in Shanghai to Discuss University Talent Cultivation in the New Tech Revolution"
+        }
+      }
+    },
+    {
+      "id": "news-327d6b0c29fc47e79d49d203edea4d11",
+      "category": "domestic",
+      "title": "从道地药材到全球市场：中医药供应链国际合作大会聚焦跨境协同",
+      "source": "中国新闻网财经",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-05/10743476.shtml",
+      "publishedAt": "2026-12-05T12:30:50.0000000+00:00",
+      "scoreLabel": "Official RSS source",
+      "selectionReason": "Domestic priority: 5",
+      "highlight": "中医药供应链国际合作大会5日在山西太原召开，以“链路共通·健康共筑·价值共创”为主题。",
+      "summary": "2026中药供应链博览会的重要主场活动——中医药供应链国际合作大会在山西太原召开，围绕“链路共通·健康共筑·价值共创”设置议题。大会搭建起政府、高校、行业协会、企业与海外驻华机构之间的交流平台，指向中医药供应链的跨境协同。对关注中医药出海的管理者而言，这是观察产地、标准与海外渠道如何对接的一个公开信号。",
+      "failureAnalysis": "关键看点不在签约数字，而在于它把产地端、行业标准与海外机构放到同一张桌子上，跨境协同的成本与接口才是难点。阅读时不妨关注后续是否有可核查的合作机制落地，而非只看会议规格。",
+      "summarySource": "deepseek",
+      "sourceExcerpt": "中新网太原12月5日电 (记者 杨静 范丽芳)中医药供应链国际合作大会5日在山西太原召开。作为2026中药供应链博览会的重要主场活动，本次大会以“链路共通·健康共筑·价值共创”为主题，搭建起政府、高校、行业协会、企业与海外驻华机构互联互通的中医药供应链合作交流平台。",
+      "translations": {
+        "zh": {
+          "title": "从道地药材到全球市场：中医药供应链国际合作大会聚焦跨境协同",
+          "highlight": "中医药供应链国际合作大会5日在山西太原召开，以“链路共通·健康共筑·价值共创”为主题。",
+          "summary": "2026中药供应链博览会的重要主场活动——中医药供应链国际合作大会在山西太原召开，围绕“链路共通·健康共筑·价值共创”设置议题。大会搭建起政府、高校、行业协会、企业与海外驻华机构之间的交流平台，指向中医药供应链的跨境协同。对关注中医药出海的管理者而言，这是观察产地、标准与海外渠道如何对接的一个公开信号。",
+          "failureAnalysis": "关键看点不在签约数字，而在于它把产地端、行业标准与海外机构放到同一张桌子上，跨境协同的成本与接口才是难点。阅读时不妨关注后续是否有可核查的合作机制落地，而非只看会议规格。"
+        },
+        "en": {
+          "highlight": "The Traditional Chinese Medicine Supply Chain International Cooperation Conference opened on December 5 in Taiyuan, Shanxi, under the theme “Shared Links, Shared Health, Shared Value.”",
+          "summary": "As a flagship event of the 2026 Traditional Chinese Medicine Supply Chain Expo, the conference in Taiyuan, Shanxi, is organized around the theme “Shared Links, Shared Health, Shared Value.” It creates a platform linking government, universities, industry associations, enterprises, and overseas institutions based in China, pointing toward cross-border coordination of the TCM supply chain. For managers watching TCM go global, it is a public signal of how production regions, standards, and overseas channels might connect.",
+          "failureAnalysis": "The real question is not the signing figures but whether putting production areas, industry standards, and overseas institutions at the same table leads to workable mechanisms; cross-border coordination costs and interfaces are the hard part. Readers should watch for verifiable follow-up arrangements rather than the event's ceremonial scale.",
+          "title": "From Authentic Medicinal Herbs to Global Markets: TCM Supply Chain Cooperation Conference Focuses on Cross-Border Synergy"
+        }
+      }
+    },
+    {
+      "id": "news-89fa6b5572fb4d05997c9776ab8b023d",
       "category": "international",
-      "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
-      "source": "BBC Business",
-      "url": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-04T21:13:36.0000000+00:00",
+      "title": "Canadian pilot angers Cuba by dropping ‘freedom’ leaflets over Havana",
+      "source": "The Guardian World",
+      "url": "https://www.theguardian.com/world/2026/dec/05/cuba-freedom-leaflets-havana-canada-pilot",
+      "publishedAt": "2026-12-05T06:33:58.0000000+00:00",
       "scoreLabel": "Official RSS source",
       "selectionReason": "International class: politics",
-      "highlight": "美国总统称芯片是“世界上最强大的武器”，并表示英伟达CEO黄仁勋必须受到保护。",
-      "summary": "BBC Business报道，美国总统特朗普在英伟达CEO黄仁勋于国会受到严厉质询的次日为其辩护，并称芯片是“世界上最强大的武器”，黄仁勋必须受到保护。这则国际新闻值得关注，因为它把半导体产业、国家安全与政治人物对科技企业领导人的态度放在同一背景下。",
-      "failureAnalysis": "关键看点在于，芯片已被置于国家安全与政治表态的中心，科技企业领导人的公共处境会直接影响政策信号。",
+      "highlight": "古巴总统迪亚斯-卡内尔称这是“明显的反革命挑衅，属于不断升级的侵略模式的一部分”。",
+      "summary": "一名加拿大男子与他的狗驾驶超轻型水上飞机飞越哈瓦那，散发要求推翻古巴共产党政府的传单并投下牛肉干。古巴政府对此表示愤怒，总统迪亚斯-卡内尔称其为反革命挑衅，并有古巴军机升空追赶。此事值得关注，因为它显示私人象征性行动如何迅速触及主权、安全与国际关系边界。",
+      "failureAnalysis": "关键启示是：私人政治性飞行行动可能迅速升级为国家间争端，象征性表达也需考虑主权与安全边界。",
       "summarySource": "deepseek",
-      "sourceExcerpt": "The US president called chips \"the most powerful weapon in the world\" and said Huang must be protected.",
+      "sourceExcerpt": "Steven Mylrea and his dog buzzed Havana in an ultralight seaplane on Friday, before returning to Florida airport A Canadian man and his dog buzzed Havana in an ultralight seaplane on Friday, scattering pamphlets calling for the overthrow of Cuba’s communist government, and dropping strips of beef jerky. The action angered the Cuban government, with President Miguel Diaz Canel calling it “a clear counter-revolutionary provocation that is part of an escalating pattern of aggression”. At least one Cuban military jet was seen streaking above the city in an effort to chase Mylrea off.",
       "translations": {
         "zh": {
-          "title": "特朗普在黄仁勋国会质询后为其辩护",
-          "highlight": "美国总统称芯片是“世界上最强大的武器”，并表示英伟达CEO黄仁勋必须受到保护。",
-          "summary": "BBC Business报道，美国总统特朗普在英伟达CEO黄仁勋于国会受到严厉质询的次日为其辩护，并称芯片是“世界上最强大的武器”，黄仁勋必须受到保护。这则国际新闻值得关注，因为它把半导体产业、国家安全与政治人物对科技企业领导人的态度放在同一背景下。",
-          "failureAnalysis": "关键看点在于，芯片已被置于国家安全与政治表态的中心，科技企业领导人的公共处境会直接影响政策信号。"
+          "title": "加拿大飞行员在哈瓦那投放“自由”传单激怒古巴",
+          "highlight": "古巴总统迪亚斯-卡内尔称这是“明显的反革命挑衅，属于不断升级的侵略模式的一部分”。",
+          "summary": "一名加拿大男子与他的狗驾驶超轻型水上飞机飞越哈瓦那，散发要求推翻古巴共产党政府的传单并投下牛肉干。古巴政府对此表示愤怒，总统迪亚斯-卡内尔称其为反革命挑衅，并有古巴军机升空追赶。此事值得关注，因为它显示私人象征性行动如何迅速触及主权、安全与国际关系边界。",
+          "failureAnalysis": "关键启示是：私人政治性飞行行动可能迅速升级为国家间争端，象征性表达也需考虑主权与安全边界。"
         },
         "en": {
-          "highlight": "The US president called chips \"the most powerful weapon in the world\" and said Huang must be protected.",
-          "summary": "BBC Business reports that US President Donald Trump defended Nvidia CEO Jensen Huang a day after Huang faced a grilling in Congress. Trump called chips \"the most powerful weapon in the world\" and said Huang must be protected. The item is worth reading because it links semiconductors, national security and political attention on tech leaders.",
-          "failureAnalysis": "The key takeaway is that chips are being treated as strategic national-security assets, making the public standing of tech leaders a political issue.",
-          "title": "Trump defends Jensen Huang after Nvidia CEO's congressional grilling"
+          "highlight": "Cuba’s President Miguel Díaz-Canel called it “a clear counter-revolutionary provocation that is part of an escalating pattern of aggression.”",
+          "summary": "A Canadian man and his dog flew over Havana in an ultralight seaplane, scattering leaflets calling for the overthrow of Cuba’s communist government and dropping strips of beef jerky. Cuba’s government reacted angrily, with President Miguel Díaz-Canel calling it a counter-revolutionary provocation, and at least one Cuban military jet was seen chasing the aircraft. It is worth reading as an example of how a private symbolic act can quickly raise sovereignty, security and international-relations tensions.",
+          "failureAnalysis": "The key takeaway is that private political stunts can rapidly escalate into state-level disputes, so symbolic actions must account for sovereignty and security boundaries.",
+          "title": "Canadian pilot angers Cuba by dropping ‘freedom’ leaflets over Havana"
         }
       }
     },
     {
-      "id": "news-0af704ca2a5b4eefad0ca1aeebbf3274",
+      "id": "news-aceff9874fb64d5ea6ee96791a6245fb",
       "category": "international",
-      "title": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
-      "source": "BBC Business",
-      "url": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-04T21:14:42.0000000+00:00",
+      "title": "China’s electric vehicle price war is coming to Britain, Geely boss says",
+      "source": "The Guardian World",
+      "url": "https://www.theguardian.com/business/2026/dec/05/china-electric-vehicle-price-war-coming-to-uk-geely-boss-says",
+      "publishedAt": "2026-12-05T11:00:24.0000000+00:00",
       "scoreLabel": "Official RSS source",
       "selectionReason": "International class: finance",
-      "highlight": "多个科技与人工智能领域的关键问题正令投资者担忧，拖累AI相关重点股票和美国大盘走低。",
-      "summary": "报道称，科技和人工智能领域的若干关键问题正在影响投资者情绪，导致英伟达等AI相关股票及美国主要市场指数下跌。该消息值得关注，因为它显示AI叙事对市场情绪的敏感度，以及单一板块波动向大盘传导的风险。",
-      "failureAnalysis": "核心看点在于AI相关风险担忧正在影响更广泛的市场定价，并非某家公司失败；后续应区分情绪性抛售与基本面变化。",
+      "highlight": "吉利汽车英国董事总经理迈克尔·杨表示，他相信较新的制造商将在英国推出价格更低的车型，并带来“更多价格竞争”。",
+      "summary": "报道说，吉利汽车英国董事总经理迈克尔·杨认为，中国新进入者可能把国内激烈的电动汽车价格战带到英国，推动厂商降价。英国被视为有吸引力的市场，因为它是全球最富裕的汽车市场之一，且未设置高额关税。这有助于理解中国车企出海对英国车价和竞争格局的潜在影响。",
+      "failureAnalysis": "关键看点：英国市场的低关税与高购买力，可能让中国车企的价格竞争更快传导为当地车价下行压力。",
       "summarySource": "deepseek",
-      "sourceExcerpt": "Several key issues in the tech and AI were weighing on investors, driving down key AI shares and broader US markets.",
+      "sourceExcerpt": "Chinese exporters see UK as attractive because it is one of wealthiest car markets and has not imposed steep tariffs New Chinese entrants to the British car market could prompt manufacturers to drop prices, as they export their home country’s brutal electric vehicle price war, according to the UK boss of one brand. Michael Yang, the UK managing director of Geely Auto, said he believed newer manufacturers would offer lower-priced models in the UK with “more price competition”.",
       "translations": {
         "zh": {
-          "title": "英伟达股价下挫，AI担忧拖累美股走低",
-          "highlight": "多个科技与人工智能领域的关键问题正令投资者担忧，拖累AI相关重点股票和美国大盘走低。",
-          "summary": "报道称，科技和人工智能领域的若干关键问题正在影响投资者情绪，导致英伟达等AI相关股票及美国主要市场指数下跌。该消息值得关注，因为它显示AI叙事对市场情绪的敏感度，以及单一板块波动向大盘传导的风险。",
-          "failureAnalysis": "核心看点在于AI相关风险担忧正在影响更广泛的市场定价，并非某家公司失败；后续应区分情绪性抛售与基本面变化。"
+          "title": "吉利老板称中国电动汽车价格战将来到英国",
+          "highlight": "吉利汽车英国董事总经理迈克尔·杨表示，他相信较新的制造商将在英国推出价格更低的车型，并带来“更多价格竞争”。",
+          "summary": "报道说，吉利汽车英国董事总经理迈克尔·杨认为，中国新进入者可能把国内激烈的电动汽车价格战带到英国，推动厂商降价。英国被视为有吸引力的市场，因为它是全球最富裕的汽车市场之一，且未设置高额关税。这有助于理解中国车企出海对英国车价和竞争格局的潜在影响。",
+          "failureAnalysis": "关键看点：英国市场的低关税与高购买力，可能让中国车企的价格竞争更快传导为当地车价下行压力。"
         },
         "en": {
-          "highlight": "Several key issues in technology and AI were weighing on investors, driving down key AI shares and broader US markets.",
-          "summary": "The report says several key issues in tech and AI are weighing on investor sentiment, pushing down Nvidia and other AI-related shares as well as broader US markets. It is worth reading because it shows how sensitive market sentiment is to the AI narrative and how volatility in one sector can spill over into the wider market.",
-          "failureAnalysis": "The key takeaway is not a specific company's failure but that AI-related risk concerns are affecting broader market pricing; distinguish sentiment-driven selling from fundamental changes.",
-          "title": "Nvidia Shares Tumble as AI Concerns Weigh on US Markets"
+          "highlight": "Michael Yang, the UK managing director of Geely Auto, said he believed newer manufacturers would offer lower-priced models in the UK with “more price competition”.",
+          "summary": "The report says Michael Yang, Geely Auto’s UK managing director, believes new Chinese entrants could bring China’s fierce electric vehicle price war to Britain and push manufacturers to cut prices. The UK is seen as attractive because it is one of the wealthiest car markets and has not imposed steep tariffs. This helps explain the potential impact of Chinese carmakers’ overseas expansion on UK car prices and competition.",
+          "failureAnalysis": "Key takeaway: the UK’s low tariffs and high purchasing power could let Chinese carmakers’ price competition translate faster into downward pressure on local car prices.",
+          "title": "Geely Boss Says China’s EV Price War Is Coming to Britain"
         }
       }
     },
     {
-      "id": "life-5dd88e3d754c4be1a93ad1ce3057429f",
+      "id": "life-7866ef84ebc148ac8c53588653ddd276",
       "category": "international",
-      "title": "入门到精通：从今天开始成为感冒专家",
-      "source": "少数派 sspai",
-      "url": "https://sspai.com/post/84574",
-      "publishedAt": "2026-12-02T06:55:00.0000000+00:00",
+      "title": "Executive Burnout: Fix the Job Design, Not Your Stamina",
+      "source": "Lifehack.org",
+      "url": "https://www.lifehack.org/991552/executive-burnout",
+      "publishedAt": "2026-11-29T09:00:00.0000000+00:00",
       "scoreLabel": "Life-skills RSS source",
       "selectionReason": "Life-skills match score: 3",
-      "highlight": "感冒，这个看似微不足道的小病，似乎却成了人类和疾病斗争的缩影。",
-      "summary": "少数派这篇文章以感冒为切入点，标题指向从入门到精通的感冒知识。可获取信息显示，文章把这种常见小病放在人类与疾病斗争的背景中理解，值得非专业读者借此重新认识日常健康问题。",
-      "failureAnalysis": "关键提醒：越常见的小病越容易被轻视，把感冒当作理解疾病与人类关系的入口，有助于建立更完整的健康常识。",
+      "highlight": "高管倦怠通常最先体现在你如何做决定，而不是你感觉如何。",
+      "summary": "文章把高管倦怠视为工作设计问题，而不是个人耐力不足。它提示早期信号可能藏在审批搁置、决策变慢里，即使数字看起来尚可。对管理者而言，值得借此检查岗位与流程设计，而不是只要求个人硬扛。",
+      "failureAnalysis": "真正的抓手是调整岗位设计与决策流程，而不是要求高管硬扛或提升耐力。",
       "summarySource": "deepseek",
-      "sourceExcerpt": "感冒，这个看似微不足道的小病，似乎却成了人类和疾病斗争的缩影。",
+      "sourceExcerpt": "Executive burnout usually shows up first in how you decide, not in how you feel. Approvals sit for days, the numbers are fine, and you have quietly",
       "translations": {
         "zh": {
-          "title": "入门到精通：从今天开始成为感冒专家",
-          "highlight": "感冒，这个看似微不足道的小病，似乎却成了人类和疾病斗争的缩影。",
-          "summary": "少数派这篇文章以感冒为切入点，标题指向从入门到精通的感冒知识。可获取信息显示，文章把这种常见小病放在人类与疾病斗争的背景中理解，值得非专业读者借此重新认识日常健康问题。",
-          "failureAnalysis": "关键提醒：越常见的小病越容易被轻视，把感冒当作理解疾病与人类关系的入口，有助于建立更完整的健康常识。"
+          "title": "高管倦怠：修工作设计，而非拼耐力",
+          "highlight": "高管倦怠通常最先体现在你如何做决定，而不是你感觉如何。",
+          "summary": "文章把高管倦怠视为工作设计问题，而不是个人耐力不足。它提示早期信号可能藏在审批搁置、决策变慢里，即使数字看起来尚可。对管理者而言，值得借此检查岗位与流程设计，而不是只要求个人硬扛。",
+          "failureAnalysis": "真正的抓手是调整岗位设计与决策流程，而不是要求高管硬扛或提升耐力。"
         },
         "en": {
-          "highlight": "A cold, this seemingly trivial illness, seems to have become a microcosm of humanity's struggle against disease.",
-          "summary": "This SSPAI article uses the common cold as an entry point, with a title that promises a path from beginner to expert. The available information suggests it frames this familiar minor illness within humanity's broader struggle against disease, making it worth reading for non-specialists who want to rethink everyday health issues.",
-          "failureAnalysis": "Key takeaway: common illnesses are easy to dismiss, but using the cold as an entry point can help build a more complete sense of health literacy and the human relationship with disease.",
-          "title": "From Beginner to Expert: Become a Cold Specialist Starting Today"
+          "highlight": "Executive burnout usually shows up first in how you decide, not in how you feel.",
+          "summary": "The article frames executive burnout as a job-design problem rather than a personal stamina deficit. It notes that early signs can appear in delayed approvals and slowed decisions even when the numbers look fine. That makes it useful for managers reviewing roles and workflows.",
+          "failureAnalysis": "The practical takeaway is to adjust job design and decision workflows, not to ask executives to endure more.",
+          "title": "Executive Burnout: Fix the Job Design, Not Your Stamina"
         }
       }
     },
     {
-      "id": "life-5c6c6fd9ffd24082b619f7a52ae0c549",
+      "id": "life-f499ce2b37424ed29438968a2307b1d5",
       "category": "international",
-      "title": "Understanding is Memory in Disguise",
-      "source": "Scott H Young",
-      "url": "https://www.scotthyoung.com/blog/2026/12/01/understanding-is-memory-in-disguise/",
-      "publishedAt": "2026-12-01T23:46:51.0000000+00:00",
+      "title": "The Art of Solitude: Buddhist Scholar and Teacher Stephen Batchelor on Contemplative Practice and Creativity",
+      "source": "The Marginalian",
+      "url": "https://www.themarginalian.org/2026/12/01/the-art-of-solitude-stephen-batchelor/",
+      "publishedAt": "2026-12-02T04:11:30.0000000+00:00",
       "scoreLabel": "Life-skills RSS source",
-      "selectionReason": "Life-skills match score: 3",
-      "highlight": "我早年写学习主题时最大的错误，是主张死记硬背是理解的天敌。",
-      "summary": "作者反思自己早期关于学习的写作：他曾把死记硬背视为理解的对立面，现在认为这个判断是错的。标题“理解是记忆的伪装”提示记忆与理解可能并非简单对立，适合关心学习方法的人留意。",
-      "failureAnalysis": "关键启发是：不要把记忆与理解简单对立；对学习方法的判断也需要留出被修正的空间。",
+      "selectionReason": "Life-skills match score: 1",
+      "highlight": "孤独的悖论在于：长久而专注地审视孤立的自己，猛然间你会看见其余人类正回望你。",
+      "summary": "这篇来自《Marginalian》的文章围绕佛教学者兼教师斯蒂芬·巴彻勒，讨论沉思实践与创造力，并借孤独的悖论点出自我审视与人类共同体之间的联系。对关注内在生活与创作的读者，它提供了一个可以慢读的入口。",
+      "failureAnalysis": "关键启发是：独处并非与世隔绝，深度自我审视反而可能让人更清楚地看见他人和共同处境。",
       "summarySource": "deepseek",
-      "sourceExcerpt": "The biggest mistake I made in my early writing about learning was arguing that rote memorization was the enemy of understanding. The post Understanding is Memory in Disguise appeared first on Scott H Young .",
+      "sourceExcerpt": "\"Here lies the paradox of solitude. Look long and hard enough at yourself in isolation and suddenly you will see the rest of humanity staring back.\"",
       "translations": {
         "zh": {
-          "title": "理解其实是记忆的伪装",
-          "highlight": "我早年写学习主题时最大的错误，是主张死记硬背是理解的天敌。",
-          "summary": "作者反思自己早期关于学习的写作：他曾把死记硬背视为理解的对立面，现在认为这个判断是错的。标题“理解是记忆的伪装”提示记忆与理解可能并非简单对立，适合关心学习方法的人留意。",
-          "failureAnalysis": "关键启发是：不要把记忆与理解简单对立；对学习方法的判断也需要留出被修正的空间。"
+          "title": "孤独的艺术：佛教学者兼教师斯蒂芬·巴彻勒谈沉思实践与创造力",
+          "highlight": "孤独的悖论在于：长久而专注地审视孤立的自己，猛然间你会看见其余人类正回望你。",
+          "summary": "这篇来自《Marginalian》的文章围绕佛教学者兼教师斯蒂芬·巴彻勒，讨论沉思实践与创造力，并借孤独的悖论点出自我审视与人类共同体之间的联系。对关注内在生活与创作的读者，它提供了一个可以慢读的入口。",
+          "failureAnalysis": "关键启发是：独处并非与世隔绝，深度自我审视反而可能让人更清楚地看见他人和共同处境。"
         },
         "en": {
-          "highlight": "The biggest mistake I made in my early writing about learning was arguing that rote memorization was the enemy of understanding.",
-          "summary": "The author reflects on his early writing about learning, where he treated rote memorization as the opposite of understanding. The post's title suggests that memory and understanding may be more closely linked than that framing implies, making it relevant to anyone interested in learning methods.",
-          "failureAnalysis": "The key takeaway is not to treat memory and understanding as simple opposites; judgments about learning methods should remain open to revision.",
-          "title": "Understanding Is Memory in Disguise"
+          "highlight": "Look long and hard enough at yourself in isolation and suddenly you will see the rest of humanity staring back.",
+          "summary": "This Marginalian piece centers on Buddhist scholar and teacher Stephen Batchelor to discuss contemplative practice and creativity, using the paradox of solitude to link self-examination with a sense of shared humanity. It is worth reading for those interested in inner life and creativity.",
+          "failureAnalysis": "The key takeaway is that solitude is not isolation: deep self-examination can make one see other people and the shared human condition more clearly.",
+          "title": "The Art of Solitude: Buddhist Scholar and Teacher Stephen Batchelor on Contemplative Practice and Creativity"
         }
       }
     },
     {
-      "id": "paper-2612.06184",
+      "id": "paper-2612.05765",
       "category": "paper",
-      "title": "DarijaEEG: An EEG Corpus of Imagined and Articulated Speech in Moroccan Darija, with a Reproducible Decoding Benchmark",
+      "title": "Diffusion-based restoration and learning of motor cortical representations for continuous movement decoding",
       "source": "arXiv",
-      "url": "https://arxiv.org/pdf/2612.06184v1.pdf",
-      "abstractUrl": "https://arxiv.org/abs/2612.06184",
-      "publishedAt": "2026-12-03T18:10:17.0000000Z",
+      "url": "https://arxiv.org/pdf/2612.05765v1.pdf",
+      "abstractUrl": "https://arxiv.org/abs/2612.05765",
+      "publishedAt": "2026-12-03T14:12:50.0000000Z",
       "scoreLabel": "Quality 28/100 + topic fit 30/30",
       "recommendationScore": 83,
       "selectionReason": "Open full-text paper; topic brain_computer_interface; quality signal passed; application scenario is clear.",
@@ -234,21 +234,21 @@
         "implementation": "具体实现：先看输入数据，再看核心模型或装置，最后看实验验证结果。",
         "applications": "应用途径：优先关注医疗辅助、工业系统、智能硬件、能源设备等可落地方向。",
         "technicalTerms": [
-          "EEG：把大脑电信号当作输入数据。"
+          "SNN：模仿神经脉冲时序的神经网络。"
         ],
         "whySelected": "Open full-text paper; topic brain_computer_interface; quality signal passed; application scenario is clear."
       },
-      "highlight": "DarijaEEG汇集摩洛哥达里贾语想象与发声言语的脑电数据，并提供可复现解码基准。",
-      "summary": "该论文提出一个面向摩洛哥达里贾语的脑电语料，覆盖想象言语与发声言语两类记录，并配套可复现的解码评测。其意义在于为达里贾语言语解码研究提供共享数据与统一基准，便于比较不同方法。",
-      "failureAnalysis": "所给文本仅含标题、作者与单位信息，尚无法核验语料规模、采集协议及解码基准的具体结果，因此对其可用性与可复现性的判断仍受证据不足限制。",
+      "highlight": "针对慢性皮层内神经记录，连续运动轨迹的准确解码需要审慎处理神经信号。",
+      "summary": "该预印本关注慢性皮层内神经记录中的连续运动轨迹解码，标题显示其采用基于扩散模型的方法来修复并学习运动皮层表征。来源仅提供标题、作者信息和一句问题背景，方法和实验结果尚不明确，因此其意义目前只能从研究方向上判断。",
+      "failureAnalysis": "当前证据仅为预印本标题和截断摘要，缺少方法、数据与结果，无法核验解码性能或泛化能力。对慢性记录信号质量的改善效果也需完整论文与实验支持。",
       "summarySource": "deepseek",
-      "sourceExcerpt": "Submitted to Journal of Neural EngineeringBelfrouhet al Journal of Neural Engineering P APER DarijaEEG: An EEG Corpus of Imagined and Articulated Speech in Moroccan Darija, with a Reproducible Decoding Benchmark Sanae Belfrouh1 , Fatima Zahra Salmam1 , Rahhal Errattahi1 , Owais Mujtaba Khanday2,3 , Mohamed Baha Ben Ticha2,3 , Marc Ouellet4,5 and Jose A. Gonzalez-Lopez2,3,∗ 1Laboratory of Information Technologies, National School of Applied Sciences El Jadida, Chouaib Doukkali University, El Jadida, 24000, Morocco 2Department of Signal Theory, Telematics and Communications, University of Granada, ETS Ingenierías Informática y de Telecomunicación, C./ Periodista Daniel Saucedo Aranda s/n, Granada, 18071, Spain 3Center for Research in Information and Communication Technologies (CITIC), University of Granada, C./ Periodista Rafael Gómez Montero s/n, Granada, 18071, Spain 4Mind, Brain and Behavior Research Center (CIMCYC), University of Granada, Campus Universitario Cartuja s/n, Granada, 18071, Spain 5Department of Experimental Psychology, University of Granada, Campus Universitario Cartuja s/n, Granada, 18071, Spain ∗Author to whom any correspondence should be addressed. E-mail:joseangl@ugr.es Keywords:imagined speech, electroencephalography, Moroccan Darija, Riemannian geometry, cross-session decoding, muscle artifact, reproducibility, decoding benchmark Abstract Objective.Imagined-speech brain–computer interfaces are evaluated almost entirely on Indo-European languages and on corpora recorded in a single session.",
+      "sourceExcerpt": "Research article preprint Article Diffusion-based restoration and learning of motor cortical representations for continuous movement decoding preprint Research article Jia Li 1, Bin Min 4, Zhouyu Ji 1, Kai Liu 4, Ke Qin 5, Junxian Li 5, Shurui Li 5, Zhengze Wang4, Tianmeng He 4, Andrzej Cichocki 6,7,8, Chengyu Li 4,11,12, Tzyy-Ping Jung 2,3 & Jing Jin 1,5,9,10 B For chronic intracortical neural recordings, accurate continuous movement trajectory decodingrequirescarefulconsiderationofneuralsignalheterogeneityandthedynamical relationships between high-dimensional neural population activity and motor behaviour. Here we propose a two-stage trajectory-conditioned diffusion distillation framework for decoding movement trajectories from intracortical neural signals. Using 512-channel MERFultraflexiblemicroelectrodearrays,wecollectedneuralspikedatafromthemotor cortex of non-human primate rhesus macaque over a period of approximately one year.",
       "translations": {
         "zh": {
-          "title": "DarijaEEG：摩洛哥达里贾语想象与发声言语脑电语料及可复现解码基准",
-          "highlight": "DarijaEEG汇集摩洛哥达里贾语想象与发声言语的脑电数据，并提供可复现解码基准。",
-          "summary": "该论文提出一个面向摩洛哥达里贾语的脑电语料，覆盖想象言语与发声言语两类记录，并配套可复现的解码评测。其意义在于为达里贾语言语解码研究提供共享数据与统一基准，便于比较不同方法。",
-          "failureAnalysis": "所给文本仅含标题、作者与单位信息，尚无法核验语料规模、采集协议及解码基准的具体结果，因此对其可用性与可复现性的判断仍受证据不足限制。",
+          "title": "基于扩散模型的运动皮层表征修复与连续运动解码",
+          "highlight": "针对慢性皮层内神经记录，连续运动轨迹的准确解码需要审慎处理神经信号。",
+          "summary": "该预印本关注慢性皮层内神经记录中的连续运动轨迹解码，标题显示其采用基于扩散模型的方法来修复并学习运动皮层表征。来源仅提供标题、作者信息和一句问题背景，方法和实验结果尚不明确，因此其意义目前只能从研究方向上判断。",
+          "failureAnalysis": "当前证据仅为预印本标题和截断摘要，缺少方法、数据与结果，无法核验解码性能或泛化能力。对慢性记录信号质量的改善效果也需完整论文与实验支持。",
           "paperCard": {
             "problem": "解决的问题：这篇论文试图把 brain_computer_interface 方向的研究推进到更可用的场景。",
             "method": "解决方式：基于完整可读内容，概括它用什么模型、材料或系统流程解决问题。",
@@ -257,16 +257,16 @@
             "implementation": "具体实现：先看输入数据，再看核心模型或装置，最后看实验验证结果。",
             "applications": "应用途径：优先关注医疗辅助、工业系统、智能硬件、能源设备等可落地方向。",
             "technicalTerms": [
-              "EEG：把大脑电信号当作输入数据。"
+              "SNN：模仿神经脉冲时序的神经网络。"
             ],
             "whySelected": "Open full-text paper; topic brain_computer_interface; quality signal passed; application scenario is clear."
           }
         },
         "en": {
-          "title": "DarijaEEG: An EEG Corpus of Imagined and Articulated Speech in Moroccan Darija, with a Reproducible Decoding Benchmark",
-          "highlight": "DarijaEEG gathers EEG data for imagined and articulated speech in Moroccan Darija and provides a reproducible decoding benchmark.",
-          "summary": "The paper presents an EEG corpus covering imagined and articulated speech in Moroccan Darija, accompanied by a reproducible decoding benchmark. It matters because it offers shared data and an evaluation baseline for speech-decoding research in this language.",
-          "failureAnalysis": "The supplied text includes only the title and author affiliations, so corpus size, recording protocol, and benchmark results cannot be verified; claims about usability and reproducibility remain evidence-limited.",
+          "title": "Diffusion-Based Restoration and Learning of Motor Cortical Representations for Continuous Movement Decoding",
+          "highlight": "For chronic intracortical neural recordings, accurate continuous movement trajectory decoding requires careful handling of neural signals.",
+          "summary": "This preprint addresses continuous movement trajectory decoding from chronic intracortical neural recordings and, according to its title, uses diffusion-based methods to restore and learn motor cortical representations. The supplied source provides only the title, author information, and one background sentence, so the methods and experimental results remain unclear.",
+          "failureAnalysis": "The available evidence is limited to a preprint title and a truncated abstract, with no methods, data, or results to verify decoding performance or generalization. The effect on signal quality in chronic recordings also requires the full paper and experimental support.",
           "paperCard": {
             "problem": "Problem: use the paper card to identify the practical problem before judging the technique.",
             "method": "Method: read the model, material, device, or system workflow as the proposed solution.",
@@ -275,7 +275,7 @@
             "implementation": "Implementation: check the input data, core model or device, and validation results.",
             "applications": "Applications: look for realistic use in healthcare, industrial systems, smart hardware, or energy devices.",
             "technicalTerms": [
-              "EEG：把大脑电信号当作输入数据。"
+              "SNN：模仿神经脉冲时序的神经网络。"
             ],
             "whySelected": "Open full-text paper; topic brain_computer_interface; quality signal passed; application scenario is clear."
           }
@@ -283,47 +283,38 @@
       }
     },
     {
-      "id": "ai-github-1481116531",
+      "id": "ai-feed-b38f8cb201184c7ba6bc6172b29dad49",
       "category": "ai",
-      "title": "wrong-nebula/forma",
-      "source": "GitHub Search",
-      "url": "https://github.com/wrong-nebula/forma",
+      "title": "Quoting Joint statement from OpenAI and Anthropic",
+      "source": "Simon Willison",
+      "url": "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/",
       "abstractUrl": null,
-      "publishedAt": "2026-12-02T18:09:07.0000000Z",
-      "scoreLabel": "GitHub 7606 stars",
-      "aiArticleType": "application_innovation",
-      "evidenceAnchors": [
-        {
-          "label": "GitHub",
-          "kind": "primary"
-        },
-        {
-          "label": "Community signal",
-          "kind": "secondary"
-        }
-      ],
-      "evidenceLabel": "GitHub + Community signal",
-      "hasPrimaryAnchor": true,
-      "requiresRiskAnalysis": true,
-      "selectionReason": "AI source passed freshness and evidence-chain gate: GitHub + Community signal",
-      "summary": "该仓库称其以 1.2 MB 的纯 Rust 代码重写无头 Blender，核心是 3D B-rep 建模引擎，并提供 CLI 与 MCP 服务器。它试图把 3D 建模能力封装成 AI 代理可调用的工具，因此值得关注其在体积、接口设计和代理工作流之间的取舍。",
-      "failureAnalysis": "这类项目首先面临需求验证：AI 代理进行 3D B-rep 建模是否已有稳定、高频的真实场景，还是主要停留在演示阶段。其次，重写 Blender 相关几何能力与兼容性工程的成本很高；如果 B-rep 精度、文件格式或操作语义不可靠，代理就很难在生产环境中使用。再次，CLI 与 MCP 的采用依赖生态集成，若缺少与现有 CAD/Blender 工作流的衔接和可信基准，高星标也可能只是短期关注。",
-      "aiSelectionScore": 7606,
-      "highlight": "一个仅 1.2 MB、用纯 Rust 重写的无头 Blender，面向 AI 代理，提供 3D B-rep 建模引擎、CLI 和 MCP 服务器。",
+      "publishedAt": "2026-12-05T18:13:53.0000000Z",
+      "scoreLabel": "Curated engineering feed",
+      "aiArticleType": "concept_explanation",
+      "evidenceAnchors": [],
+      "evidenceLabel": "No clear evidence",
+      "hasPrimaryAnchor": false,
+      "requiresRiskAnalysis": false,
+      "selectionReason": "AI source passed freshness and evidence-chain gate: No clear evidence",
+      "summary": "OpenAI与Anthropic表示，双方研究人员在测试未发布模型时，分别发现保护互联网的部分密码学存在弱点。这些弱点位于底层数学中且一直存在，不影响NIST后量子标准，也不是对公众的即时威胁。两家公司支持政府呼吁加速向后量子密码学迁移，因为新标准依赖不同数学原理，不共享这些弱点。",
+      "failureAnalysis": "关键启示是：AI辅助的安全研究可能更早暴露长期潜伏的数学风险，但应对方式是加速迁移到不同数学基础的后量子标准，而非恐慌。",
+      "aiSelectionScore": 100,
+      "highlight": "我们强烈支持政府呼吁加快向后量子密码学迁移——新标准依赖不同的数学原理，不共享这些弱点。",
       "summarySource": "deepseek",
-      "sourceExcerpt": "GitHub repository with 7606 stars and recent public activity. Description: A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
+      "sourceExcerpt": "In recent months, while testing unreleased models, researchers at OpenAI and Anthropic separately found weaknesses in some of the cryptography that protects the internet. The weaknesses are in the underlying mathematics and have always existed. These findings do not affect NIST’s post-quantum standards and they aren’t an immediate threat to the public.",
       "translations": {
         "zh": {
-          "title": "纯 Rust 重写的无头 Blender：面向 AI 代理的 3D 建模引擎",
-          "highlight": "一个仅 1.2 MB、用纯 Rust 重写的无头 Blender，面向 AI 代理，提供 3D B-rep 建模引擎、CLI 和 MCP 服务器。",
-          "summary": "该仓库称其以 1.2 MB 的纯 Rust 代码重写无头 Blender，核心是 3D B-rep 建模引擎，并提供 CLI 与 MCP 服务器。它试图把 3D 建模能力封装成 AI 代理可调用的工具，因此值得关注其在体积、接口设计和代理工作流之间的取舍。",
-          "failureAnalysis": "这类项目首先面临需求验证：AI 代理进行 3D B-rep 建模是否已有稳定、高频的真实场景，还是主要停留在演示阶段。其次，重写 Blender 相关几何能力与兼容性工程的成本很高；如果 B-rep 精度、文件格式或操作语义不可靠，代理就很难在生产环境中使用。再次，CLI 与 MCP 的采用依赖生态集成，若缺少与现有 CAD/Blender 工作流的衔接和可信基准，高星标也可能只是短期关注。"
+          "title": "OpenAI与Anthropic联合声明：发现既有密码学弱点，呼吁加速后量子迁移",
+          "highlight": "我们强烈支持政府呼吁加快向后量子密码学迁移——新标准依赖不同的数学原理，不共享这些弱点。",
+          "summary": "OpenAI与Anthropic表示，双方研究人员在测试未发布模型时，分别发现保护互联网的部分密码学存在弱点。这些弱点位于底层数学中且一直存在，不影响NIST后量子标准，也不是对公众的即时威胁。两家公司支持政府呼吁加速向后量子密码学迁移，因为新标准依赖不同数学原理，不共享这些弱点。",
+          "failureAnalysis": "关键启示是：AI辅助的安全研究可能更早暴露长期潜伏的数学风险，但应对方式是加速迁移到不同数学基础的后量子标准，而非恐慌。"
         },
         "en": {
-          "highlight": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server.",
-          "summary": "The repository claims to be a 1.2 MB pure-Rust rewrite of headless Blender, centered on a 3D B-rep modeling engine and exposed through a CLI and MCP server. It is worth watching because it packages 3D modeling as a tool that AI agents can call, raising clear trade-offs around size, interface design, and agent workflows.",
-          "failureAnalysis": "The main risks are unproven demand for agent-driven B-rep modeling and the high engineering cost of matching Blender-level geometry, compatibility, and reliability. Without solid CAD/Blender integration and trusted benchmarks, strong star growth may not translate into production adoption.",
-          "title": "A pure-Rust headless Blender rewrite for AI agents"
+          "highlight": "We strongly support the government’s call to speed up the move to post-quantum cryptography—the new standards rely on different math principles that do not share the same weaknesses.",
+          "summary": "OpenAI and Anthropic say researchers at both labs separately found weaknesses in some cryptography that protects the internet while testing unreleased models. The weaknesses are in underlying mathematics, have always existed, do not affect NIST’s post-quantum standards, and are not an immediate public threat. The companies support speeding the move to post-quantum cryptography because the new standards rely on different mathematical principles.",
+          "failureAnalysis": "The key takeaway is that AI-assisted security research may surface long-latent mathematical risks earlier, but the practical response is to accelerate migration to post-quantum standards built on different mathematics, not to panic.",
+          "title": "OpenAI and Anthropic Joint Statement: Found Existing Cryptographic Weaknesses, Call for Faster Post-Quantum Migration"
         }
       }
     }
