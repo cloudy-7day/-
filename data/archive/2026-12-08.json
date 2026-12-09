@@ -1,0 +1,327 @@
+{
+  "issueDate": "2026-12-08",
+  "updateStatus": "complete",
+  "contentFingerprint": "4fe8db62bd87de82004b45c6a74980ce029dfa4954988451b6983fc845256b80",
+  "notes": [
+    "Real news view counts are usually not public; this version uses open RSS sources and avoids paywalled links.",
+    "Add comma-separated RSS URLs to NEWS_FEED_URLS in .env.local to include TLDR-style newsletters or other readable feeds.",
+    "AI items must pass freshness and evidence-chain gates; application items need at least two anchors with one primary anchor.",
+    "First-read summaries and AI application risk analysis use DeepSeek only, not GPT; traceable source extracts are used when DeepSeek is unavailable."
+  ],
+  "articles": [
+    {
+      "id": "news-614f43d6904b481dbc2696390b9e3596",
+      "category": "domestic",
+      "title": "中央气象台：华南等地有较强降雨 新一轮冷空气将影响北方地区",
+      "source": "中国新闻网社会",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-09/10745258.shtml",
+      "publishedAt": "2026-12-09T00:39:47.0000000+00:00",
+      "scoreLabel": "Official RSS source",
+      "selectionReason": "Domestic priority: 5",
+      "highlight": "9-10日冷空气影响北方，部分地区有明显降温；未来三天南方多降雨，需防范局地强降雨引发的次生灾害",
+      "summary": "文章转述中央气象台12月9日信息：昨日陕西、山西、河南、安徽等地出现雨雪天气，江南、华南等地明显降温。预计9-10日冷空气影响北方地区，西北地区东部、华北北部、内蒙古、东北地区等地有雨雪天气和明显降温，未来三天南方多降雨。需关注交通、人体健康、能源保供、城市运行以及局地强降雨可能引发的次生灾害。",
+      "failureAnalysis": "可核验的公共影响集中在出行、健康、能源保供和城市运行；北方需防雨雪降温，南方需防持续降雨和局地次生灾害。",
+      "summarySource": "deepseek",
+      "sourceExcerpt": "中新网12月9日电 据中央气象台网站消息，昨日，陕西、山西、河南、安徽等地出现雨雪天气，江南、华南等地出现明显降温。预计9-10日，冷空气影响北方地区，西北地区东部、华北北部、内蒙古、东北地区等地有雨雪天气，部分地区有明显降温，关注对交通、人体健康、能源保供等方面的影响；未来三天南方多降雨，关注对交通运输、城市运行等影响，加强防范局地强降雨可能引发的次生灾害。",
+      "translations": {
+        "zh": {
+          "title": "中央气象台：华南等地有较强降雨 新一轮冷空气将影响北方地区",
+          "highlight": "9-10日冷空气影响北方，部分地区有明显降温；未来三天南方多降雨，需防范局地强降雨引发的次生灾害",
+          "summary": "文章转述中央气象台12月9日信息：昨日陕西、山西、河南、安徽等地出现雨雪天气，江南、华南等地明显降温。预计9-10日冷空气影响北方地区，西北地区东部、华北北部、内蒙古、东北地区等地有雨雪天气和明显降温，未来三天南方多降雨。需关注交通、人体健康、能源保供、城市运行以及局地强降雨可能引发的次生灾害。",
+          "failureAnalysis": "可核验的公共影响集中在出行、健康、能源保供和城市运行；北方需防雨雪降温，南方需防持续降雨和局地次生灾害。"
+        },
+        "en": {
+          "highlight": "Cold air will affect northern China on Dec. 9-10, while southern China will see more rain over the next three days, raising local heavy-rain and secondary-disaster risks.",
+          "summary": "The article relays the Central Meteorological Observatory's Dec. 9 update: rain and snow hit Shaanxi, Shanxi, Henan and Anhui yesterday, while Jiangnan and South China cooled markedly. Cold air is expected to affect northern China on Dec. 9-10, bringing rain, snow and notable cooling to parts of the northwest, northern North China, Inner Mongolia and Northeast China. Southern China will see more rain over the next three days, with attention needed for transport, public health, energy supply, city operations and local secondary disasters.",
+          "failureAnalysis": "The verifiable public impacts center on travel, health, energy supply and city operations; northern areas should prepare for rain, snow and cooling, while southern areas should guard against persistent rain and localized secondary disasters.",
+          "title": "Central Meteorological Observatory: Stronger Rainfall in South China; New Cold Wave to Affect Northern China"
+        }
+      }
+    },
+    {
+      "id": "news-a45e03551dd6448882138180b60d4ba3",
+      "category": "domestic",
+      "title": "王毅会见蒙古国家安全委员会秘书宾巴扎尔格勒",
+      "source": "中国新闻网国内",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-09/10745238.shtml",
+      "publishedAt": "2026-12-09T00:28:00.0000000+00:00",
+      "scoreLabel": "Official RSS source",
+      "selectionReason": "Domestic priority: 5",
+      "highlight": "12月8日，中共中央政治局委员、中央外办主任王毅在北京会见蒙古国家安全委员会秘书宾巴扎尔格勒。",
+      "summary": "报道确认12月8日王毅在北京会见蒙古国家安全委员会秘书宾巴扎尔格勒，属于中蒙安全与外交沟通的官方消息。由于已知内容未披露会谈议题和成果，阅读价值主要在于确认双方高层接触的时间、地点与身份。",
+      "failureAnalysis": "这条消息的可验证信息有限，关键不是推断成果，而是关注后续官方通报是否披露议题、共识与后续安排。",
+      "summarySource": "deepseek",
+      "sourceExcerpt": "中新社北京12月8日电 12月8日，中共中央政治局委员、中央外办主任王毅在北京会见蒙古国家安全委员会秘书宾巴扎尔格勒。",
+      "translations": {
+        "zh": {
+          "title": "王毅会见蒙古国家安全委员会秘书宾巴扎尔格勒",
+          "highlight": "12月8日，中共中央政治局委员、中央外办主任王毅在北京会见蒙古国家安全委员会秘书宾巴扎尔格勒。",
+          "summary": "报道确认12月8日王毅在北京会见蒙古国家安全委员会秘书宾巴扎尔格勒，属于中蒙安全与外交沟通的官方消息。由于已知内容未披露会谈议题和成果，阅读价值主要在于确认双方高层接触的时间、地点与身份。",
+          "failureAnalysis": "这条消息的可验证信息有限，关键不是推断成果，而是关注后续官方通报是否披露议题、共识与后续安排。"
+        },
+        "en": {
+          "highlight": "On December 8, Wang Yi, member of the Political Bureau of the CPC Central Committee and director of the Office of the Central Commission for Foreign Affairs, met in Beijing with the secretary of Mongolia's National Security Council.",
+          "summary": "The report confirms that Wang Yi met Mongolia's National Security Council secretary in Beijing on December 8, an official item on China-Mongolia security and diplomatic communication. Because the known content does not disclose topics or outcomes, its value lies in confirming the time, place, and identities of the high-level contact.",
+          "failureAnalysis": "Verifiable information is limited; the key is not to infer results but to watch whether subsequent official readouts disclose topics, consensus, and follow-up arrangements.",
+          "title": "Wang Yi Meets Mongolia's National Security Council Secretary"
+        }
+      }
+    },
+    {
+      "id": "news-395a2a7d48984df4977b40cc272884a9",
+      "category": "domestic",
+      "title": "中俄蒙举行安全事务高级代表会晤",
+      "source": "中国新闻网国内",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-09/10745230.shtml",
+      "publishedAt": "2026-12-08T21:54:08.0000000+00:00",
+      "scoreLabel": "Official RSS source",
+      "selectionReason": "Domestic priority: 5",
+      "highlight": "12月8日，中国、俄罗斯、蒙古国在北京举行三国安全事务高级代表会晤。",
+      "summary": "报道称，12月8日中国、俄罗斯、蒙古国在北京举行三国安全事务高级代表会晤，王毅、绍伊古和宾巴扎尔格勒出席。可确认的公开信息主要是会晤安排与出席层级，适合用来跟踪三国安全沟通机制的最新动向。",
+      "failureAnalysis": "目前公开内容仅确认会晤时间、地点和出席人员，未披露具体议题或成果；判断影响时应以正式发布为准，避免过度延伸。",
+      "summarySource": "deepseek",
+      "sourceExcerpt": "中新社北京12月8日电 12月8日，中国、俄罗斯、蒙古国在北京举行三国安全事务高级代表会晤。中共中央政治局委员、中央外办主任王毅，俄罗斯联邦安全会议秘书绍伊古，蒙古国家安全委员会秘书宾巴扎尔格勒出席。",
+      "translations": {
+        "zh": {
+          "title": "中俄蒙举行安全事务高级代表会晤",
+          "highlight": "12月8日，中国、俄罗斯、蒙古国在北京举行三国安全事务高级代表会晤。",
+          "summary": "报道称，12月8日中国、俄罗斯、蒙古国在北京举行三国安全事务高级代表会晤，王毅、绍伊古和宾巴扎尔格勒出席。可确认的公开信息主要是会晤安排与出席层级，适合用来跟踪三国安全沟通机制的最新动向。",
+          "failureAnalysis": "目前公开内容仅确认会晤时间、地点和出席人员，未披露具体议题或成果；判断影响时应以正式发布为准，避免过度延伸。"
+        },
+        "en": {
+          "highlight": "On December 8, China, Russia and Mongolia held a high-level security representative meeting in Beijing.",
+          "summary": "The report states that the trilateral meeting took place in Beijing on December 8, with Wang Yi, Sergei Shoigu and Bimbazargal attending. The confirmed public information is mainly the meeting arrangement and level of participation, making it useful for tracking the latest developments in trilateral security communication.",
+          "failureAnalysis": "The public content confirms only the time, place and attendees, without specific agenda or outcomes; impact assessments should rely on official releases and avoid overreach.",
+          "title": "China, Russia and Mongolia Hold High-Level Security Representative Meeting"
+        }
+      }
+    },
+    {
+      "id": "news-97d6a6f90db148d286f116a6b9854e46",
+      "category": "international",
+      "title": "Millions of people will get a £10 Christmas bonus - who gets it and when?",
+      "source": "BBC Business",
+      "url": "https://www.bbc.co.uk/news/articles/cv8e08le9z0eo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-09T00:00:11.0000000+00:00",
+      "scoreLabel": "Official RSS source",
+      "selectionReason": "International class: politics",
+      "highlight": "近1900万人将在圣诞节前夕收到政府发放的一小笔免费资金。",
+      "summary": "BBC Business 报道称，近1900万人将在圣诞节前夕收到政府发放的一小笔免费资金。报道标题还关注领取资格和发放时间。这条国际简讯有助于快速了解该公共补贴的覆盖规模和时间安排。",
+      "failureAnalysis": "关键点在于覆盖人数接近1900万，且发放时点集中在圣诞节前；具体资格与到账时间需以报道说明为准。",
+      "summarySource": "deepseek",
+      "sourceExcerpt": "Nearly 19 million people will receive a small amount of free money from the government in the run-up Christmas.",
+      "translations": {
+        "zh": {
+          "title": "约1900万人将在圣诞节前获得英国政府10英镑补贴",
+          "highlight": "近1900万人将在圣诞节前夕收到政府发放的一小笔免费资金。",
+          "summary": "BBC Business 报道称，近1900万人将在圣诞节前夕收到政府发放的一小笔免费资金。报道标题还关注领取资格和发放时间。这条国际简讯有助于快速了解该公共补贴的覆盖规模和时间安排。",
+          "failureAnalysis": "关键点在于覆盖人数接近1900万，且发放时点集中在圣诞节前；具体资格与到账时间需以报道说明为准。"
+        },
+        "en": {
+          "highlight": "Nearly 19 million people will receive a small amount of free money from the government in the run-up to Christmas.",
+          "summary": "BBC Business reports that nearly 19 million people will receive a small amount of free money from the government in the run-up to Christmas. The headline also focuses on who is eligible and when the payment will be made. It is worth reading as a quick international brief on the scale and timing of a public payment.",
+          "failureAnalysis": "The key takeaway is the scale—nearly 19 million recipients—and the timing just before Christmas; eligibility and payment dates should be checked against the report.",
+          "title": "About 19 million people will get a £10 UK government Christmas bonus"
+        }
+      }
+    },
+    {
+      "id": "news-fb9fc95fffb149e38b699f4b88ce9fed",
+      "category": "international",
+      "title": "Audi clashes with unions over plans to cut 12,500 jobs to compete with rivals",
+      "source": "The Guardian World",
+      "url": "https://www.theguardian.com/business/2026/dec/08/audi-unions-carmaker-job-cuts-china-rivals",
+      "publishedAt": "2026-12-08T15:27:35.0000000+00:00",
+      "scoreLabel": "Official RSS source",
+      "selectionReason": "International class: finance",
+      "highlight": "大众旗下的这家汽车制造商表示，拟议裁员是必要的，因为其“经济生存与未来岌岌可危”。",
+      "summary": "奥迪宣布拟裁减12,500个岗位，作为大众集团总计100,000人裁员的一部分，以应对中国竞争对手。工会将这一计划称为“斧头行动”，且此次裁员是在2025年已与员工代表达成的7,500人裁减之外的新增部分。公司称其经济生存和未来受到威胁，这反映出传统车企在转型与成本压力下劳资关系的紧张。",
+      "failureAnalysis": "关键看点是：为保持竞争力而裁员，会把成本压力直接转成劳资冲突；企业以“生存”为由推动裁员，能否换来工会让步，是后续观察点。",
+      "summarySource": "deepseek",
+      "sourceExcerpt": "Volkswagen-owned carmaker says proposed job cuts are needed as its ‘economic survival and future are at stake’ Audi has been plunged into a battle with staff unions after announcing it wants to cut 12,500 jobs as part of 100,000 reductions being made by Volkswagen as it attempts to compete with Chinese rivals. The proposed job cuts at the Volkswagen-owned carmaker, labelled “Operation Axe” by unions, are in addition to a 7,500 reduction in the workforce agreed with staff representatives in 2025.",
+      "translations": {
+        "zh": {
+          "title": "奥迪拟裁员1.25万 与工会冲突升级",
+          "highlight": "大众旗下的这家汽车制造商表示，拟议裁员是必要的，因为其“经济生存与未来岌岌可危”。",
+          "summary": "奥迪宣布拟裁减12,500个岗位，作为大众集团总计100,000人裁员的一部分，以应对中国竞争对手。工会将这一计划称为“斧头行动”，且此次裁员是在2025年已与员工代表达成的7,500人裁减之外的新增部分。公司称其经济生存和未来受到威胁，这反映出传统车企在转型与成本压力下劳资关系的紧张。",
+          "failureAnalysis": "关键看点是：为保持竞争力而裁员，会把成本压力直接转成劳资冲突；企业以“生存”为由推动裁员，能否换来工会让步，是后续观察点。"
+        },
+        "en": {
+          "highlight": "Volkswagen-owned carmaker says proposed job cuts are needed as its 'economic survival and future are at stake'.",
+          "summary": "Audi has announced plans to cut 12,500 jobs as part of a total of 100,000 reductions at Volkswagen, aimed at competing with Chinese rivals. Unions have labeled the plan 'Operation Axe', and the cuts come on top of a 7,500 reduction agreed with staff representatives in 2025. The company says its economic survival and future are at stake, highlighting labor tensions as traditional carmakers face transformation and cost pressure.",
+          "failureAnalysis": "The key takeaway is that job cuts meant to preserve competitiveness can turn cost pressure directly into labor conflict; whether the 'survival' argument can win union concessions is the next thing to watch.",
+          "title": "Audi Clashes With Unions Over Plan to Cut 12,500 Jobs"
+        }
+      }
+    },
+    {
+      "id": "life-df596e27dd394f88a288aef7abc6119b",
+      "category": "international",
+      "title": "The Best Gifts for Runners in 2026, From Fitness Watches to Recovery Gear",
+      "source": "Lifehacker",
+      "url": "https://lifehacker.com/health/best-gifts-for-runners-2026-gps-watches-hr-monitors-recovery-gear?utm_medium=RSS",
+      "publishedAt": "2026-12-08T14:00:00.0000000+00:00",
+      "scoreLabel": "Life-skills RSS source",
+      "selectionReason": "Life-skills match score: 3",
+      "highlight": "我按类别整理了自己的首选推荐，作为面向跑者的礼物清单。",
+      "summary": "Lifehacker 汇总了一份2026年跑者礼物推荐，覆盖健身手表、心率监测器和恢复装备等类别。作者表示已按类别整理出自己的首选，方便读者按需求挑选。适合想给跑步爱好者送礼、又需要快速了解选品方向的读者。",
+      "failureAnalysis": "关键要点：这份清单按类别组织，适合作为跑者礼物的快速选品参考。",
+      "summarySource": "deepseek",
+      "sourceExcerpt": "I've sorted my top picks by category.",
+      "translations": {
+        "zh": {
+          "title": "2026年送给跑者的最佳礼物：从健身手表到恢复装备",
+          "highlight": "我按类别整理了自己的首选推荐，作为面向跑者的礼物清单。",
+          "summary": "Lifehacker 汇总了一份2026年跑者礼物推荐，覆盖健身手表、心率监测器和恢复装备等类别。作者表示已按类别整理出自己的首选，方便读者按需求挑选。适合想给跑步爱好者送礼、又需要快速了解选品方向的读者。",
+          "failureAnalysis": "关键要点：这份清单按类别组织，适合作为跑者礼物的快速选品参考。"
+        },
+        "en": {
+          "highlight": "I've sorted my top picks by category, with gift ideas spanning fitness watches, heart-rate monitors, and recovery gear.",
+          "summary": "Lifehacker presents a 2026 gift guide for runners, covering categories such as fitness watches, heart-rate monitors, and recovery gear. The author says the top picks are sorted by category, making the list easy to scan by need. It is useful for readers looking for quick gift ideas for running enthusiasts.",
+          "failureAnalysis": "Key takeaway: the guide is organized by category, so it works as a quick reference for choosing runner gifts.",
+          "title": "The Best Gifts for Runners in 2026: From Fitness Watches to Recovery Gear"
+        }
+      }
+    },
+    {
+      "id": "life-7f4e976612964eae973d8dc7e6d62c9c",
+      "category": "international",
+      "title": "An Introvert’s Field Guide to Friendship: Thoreau on the Challenges and Rewards of Candid Connection",
+      "source": "The Marginalian",
+      "url": "https://www.themarginalian.org/2026/12/07/thoreau-friendship/",
+      "publishedAt": "2026-12-08T03:43:11.0000000+00:00",
+      "scoreLabel": "Life-skills RSS source",
+      "selectionReason": "Life-skills match score: 3",
+      "highlight": "我们只需对他人如对自己一般真诚，便能为友谊留下足够的基础。",
+      "summary": "文章借梭罗关于友谊的思考，探讨内向者在坦诚连接中面临的挑战与可能获得的回报。它值得读，是因为把友谊的关键落回自我诚实：我们如何对待自己，会影响我们能否为他人留下真实相处的空间。",
+      "failureAnalysis": "关键启示是：先做到对自己真诚，才可能为友谊留下足够的基础。",
+      "summarySource": "deepseek",
+      "sourceExcerpt": "\"We only need to be as true to others as we are to ourselves that there may be ground enough for friendship.\"",
+      "translations": {
+        "zh": {
+          "title": "内向者的友谊野外指南：梭罗论坦诚连接的挑战与回报",
+          "highlight": "我们只需对他人如对自己一般真诚，便能为友谊留下足够的基础。",
+          "summary": "文章借梭罗关于友谊的思考，探讨内向者在坦诚连接中面临的挑战与可能获得的回报。它值得读，是因为把友谊的关键落回自我诚实：我们如何对待自己，会影响我们能否为他人留下真实相处的空间。",
+          "failureAnalysis": "关键启示是：先做到对自己真诚，才可能为友谊留下足够的基础。"
+        },
+        "en": {
+          "highlight": "We only need to be as true to others as we are to ourselves that there may be ground enough for friendship.",
+          "summary": "Drawing on Thoreau’s reflections on friendship, the article explores the challenges and rewards introverts face in candid connection. It is worth reading because it grounds friendship in self-honesty: how we treat ourselves shapes whether we leave room for genuine connection with others.",
+          "failureAnalysis": "The key takeaway: being true to ourselves is the precondition for leaving enough ground for friendship.",
+          "title": "An Introvert’s Field Guide to Friendship: Thoreau on the Challenges and Rewards of Candid Connection"
+        }
+      }
+    },
+    {
+      "id": "paper-2612.06449",
+      "category": "paper",
+      "title": "Spike tracking tunes a low-bandwidth analog feature for intracortical brain-computer interfaces",
+      "source": "arXiv",
+      "url": "https://arxiv.org/pdf/2612.06449v1.pdf",
+      "abstractUrl": "https://arxiv.org/abs/2612.06449",
+      "publishedAt": "2026-12-03T19:21:19.0000000Z",
+      "scoreLabel": "Quality 28/100 + topic fit 30/30",
+      "recommendationScore": 83,
+      "selectionReason": "Open full-text paper; topic brain_computer_interface; quality signal passed; application scenario is clear.",
+      "paperTopic": "brain_computer_interface",
+      "qualityScore": 28,
+      "readabilityStatus": "open",
+      "paperCard": {
+        "problem": "解决的问题：这篇论文试图把 brain_computer_interface 方向的研究推进到更可用的场景。",
+        "method": "解决方式：基于完整可读内容，概括它用什么模型、材料或系统流程解决问题。",
+        "difference": "不同之处：重点看它是否比旧方法更稳定、更便宜、更准确或更容易部署。",
+        "innovation": "创新点：把技术改进和真实应用目标连接起来，而不是只停留在理论指标。",
+        "implementation": "具体实现：先看输入数据，再看核心模型或装置，最后看实验验证结果。",
+        "applications": "应用途径：优先关注医疗辅助、工业系统、智能硬件、能源设备等可落地方向。",
+        "technicalTerms": [
+          "SNN：模仿神经脉冲时序的神经网络。"
+        ],
+        "whySelected": "Open full-text paper; topic brain_computer_interface; quality signal passed; application scenario is clear."
+      },
+      "highlight": "脉冲追踪调节皮层内脑机接口的低带宽模拟特征，论文围绕这一主题展开。",
+      "summary": "该论文题为《Spike tracking tunes a low-bandwidth analog feature for intracortical brain-computer interfaces》，来自arXiv，作者包括Peicheng Wu、Mohammad Moulod和Lin Du。作者单位涉及俄亥俄州立大学生物医学工程系与神经外科系。标题显示研究聚焦皮层内脑机接口中的脉冲追踪与低带宽模拟特征调节。",
+      "failureAnalysis": "所给材料仅包含标题与作者单位，缺少方法、数据和结果，无法评估脉冲追踪的实际效果与证据强度。",
+      "summarySource": "deepseek",
+      "sourceExcerpt": "Spike tracking tunes a low-bandwidth analog feature for intracortical brain–computer interfaces Peicheng Wu1, Mohammad Moulod 2, Lin Du 1,2* 1*Department of Biomedical Engineering, The Ohio State University, 2255 Kenny Road, Columbus, 43210, OH, USA. 2Department of Neurological Surgery, The Ohio State University, 2255 Kenny Road, Columbus, 43210, OH, USA. *Corresponding author(s).",
+      "translations": {
+        "zh": {
+          "title": "脉冲追踪调节皮层内脑机接口低带宽模拟特征",
+          "highlight": "脉冲追踪调节皮层内脑机接口的低带宽模拟特征，论文围绕这一主题展开。",
+          "summary": "该论文题为《Spike tracking tunes a low-bandwidth analog feature for intracortical brain-computer interfaces》，来自arXiv，作者包括Peicheng Wu、Mohammad Moulod和Lin Du。作者单位涉及俄亥俄州立大学生物医学工程系与神经外科系。标题显示研究聚焦皮层内脑机接口中的脉冲追踪与低带宽模拟特征调节。",
+          "failureAnalysis": "所给材料仅包含标题与作者单位，缺少方法、数据和结果，无法评估脉冲追踪的实际效果与证据强度。",
+          "paperCard": {
+            "problem": "解决的问题：这篇论文试图把 brain_computer_interface 方向的研究推进到更可用的场景。",
+            "method": "解决方式：基于完整可读内容，概括它用什么模型、材料或系统流程解决问题。",
+            "difference": "不同之处：重点看它是否比旧方法更稳定、更便宜、更准确或更容易部署。",
+            "innovation": "创新点：把技术改进和真实应用目标连接起来，而不是只停留在理论指标。",
+            "implementation": "具体实现：先看输入数据，再看核心模型或装置，最后看实验验证结果。",
+            "applications": "应用途径：优先关注医疗辅助、工业系统、智能硬件、能源设备等可落地方向。",
+            "technicalTerms": [
+              "SNN：模仿神经脉冲时序的神经网络。"
+            ],
+            "whySelected": "Open full-text paper; topic brain_computer_interface; quality signal passed; application scenario is clear."
+          }
+        },
+        "en": {
+          "title": "Spike tracking tunes a low-bandwidth analog feature for intracortical brain-computer interfaces",
+          "highlight": "Spike tracking tunes a low-bandwidth analog feature for intracortical brain-computer interfaces, according to the paper's title.",
+          "summary": "The paper is titled “Spike tracking tunes a low-bandwidth analog feature for intracortical brain-computer interfaces” and is listed on arXiv. Its authors are Peicheng Wu, Mohammad Moulod, and Lin Du, with affiliations at The Ohio State University. The title indicates a focus on tuning a low-bandwidth analog feature for intracortical brain-computer interfaces.",
+          "failureAnalysis": "The supplied material contains only the title and author affiliations, with no methods, data, or results; therefore, the study’s actual findings and evidence strength cannot be assessed.",
+          "paperCard": {
+            "problem": "Problem: use the paper card to identify the practical problem before judging the technique.",
+            "method": "Method: read the model, material, device, or system workflow as the proposed solution.",
+            "difference": "Difference: compare whether it is more stable, cheaper, more accurate, or easier to deploy than older methods.",
+            "innovation": "Innovation: focus on the link between the technical change and a real application goal.",
+            "implementation": "Implementation: check the input data, core model or device, and validation results.",
+            "applications": "Applications: look for realistic use in healthcare, industrial systems, smart hardware, or energy devices.",
+            "technicalTerms": [
+              "SNN：模仿神经脉冲时序的神经网络。"
+            ],
+            "whySelected": "Open full-text paper; topic brain_computer_interface; quality signal passed; application scenario is clear."
+          }
+        }
+      }
+    },
+    {
+      "id": "ai-feed-923990ab40fe496dbed6b008cc210c6a",
+      "category": "ai",
+      "title": "Earshot: speech to text that stays on your device",
+      "source": "Simon Willison",
+      "url": "https://simonwillison.net/2026/Dec/8/earshot/",
+      "abstractUrl": null,
+      "publishedAt": "2026-12-08T22:38:00.0000000Z",
+      "scoreLabel": "Curated engineering feed",
+      "aiArticleType": "concept_explanation",
+      "evidenceAnchors": [
+        {
+          "label": "Demo",
+          "kind": "primary"
+        }
+      ],
+      "evidenceLabel": "Demo",
+      "hasPrimaryAnchor": true,
+      "requiresRiskAnalysis": false,
+      "selectionReason": "AI source passed freshness and evidence-chain gate: Demo",
+      "summary": "作者此前已让 Cohere 的转录模型在 Mac 上实现实时转写，但 933MB 的体积对浏览器 WebAssembly 来说太重。Robert Wittams 借助 AI 编码工具把模型转成 ONNX 并做4位量化，压到约290MB，做出了可在浏览器直接运行的在线演示，并在 iPhone 的 Mobile Safari 上成功实时转录。它的意义在于展示端侧、本地化语音识别已经实用：音频不必上传云端，隐私与延迟都更好。",
+      "failureAnalysis": "真正的门槛往往不在模型本身，而在工程层面的格式转换与量化压缩——同一模型换个体积就能从「跑不动」变成「手机浏览器也能跑」。对非技术决策者来说，这意味着本地化 AI 能力的成本与可行性，比想象中更快下探。",
+      "aiSelectionScore": 100,
+      "highlight": "把模型量化到4位后体积从933MB降到约290MB，于是它在浏览器里跑起了实时转录，甚至能在iPhone的Safari中运行。",
+      "summarySource": "deepseek",
+      "sourceExcerpt": "Earshot: speech to text that stays on your device I wrote about Cohere Transcript 2 Nano yesterday, and how I was able to get it working for real time transcription on my Mac. That model is still 933MB though, so too big to comfortably run in WebAssembly in a browser... Robert Wittams used Opus 5.5 to help port the model to ONNX and quantiz it to 4 bits, reducing it in size to ~290 MB.",
+      "translations": {
+        "zh": {
+          "title": "Earshot：留在你设备上的语音转文字",
+          "highlight": "把模型量化到4位后体积从933MB降到约290MB，于是它在浏览器里跑起了实时转录，甚至能在iPhone的Safari中运行。",
+          "summary": "作者此前已让 Cohere 的转录模型在 Mac 上实现实时转写，但 933MB 的体积对浏览器 WebAssembly 来说太重。Robert Wittams 借助 AI 编码工具把模型转成 ONNX 并做4位量化，压到约290MB，做出了可在浏览器直接运行的在线演示，并在 iPhone 的 Mobile Safari 上成功实时转录。它的意义在于展示端侧、本地化语音识别已经实用：音频不必上传云端，隐私与延迟都更好。",
+          "failureAnalysis": "真正的门槛往往不在模型本身，而在工程层面的格式转换与量化压缩——同一模型换个体积就能从「跑不动」变成「手机浏览器也能跑」。对非技术决策者来说，这意味着本地化 AI 能力的成本与可行性，比想象中更快下探。"
+        },
+        "en": {
+          "highlight": "Quantized to 4 bits, the model shrank from 933MB to about 290MB, and it then ran real-time transcription in a browser—even in Mobile Safari on an iPhone.",
+          "summary": "The author had already gotten Cohere's transcription model working for real-time transcription on a Mac, but at 933MB it was too large to run comfortably in browser WebAssembly. Robert Wittams used an AI coding agent to port the model to ONNX and quantize it to 4 bits, cutting it to roughly 290MB, and built a Hugging Face Spaces demo that successfully transcribed speech in real time—including in Mobile Safari on an iPhone. It matters because on-device speech recognition is becoming practical: audio never leaves the device, improving privacy and latency.",
+          "failureAnalysis": "The real barrier is usually engineering—format conversion and quantization—not the model itself; the same model becomes runnable in a phone browser once it is small enough. For non-technical decision makers, the cost and feasibility of local, on-device AI are dropping faster than expected.",
+          "title": "Earshot: Speech-to-Text That Stays on Your Device"
+        }
+      }
+    }
+  ]
+}

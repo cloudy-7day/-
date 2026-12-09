@@ -1,7 +1,7 @@
 {
-  "issueDate": "2026-12-07",
+  "issueDate": "2026-12-08",
   "updateStatus": "complete",
-  "contentFingerprint": "3efc55ae9dcb87a7b45a2d018b75f6d80822360f72e5078ab22fb80cce2eb325",
+  "contentFingerprint": "4fe8db62bd87de82004b45c6a74980ce029dfa4954988451b6983fc845256b80",
   "notes": [
     "Real news view counts are usually not public; this version uses open RSS sources and avoids paywalled links.",
     "Add comma-separated RSS URLs to NEWS_FEED_URLS in .env.local to include TLDR-style newsletters or other readable feeds.",
@@ -10,216 +10,216 @@
   ],
   "articles": [
     {
-      "id": "news-023e35f70ff8496c816f408f023f829a",
+      "id": "news-614f43d6904b481dbc2696390b9e3596",
       "category": "domestic",
-      "title": "滁河发生2026年第2号洪水",
+      "title": "中央气象台：华南等地有较强降雨 新一轮冷空气将影响北方地区",
       "source": "中国新闻网社会",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-08/10744675.shtml",
-      "publishedAt": "2026-12-08T02:09:41.0000000+00:00",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-09/10745258.shtml",
+      "publishedAt": "2026-12-09T00:39:47.0000000+00:00",
       "scoreLabel": "Official RSS source",
-      "selectionReason": "Domestic priority: 4",
-      "highlight": "12月7日21时48分，安徽滁州襄河口闸闸上水位涨至警戒水位11.00米。",
-      "summary": "据“中国水利”微信公众号消息，受近日降雨影响，安徽滁河水位快速上涨，襄河口闸闸上水位达到警戒水位，此次洪水被编号为“滁河2026年第2号洪水”。这条消息给出了官方洪水编号和关键水位时间点，适合关注防汛预警和区域水情的人快速了解事态。",
-      "failureAnalysis": "关键点在于：达到警戒水位并不等于已经造成灾害，后续影响仍取决于降雨和调度情况，应关注官方后续水情通报。",
+      "selectionReason": "Domestic priority: 5",
+      "highlight": "9-10日冷空气影响北方，部分地区有明显降温；未来三天南方多降雨，需防范局地强降雨引发的次生灾害",
+      "summary": "文章转述中央气象台12月9日信息：昨日陕西、山西、河南、安徽等地出现雨雪天气，江南、华南等地明显降温。预计9-10日冷空气影响北方地区，西北地区东部、华北北部、内蒙古、东北地区等地有雨雪天气和明显降温，未来三天南方多降雨。需关注交通、人体健康、能源保供、城市运行以及局地强降雨可能引发的次生灾害。",
+      "failureAnalysis": "可核验的公共影响集中在出行、健康、能源保供和城市运行；北方需防雨雪降温，南方需防持续降雨和局地次生灾害。",
       "summarySource": "deepseek",
-      "sourceExcerpt": "中新网12月8日电 据“中国水利”微信公众号消息，受近日降雨影响，安徽滁河水位快速上涨，12月7日21时48分襄河口闸(安徽滁州)闸上水位涨至警戒水位(11.00米)，依据主要江河洪水编号规定，此次洪水编号为“滁河2026年第2号洪水”。",
+      "sourceExcerpt": "中新网12月9日电 据中央气象台网站消息，昨日，陕西、山西、河南、安徽等地出现雨雪天气，江南、华南等地出现明显降温。预计9-10日，冷空气影响北方地区，西北地区东部、华北北部、内蒙古、东北地区等地有雨雪天气，部分地区有明显降温，关注对交通、人体健康、能源保供等方面的影响；未来三天南方多降雨，关注对交通运输、城市运行等影响，加强防范局地强降雨可能引发的次生灾害。",
       "translations": {
         "zh": {
-          "title": "滁河发生2026年第2号洪水",
-          "highlight": "12月7日21时48分，安徽滁州襄河口闸闸上水位涨至警戒水位11.00米。",
-          "summary": "据“中国水利”微信公众号消息，受近日降雨影响，安徽滁河水位快速上涨，襄河口闸闸上水位达到警戒水位，此次洪水被编号为“滁河2026年第2号洪水”。这条消息给出了官方洪水编号和关键水位时间点，适合关注防汛预警和区域水情的人快速了解事态。",
-          "failureAnalysis": "关键点在于：达到警戒水位并不等于已经造成灾害，后续影响仍取决于降雨和调度情况，应关注官方后续水情通报。"
+          "title": "中央气象台：华南等地有较强降雨 新一轮冷空气将影响北方地区",
+          "highlight": "9-10日冷空气影响北方，部分地区有明显降温；未来三天南方多降雨，需防范局地强降雨引发的次生灾害",
+          "summary": "文章转述中央气象台12月9日信息：昨日陕西、山西、河南、安徽等地出现雨雪天气，江南、华南等地明显降温。预计9-10日冷空气影响北方地区，西北地区东部、华北北部、内蒙古、东北地区等地有雨雪天气和明显降温，未来三天南方多降雨。需关注交通、人体健康、能源保供、城市运行以及局地强降雨可能引发的次生灾害。",
+          "failureAnalysis": "可核验的公共影响集中在出行、健康、能源保供和城市运行；北方需防雨雪降温，南方需防持续降雨和局地次生灾害。"
         },
         "en": {
-          "highlight": "At 21:48 on December 7, the water level above Xianghekou Sluice in Chuzhou, Anhui, rose to the warning level of 11.00 meters.",
-          "summary": "According to the “China Water Resources” WeChat account, recent rainfall caused the Chuhe River in Anhui to rise rapidly, and the flood was numbered “Chuhe River Flood No. 2 of 2026” after the sluice reached warning level. The notice provides an official flood number and a specific water-level time point, which is useful for tracking flood-control alerts and local water conditions.",
-          "failureAnalysis": "The key takeaway is that reaching warning level is not the same as confirmed disaster impact; later effects depend on rainfall and sluice operations, so official updates should be followed.",
-          "title": "Chuhe River Flood No. 2 of 2026"
+          "highlight": "Cold air will affect northern China on Dec. 9-10, while southern China will see more rain over the next three days, raising local heavy-rain and secondary-disaster risks.",
+          "summary": "The article relays the Central Meteorological Observatory's Dec. 9 update: rain and snow hit Shaanxi, Shanxi, Henan and Anhui yesterday, while Jiangnan and South China cooled markedly. Cold air is expected to affect northern China on Dec. 9-10, bringing rain, snow and notable cooling to parts of the northwest, northern North China, Inner Mongolia and Northeast China. Southern China will see more rain over the next three days, with attention needed for transport, public health, energy supply, city operations and local secondary disasters.",
+          "failureAnalysis": "The verifiable public impacts center on travel, health, energy supply and city operations; northern areas should prepare for rain, snow and cooling, while southern areas should guard against persistent rain and localized secondary disasters.",
+          "title": "Central Meteorological Observatory: Stronger Rainfall in South China; New Cold Wave to Affect Northern China"
         }
       }
     },
     {
-      "id": "news-d79def6b4ef7490cb0b22eee0f8f20b0",
+      "id": "news-a45e03551dd6448882138180b60d4ba3",
       "category": "domestic",
-      "title": "《自然》2026年度十大人物揭晓 中国粒子物理学家黄燕萍入选",
+      "title": "王毅会见蒙古国家安全委员会秘书宾巴扎尔格勒",
       "source": "中国新闻网国内",
-      "url": "https://www.chinanews.com.cn/gn/2026/12-08/10744715.shtml",
-      "publishedAt": "2026-12-08T03:16:59.0000000+00:00",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-09/10745238.shtml",
+      "publishedAt": "2026-12-09T00:28:00.0000000+00:00",
       "scoreLabel": "Official RSS source",
-      "selectionReason": "Domestic priority: 3",
-      "highlight": "《自然》上线发布编辑选出的年度十大人物，中科院高能物理研究所粒子物理学家黄燕萍研究员入选。",
-      "summary": "中新网报道，《自然》于北京时间12月8日凌晨上线发布编辑选出的年度十大人物——“2026年影响科学界的十个人”。中国科学院高能物理研究所粒子物理学家黄燕萍研究员入选，报道将其列入2026年影响科学界的科学新闻人物。这条官方RSS来源的消息可帮助读者了解中国科研人员的国际能见度，以及《自然》年度人物评选的关注方向。",
-      "failureAnalysis": "可核验的公共影响是黄燕萍入选《自然》编辑选出的年度十大人物，并与2026年重大科学新闻相关；具体科研贡献和评选理由仍需查阅原文或机构资料，不能仅凭本条消息展开。",
+      "selectionReason": "Domestic priority: 5",
+      "highlight": "12月8日，中共中央政治局委员、中央外办主任王毅在北京会见蒙古国家安全委员会秘书宾巴扎尔格勒。",
+      "summary": "报道确认12月8日王毅在北京会见蒙古国家安全委员会秘书宾巴扎尔格勒，属于中蒙安全与外交沟通的官方消息。由于已知内容未披露会谈议题和成果，阅读价值主要在于确认双方高层接触的时间、地点与身份。",
+      "failureAnalysis": "这条消息的可验证信息有限，关键不是推断成果，而是关注后续官方通报是否披露议题、共识与后续安排。",
       "summarySource": "deepseek",
-      "sourceExcerpt": "中新网北京12月8日电 (记者 孙自法)北京时间12月8日凌晨，国际学术期刊《自然》上线发布其编辑选出的年度十大人物——“2026年影响科学界的十个人”，涵盖参与2026年一些最重大科学新闻的人物，中国科学院高能物理研究所的粒子物理学家黄燕萍研究员入选。",
+      "sourceExcerpt": "中新社北京12月8日电 12月8日，中共中央政治局委员、中央外办主任王毅在北京会见蒙古国家安全委员会秘书宾巴扎尔格勒。",
       "translations": {
         "zh": {
-          "title": "《自然》2026年度十大人物揭晓 中国粒子物理学家黄燕萍入选",
-          "highlight": "《自然》上线发布编辑选出的年度十大人物，中科院高能物理研究所粒子物理学家黄燕萍研究员入选。",
-          "summary": "中新网报道，《自然》于北京时间12月8日凌晨上线发布编辑选出的年度十大人物——“2026年影响科学界的十个人”。中国科学院高能物理研究所粒子物理学家黄燕萍研究员入选，报道将其列入2026年影响科学界的科学新闻人物。这条官方RSS来源的消息可帮助读者了解中国科研人员的国际能见度，以及《自然》年度人物评选的关注方向。",
-          "failureAnalysis": "可核验的公共影响是黄燕萍入选《自然》编辑选出的年度十大人物，并与2026年重大科学新闻相关；具体科研贡献和评选理由仍需查阅原文或机构资料，不能仅凭本条消息展开。"
+          "title": "王毅会见蒙古国家安全委员会秘书宾巴扎尔格勒",
+          "highlight": "12月8日，中共中央政治局委员、中央外办主任王毅在北京会见蒙古国家安全委员会秘书宾巴扎尔格勒。",
+          "summary": "报道确认12月8日王毅在北京会见蒙古国家安全委员会秘书宾巴扎尔格勒，属于中蒙安全与外交沟通的官方消息。由于已知内容未披露会谈议题和成果，阅读价值主要在于确认双方高层接触的时间、地点与身份。",
+          "failureAnalysis": "这条消息的可验证信息有限，关键不是推断成果，而是关注后续官方通报是否披露议题、共识与后续安排。"
         },
         "en": {
-          "highlight": "Nature released its editors' annual list of ten people influencing science in 2026, including Huang Yanping, a particle physicist at the Institute of High Energy Physics, Chinese Academy of Sciences.",
-          "summary": "China News Service reports that Nature released its editors' annual list, “Ten People Who Shaped Science in 2026,” early on December 8 Beijing time. Huang Yanping, a researcher and particle physicist at the Institute of High Energy Physics, Chinese Academy of Sciences, was selected. The item is worth reading as an official-source signal of international recognition for a Chinese scientist in the annual science-news context.",
-          "failureAnalysis": "The public takeaway is confirmation of Huang Yanping's selection and its link to major 2026 science news; readers should separate the editorial honor from details of specific research contributions, which require the original article or institutional materials.",
-          "title": "Nature Announces 2026 Ten People Shaping Science; Chinese Particle Physicist Huang Yanping Selected"
+          "highlight": "On December 8, Wang Yi, member of the Political Bureau of the CPC Central Committee and director of the Office of the Central Commission for Foreign Affairs, met in Beijing with the secretary of Mongolia's National Security Council.",
+          "summary": "The report confirms that Wang Yi met Mongolia's National Security Council secretary in Beijing on December 8, an official item on China-Mongolia security and diplomatic communication. Because the known content does not disclose topics or outcomes, its value lies in confirming the time, place, and identities of the high-level contact.",
+          "failureAnalysis": "Verifiable information is limited; the key is not to infer results but to watch whether subsequent official readouts disclose topics, consensus, and follow-up arrangements.",
+          "title": "Wang Yi Meets Mongolia's National Security Council Secretary"
         }
       }
     },
     {
-      "id": "news-650fc62a4c854de49a1ffc3d941710a0",
+      "id": "news-395a2a7d48984df4977b40cc272884a9",
       "category": "domestic",
-      "title": "长江经济带珍稀濒危植物专题展：巨树幼苗在沪扎根、濒危鼠尾草墙缝自生",
-      "source": "中国新闻网社会",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-08/10744735.shtml",
-      "publishedAt": "2026-12-08T03:42:32.0000000+00:00",
+      "title": "中俄蒙举行安全事务高级代表会晤",
+      "source": "中国新闻网国内",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-09/10745230.shtml",
+      "publishedAt": "2026-12-08T21:54:08.0000000+00:00",
       "scoreLabel": "Official RSS source",
-      "selectionReason": "Domestic priority: 2",
-      "highlight": "“长江纽带，生命对话”长江经济带珍稀濒危植物专题展8日在上海辰山植物园展出，吸引了诸多参观者。",
-      "summary": "报道显示，“长江纽带，生命对话”长江经济带珍稀濒危植物专题展在上海辰山植物园开展，现场吸引了不少参观者。标题还点出巨树幼苗在沪扎根、濒危鼠尾草在墙缝自生等展陈线索，适合关注长江生态保护与珍稀植物公开展示的读者了解。",
-      "failureAnalysis": "目前可验证的公共影响主要是展览开幕并吸引参观者；若要判断保护成效，仍需更多长期数据和专业评估。",
+      "selectionReason": "Domestic priority: 5",
+      "highlight": "12月8日，中国、俄罗斯、蒙古国在北京举行三国安全事务高级代表会晤。",
+      "summary": "报道称，12月8日中国、俄罗斯、蒙古国在北京举行三国安全事务高级代表会晤，王毅、绍伊古和宾巴扎尔格勒出席。可确认的公开信息主要是会晤安排与出席层级，适合用来跟踪三国安全沟通机制的最新动向。",
+      "failureAnalysis": "目前公开内容仅确认会晤时间、地点和出席人员，未披露具体议题或成果；判断影响时应以正式发布为准，避免过度延伸。",
       "summarySource": "deepseek",
-      "sourceExcerpt": "中新网上海12月8日电 (记者 陈静)“长江纽带，生命对话”长江经济带珍稀濒危植物专题展8日在上海辰山植物园展出，吸引了诸多参观者。",
+      "sourceExcerpt": "中新社北京12月8日电 12月8日，中国、俄罗斯、蒙古国在北京举行三国安全事务高级代表会晤。中共中央政治局委员、中央外办主任王毅，俄罗斯联邦安全会议秘书绍伊古，蒙古国家安全委员会秘书宾巴扎尔格勒出席。",
       "translations": {
         "zh": {
-          "title": "长江经济带珍稀濒危植物专题展在上海展出",
-          "highlight": "“长江纽带，生命对话”长江经济带珍稀濒危植物专题展8日在上海辰山植物园展出，吸引了诸多参观者。",
-          "summary": "报道显示，“长江纽带，生命对话”长江经济带珍稀濒危植物专题展在上海辰山植物园开展，现场吸引了不少参观者。标题还点出巨树幼苗在沪扎根、濒危鼠尾草在墙缝自生等展陈线索，适合关注长江生态保护与珍稀植物公开展示的读者了解。",
-          "failureAnalysis": "目前可验证的公共影响主要是展览开幕并吸引参观者；若要判断保护成效，仍需更多长期数据和专业评估。"
+          "title": "中俄蒙举行安全事务高级代表会晤",
+          "highlight": "12月8日，中国、俄罗斯、蒙古国在北京举行三国安全事务高级代表会晤。",
+          "summary": "报道称，12月8日中国、俄罗斯、蒙古国在北京举行三国安全事务高级代表会晤，王毅、绍伊古和宾巴扎尔格勒出席。可确认的公开信息主要是会晤安排与出席层级，适合用来跟踪三国安全沟通机制的最新动向。",
+          "failureAnalysis": "目前公开内容仅确认会晤时间、地点和出席人员，未披露具体议题或成果；判断影响时应以正式发布为准，避免过度延伸。"
         },
         "en": {
-          "highlight": "The “Yangtze Bond, Dialogue of Life” special exhibition on rare and endangered plants of the Yangtze Economic Belt opened at Shanghai Chenshan Botanical Garden on December 8, attracting many visitors.",
-          "summary": "The item reports that the “Yangtze Bond, Dialogue of Life” special exhibition on rare and endangered plants of the Yangtze Economic Belt opened at Shanghai Chenshan Botanical Garden and drew a number of visitors. Its title also points to exhibits such as giant-tree seedlings taking root in Shanghai and endangered sage growing by itself in wall crevices, making it relevant to readers interested in Yangtze ecological protection and public displays of rare plants.",
-          "failureAnalysis": "The verifiable public impact so far is the exhibition opening and visitor turnout; judging conservation outcomes would require longer-term data and expert assessment.",
-          "title": "Special Exhibition on Rare and Endangered Plants of the Yangtze Economic Belt Opens in Shanghai"
+          "highlight": "On December 8, China, Russia and Mongolia held a high-level security representative meeting in Beijing.",
+          "summary": "The report states that the trilateral meeting took place in Beijing on December 8, with Wang Yi, Sergei Shoigu and Bimbazargal attending. The confirmed public information is mainly the meeting arrangement and level of participation, making it useful for tracking the latest developments in trilateral security communication.",
+          "failureAnalysis": "The public content confirms only the time, place and attendees, without specific agenda or outcomes; impact assessments should rely on official releases and avoid overreach.",
+          "title": "China, Russia and Mongolia Hold High-Level Security Representative Meeting"
         }
       }
     },
     {
-      "id": "news-ce3bf493d16040a49f7789dd1b0759df",
+      "id": "news-97d6a6f90db148d286f116a6b9854e46",
       "category": "international",
-      "title": "UK social media ban for under-16s to start on 26 May",
+      "title": "Millions of people will get a £10 Christmas bonus - who gets it and when?",
       "source": "BBC Business",
-      "url": "https://www.bbc.co.uk/news/articles/c6ly59eq830po?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-07T22:30:03.0000000+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/cv8e08le9z0eo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-09T00:00:11.0000000+00:00",
       "scoreLabel": "Official RSS source",
       "selectionReason": "International class: politics",
-      "highlight": "政府估计约有200项服务可能符合禁令标准，包括YouTube、Facebook、Instagram、Snapchat和TikTok。",
-      "summary": "英国针对16岁以下用户的社交媒体禁令将于5月26日生效。政府估计约200项服务可能落入禁令范围，涵盖YouTube、Facebook、Instagram、Snapchat和TikTok等主要平台。对关注平台监管与未成年人保护的人来说，这是重要的国际政策信号。",
-      "failureAnalysis": "关键看点是禁令覆盖范围可能很广，主要平台都被纳入潜在名单，合规与年龄验证将成为平台必须面对的现实约束。",
+      "highlight": "近1900万人将在圣诞节前夕收到政府发放的一小笔免费资金。",
+      "summary": "BBC Business 报道称，近1900万人将在圣诞节前夕收到政府发放的一小笔免费资金。报道标题还关注领取资格和发放时间。这条国际简讯有助于快速了解该公共补贴的覆盖规模和时间安排。",
+      "failureAnalysis": "关键点在于覆盖人数接近1900万，且发放时点集中在圣诞节前；具体资格与到账时间需以报道说明为准。",
       "summarySource": "deepseek",
-      "sourceExcerpt": "The government estimates around 200 services could meet its criteria for the ban, including YouTube, Facebook, Instagram, Snapchat and TikTok.",
+      "sourceExcerpt": "Nearly 19 million people will receive a small amount of free money from the government in the run-up Christmas.",
       "translations": {
         "zh": {
-          "title": "英国16岁以下社交媒体禁令将于5月26日生效",
-          "highlight": "政府估计约有200项服务可能符合禁令标准，包括YouTube、Facebook、Instagram、Snapchat和TikTok。",
-          "summary": "英国针对16岁以下用户的社交媒体禁令将于5月26日生效。政府估计约200项服务可能落入禁令范围，涵盖YouTube、Facebook、Instagram、Snapchat和TikTok等主要平台。对关注平台监管与未成年人保护的人来说，这是重要的国际政策信号。",
-          "failureAnalysis": "关键看点是禁令覆盖范围可能很广，主要平台都被纳入潜在名单，合规与年龄验证将成为平台必须面对的现实约束。"
+          "title": "约1900万人将在圣诞节前获得英国政府10英镑补贴",
+          "highlight": "近1900万人将在圣诞节前夕收到政府发放的一小笔免费资金。",
+          "summary": "BBC Business 报道称，近1900万人将在圣诞节前夕收到政府发放的一小笔免费资金。报道标题还关注领取资格和发放时间。这条国际简讯有助于快速了解该公共补贴的覆盖规模和时间安排。",
+          "failureAnalysis": "关键点在于覆盖人数接近1900万，且发放时点集中在圣诞节前；具体资格与到账时间需以报道说明为准。"
         },
         "en": {
-          "highlight": "The government estimates around 200 services could meet its criteria for the ban, including YouTube, Facebook, Instagram, Snapchat and TikTok.",
-          "summary": "The UK's ban on social media for under-16s is set to take effect on 26 May. The government estimates that around 200 services could meet the criteria for the ban, including YouTube, Facebook, Instagram, Snapchat and TikTok. It is worth reading as a signal of how far platform regulation and child safety rules may reach.",
-          "failureAnalysis": "The key takeaway is that the ban could cover a wide range of services, with major platforms on the potential list, making compliance and age verification real constraints for platforms.",
-          "title": "UK social media ban for under-16s to start on 26 May"
+          "highlight": "Nearly 19 million people will receive a small amount of free money from the government in the run-up to Christmas.",
+          "summary": "BBC Business reports that nearly 19 million people will receive a small amount of free money from the government in the run-up to Christmas. The headline also focuses on who is eligible and when the payment will be made. It is worth reading as a quick international brief on the scale and timing of a public payment.",
+          "failureAnalysis": "The key takeaway is the scale—nearly 19 million recipients—and the timing just before Christmas; eligibility and payment dates should be checked against the report.",
+          "title": "About 19 million people will get a £10 UK government Christmas bonus"
         }
       }
     },
     {
-      "id": "news-21eb4f9b5446481a998b89e06e5830c2",
+      "id": "news-fb9fc95fffb149e38b699f4b88ce9fed",
       "category": "international",
-      "title": "Vietnam unveils plans for an 86-storey Trump Tower in Hanoi, making it the city’s tallest skyscraper",
+      "title": "Audi clashes with unions over plans to cut 12,500 jobs to compete with rivals",
       "source": "The Guardian World",
-      "url": "https://www.theguardian.com/world/2026/dec/08/vietnam-unveils-plans-for-an-86-storey-trump-tower-in-hanoi-making-it-the-citys-tallest-skyscraper",
-      "publishedAt": "2026-12-08T01:19:54.0000000+00:00",
+      "url": "https://www.theguardian.com/business/2026/dec/08/audi-unions-carmaker-job-cuts-china-rivals",
+      "publishedAt": "2026-12-08T15:27:35.0000000+00:00",
       "scoreLabel": "Official RSS source",
       "selectionReason": "International class: finance",
-      "highlight": "这座86层摩天大楼高约360米，公布之际越南正试图与美国达成新贸易协议，以避免最新一轮关税。",
-      "summary": "越南政府公布了在河内市中心建设86层特朗普大厦的计划，投资额约238660亿越南盾（9.19亿美元），高约360米，将成为河内最高摩天楼。报道提到，项目公布时越南正寻求与美国敲定新贸易协议，以避开最新一轮关税。这则国际新闻值得关注，因为它把大型地产项目与越美贸易谈判背景放在一起。",
-      "failureAnalysis": "关键看点在于，这座拟建大楼不仅是城市地标项目，也与越南争取对美贸易协议、规避关税的背景紧密相关。阅读时应把投资规模、高度和外交经贸时点放在一起看，而不是只当作单一地产新闻。",
+      "highlight": "大众旗下的这家汽车制造商表示，拟议裁员是必要的，因为其“经济生存与未来岌岌可危”。",
+      "summary": "奥迪宣布拟裁减12,500个岗位，作为大众集团总计100,000人裁员的一部分，以应对中国竞争对手。工会将这一计划称为“斧头行动”，且此次裁员是在2025年已与员工代表达成的7,500人裁减之外的新增部分。公司称其经济生存和未来受到威胁，这反映出传统车企在转型与成本压力下劳资关系的紧张。",
+      "failureAnalysis": "关键看点是：为保持竞争力而裁员，会把成本压力直接转成劳资冲突；企业以“生存”为由推动裁员，能否换来工会让步，是后续观察点。",
       "summarySource": "deepseek",
-      "sourceExcerpt": "At 360 metres, the 86-storey skyscraper was announced as the country attempts to secure a new trade deal with the US to avoid latest round of tariffs Vietnam’s government has unveiled plans for the construction of an 86-storey Trump Tower in Hanoi which would dominate the capital’s skyline as its tallest skyscraper and cost more than $900m. The Hanoi finance department documents seen by the AFP news agency outline the project branded with the name of President Donald Trump standing “approximately 360 metres” in the city’s downtown Xuan Dinh ward, with investment capital of 23,866bn dong ($919m).",
+      "sourceExcerpt": "Volkswagen-owned carmaker says proposed job cuts are needed as its ‘economic survival and future are at stake’ Audi has been plunged into a battle with staff unions after announcing it wants to cut 12,500 jobs as part of 100,000 reductions being made by Volkswagen as it attempts to compete with Chinese rivals. The proposed job cuts at the Volkswagen-owned carmaker, labelled “Operation Axe” by unions, are in addition to a 7,500 reduction in the workforce agreed with staff representatives in 2025.",
       "translations": {
         "zh": {
-          "title": "越南公布河内86层特朗普大厦计划，将成为全市最高摩天楼",
-          "highlight": "这座86层摩天大楼高约360米，公布之际越南正试图与美国达成新贸易协议，以避免最新一轮关税。",
-          "summary": "越南政府公布了在河内市中心建设86层特朗普大厦的计划，投资额约238660亿越南盾（9.19亿美元），高约360米，将成为河内最高摩天楼。报道提到，项目公布时越南正寻求与美国敲定新贸易协议，以避开最新一轮关税。这则国际新闻值得关注，因为它把大型地产项目与越美贸易谈判背景放在一起。",
-          "failureAnalysis": "关键看点在于，这座拟建大楼不仅是城市地标项目，也与越南争取对美贸易协议、规避关税的背景紧密相关。阅读时应把投资规模、高度和外交经贸时点放在一起看，而不是只当作单一地产新闻。"
+          "title": "奥迪拟裁员1.25万 与工会冲突升级",
+          "highlight": "大众旗下的这家汽车制造商表示，拟议裁员是必要的，因为其“经济生存与未来岌岌可危”。",
+          "summary": "奥迪宣布拟裁减12,500个岗位，作为大众集团总计100,000人裁员的一部分，以应对中国竞争对手。工会将这一计划称为“斧头行动”，且此次裁员是在2025年已与员工代表达成的7,500人裁减之外的新增部分。公司称其经济生存和未来受到威胁，这反映出传统车企在转型与成本压力下劳资关系的紧张。",
+          "failureAnalysis": "关键看点是：为保持竞争力而裁员，会把成本压力直接转成劳资冲突；企业以“生存”为由推动裁员，能否换来工会让步，是后续观察点。"
         },
         "en": {
-          "highlight": "At 360 metres, the 86-storey skyscraper was announced as the country attempts to secure a new trade deal with the US to avoid latest round of tariffs.",
-          "summary": "Vietnam's government has unveiled plans for an 86-storey Trump Tower in central Hanoi, with about $919m in investment and a height of roughly 360 metres, which would make it the capital's tallest skyscraper. The announcement comes as the country seeks a new trade deal with the US to avoid the latest round of tariffs. It is worth reading because the project sits at the intersection of urban development and Vietnam-US trade diplomacy.",
-          "failureAnalysis": "The key takeaway is that the proposed tower is not just a real-estate landmark but is tied to Vietnam's push for a US trade deal and tariff avoidance. Read the investment size, height and diplomatic timing together rather than as a standalone property story.",
-          "title": "Vietnam unveils plans for an 86-storey Trump Tower in Hanoi, set to become the city's tallest skyscraper"
+          "highlight": "Volkswagen-owned carmaker says proposed job cuts are needed as its 'economic survival and future are at stake'.",
+          "summary": "Audi has announced plans to cut 12,500 jobs as part of a total of 100,000 reductions at Volkswagen, aimed at competing with Chinese rivals. Unions have labeled the plan 'Operation Axe', and the cuts come on top of a 7,500 reduction agreed with staff representatives in 2025. The company says its economic survival and future are at stake, highlighting labor tensions as traditional carmakers face transformation and cost pressure.",
+          "failureAnalysis": "The key takeaway is that job cuts meant to preserve competitiveness can turn cost pressure directly into labor conflict; whether the 'survival' argument can win union concessions is the next thing to watch.",
+          "title": "Audi Clashes With Unions Over Plan to Cut 12,500 Jobs"
         }
       }
     },
     {
-      "id": "life-7a691da1bae4488b9c53eeefa090a0cb",
+      "id": "life-df596e27dd394f88a288aef7abc6119b",
       "category": "international",
-      "title": "Consciousness Calling: How the Telephone Changed the Modern Mind and Rewired the Nervous System of the Social Organism",
+      "title": "The Best Gifts for Runners in 2026, From Fitness Watches to Recovery Gear",
+      "source": "Lifehacker",
+      "url": "https://lifehacker.com/health/best-gifts-for-runners-2026-gps-watches-hr-monitors-recovery-gear?utm_medium=RSS",
+      "publishedAt": "2026-12-08T14:00:00.0000000+00:00",
+      "scoreLabel": "Life-skills RSS source",
+      "selectionReason": "Life-skills match score: 3",
+      "highlight": "我按类别整理了自己的首选推荐，作为面向跑者的礼物清单。",
+      "summary": "Lifehacker 汇总了一份2026年跑者礼物推荐，覆盖健身手表、心率监测器和恢复装备等类别。作者表示已按类别整理出自己的首选，方便读者按需求挑选。适合想给跑步爱好者送礼、又需要快速了解选品方向的读者。",
+      "failureAnalysis": "关键要点：这份清单按类别组织，适合作为跑者礼物的快速选品参考。",
+      "summarySource": "deepseek",
+      "sourceExcerpt": "I've sorted my top picks by category.",
+      "translations": {
+        "zh": {
+          "title": "2026年送给跑者的最佳礼物：从健身手表到恢复装备",
+          "highlight": "我按类别整理了自己的首选推荐，作为面向跑者的礼物清单。",
+          "summary": "Lifehacker 汇总了一份2026年跑者礼物推荐，覆盖健身手表、心率监测器和恢复装备等类别。作者表示已按类别整理出自己的首选，方便读者按需求挑选。适合想给跑步爱好者送礼、又需要快速了解选品方向的读者。",
+          "failureAnalysis": "关键要点：这份清单按类别组织，适合作为跑者礼物的快速选品参考。"
+        },
+        "en": {
+          "highlight": "I've sorted my top picks by category, with gift ideas spanning fitness watches, heart-rate monitors, and recovery gear.",
+          "summary": "Lifehacker presents a 2026 gift guide for runners, covering categories such as fitness watches, heart-rate monitors, and recovery gear. The author says the top picks are sorted by category, making the list easy to scan by need. It is useful for readers looking for quick gift ideas for running enthusiasts.",
+          "failureAnalysis": "Key takeaway: the guide is organized by category, so it works as a quick reference for choosing runner gifts.",
+          "title": "The Best Gifts for Runners in 2026: From Fitness Watches to Recovery Gear"
+        }
+      }
+    },
+    {
+      "id": "life-7f4e976612964eae973d8dc7e6d62c9c",
+      "category": "international",
+      "title": "An Introvert’s Field Guide to Friendship: Thoreau on the Challenges and Rewards of Candid Connection",
       "source": "The Marginalian",
-      "url": "https://www.themarginalian.org/2026/12/06/telephone-james-gleick/",
-      "publishedAt": "2026-12-06T21:35:29.0000000+00:00",
+      "url": "https://www.themarginalian.org/2026/12/07/thoreau-friendship/",
+      "publishedAt": "2026-12-08T03:43:11.0000000+00:00",
       "scoreLabel": "Life-skills RSS source",
-      "selectionReason": "Life-skills match score: 1",
-      "highlight": "任何事物的历史，只要严谨讲述，就是一切事物的历史，因为历史是我们回望生活、讲述我们自认为是谁的集体选择性记忆。",
-      "summary": "文章借电话这一主题讨论更宏大的历史观：任何事物的严谨历史，都是关于世界如何连接、人如何理解自身的历史。它把电话置于现代心智与社会沟通方式的变迁中，提示技术史也是集体记忆与自我认知的历史。适合想从技术史反观组织沟通的人阅读。",
-      "failureAnalysis": "关键提醒：理解一项技术，不应只看功能，而要看它如何改变连接方式、集体记忆与自我认知。",
+      "selectionReason": "Life-skills match score: 3",
+      "highlight": "我们只需对他人如对自己一般真诚，便能为友谊留下足够的基础。",
+      "summary": "文章借梭罗关于友谊的思考，探讨内向者在坦诚连接中面临的挑战与可能获得的回报。它值得读，是因为把友谊的关键落回自我诚实：我们如何对待自己，会影响我们能否为他人留下真实相处的空间。",
+      "failureAnalysis": "关键启示是：先做到对自己真诚，才可能为友谊留下足够的基础。",
       "summarySource": "deepseek",
-      "sourceExcerpt": "Every great book is a kaleidoscope through which the author shines the spotlight of their subject to reveal the spectrum of what it means to be human. Every great writer, in telling the story of any one thing, tells the story of everything — of how things connect to make a world. This is especially true of history books: The history of anything, rigorously told, is the history of everything, because history is the collective selective memory by which we look back on the facts and events of our lives to tell the story of who and what we think… read article",
+      "sourceExcerpt": "\"We only need to be as true to others as we are to ourselves that there may be ground enough for friendship.\"",
       "translations": {
         "zh": {
-          "title": "意识在呼叫：电话如何重塑现代心智与社会有机体的神经系统",
-          "highlight": "任何事物的历史，只要严谨讲述，就是一切事物的历史，因为历史是我们回望生活、讲述我们自认为是谁的集体选择性记忆。",
-          "summary": "文章借电话这一主题讨论更宏大的历史观：任何事物的严谨历史，都是关于世界如何连接、人如何理解自身的历史。它把电话置于现代心智与社会沟通方式的变迁中，提示技术史也是集体记忆与自我认知的历史。适合想从技术史反观组织沟通的人阅读。",
-          "failureAnalysis": "关键提醒：理解一项技术，不应只看功能，而要看它如何改变连接方式、集体记忆与自我认知。"
+          "title": "内向者的友谊野外指南：梭罗论坦诚连接的挑战与回报",
+          "highlight": "我们只需对他人如对自己一般真诚，便能为友谊留下足够的基础。",
+          "summary": "文章借梭罗关于友谊的思考，探讨内向者在坦诚连接中面临的挑战与可能获得的回报。它值得读，是因为把友谊的关键落回自我诚实：我们如何对待自己，会影响我们能否为他人留下真实相处的空间。",
+          "failureAnalysis": "关键启示是：先做到对自己真诚，才可能为友谊留下足够的基础。"
         },
         "en": {
-          "highlight": "The history of anything, rigorously told, is the history of everything, because history is our collective selective memory.",
-          "summary": "Using the telephone as its lens, the article argues that a rigorous history of any one thing is really a history of how the world connects and how people understand themselves. It frames technology as part of the collective memory and self-image through which modern minds and social communication are shaped. It is worth reading for anyone who wants to see organizational communication through the lens of technological history.",
-          "failureAnalysis": "Key takeaway: to understand a technology, look beyond its functions to how it changes connection, collective memory, and self-understanding.",
-          "title": "Consciousness Calling: How the Telephone Rewired the Modern Mind and the Social Organism's Nervous System"
+          "highlight": "We only need to be as true to others as we are to ourselves that there may be ground enough for friendship.",
+          "summary": "Drawing on Thoreau’s reflections on friendship, the article explores the challenges and rewards introverts face in candid connection. It is worth reading because it grounds friendship in self-honesty: how we treat ourselves shapes whether we leave room for genuine connection with others.",
+          "failureAnalysis": "The key takeaway: being true to ourselves is the precondition for leaving enough ground for friendship.",
+          "title": "An Introvert’s Field Guide to Friendship: Thoreau on the Challenges and Rewards of Candid Connection"
         }
       }
     },
     {
-      "id": "life-18817317dab142d38bb5e54b023bce1e",
-      "category": "international",
-      "title": "The roots weaver",
-      "source": "Aeon",
-      "url": "https://aeon.co/videos/dexterity-yields-beauty-in-the-ancient-indigenous-art-of-grass-weaving",
-      "publishedAt": "2026-12-07T11:01:00.0000000+00:00",
-      "scoreLabel": "Life-skills RSS source",
-      "selectionReason": "Life-skills match score: 0",
-      "highlight": "普通草叶在这位原住民艺术家耐心而娴熟的双手下化作艺术品。",
-      "summary": "Aeon 视频呈现一位原住民艺术家如何以耐心和娴熟手艺，把普通草叶编织成艺术品。它让人看到传统技艺中时间、手感与专注的价值，也提示日常材料经由技艺可以转化为美。",
-      "failureAnalysis": "关键启示：耐心与手艺能把寻常材料转化为美，传统技艺的价值值得被看见。",
-      "summarySource": "deepseek",
-      "sourceExcerpt": "Ordinary blades of grass are transformed into works of art in the patient and skilled hands of this Indigenous artist - by Aeon Video Watch on Aeon",
-      "translations": {
-        "zh": {
-          "title": "根脉编织者",
-          "highlight": "普通草叶在这位原住民艺术家耐心而娴熟的双手下化作艺术品。",
-          "summary": "Aeon 视频呈现一位原住民艺术家如何以耐心和娴熟手艺，把普通草叶编织成艺术品。它让人看到传统技艺中时间、手感与专注的价值，也提示日常材料经由技艺可以转化为美。",
-          "failureAnalysis": "关键启示：耐心与手艺能把寻常材料转化为美，传统技艺的价值值得被看见。"
-        },
-        "en": {
-          "highlight": "Ordinary blades of grass are transformed into works of art in the patient and skilled hands of this Indigenous artist.",
-          "summary": "An Aeon video shows how an Indigenous artist turns ordinary blades of grass into works of art through patience and skilled handwork. It highlights the value of time, touch and focus in traditional craft, and reminds us that everyday materials can become beautiful through skill.",
-          "failureAnalysis": "The key takeaway is that patience and practiced skill can turn ordinary material into art, and traditional craft deserves attention.",
-          "title": "The Roots Weaver"
-        }
-      }
-    },
-    {
-      "id": "paper-2612.07192",
+      "id": "paper-2612.06449",
       "category": "paper",
-      "title": "Zero-Shot Brain-to-Image Retrieval",
+      "title": "Spike tracking tunes a low-bandwidth analog feature for intracortical brain-computer interfaces",
       "source": "arXiv",
-      "url": "https://arxiv.org/pdf/2612.07192v1.pdf",
-      "abstractUrl": "https://arxiv.org/abs/2612.07192",
-      "publishedAt": "2026-12-04T10:00:51.0000000Z",
+      "url": "https://arxiv.org/pdf/2612.06449v1.pdf",
+      "abstractUrl": "https://arxiv.org/abs/2612.06449",
+      "publishedAt": "2026-12-03T19:21:19.0000000Z",
       "scoreLabel": "Quality 28/100 + topic fit 30/30",
       "recommendationScore": 83,
       "selectionReason": "Open full-text paper; topic brain_computer_interface; quality signal passed; application scenario is clear.",
@@ -234,21 +234,21 @@
         "implementation": "具体实现：先看输入数据，再看核心模型或装置，最后看实验验证结果。",
         "applications": "应用途径：优先关注医疗辅助、工业系统、智能硬件、能源设备等可落地方向。",
         "technicalTerms": [
-          "关键技术词：保留原论文术语，并用白话解释其作用。"
+          "SNN：模仿神经脉冲时序的神经网络。"
         ],
         "whySelected": "Open full-text paper; topic brain_computer_interface; quality signal passed; application scenario is clear."
       },
-      "highlight": "脑到图像解码旨在从神经活动中重建或检索视觉刺激，并推动脑机接口发展。",
-      "summary": "脑到图像解码旨在从神经活动中重建或检索视觉刺激，可帮助理解大脑如何编码视觉信息并推进脑机接口。该文研究零样本脑到图像检索，摘要指出多数现有方法需为每个受试者单独训练模型，或采用跨受试者训练。",
-      "failureAnalysis": "所给摘要文本在介绍现有方法时被截断，未提供具体方法、数据规模或实验结果，因此无法核验零样本检索的实际效果与泛化边界。",
+      "highlight": "脉冲追踪调节皮层内脑机接口的低带宽模拟特征，论文围绕这一主题展开。",
+      "summary": "该论文题为《Spike tracking tunes a low-bandwidth analog feature for intracortical brain-computer interfaces》，来自arXiv，作者包括Peicheng Wu、Mohammad Moulod和Lin Du。作者单位涉及俄亥俄州立大学生物医学工程系与神经外科系。标题显示研究聚焦皮层内脑机接口中的脉冲追踪与低带宽模拟特征调节。",
+      "failureAnalysis": "所给材料仅包含标题与作者单位，缺少方法、数据和结果，无法评估脉冲追踪的实际效果与证据强度。",
       "summarySource": "deepseek",
-      "sourceExcerpt": "Zero-Shot Brain-to-Image Retrieval Ester Riccardi1, Benedetta Liberatori1, Nicola Dall’ Asen2, Alix Lamouroux1, Roberto Bottini1, Paolo Rota1 1University of Trento, 2SB Intuitions Brain-to-image decoding seeks to reconstruct or retrieve visual stimuli from neural activity, provid- ing insight into how the brain encodes visual information and enabling advances in brain-computer interfaces. Most existing brain-to-image retrieval methods either train a separate model for each subject or train across subjects before fine-tuning on new individuals, which limits scalability. Few-shot methods relax this constraint, reducing the amount of data needed, but still rely on samples from each unseen subject.",
+      "sourceExcerpt": "Spike tracking tunes a low-bandwidth analog feature for intracortical brain–computer interfaces Peicheng Wu1, Mohammad Moulod 2, Lin Du 1,2* 1*Department of Biomedical Engineering, The Ohio State University, 2255 Kenny Road, Columbus, 43210, OH, USA. 2Department of Neurological Surgery, The Ohio State University, 2255 Kenny Road, Columbus, 43210, OH, USA. *Corresponding author(s).",
       "translations": {
         "zh": {
-          "title": "零样本脑到图像检索",
-          "highlight": "脑到图像解码旨在从神经活动中重建或检索视觉刺激，并推动脑机接口发展。",
-          "summary": "脑到图像解码旨在从神经活动中重建或检索视觉刺激，可帮助理解大脑如何编码视觉信息并推进脑机接口。该文研究零样本脑到图像检索，摘要指出多数现有方法需为每个受试者单独训练模型，或采用跨受试者训练。",
-          "failureAnalysis": "所给摘要文本在介绍现有方法时被截断，未提供具体方法、数据规模或实验结果，因此无法核验零样本检索的实际效果与泛化边界。",
+          "title": "脉冲追踪调节皮层内脑机接口低带宽模拟特征",
+          "highlight": "脉冲追踪调节皮层内脑机接口的低带宽模拟特征，论文围绕这一主题展开。",
+          "summary": "该论文题为《Spike tracking tunes a low-bandwidth analog feature for intracortical brain-computer interfaces》，来自arXiv，作者包括Peicheng Wu、Mohammad Moulod和Lin Du。作者单位涉及俄亥俄州立大学生物医学工程系与神经外科系。标题显示研究聚焦皮层内脑机接口中的脉冲追踪与低带宽模拟特征调节。",
+          "failureAnalysis": "所给材料仅包含标题与作者单位，缺少方法、数据和结果，无法评估脉冲追踪的实际效果与证据强度。",
           "paperCard": {
             "problem": "解决的问题：这篇论文试图把 brain_computer_interface 方向的研究推进到更可用的场景。",
             "method": "解决方式：基于完整可读内容，概括它用什么模型、材料或系统流程解决问题。",
@@ -257,16 +257,16 @@
             "implementation": "具体实现：先看输入数据，再看核心模型或装置，最后看实验验证结果。",
             "applications": "应用途径：优先关注医疗辅助、工业系统、智能硬件、能源设备等可落地方向。",
             "technicalTerms": [
-              "关键技术词：保留原论文术语，并用白话解释其作用。"
+              "SNN：模仿神经脉冲时序的神经网络。"
             ],
             "whySelected": "Open full-text paper; topic brain_computer_interface; quality signal passed; application scenario is clear."
           }
         },
         "en": {
-          "title": "Zero-Shot Brain-to-Image Retrieval",
-          "highlight": "Brain-to-image decoding seeks to reconstruct or retrieve visual stimuli from neural activity, offering insight into visual encoding and enabling brain-computer interface advances.",
-          "summary": "Brain-to-image decoding seeks to reconstruct or retrieve visual stimuli from neural activity, helping reveal how the brain encodes visual information and supporting brain-computer interfaces. This paper addresses zero-shot brain-to-image retrieval, and its abstract notes that most existing retrieval methods either train a separate model per subject or train across subjects.",
-          "failureAnalysis": "The supplied abstract is truncated while describing existing methods and gives no proposed method, dataset scale, or experimental results, so the actual zero-shot retrieval performance and generalization limits cannot be verified.",
+          "title": "Spike tracking tunes a low-bandwidth analog feature for intracortical brain-computer interfaces",
+          "highlight": "Spike tracking tunes a low-bandwidth analog feature for intracortical brain-computer interfaces, according to the paper's title.",
+          "summary": "The paper is titled “Spike tracking tunes a low-bandwidth analog feature for intracortical brain-computer interfaces” and is listed on arXiv. Its authors are Peicheng Wu, Mohammad Moulod, and Lin Du, with affiliations at The Ohio State University. The title indicates a focus on tuning a low-bandwidth analog feature for intracortical brain-computer interfaces.",
+          "failureAnalysis": "The supplied material contains only the title and author affiliations, with no methods, data, or results; therefore, the study’s actual findings and evidence strength cannot be assessed.",
           "paperCard": {
             "problem": "Problem: use the paper card to identify the practical problem before judging the technique.",
             "method": "Method: read the model, material, device, or system workflow as the proposed solution.",
@@ -275,7 +275,7 @@
             "implementation": "Implementation: check the input data, core model or device, and validation results.",
             "applications": "Applications: look for realistic use in healthcare, industrial systems, smart hardware, or energy devices.",
             "technicalTerms": [
-              "关键技术词：保留原论文术语，并用白话解释其作用。"
+              "SNN：模仿神经脉冲时序的神经网络。"
             ],
             "whySelected": "Open full-text paper; topic brain_computer_interface; quality signal passed; application scenario is clear."
           }
@@ -283,47 +283,43 @@
       }
     },
     {
-      "id": "ai-github-1405248424",
+      "id": "ai-feed-923990ab40fe496dbed6b008cc210c6a",
       "category": "ai",
-      "title": "masonmosen/muse-video-prompt-skill",
-      "source": "GitHub Search",
-      "url": "https://github.com/masonmosen/muse-video-prompt-skill",
+      "title": "Earshot: speech to text that stays on your device",
+      "source": "Simon Willison",
+      "url": "https://simonwillison.net/2026/Dec/8/earshot/",
       "abstractUrl": null,
-      "publishedAt": "2026-10-05T06:23:09.0000000Z",
-      "scoreLabel": "GitHub 654 stars",
-      "aiArticleType": "application_innovation",
+      "publishedAt": "2026-12-08T22:38:00.0000000Z",
+      "scoreLabel": "Curated engineering feed",
+      "aiArticleType": "concept_explanation",
       "evidenceAnchors": [
         {
-          "label": "GitHub",
+          "label": "Demo",
           "kind": "primary"
-        },
-        {
-          "label": "Community signal",
-          "kind": "secondary"
         }
       ],
-      "evidenceLabel": "GitHub + Community signal",
+      "evidenceLabel": "Demo",
       "hasPrimaryAnchor": true,
-      "requiresRiskAnalysis": true,
-      "selectionReason": "AI source passed freshness and evidence-chain gate: GitHub + Community signal",
-      "summary": "该 GitHub 项目提供一套面向 Muse 内置视频生成的提示词工程工作流，覆盖六部分提示词模板、生成、多段拼接和抽帧验证。项目获得 654 星且有近期公开活动，适合观察 AI 视频生成如何从单次提示词走向可复用的生产流程。",
-      "failureAnalysis": "这类提示词工作流的价值高度依赖底层视频模型能力，模型升级或接口变化可能让模板迅速过时。多段拼接和抽帧验证会增加工程与人工校验成本，若成品稳定性不足，用户可能只把它当一次性技巧，而非长期工具。项目当前只有星标和公开活动信号，缺少对真实用户留存、生成质量与商业闭环的验证，容易被平台内置功能或更通用工作流替代。",
-      "aiSelectionScore": 654,
-      "highlight": "Muse 内置视频提示词实战：写提示词 → 生成 → 拼长片 → 抽帧验证。",
+      "requiresRiskAnalysis": false,
+      "selectionReason": "AI source passed freshness and evidence-chain gate: Demo",
+      "summary": "作者此前已让 Cohere 的转录模型在 Mac 上实现实时转写，但 933MB 的体积对浏览器 WebAssembly 来说太重。Robert Wittams 借助 AI 编码工具把模型转成 ONNX 并做4位量化，压到约290MB，做出了可在浏览器直接运行的在线演示，并在 iPhone 的 Mobile Safari 上成功实时转录。它的意义在于展示端侧、本地化语音识别已经实用：音频不必上传云端，隐私与延迟都更好。",
+      "failureAnalysis": "真正的门槛往往不在模型本身，而在工程层面的格式转换与量化压缩——同一模型换个体积就能从「跑不动」变成「手机浏览器也能跑」。对非技术决策者来说，这意味着本地化 AI 能力的成本与可行性，比想象中更快下探。",
+      "aiSelectionScore": 100,
+      "highlight": "把模型量化到4位后体积从933MB降到约290MB，于是它在浏览器里跑起了实时转录，甚至能在iPhone的Safari中运行。",
       "summarySource": "deepseek",
-      "sourceExcerpt": "GitHub repository with 654 stars and recent public activity. Description: Prompt engineering workflow skill for Muse built-in video generation (Muse Video): six-part prompt templates → generation → multi-segment stitching → frame verification. Muse 内置视频提示词实战：写提示词 → 生成 → 拼长片 → 抽帧验证。",
+      "sourceExcerpt": "Earshot: speech to text that stays on your device I wrote about Cohere Transcript 2 Nano yesterday, and how I was able to get it working for real time transcription on my Mac. That model is still 933MB though, so too big to comfortably run in WebAssembly in a browser... Robert Wittams used Opus 5.5 to help port the model to ONNX and quantiz it to 4 bits, reducing it in size to ~290 MB.",
       "translations": {
         "zh": {
-          "title": "Muse 内置视频生成的六段式提示词实战技能",
-          "highlight": "Muse 内置视频提示词实战：写提示词 → 生成 → 拼长片 → 抽帧验证。",
-          "summary": "该 GitHub 项目提供一套面向 Muse 内置视频生成的提示词工程工作流，覆盖六部分提示词模板、生成、多段拼接和抽帧验证。项目获得 654 星且有近期公开活动，适合观察 AI 视频生成如何从单次提示词走向可复用的生产流程。",
-          "failureAnalysis": "这类提示词工作流的价值高度依赖底层视频模型能力，模型升级或接口变化可能让模板迅速过时。多段拼接和抽帧验证会增加工程与人工校验成本，若成品稳定性不足，用户可能只把它当一次性技巧，而非长期工具。项目当前只有星标和公开活动信号，缺少对真实用户留存、生成质量与商业闭环的验证，容易被平台内置功能或更通用工作流替代。"
+          "title": "Earshot：留在你设备上的语音转文字",
+          "highlight": "把模型量化到4位后体积从933MB降到约290MB，于是它在浏览器里跑起了实时转录，甚至能在iPhone的Safari中运行。",
+          "summary": "作者此前已让 Cohere 的转录模型在 Mac 上实现实时转写，但 933MB 的体积对浏览器 WebAssembly 来说太重。Robert Wittams 借助 AI 编码工具把模型转成 ONNX 并做4位量化，压到约290MB，做出了可在浏览器直接运行的在线演示，并在 iPhone 的 Mobile Safari 上成功实时转录。它的意义在于展示端侧、本地化语音识别已经实用：音频不必上传云端，隐私与延迟都更好。",
+          "failureAnalysis": "真正的门槛往往不在模型本身，而在工程层面的格式转换与量化压缩——同一模型换个体积就能从「跑不动」变成「手机浏览器也能跑」。对非技术决策者来说，这意味着本地化 AI 能力的成本与可行性，比想象中更快下探。"
         },
         "en": {
-          "highlight": "Muse built-in video prompt practice: write prompts → generate → stitch long videos → extract frames for verification.",
-          "summary": "This GitHub repository offers a prompt-engineering workflow for Muse’s built-in video generation, covering six-part prompt templates, generation, multi-segment stitching, and frame verification. With 654 stars and recent public activity, it is worth reading as an example of AI video generation moving from one-off prompts toward a reusable production process.",
-          "failureAnalysis": "The workflow depends heavily on the underlying video model, so model or API changes can make templates obsolete, while stitching and frame checks add engineering and manual validation cost. Star count and public activity alone do not prove retention, output stability, or a commercial path, leaving it exposed to platform-native or more general workflow alternatives.",
-          "title": "Muse Video Prompt Skill: Six-Part Templates and Long-Form Verification"
+          "highlight": "Quantized to 4 bits, the model shrank from 933MB to about 290MB, and it then ran real-time transcription in a browser—even in Mobile Safari on an iPhone.",
+          "summary": "The author had already gotten Cohere's transcription model working for real-time transcription on a Mac, but at 933MB it was too large to run comfortably in browser WebAssembly. Robert Wittams used an AI coding agent to port the model to ONNX and quantize it to 4 bits, cutting it to roughly 290MB, and built a Hugging Face Spaces demo that successfully transcribed speech in real time—including in Mobile Safari on an iPhone. It matters because on-device speech recognition is becoming practical: audio never leaves the device, improving privacy and latency.",
+          "failureAnalysis": "The real barrier is usually engineering—format conversion and quantization—not the model itself; the same model becomes runnable in a phone browser once it is small enough. For non-technical decision makers, the cost and feasibility of local, on-device AI are dropping faster than expected.",
+          "title": "Earshot: Speech-to-Text That Stays on Your Device"
         }
       }
     }
