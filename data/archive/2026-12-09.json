@@ -1,0 +1,322 @@
+{
+  "issueDate": "2026-12-09",
+  "updateStatus": "complete",
+  "contentFingerprint": "b4fee5f3520ed34552a0d647801e5d11fd50623663705ae8aec337ce05d14250",
+  "notes": [
+    "Real news view counts are usually not public; this version uses open RSS sources and avoids paywalled links.",
+    "Add comma-separated RSS URLs to NEWS_FEED_URLS in .env.local to include TLDR-style newsletters or other readable feeds.",
+    "AI items must pass freshness and evidence-chain gates; application items need at least two anchors with one primary anchor.",
+    "First-read summaries and AI application risk analysis use DeepSeek only, not GPT; traceable source extracts are used when DeepSeek is unavailable."
+  ],
+  "articles": [
+    {
+      "id": "news-e954e0d2ff2542e19e0f3fbf71989039",
+      "category": "domestic",
+      "title": "勇毅前行开新局——2026年中国经济回望丨关山万重 一路向前",
+      "source": "中国新闻网财经",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-10/10745989.shtml",
+      "publishedAt": "2026-12-10T03:29:57.0000000+00:00",
+      "scoreLabel": "Official RSS source",
+      "selectionReason": "Domestic priority: 5",
+      "highlight": "统筹发展和安全，以历史主动精神克难关、战风险、迎挑战，集中力量办好自己的事，推动中国经济持续向新向优向好发展。",
+      "summary": "公开摘要显示，2026年是“十五五”开局之年，外部环境风高浪急、不确定性上升，国内经济发展也面临诸多挑战。内容强调党中央统筹发展和安全，以历史主动精神应对风险挑战，集中力量办好自己的事，推动经济向新向优向好。对非技术管理者而言，这有助于把握官方对年度经济形势和政策取向的权威表述。",
+      "failureAnalysis": "关键看点是“统筹发展和安全”与“集中力量办好自己的事”的政策主线；阅读时应关注后续权威发布中的具体经济指标与政策落地信息，而非仅凭宏观表述判断。",
+      "summarySource": "deepseek",
+      "sourceExcerpt": "2026年是“十五五”开局之年。外部环境风高浪急，不确定性上升，国内经济发展也面临诸多挑战。以习近平同志为核心的党中央统筹把握中华民族伟大复兴战略全局和世界百年未有之大变局，统筹发展和安全，以历史主动精神克难关、战风险、迎挑战，集中力量办好自己的事，推动中国经济持续向新向优向好发展。",
+      "translations": {
+        "zh": {
+          "title": "勇毅前行开新局——2026年中国经济回望",
+          "highlight": "统筹发展和安全，以历史主动精神克难关、战风险、迎挑战，集中力量办好自己的事，推动中国经济持续向新向优向好发展。",
+          "summary": "公开摘要显示，2026年是“十五五”开局之年，外部环境风高浪急、不确定性上升，国内经济发展也面临诸多挑战。内容强调党中央统筹发展和安全，以历史主动精神应对风险挑战，集中力量办好自己的事，推动经济向新向优向好。对非技术管理者而言，这有助于把握官方对年度经济形势和政策取向的权威表述。",
+          "failureAnalysis": "关键看点是“统筹发展和安全”与“集中力量办好自己的事”的政策主线；阅读时应关注后续权威发布中的具体经济指标与政策落地信息，而非仅凭宏观表述判断。"
+        },
+        "en": {
+          "highlight": "Coordinating development and security, meeting difficulties and risks with historical initiative, and focusing on our own affairs, China is pushing its economy toward new and better development.",
+          "summary": "According to the provided public summary, 2026 is the first year of the 15th Five-Year Plan, with a turbulent external environment, rising uncertainty, and domestic economic challenges. It says the Party Central Committee coordinates development and security, responds to risks with historical initiative, and focuses on managing China's own affairs to promote sustained economic improvement. For non-technical leaders, it offers an authoritative official framing of the year's economic situation and policy direction.",
+          "failureAnalysis": "The key takeaway is the policy line of coordinating development and security and focusing on one's own affairs; readers should watch later authoritative releases for concrete indicators and implementation details rather than infer from broad macro language alone.",
+          "title": "Forging Ahead to Open a New Chapter: A Look Back at China's Economy in 2026"
+        }
+      }
+    },
+    {
+      "id": "news-ec1104fea3784696b126aaa2dae56d9f",
+      "category": "domestic",
+      "title": "一线调研丨拆掉旧门槛 立起新规则 浙江26把锁的“破”与“立”",
+      "source": "中国新闻网社会",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-10/10746033.shtml",
+      "publishedAt": "2026-12-10T03:20:40.0000000+00:00",
+      "scoreLabel": "Official RSS source",
+      "selectionReason": "Domestic priority: 5",
+      "highlight": "长期以来，省内不同地域和部门招投标领域的交易平台多达26个。不久前，浙江将这26个招投标交易平台整合为一个。",
+      "summary": "文章介绍浙江把分散在不同地域和部门的26个招投标交易平台合并为全省统一平台，并追问“为什么要26合1、26个平台有哪些问题”。背景是国家在建设全国统一大市场时明确要求规范政府采购和招标投标、加强对中标结果公平性审查，而浙江民营经济发达、招投标需求旺盛。值得读的地方在于，它提供了一个观察“拆门槛、立新规”如何落到具体交易环节的样本。",
+      "failureAnalysis": "关键看点不在“26变1”这个数字，而在于统一平台后规则是否真正统一、中标结果公平性审查能否落地；平台合并本身不等于交易成本下降，需要看后续运行效果。",
+      "summarySource": "deepseek",
+      "sourceExcerpt": "招投标是企业参与市场竞争的重要渠道，在纵深推进全国统一大市场建设中，国家就明确要求“规范政府采购和招标投标，加强对中标结果的公平性审查”。民营经济发达的浙江省，市场经济活跃，招投标需求旺盛。长期以来，省内不同地域和部门招投标领域的交易平台多达26个。不久前，浙江将这26个招投标交易平台整合为一个，正式启用全省统一招投标交易平台。为什么要26合1？26个平台有哪些问题？来看记者在浙江的调研。",
+      "translations": {
+        "zh": {
+          "title": "浙江26个招投标交易平台整合为全省统一平台",
+          "highlight": "长期以来，省内不同地域和部门招投标领域的交易平台多达26个。不久前，浙江将这26个招投标交易平台整合为一个。",
+          "summary": "文章介绍浙江把分散在不同地域和部门的26个招投标交易平台合并为全省统一平台，并追问“为什么要26合1、26个平台有哪些问题”。背景是国家在建设全国统一大市场时明确要求规范政府采购和招标投标、加强对中标结果公平性审查，而浙江民营经济发达、招投标需求旺盛。值得读的地方在于，它提供了一个观察“拆门槛、立新规”如何落到具体交易环节的样本。",
+          "failureAnalysis": "关键看点不在“26变1”这个数字，而在于统一平台后规则是否真正统一、中标结果公平性审查能否落地；平台合并本身不等于交易成本下降，需要看后续运行效果。"
+        },
+        "en": {
+          "highlight": "For a long time, the province had as many as 26 trading platforms for bidding and tendering across different regions and departments. Not long ago, Zhejiang merged these 26 platforms into one.",
+          "summary": "The article reports that Zhejiang consolidated 26 bidding and tendering platforms scattered across regions and departments into a single provincial platform, and asks why the merger was needed and what problems the 26 platforms had. It sits against a national push to unify the market, which requires standardizing government procurement and bidding and strengthening fairness reviews of award results, in a province with a vigorous private economy and heavy bidding demand. It is worth reading as a concrete case of how removing old thresholds and setting new rules plays out at the transaction level.",
+          "failureAnalysis": "The real test is not the number dropping from 26 to one, but whether rules are genuinely unified and fairness reviews of award results actually take hold; consolidation alone does not guarantee lower transaction costs, so performance under operation matters.",
+          "title": "Zhejiang Merges 26 Bidding and Tendering Platforms Into One Provincial Platform"
+        }
+      }
+    },
+    {
+      "id": "news-74902203f3124f4885c7d27e0a240c11",
+      "category": "domestic",
+      "title": "轰-6K飞行员穆特发·艾利：装备不等人 飞行员要适应新变化",
+      "source": "中国新闻网国内",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-10/10746083.shtml",
+      "publishedAt": "2026-12-10T05:25:49.0000000+00:00",
+      "scoreLabel": "Official RSS source",
+      "selectionReason": "Domestic priority: 3",
+      "highlight": "空军飞行员要多学习前沿知识，时刻做好准备，因为装备不等人，它会一直更新。",
+      "summary": "文章报道，第十六届中国国际航空航天博览会在珠海举行，中国空军首位维吾尔族轰-6K飞行员穆特发·艾利接受中新社专访。他表示，飞行员要多学习前沿知识、时刻做好准备，因为装备会不断更新、不会等人。这段表态值得关注，因为它直接呈现了装备迭代对飞行员学习和适应能力的要求。",
+      "failureAnalysis": "关键启示是：装备更新会持续发生，人的学习与训练必须提前跟进；管理上应为能力更新预留时间和机制。",
+      "summarySource": "deepseek",
+      "sourceExcerpt": "中新社广东珠海12月10日电 (李纯 刘梦青)第十六届中国国际航空航天博览会正在珠海举行。中国空军首位维吾尔族轰-6K飞行员穆特发·艾利在航展期间接受中新社记者专访时表示，空军飞行员要多学习前沿知识，时刻做好准备，“因为装备不等人，它会一直更新”。",
+      "translations": {
+        "zh": {
+          "title": "首位维吾尔族轰-6K飞行员：装备不等人，飞行员要适应新变化",
+          "highlight": "空军飞行员要多学习前沿知识，时刻做好准备，因为装备不等人，它会一直更新。",
+          "summary": "文章报道，第十六届中国国际航空航天博览会在珠海举行，中国空军首位维吾尔族轰-6K飞行员穆特发·艾利接受中新社专访。他表示，飞行员要多学习前沿知识、时刻做好准备，因为装备会不断更新、不会等人。这段表态值得关注，因为它直接呈现了装备迭代对飞行员学习和适应能力的要求。",
+          "failureAnalysis": "关键启示是：装备更新会持续发生，人的学习与训练必须提前跟进；管理上应为能力更新预留时间和机制。"
+        },
+        "en": {
+          "highlight": "Air Force pilots should learn frontier knowledge and stay ready, because equipment waits for no one and will keep updating.",
+          "summary": "The article reports that the 16th China International Aviation and Aerospace Exhibition is being held in Zhuhai, where Mu Te Fa Ai Li, the Chinese Air Force’s first Uyghur H-6K pilot, gave an interview to China News Service. He said pilots must learn frontier knowledge and stay prepared because equipment keeps updating and waits for no one. The remark is worth reading because it shows how equipment iteration raises demands on pilots’ learning and adaptability.",
+          "failureAnalysis": "The key takeaway is that equipment upgrades will continue, so learning and training must move ahead; management should reserve time and mechanisms for capability renewal.",
+          "title": "First Uyghur H-6K Pilot: Equipment Waits for No One, Aviators Must Adapt"
+        }
+      }
+    },
+    {
+      "id": "news-1a6d6bb9d3d847bbb1be58e2f9609c87",
+      "category": "international",
+      "title": "US seismologist was put on ‘secret’ trial in China because he is American, wife says",
+      "source": "The Guardian World",
+      "url": "https://www.theguardian.com/world/2026/dec/10/american-citizen-youlin-chen-secret-trial-china-nuclear-research-trump-xi-jinping-meeting",
+      "publishedAt": "2026-12-10T01:08:08.0000000+00:00",
+      "scoreLabel": "Official RSS source",
+      "selectionReason": "International class: politics",
+      "highlight": "其妻子在周三分享给法新社的声明中说，他于10月20日“接受了一天的秘密审判”。",
+      "summary": "《卫报》报道，美国地震学家尤林·陈研究如何利用地震数据探测地下核试验，其家属证实他仍在中国受审。其妻子称，他于10月20日经历了一天秘密审判；美国曾争取其获释，特朗普与习近平今年两次讨论此案。值得读在于，它把个案、外交交涉和核试验监测这一敏感技术领域放在同一叙事中。",
+      "failureAnalysis": "关键点：涉及敏感技术背景的个案常会被置于外交博弈中观察；阅读时应区分家属说法、媒体报道与官方信息。",
+      "summarySource": "deepseek",
+      "sourceExcerpt": "Trump and Xi have discussed Youlin Chen, who has studied underground nuclear tests, twice this year with the US leader expected to raise his case again at the G20 China has put an American seismologist on trial despite US efforts to secure his release, his family confirmed, a move that comes before President Donald Trump is expected to meet Chinese leader Xi Jinping next week. Youlin Chen , who has researched how to detect underground nuclear tests using seismological data, “had a one-day secret trial” on 20 October, his wife, Yufang Rong, said in a statement shared with AFP on Wednesday.",
+      "translations": {
+        "zh": {
+          "title": "美国地震学家妻子称其在华因美国人身份被“秘密”审判",
+          "highlight": "其妻子在周三分享给法新社的声明中说，他于10月20日“接受了一天的秘密审判”。",
+          "summary": "《卫报》报道，美国地震学家尤林·陈研究如何利用地震数据探测地下核试验，其家属证实他仍在中国受审。其妻子称，他于10月20日经历了一天秘密审判；美国曾争取其获释，特朗普与习近平今年两次讨论此案。值得读在于，它把个案、外交交涉和核试验监测这一敏感技术领域放在同一叙事中。",
+          "failureAnalysis": "关键点：涉及敏感技术背景的个案常会被置于外交博弈中观察；阅读时应区分家属说法、媒体报道与官方信息。"
+        },
+        "en": {
+          "highlight": "His wife said in a statement shared with AFP on Wednesday that he “had a one-day secret trial” on 20 October.",
+          "summary": "The Guardian reports that US seismologist Youlin Chen, who has researched detecting underground nuclear tests with seismological data, has been put on trial in China despite US efforts to secure his release. His wife says he had a one-day secret trial on 20 October, and the case has been discussed twice by Trump and Xi this year. It is worth reading because it connects an individual case with diplomacy and the sensitive field of nuclear-test monitoring.",
+          "failureAnalysis": "Key takeaway: cases involving sensitive technical backgrounds are often viewed through the lens of diplomatic bargaining, so readers should distinguish family statements, media reporting and official information.",
+          "title": "Wife says US seismologist faced ‘secret’ trial in China because he is American"
+        }
+      }
+    },
+    {
+      "id": "news-e8eecce6741b4a73bc35a39a93e00712",
+      "category": "international",
+      "title": "More teetotallers, more trade wars - the woes facing California's wine industry",
+      "source": "BBC Business",
+      "url": "https://www.bbc.co.uk/news/articles/crx20e1vw5gno?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-10T00:00:10.0000000+00:00",
+      "scoreLabel": "Official RSS source",
+      "selectionReason": "International class: finance",
+      "highlight": "加州葡萄酒销量持续下滑，但富有活力的小型生产商仍在增长。",
+      "summary": "BBC Business 报道，加州葡萄酒销量下滑，行业还面临戒酒人群增加和贸易战等压力。不过，一些灵活的小型生产商仍在逆势增长，说明行业内部并非一片黯淡。这有助于理解消费习惯变化与贸易政策如何共同影响一个成熟产业。",
+      "failureAnalysis": "关键点：加州葡萄酒业整体销售承压，但小型生产商的增长提示行业内部存在分化。",
+      "summarySource": "deepseek",
+      "sourceExcerpt": "Sales of the state's wines have been falling, but dynamic smaller producers are still growing.",
+      "translations": {
+        "zh": {
+          "title": "加州葡萄酒业遇困：戒酒者增多与贸易战叠加",
+          "highlight": "加州葡萄酒销量持续下滑，但富有活力的小型生产商仍在增长。",
+          "summary": "BBC Business 报道，加州葡萄酒销量下滑，行业还面临戒酒人群增加和贸易战等压力。不过，一些灵活的小型生产商仍在逆势增长，说明行业内部并非一片黯淡。这有助于理解消费习惯变化与贸易政策如何共同影响一个成熟产业。",
+          "failureAnalysis": "关键点：加州葡萄酒业整体销售承压，但小型生产商的增长提示行业内部存在分化。"
+        },
+        "en": {
+          "highlight": "Sales of California wines have been falling, but dynamic smaller producers are still growing.",
+          "summary": "BBC Business reports that California wine sales are falling, while the industry also faces pressure from more teetotallers and trade wars. Yet some dynamic smaller producers are still growing, suggesting the sector is not uniformly struggling. It is worth reading to see how changing consumer habits and trade policy affect a mature industry.",
+          "failureAnalysis": "Key takeaway: overall sales are under pressure, but growth among smaller producers points to differentiation within the industry.",
+          "title": "California Wine Industry Faces Woes: More Teetotallers and Trade Wars"
+        }
+      }
+    },
+    {
+      "id": "life-bc82ce63b4c44c3a80f0cb534995d1cb",
+      "category": "international",
+      "title": "How to Study for Any Exam",
+      "source": "Scott H Young",
+      "url": "https://www.scotthyoung.com/blog/2026/12/09/how-to-study-for-any-exam/",
+      "publishedAt": "2026-12-09T22:15:55.0000000+00:00",
+      "scoreLabel": "Life-skills RSS source",
+      "selectionReason": "Life-skills match score: 3",
+      "highlight": "我的三步备考策略适用于任何考试，基于研究，并在实践中得到验证。",
+      "summary": "文章给出作者应对任何考试的三步备考策略，并称这套方法有研究依据、经过实践验证。对需要一套可复用备考框架的读者，它值得作为进一步了解的入口。",
+      "failureAnalysis": "关键要点是：先采用可复用的三步框架，再根据具体考试调整，而不是期待一套万能细节。",
+      "summarySource": "deepseek",
+      "sourceExcerpt": "My 3-step strategy for studying for any exam. Research-based and proven in practice. The post How to Study for Any Exam appeared first on Scott H Young .",
+      "translations": {
+        "zh": {
+          "title": "如何为任何考试备考：三步策略",
+          "highlight": "我的三步备考策略适用于任何考试，基于研究，并在实践中得到验证。",
+          "summary": "文章给出作者应对任何考试的三步备考策略，并称这套方法有研究依据、经过实践验证。对需要一套可复用备考框架的读者，它值得作为进一步了解的入口。",
+          "failureAnalysis": "关键要点是：先采用可复用的三步框架，再根据具体考试调整，而不是期待一套万能细节。"
+        },
+        "en": {
+          "highlight": "My three-step strategy for studying for any exam is research-based and proven in practice.",
+          "summary": "The post outlines the author's three-step strategy for preparing for any exam, described as research-based and proven in practice. It is worth reading as a concise entry point for a reusable exam-study framework; the known excerpt does not detail the three steps.",
+          "failureAnalysis": "The practical takeaway is to use the three-step framework as a reusable starting point and adapt it to the specific exam rather than expecting a one-size-fits-all recipe.",
+          "title": "How to Study for Any Exam: A Three-Step Strategy"
+        }
+      }
+    },
+    {
+      "id": "life-ecd629b6c2f6406b9b3f70313eb9a53e",
+      "category": "international",
+      "title": "The Bird That Is Your Life: The Song Sparrow’s Secret to Being Fully Alive",
+      "source": "The Marginalian",
+      "url": "https://www.themarginalian.org/2026/12/08/emily-ogden-bird/",
+      "publishedAt": "2026-12-08T06:37:23.0000000+00:00",
+      "scoreLabel": "Life-skills RSS source",
+      "selectionReason": "Life-skills match score: 2",
+      "highlight": "最大的危险，是僵立河岸，任生命之河从身旁奔涌而过。",
+      "summary": "《大西洋月刊》旗下 The Marginalian 借 Emily Ogden 书写歌带鹀的文字，追问一个压在一切之下的问题：为什么是你？文章认为，面对这个令人不安的追问，唯一可能的回答就是把自己的人生活出来，而不是一直等待。它值得读，是因为它把\"不虚度此生\"这种空泛的劝勉，还原成一个具体而困难的功课：学会停止等待，开始生活。",
+      "failureAnalysis": "核心提醒很朴素却难做到：不要在岸上僵立观望，把时间、心智与爱花在配得上\"你竟然存在\"这一近乎不可能的奇迹之处。判断标准最终不在等待里，而在你实际活出的那份生活里。",
+      "summarySource": "deepseek",
+      "sourceExcerpt": "The great danger is to stand motionless on the bank as the river of your life rushes by. It is not easy, learning how to stop waiting and start living; not easy not to waste your life; not easy knowing whether or not how you spend your time and mind and love is worthy of the improbable fact that you, against the vastly greater odds otherwise, exist. And yet to the unnerving question pulsating beneath everything — Why you?",
+      "translations": {
+        "zh": {
+          "title": "那只鸟就是你的人生：歌带鹀全然活着的秘密",
+          "highlight": "最大的危险，是僵立河岸，任生命之河从身旁奔涌而过。",
+          "summary": "《大西洋月刊》旗下 The Marginalian 借 Emily Ogden 书写歌带鹀的文字，追问一个压在一切之下的问题：为什么是你？文章认为，面对这个令人不安的追问，唯一可能的回答就是把自己的人生活出来，而不是一直等待。它值得读，是因为它把\"不虚度此生\"这种空泛的劝勉，还原成一个具体而困难的功课：学会停止等待，开始生活。",
+          "failureAnalysis": "核心提醒很朴素却难做到：不要在岸上僵立观望，把时间、心智与爱花在配得上\"你竟然存在\"这一近乎不可能的奇迹之处。判断标准最终不在等待里，而在你实际活出的那份生活里。"
+        },
+        "en": {
+          "highlight": "The great danger is to stand motionless on the bank as the river of your life rushes by.",
+          "summary": "The Marginalian draws on Emily Ogden's writing about the song sparrow to press an unnerving question pulsing beneath everything: Why you? The only answer, the piece suggests, is your life actually lived, rather than a life spent waiting. It is worth reading because it turns the vague exhortation not to waste your life into a concrete and difficult task: learning how to stop waiting and start living.",
+          "failureAnalysis": "The practical reminder is simple but hard: don't stand frozen on the bank while time, mind and love pass by, since spending them well is what answers the improbable fact of your existence. The measure lies not in waiting but in the life you actually live.",
+          "title": "The Bird That Is Your Life: The Song Sparrow's Secret to Being Fully Alive"
+        }
+      }
+    },
+    {
+      "id": "paper-2612.13076",
+      "category": "paper",
+      "title": "Impact of the shape parameter on the maximum likelihood estimator of the covariance matrix for the $t$- distributions",
+      "source": "arXiv",
+      "url": "https://arxiv.org/pdf/2612.13076v1.pdf",
+      "abstractUrl": "https://arxiv.org/abs/2612.13076",
+      "publishedAt": "2026-12-08T12:32:58.0000000Z",
+      "scoreLabel": "Quality 28/100 + topic fit 30/30",
+      "recommendationScore": 83,
+      "selectionReason": "Open full-text paper; topic brain_computer_interface; quality signal passed; application scenario is clear.",
+      "paperTopic": "brain_computer_interface",
+      "qualityScore": 28,
+      "readabilityStatus": "open",
+      "paperCard": {
+        "problem": "解决的问题：这篇论文试图把 brain_computer_interface 方向的研究推进到更可用的场景。",
+        "method": "解决方式：基于完整可读内容，概括它用什么模型、材料或系统流程解决问题。",
+        "difference": "不同之处：重点看它是否比旧方法更稳定、更便宜、更准确或更容易部署。",
+        "innovation": "创新点：把技术改进和真实应用目标连接起来，而不是只停留在理论指标。",
+        "implementation": "具体实现：先看输入数据，再看核心模型或装置，最后看实验验证结果。",
+        "applications": "应用途径：优先关注医疗辅助、工业系统、智能硬件、能源设备等可落地方向。",
+        "technicalTerms": [
+          "EEG：把大脑电信号当作输入数据。"
+        ],
+        "whySelected": "Open full-text paper; topic brain_computer_interface; quality signal passed; application scenario is clear."
+      },
+      "highlight": "矩阵变量中心t分布协方差矩阵的最大似然估计受到形状参数影响，该参数控制分布尾部厚度。",
+      "summary": "该文研究R^{p×n}上矩阵变量中心t分布协方差矩阵的最大似然估计，并用形状参数刻画尾部厚度。摘要称核心贡献涉及某一特定情景，但可见文本在此截断，无法核实具体估计性质。对重尾数据建模而言，厘清形状参数如何影响协方差估计具有方法学意义。",
+      "failureAnalysis": "可见源文本仅为摘要开头，核心情景与理论结果均被截断，无法评估估计量的偏差、收敛性或实验支撑。因此只能确认研究主题，不能据此判断该方法的实际优越性。",
+      "summarySource": "deepseek",
+      "sourceExcerpt": "IEEE TRANSACTIONS ON SIGNAL PROCESSING 1 Impact of the shape parameter on the maximum likelihood estimator of the covariance matrix for thet- distributions Imen Ayadi, Florent Bouchard, Fr ´ederic Pascal Abstract—This paper investigates the maximum likelihood estimation (MLE) of the covariance matrix for the matrix- variate centeredt-distribution overR pˆn, an elliptical model with a shape parameter controlling the heaviness of its tails. The central contribution deals with the scenario where the shape parameter is unknown. Instead of performing joint estimation of the covariance matrix and the shape parameter, we propose a plug-in strategy.",
+      "translations": {
+        "zh": {
+          "title": "形状参数对t分布协方差矩阵最大似然估计的影响",
+          "highlight": "矩阵变量中心t分布协方差矩阵的最大似然估计受到形状参数影响，该参数控制分布尾部厚度。",
+          "summary": "该文研究R^{p×n}上矩阵变量中心t分布协方差矩阵的最大似然估计，并用形状参数刻画尾部厚度。摘要称核心贡献涉及某一特定情景，但可见文本在此截断，无法核实具体估计性质。对重尾数据建模而言，厘清形状参数如何影响协方差估计具有方法学意义。",
+          "failureAnalysis": "可见源文本仅为摘要开头，核心情景与理论结果均被截断，无法评估估计量的偏差、收敛性或实验支撑。因此只能确认研究主题，不能据此判断该方法的实际优越性。",
+          "paperCard": {
+            "problem": "解决的问题：这篇论文试图把 brain_computer_interface 方向的研究推进到更可用的场景。",
+            "method": "解决方式：基于完整可读内容，概括它用什么模型、材料或系统流程解决问题。",
+            "difference": "不同之处：重点看它是否比旧方法更稳定、更便宜、更准确或更容易部署。",
+            "innovation": "创新点：把技术改进和真实应用目标连接起来，而不是只停留在理论指标。",
+            "implementation": "具体实现：先看输入数据，再看核心模型或装置，最后看实验验证结果。",
+            "applications": "应用途径：优先关注医疗辅助、工业系统、智能硬件、能源设备等可落地方向。",
+            "technicalTerms": [
+              "EEG：把大脑电信号当作输入数据。"
+            ],
+            "whySelected": "Open full-text paper; topic brain_computer_interface; quality signal passed; application scenario is clear."
+          }
+        },
+        "en": {
+          "title": "Impact of the Shape Parameter on the Maximum Likelihood Estimator of the Covariance Matrix for t-Distributions",
+          "highlight": "The paper studies maximum likelihood estimation of the covariance matrix for the matrix-variate centered t-distribution, examining a shape parameter that controls tail heaviness.",
+          "summary": "The work addresses maximum likelihood estimation of the covariance matrix for the matrix-variate centered t-distribution over R^{p×n}, an elliptical model whose shape parameter governs tail heaviness. Its stated central contribution concerns a particular scenario, but the supplied abstract excerpt is truncated before the details. The topic matters for understanding how tail-weight assumptions affect covariance estimation in heavy-tailed settings.",
+          "failureAnalysis": "Only the opening of the abstract is available, and it cuts off before the core scenario and results are specified. The excerpt therefore supports the research topic but not claims about estimator performance, theory, or experiments.",
+          "paperCard": {
+            "problem": "Problem: use the paper card to identify the practical problem before judging the technique.",
+            "method": "Method: read the model, material, device, or system workflow as the proposed solution.",
+            "difference": "Difference: compare whether it is more stable, cheaper, more accurate, or easier to deploy than older methods.",
+            "innovation": "Innovation: focus on the link between the technical change and a real application goal.",
+            "implementation": "Implementation: check the input data, core model or device, and validation results.",
+            "applications": "Applications: look for realistic use in healthcare, industrial systems, smart hardware, or energy devices.",
+            "technicalTerms": [
+              "EEG：把大脑电信号当作输入数据。"
+            ],
+            "whySelected": "Open full-text paper; topic brain_computer_interface; quality signal passed; application scenario is clear."
+          }
+        }
+      }
+    },
+    {
+      "id": "ai-feed-8ea87fe1fc134e5db8bd79d8513a8ce6",
+      "category": "ai",
+      "title": "[AINews] The Race for the Personal Superintelligence: Muse ~30M MAU, 32% D14 Retention, beating ChatGPT, Muse Charm positive reviews",
+      "source": "Latent Space",
+      "url": "https://latent.space/p/ainews-the-race-for-the-personal-superintelligence-muse-30m-mau-32-d14-retention-beating-chatgpt-mus/",
+      "abstractUrl": null,
+      "publishedAt": "2026-12-10T04:44:23.0000000Z",
+      "scoreLabel": "Curated engineering feed",
+      "aiArticleType": "concept_explanation",
+      "evidenceAnchors": [],
+      "evidenceLabel": "No clear evidence",
+      "hasPrimaryAnchor": false,
+      "requiresRiskAnalysis": false,
+      "selectionReason": "AI source passed freshness and evidence-chain gate: No clear evidence",
+      "summary": "这条内容把 Muse 放进“个人超级智能”竞赛：它以约 3000 万月活、32% 的 D14 留存和关于 Muse Charm 的正面评价，被拿来与 ChatGPT 比较。已知内容还提到，分享这些数据的投资人让 Instinct 叫了拖车，但仅给出这一线索，未展开完整数据背景。对非技术读者而言，值得关注的是留存指标如何成为观察 AI 助手产品力的关键角度。",
+      "failureAnalysis": "关键启示是：对 AI 助手而言，D14 留存比单纯用户数更能反映真实使用黏性；但这类由投资人转述的竞争数据仍需回到统计口径与来源核验。",
+      "aiSelectionScore": 100,
+      "highlight": "Muse 以约 3000 万月活和 32% 的 D14 留存领先，并被描述为在留存上胜过 ChatGPT。",
+      "summarySource": "deepseek",
+      "sourceExcerpt": "December 9, 2026 — Muse leads on retention? The investor who shared the numbers had Instinct call the tow truck.",
+      "translations": {
+        "zh": {
+          "title": "个人超级智能竞赛：Muse 月活约 3000 万、D14 留存 32%，称在留存上胜过 ChatGPT",
+          "highlight": "Muse 以约 3000 万月活和 32% 的 D14 留存领先，并被描述为在留存上胜过 ChatGPT。",
+          "summary": "这条内容把 Muse 放进“个人超级智能”竞赛：它以约 3000 万月活、32% 的 D14 留存和关于 Muse Charm 的正面评价，被拿来与 ChatGPT 比较。已知内容还提到，分享这些数据的投资人让 Instinct 叫了拖车，但仅给出这一线索，未展开完整数据背景。对非技术读者而言，值得关注的是留存指标如何成为观察 AI 助手产品力的关键角度。",
+          "failureAnalysis": "关键启示是：对 AI 助手而言，D14 留存比单纯用户数更能反映真实使用黏性；但这类由投资人转述的竞争数据仍需回到统计口径与来源核验。"
+        },
+        "en": {
+          "highlight": "December 9, 2026 — Muse leads on retention? The investor who shared the numbers had Instinct call the tow truck.",
+          "summary": "This item frames Muse within the race for personal superintelligence, citing roughly 30M MAU, 32% D14 retention, positive reviews for Muse Charm, and a comparison with ChatGPT on retention. The known excerpt also says the investor who shared the numbers had Instinct call the tow truck, without giving fuller context. It is worth reading for how retention is treated as a key signal of AI assistant product strength.",
+          "failureAnalysis": "The key takeaway is that D14 retention can reveal stickiness better than headline user counts alone, but investor-shared competitive metrics still need verification of definitions and sourcing.",
+          "title": "The Race for Personal Superintelligence: Muse at ~30M MAU, 32% D14 Retention, Said to Beat ChatGPT on Retention"
+        }
+      }
+    }
+  ]
+}
