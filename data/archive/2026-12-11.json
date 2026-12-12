@@ -1,0 +1,322 @@
+{
+  "issueDate": "2026-12-11",
+  "updateStatus": "complete",
+  "contentFingerprint": "f3a114d12d1659ebe51bef03ac88878dfa223a9b9e2e8186a308032a85a937df",
+  "notes": [
+    "Real news view counts are usually not public; this version uses open RSS sources and avoids paywalled links.",
+    "Add comma-separated RSS URLs to NEWS_FEED_URLS in .env.local to include TLDR-style newsletters or other readable feeds.",
+    "AI items must pass freshness and evidence-chain gates; application items need at least two anchors with one primary anchor.",
+    "First-read summaries and AI application risk analysis use DeepSeek only, not GPT; traceable source extracts are used when DeepSeek is unavailable."
+  ],
+  "articles": [
+    {
+      "id": "news-d690014bc22a4252949bd9da1d4d6f9c",
+      "category": "domestic",
+      "title": "经参特稿·开局之年看信心｜“稳”“新”“优”映照开局之年中国经济成色",
+      "source": "中国新闻网财经",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-12/10747425.shtml",
+      "publishedAt": "2026-12-12T07:11:44.0000000+00:00",
+      "scoreLabel": "Official RSS source",
+      "selectionReason": "Domestic priority: 5",
+      "highlight": "我国经济稳健前行，动能向新、结构向优态势更趋明显，新质生产力引领带动作用增强，改革开放不断深化……",
+      "summary": "《经济参考报》刊发特稿，围绕中央经济工作会议对今年以来经济形势的判断，提炼出“稳”“新”“优”三个关键词。文章传递出官方对开局之年中国经济稳健前行、动能向新、结构向优的整体判断，适合用来把握政策定调和信心信号。",
+      "failureAnalysis": "阅读这类官方特稿时，重点应放在识别“稳、新、优”背后的政策信号，而非只凭标题下结论；具体成色仍需结合后续数据和会议部署验证。",
+      "summarySource": "deepseek",
+      "sourceExcerpt": "新华社北京12月11日电#8195;《经济参考报》12月11日刊发文章《经参特稿·开局之年看信心丨“稳”“新”“优”映照开局之年中国经济成色》。文章称，“我国经济稳健前行，动能向新、结构向优态势更趋明显，新质生产力引领带动作用增强，改革开放不断深化……”最新召开的中央经济工作会议对今年以来的经济形势作出清晰判断。",
+      "translations": {
+        "zh": {
+          "title": "“稳”“新”“优”映照开局之年中国经济成色",
+          "highlight": "我国经济稳健前行，动能向新、结构向优态势更趋明显，新质生产力引领带动作用增强，改革开放不断深化……",
+          "summary": "《经济参考报》刊发特稿，围绕中央经济工作会议对今年以来经济形势的判断，提炼出“稳”“新”“优”三个关键词。文章传递出官方对开局之年中国经济稳健前行、动能向新、结构向优的整体判断，适合用来把握政策定调和信心信号。",
+          "failureAnalysis": "阅读这类官方特稿时，重点应放在识别“稳、新、优”背后的政策信号，而非只凭标题下结论；具体成色仍需结合后续数据和会议部署验证。"
+        },
+        "en": {
+          "highlight": "China's economy is advancing steadily, with new growth drivers and an improved structure becoming more evident, the leading role of new quality productive forces strengthening, and reform and opening-up deepening...",
+          "summary": "The Economic Information Daily published a feature around the Central Economic Work Conference's judgment on this year's economic situation, highlighting the keywords 'stable,' 'new,' and 'optimized.' It conveys the official assessment that China's economy is advancing steadily, with new growth drivers and an improved structure, making it useful for understanding policy tone and confidence signals.",
+          "failureAnalysis": "When reading such official features, focus on the policy signals behind 'stable, new, and optimized' rather than drawing conclusions from the headline alone; the actual quality of the economy still needs to be verified through subsequent data and meeting arrangements.",
+          "title": "'Stable,' 'New,' and 'Optimized' Reflect the Quality of China's Economy in the Opening Year"
+        }
+      }
+    },
+    {
+      "id": "news-04d1a1b6765b49c7aacc45237e7dbefa",
+      "category": "domestic",
+      "title": "定调2027 中国经济这样干！扩大内需与就业优先协同推进",
+      "source": "中国新闻网财经",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-12/10747421.shtml",
+      "publishedAt": "2026-12-12T06:55:27.0000000+00:00",
+      "scoreLabel": "Official RSS source",
+      "selectionReason": "Domestic priority: 5",
+      "highlight": "中央经济工作会议指出，要把实施扩大内需战略和就业优先战略摆在突出位置。",
+      "summary": "报道围绕中央经济工作会议的定调，强调把扩大内需战略和就业优先战略摆在突出位置。专家判断，我国消费潜力仍有较大释放空间，但居民收入预期和消费意愿还有待增强，关键在于从源头增强居民消费能力。这为观察内需增长能否更具持续性提供了政策线索。",
+      "failureAnalysis": "关键约束在于居民收入预期和消费意愿，政策协同需落到增强居民消费能力上，才能让内需增长更可持续。",
+      "summarySource": "deepseek",
+      "sourceExcerpt": "中央经济工作会议指出，要把实施扩大内需战略和就业优先战略摆在突出位置。专家表示：当前，我国消费潜力仍有较大释放空间，但居民收入预期和消费意愿还有待增强。如何从源头增强居民消费能力，让内需增长更具持续性？",
+      "translations": {
+        "zh": {
+          "title": "定调2027：扩大内需与就业优先协同推进",
+          "highlight": "中央经济工作会议指出，要把实施扩大内需战略和就业优先战略摆在突出位置。",
+          "summary": "报道围绕中央经济工作会议的定调，强调把扩大内需战略和就业优先战略摆在突出位置。专家判断，我国消费潜力仍有较大释放空间，但居民收入预期和消费意愿还有待增强，关键在于从源头增强居民消费能力。这为观察内需增长能否更具持续性提供了政策线索。",
+          "failureAnalysis": "关键约束在于居民收入预期和消费意愿，政策协同需落到增强居民消费能力上，才能让内需增长更可持续。"
+        },
+        "en": {
+          "highlight": "The Central Economic Work Conference stated that expanding domestic demand and prioritizing employment should be placed in a prominent position.",
+          "summary": "The report focuses on the Central Economic Work Conference's tone-setting call to place domestic demand expansion and the employment-first strategy in prominent positions. Experts say China's consumption potential still has considerable room for release, but household income expectations and willingness to consume need to be strengthened, with the key being to enhance consumption capacity at the source. It offers a policy clue for judging whether domestic demand growth can become more sustainable.",
+          "failureAnalysis": "The key constraint is household income expectations and willingness to consume; policy coordination must focus on raising consumption capacity at the source so that domestic demand growth can be more sustainable.",
+          "title": "Setting the 2027 Tone: Coordinating Domestic Demand Expansion with Employment Priority"
+        }
+      }
+    },
+    {
+      "id": "news-0fb7144259a04bc8ac796b5c1c0f6a6e",
+      "category": "domestic",
+      "title": "交通运输部启动低温雨雪冰冻三级防御响应",
+      "source": "中国新闻网国内",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-12/10747402.shtml",
+      "publishedAt": "2026-12-12T06:16:47.0000000+00:00",
+      "scoreLabel": "Official RSS source",
+      "selectionReason": "Domestic priority: 5",
+      "highlight": "中央气象台12月12日10时发布暴雪蓝色预警，交通运输部将低温雨雪冰冻防御响应等级由四级提升至三级。",
+      "summary": "据交通运输部微信公众号消息，中央气象台于12月12日10时发布暴雪蓝色预警，交通运输部随即把低温雨雪冰冻防御响应等级从四级上调为三级。消息来自中国新闻网国内频道转载的官方通报，属于可核实的应急响应调整信息。对非技术读者而言，值得关注的是这类响应等级变化如何对应实际的公路、铁路与出行安排。",
+      "failureAnalysis": "响应等级由四级升到三级，意味着交通部门会启用更高一级的预案与资源调度；具体影响需以随后的路况、管制和出行提示为准。",
+      "summarySource": "deepseek",
+      "sourceExcerpt": "中新网12月12日电 据交通运输部微信公众号消息，中央气象台12月12日10时发布暴雪蓝色预警，交通运输部将低温雨雪冰冻防御响应等级由四级提升至三级。",
+      "translations": {
+        "zh": {
+          "title": "交通运输部将低温雨雪冰冻防御响应等级提升至三级",
+          "highlight": "中央气象台12月12日10时发布暴雪蓝色预警，交通运输部将低温雨雪冰冻防御响应等级由四级提升至三级。",
+          "summary": "据交通运输部微信公众号消息，中央气象台于12月12日10时发布暴雪蓝色预警，交通运输部随即把低温雨雪冰冻防御响应等级从四级上调为三级。消息来自中国新闻网国内频道转载的官方通报，属于可核实的应急响应调整信息。对非技术读者而言，值得关注的是这类响应等级变化如何对应实际的公路、铁路与出行安排。",
+          "failureAnalysis": "响应等级由四级升到三级，意味着交通部门会启用更高一级的预案与资源调度；具体影响需以随后的路况、管制和出行提示为准。"
+        },
+        "en": {
+          "highlight": "After the National Meteorological Center issued a blue blizzard warning at 10 a.m. on December 12, the Ministry of Transport upgraded its low-temperature, rain-snow and icing defense response from Level IV to Level III.",
+          "summary": "According to the Ministry of Transport's WeChat account, the ministry raised its defense response for low-temperature, rain-snow and icing conditions from Level IV to Level III after a blue blizzard warning was issued at 10 a.m. on December 12. The item is a reposted official notice carried by China News Service's domestic desk, so the core fact is verifiable. For a non-technical reader, the useful angle is how such response-level changes map onto real road, rail and travel arrangements.",
+          "failureAnalysis": "Moving from Level IV to Level III means higher-tier contingency plans and resource deployment by transport authorities; actual impact depends on subsequent road conditions, traffic controls and travel advisories.",
+          "title": "China's Ministry of Transport raises its low-temperature, rain-snow and icing defense response to Level III"
+        }
+      }
+    },
+    {
+      "id": "news-2d28e4d4e0e541d0b4c31c8ec6cbaf8e",
+      "category": "international",
+      "title": "Indonesia elects new vice president as authorities probe alleged plot",
+      "source": "NPR World",
+      "url": "https://www.npr.org/2026/12/11/g-s1-158877/indonesia-elects-new-vice-president-as-authorities-probe-alleged-plot",
+      "publishedAt": "2026-12-11T13:55:39.0000000+00:00",
+      "scoreLabel": "Official RSS source",
+      "selectionReason": "International class: politics",
+      "highlight": "此举是更广泛阵营调整的一部分，普拉博沃正寻求巩固权力。",
+      "summary": "已知信息显示，印尼选出新副总统，这被视为普拉博沃寻求巩固权力过程中的更广泛阵营调整。当局还在调查几名维多多高级盟友，他们涉嫌监听普拉博沃的通话。读者可借此了解印尼权力重组与调查动向。",
+      "failureAnalysis": "关键点在于，人事变动与安全调查同时出现，反映印尼权力格局正在调整；解读时应关注后续调查与联盟变化。",
+      "summarySource": "deepseek",
+      "sourceExcerpt": "This move is part of a broader realignment as Prabowo seeks to consolidate power. Several senior Widodo allies are being investigated for allegedly spying on Prabowo's calls.",
+      "translations": {
+        "zh": {
+          "title": "印尼选出新副总统，当局调查涉嫌阴谋",
+          "highlight": "此举是更广泛阵营调整的一部分，普拉博沃正寻求巩固权力。",
+          "summary": "已知信息显示，印尼选出新副总统，这被视为普拉博沃寻求巩固权力过程中的更广泛阵营调整。当局还在调查几名维多多高级盟友，他们涉嫌监听普拉博沃的通话。读者可借此了解印尼权力重组与调查动向。",
+          "failureAnalysis": "关键点在于，人事变动与安全调查同时出现，反映印尼权力格局正在调整；解读时应关注后续调查与联盟变化。"
+        },
+        "en": {
+          "highlight": "The move is part of a broader realignment as Prabowo seeks to consolidate power.",
+          "summary": "The article says Indonesia has elected a new vice president, a move seen as part of a broader realignment as Prabowo seeks to consolidate power. Authorities are also investigating several senior Widodo allies over alleged spying on Prabowo's calls. It is worth reading to understand the power reshuffling and the investigation.",
+          "failureAnalysis": "The key takeaway is that the leadership change and security investigation point to a shifting power landscape in Indonesia; watch the follow-up investigation and alliance changes.",
+          "title": "Indonesia elects new vice president as authorities probe alleged plot"
+        }
+      }
+    },
+    {
+      "id": "news-47b680cce6154fa8b6efd775bffaa53d",
+      "category": "international",
+      "title": "US shipped more than half a billion in cash to Venezuela after Maduro seizure",
+      "source": "The Guardian World",
+      "url": "https://www.theguardian.com/us-news/2026/dec/11/venezuela-maduro-oil-cash-shipment-billions",
+      "publishedAt": "2026-12-11T12:00:06.0000000+00:00",
+      "scoreLabel": "Official RSS source",
+      "selectionReason": "International class: finance",
+      "highlight": "2026年7月至9月，美国在控制委内瑞拉石油收入后，向委内瑞拉央行运送了逾5亿美元现金。",
+      "summary": "报道称，美国在扣押马杜罗并接管委内瑞拉石油收入后，于2026年7月至9月向委内瑞拉央行运送逾5亿美元现金。知情人士称现金装在托盘上由飞机运输；美国议员质疑该安排的法律依据。此事值得关注，因为它涉及美国对委内瑞拉国家财产的控制以及国会监督问题。",
+      "failureAnalysis": "关键点在于，这笔现金来自美国控制的委内瑞拉石油销售收入，而该安排的法律依据仍受到美国国会质疑。",
+      "summarySource": "deepseek",
+      "sourceExcerpt": "Money, reportedly shipped in airplanes, is from Venezuelan oil sales after US took over financial management The US government shipped more than half a billion dollars in cash to Venezuela’s central bank from July to September 2026 after taking control of the country’s oil revenues following the capture of President Nicolás Maduro. A person familiar with the operation said the cash was shipped on pallets loaded in airplanes. The Trump administration has taken over the financial management of virtually all Venezuelan oil sales since the January abduction, though US legislators have questioned the legal basis for the arrangement.",
+      "translations": {
+        "zh": {
+          "title": "美国在马杜罗被捕后向委内瑞拉运送逾5亿美元现金",
+          "highlight": "2026年7月至9月，美国在控制委内瑞拉石油收入后，向委内瑞拉央行运送了逾5亿美元现金。",
+          "summary": "报道称，美国在扣押马杜罗并接管委内瑞拉石油收入后，于2026年7月至9月向委内瑞拉央行运送逾5亿美元现金。知情人士称现金装在托盘上由飞机运输；美国议员质疑该安排的法律依据。此事值得关注，因为它涉及美国对委内瑞拉国家财产的控制以及国会监督问题。",
+          "failureAnalysis": "关键点在于，这笔现金来自美国控制的委内瑞拉石油销售收入，而该安排的法律依据仍受到美国国会质疑。"
+        },
+        "en": {
+          "highlight": "The US shipped more than half a billion dollars in cash to Venezuela’s central bank from July to September 2026 after taking control of oil revenues.",
+          "summary": "The Guardian reports that the US sent over $500 million in cash to Venezuela’s central bank between July and September 2026, after taking control of Venezuelan oil revenues following Nicolás Maduro’s capture. The cash was reportedly flown in on pallets, while US legislators have questioned the legal basis for the arrangement. It is worth reading because it raises questions about US control over Venezuelan state property and congressional oversight.",
+          "failureAnalysis": "The key takeaway is that the cash came from Venezuelan oil sales managed by the US, while the legal authority for that arrangement remains contested in Congress.",
+          "title": "US Ships Over $500 Million in Cash to Venezuela After Maduro's Capture"
+        }
+      }
+    },
+    {
+      "id": "life-1f9a831f854b48f58fff20e3e3b3061c",
+      "category": "international",
+      "title": "How to Stop Doing to Start Making: Ursula K. Le Guin on Busyness and the Creative Life",
+      "source": "The Marginalian",
+      "url": "https://www.themarginalian.org/2026/12/07/ursula-k-le-guin-spare-time/",
+      "publishedAt": "2026-12-07T22:27:29.0000000+00:00",
+      "scoreLabel": "Life-skills RSS source",
+      "selectionReason": "Life-skills match score: 1",
+      "highlight": "赞美那些平凡、无法量化、不切实际的活动——它们滋养创作，也让生活充满意义。",
+      "summary": "《玛金纳利安》这篇文章借厄休拉·K·勒古恩的观点，讨论忙碌与创作生活之间的关系：真正支撑创造力的，往往是那些看似无用、无法量化的日常活动。文章主张为这类“不产出”的时间留出空间，因为它们既滋养创作，也让生活本身更有意义。适合被效率指标裹挟、却又想保住创造力的读者一读。",
+      "failureAnalysis": "关键提醒：把所有时间都填满“有用的事”，反而会挤掉创造力的来源；为无用之事留白，是一种值得刻意保护的能力。",
+      "summarySource": "deepseek",
+      "sourceExcerpt": "In praise of the mundane, unquantifiable, impractical activities that feed creative work and fill life with meaning.",
+      "translations": {
+        "zh": {
+          "title": "如何停止“做事”，开始“创造”：厄休拉·K·勒古恩谈忙碌与创作生活",
+          "highlight": "赞美那些平凡、无法量化、不切实际的活动——它们滋养创作，也让生活充满意义。",
+          "summary": "《玛金纳利安》这篇文章借厄休拉·K·勒古恩的观点，讨论忙碌与创作生活之间的关系：真正支撑创造力的，往往是那些看似无用、无法量化的日常活动。文章主张为这类“不产出”的时间留出空间，因为它们既滋养创作，也让生活本身更有意义。适合被效率指标裹挟、却又想保住创造力的读者一读。",
+          "failureAnalysis": "关键提醒：把所有时间都填满“有用的事”，反而会挤掉创造力的来源；为无用之事留白，是一种值得刻意保护的能力。"
+        },
+        "en": {
+          "highlight": "In praise of the mundane, unquantifiable, impractical activities that feed creative work and fill life with meaning.",
+          "summary": "Drawing on Ursula K. Le Guin, this Marginalian piece examines the relationship between busyness and the creative life, arguing that what actually sustains creative work are ordinary, unquantifiable activities that look unproductive. It makes the case for protecting time that yields no measurable output, because such time both feeds creativity and gives life meaning. Worth reading for anyone squeezed by efficiency metrics who still wants to keep making things.",
+          "failureAnalysis": "Key takeaway: filling every hour with 'useful' tasks crowds out the sources of creativity; deliberately protecting room for the impractical is a capability worth defending.",
+          "title": "How to Stop Doing and Start Making: Ursula K. Le Guin on Busyness and the Creative Life"
+        }
+      }
+    },
+    {
+      "id": "life-c117fa792eca4112943b1d867a845b14",
+      "category": "international",
+      "title": "Matrescence",
+      "source": "Psyche",
+      "url": "https://psyche.co/videos/matrescence-in-a-word-the-profound-ways-motherhood-reshapes-the-self",
+      "publishedAt": "2026-12-11T11:01:00.0000000+00:00",
+      "scoreLabel": "Life-skills RSS source",
+      "selectionReason": "Life-skills match score: 0",
+      "highlight": "对‘母职蜕变’的沉思：母亲身份在生物、心理和社会层面带来的深刻转变。",
+      "summary": "这段由 Elizabeth Laferrière 执导的影像沉思聚焦‘母职蜕变’，即成为母亲所经历的多重转变。它把母亲身份视为生物、心理与社会层面的深刻重塑，而非单一角色变化。适合想从非技术视角理解人生角色转变的人观看。",
+      "failureAnalysis": "关键启示是：理解母亲身份时，应同时看到生物、心理与社会维度，不能把它简化为单一角色变化。",
+      "summarySource": "deepseek",
+      "sourceExcerpt": "A meditation on ‘matrescence’, the profound biological, psychological and social transformations of motherhood - Directed by Elizabeth Laferrière Watch on Psyche",
+      "translations": {
+        "zh": {
+          "title": "母职蜕变：母亲身份如何深刻重塑自我",
+          "highlight": "对‘母职蜕变’的沉思：母亲身份在生物、心理和社会层面带来的深刻转变。",
+          "summary": "这段由 Elizabeth Laferrière 执导的影像沉思聚焦‘母职蜕变’，即成为母亲所经历的多重转变。它把母亲身份视为生物、心理与社会层面的深刻重塑，而非单一角色变化。适合想从非技术视角理解人生角色转变的人观看。",
+          "failureAnalysis": "关键启示是：理解母亲身份时，应同时看到生物、心理与社会维度，不能把它简化为单一角色变化。"
+        },
+        "en": {
+          "highlight": "A meditation on ‘matrescence’, the profound biological, psychological and social transformations of motherhood.",
+          "summary": "This video meditation, directed by Elizabeth Laferrière, explores ‘matrescence’—the multiple transformations involved in becoming a mother. It frames motherhood as a profound biological, psychological, and social reshaping rather than a single role change.",
+          "failureAnalysis": "The key takeaway is to understand motherhood through biological, psychological, and social dimensions at once, rather than reducing it to a single role change.",
+          "title": "Matrescence: How Motherhood Profoundly Reshapes the Self"
+        }
+      }
+    },
+    {
+      "id": "paper-2612.12650",
+      "category": "paper",
+      "title": "HiFuse: A Hierarchical Visual Fusion Framework for Unified EEG Visual Decoding",
+      "source": "arXiv",
+      "url": "https://arxiv.org/pdf/2612.12650v1.pdf",
+      "abstractUrl": "https://arxiv.org/abs/2612.12650",
+      "publishedAt": "2026-12-08T07:40:19.0000000Z",
+      "scoreLabel": "Quality 28/100 + topic fit 30/30",
+      "recommendationScore": 83,
+      "selectionReason": "Open full-text paper; topic brain_computer_interface; quality signal passed; application scenario is clear.",
+      "paperTopic": "brain_computer_interface",
+      "qualityScore": 28,
+      "readabilityStatus": "open",
+      "paperCard": {
+        "problem": "解决的问题：这篇论文试图把 brain_computer_interface 方向的研究推进到更可用的场景。",
+        "method": "解决方式：基于完整可读内容，概括它用什么模型、材料或系统流程解决问题。",
+        "difference": "不同之处：重点看它是否比旧方法更稳定、更便宜、更准确或更容易部署。",
+        "innovation": "创新点：把技术改进和真实应用目标连接起来，而不是只停留在理论指标。",
+        "implementation": "具体实现：先看输入数据，再看核心模型或装置，最后看实验验证结果。",
+        "applications": "应用途径：优先关注医疗辅助、工业系统、智能硬件、能源设备等可落地方向。",
+        "technicalTerms": [
+          "EEG：把大脑电信号当作输入数据。"
+        ],
+        "whySelected": "Open full-text paper; topic brain_computer_interface; quality signal passed; application scenario is clear."
+      },
+      "highlight": "HiFuse 提出分层视觉融合框架，用于统一的脑电视觉解码，目标是从 EEG 理解视觉感知。",
+      "summary": "该论文提出 HiFuse，一个用于统一脑电视觉解码的分层视觉融合框架。摘要开头把从 EEG 解码视觉感知视为理解人类视觉的关键步骤，这解释了该框架的研究动机。可见文本未包含方法、实验和结果细节，因此只能确认其研究定位。",
+      "failureAnalysis": "可获取证据仅限标题、作者信息和截断的摘要开头，缺少数据集、基线、指标与消融结果，无法评估其解码性能或泛化能力。",
+      "summarySource": "deepseek",
+      "sourceExcerpt": "HiFuse: A Hierarchical Visual Fusion Framework for Unified EEG Visual Decoding Wenjiang Zhang1 Chen Zhang1 Huimin Zhao1 Suyu Zhong1,2,* 1School of Artificial Intelligence, Beijing University of Posts and Telecommunications, Beijing, China 2Queen Mary School Hainan, Beijing University of Posts and Telecommunications, Hainan 570100, China wjzhang1218@gmail.com, zhongsuyu@bupt.edu.cn Abstract Decoding visual perception from electroencephalography (EEG) is a key step toward understanding human vision and building practical brain-computer interfaces. Recent methods achieve this by aligning EEG with pretrained vi- sual representations, yet a substantial modality gap remains. We identify three fundamental mismatches underlying this gap, concerning the visual details that EEG hardly reflects, the multiple levels of abstraction it spans beyond any single layer, and the semantics it carries beyond the space of any single vision model.",
+      "translations": {
+        "zh": {
+          "title": "HiFuse：统一脑电视觉解码的分层视觉融合框架",
+          "highlight": "HiFuse 提出分层视觉融合框架，用于统一的脑电视觉解码，目标是从 EEG 理解视觉感知。",
+          "summary": "该论文提出 HiFuse，一个用于统一脑电视觉解码的分层视觉融合框架。摘要开头把从 EEG 解码视觉感知视为理解人类视觉的关键步骤，这解释了该框架的研究动机。可见文本未包含方法、实验和结果细节，因此只能确认其研究定位。",
+          "failureAnalysis": "可获取证据仅限标题、作者信息和截断的摘要开头，缺少数据集、基线、指标与消融结果，无法评估其解码性能或泛化能力。",
+          "paperCard": {
+            "problem": "解决的问题：这篇论文试图把 brain_computer_interface 方向的研究推进到更可用的场景。",
+            "method": "解决方式：基于完整可读内容，概括它用什么模型、材料或系统流程解决问题。",
+            "difference": "不同之处：重点看它是否比旧方法更稳定、更便宜、更准确或更容易部署。",
+            "innovation": "创新点：把技术改进和真实应用目标连接起来，而不是只停留在理论指标。",
+            "implementation": "具体实现：先看输入数据，再看核心模型或装置，最后看实验验证结果。",
+            "applications": "应用途径：优先关注医疗辅助、工业系统、智能硬件、能源设备等可落地方向。",
+            "technicalTerms": [
+              "EEG：把大脑电信号当作输入数据。"
+            ],
+            "whySelected": "Open full-text paper; topic brain_computer_interface; quality signal passed; application scenario is clear."
+          }
+        },
+        "en": {
+          "title": "HiFuse: A Hierarchical Visual Fusion Framework for Unified EEG Visual Decoding",
+          "highlight": "HiFuse proposes a hierarchical visual fusion framework for unified EEG visual decoding, aiming to decode visual perception from brain signals.",
+          "summary": "The paper introduces HiFuse, a hierarchical visual fusion framework for unified EEG visual decoding. Its abstract opening frames decoding visual perception from EEG as a key step toward understanding human vision, which motivates the framework. The visible text provides no method, experiment, or result details, so only the research positioning can be confirmed.",
+          "failureAnalysis": "The available evidence is limited to the title, author information, and a truncated abstract opening; without datasets, baselines, metrics, or ablation results, its decoding performance and generalization cannot be assessed.",
+          "paperCard": {
+            "problem": "Problem: use the paper card to identify the practical problem before judging the technique.",
+            "method": "Method: read the model, material, device, or system workflow as the proposed solution.",
+            "difference": "Difference: compare whether it is more stable, cheaper, more accurate, or easier to deploy than older methods.",
+            "innovation": "Innovation: focus on the link between the technical change and a real application goal.",
+            "implementation": "Implementation: check the input data, core model or device, and validation results.",
+            "applications": "Applications: look for realistic use in healthcare, industrial systems, smart hardware, or energy devices.",
+            "technicalTerms": [
+              "EEG：把大脑电信号当作输入数据。"
+            ],
+            "whySelected": "Open full-text paper; topic brain_computer_interface; quality signal passed; application scenario is clear."
+          }
+        }
+      }
+    },
+    {
+      "id": "ai-feed-be824edd7af04c038a7fade5ea929f62",
+      "category": "ai",
+      "title": "[AINews] GPT-6.3 Astra: OpenAI's 11th Birthday gift is smarter, 3x cheaper cost per task, native audio/video, incredible at 3D rendering, persistent mode",
+      "source": "Latent Space",
+      "url": "https://latent.space/p/ainews-template-substack-style-c0d3c3f9f64c1b07/",
+      "abstractUrl": null,
+      "publishedAt": "2026-12-12T04:30:34.0000000Z",
+      "scoreLabel": "Curated engineering feed",
+      "aiArticleType": "concept_explanation",
+      "evidenceAnchors": [],
+      "evidenceLabel": "No clear evidence",
+      "hasPrimaryAnchor": false,
+      "requiresRiskAnalysis": false,
+      "selectionReason": "AI source passed freshness and evidence-chain gate: No clear evidence",
+      "summary": "Latent Space 报道 OpenAI 发布 GPT-6.3 Astra，将其称为 11 周年生日礼物，核心卖点包括更聪明、每任务成本约为原来的三分之一、原生音频/视频、3D 渲染能力和持久模式。内容还提到 Codex 全天使用的内核基准测试场景，用来讨论何时值得把 Codex 交给一整天。它值得读，是因为能力、成本和持久模式会直接影响工程团队对模型的实际采用方式。",
+      "failureAnalysis": "关键看点是能力提升的同时单位任务成本下降，以及原生多模态和持久模式是否会改变实际工作流；评估时应以基准表现和真实任务成本为准。",
+      "aiSelectionScore": 100,
+      "highlight": "GPT-6.3 Astra：OpenAI 的 11 岁生日礼物更聪明，每任务成本降至三分之一，原生音视频，3D 渲染惊人，持久模式。",
+      "summarySource": "deepseek",
+      "sourceExcerpt": "December 11, 2026 — When is it worth giving Codex the whole day? OpenAI’s kernel benchmark makes a good case.",
+      "translations": {
+        "zh": {
+          "title": "GPT-6.3 Astra：OpenAI 11 岁生日礼物，更聪明、每任务成本降至三分之一、原生音视频、3D 渲染惊人、持久模式",
+          "highlight": "GPT-6.3 Astra：OpenAI 的 11 岁生日礼物更聪明，每任务成本降至三分之一，原生音视频，3D 渲染惊人，持久模式。",
+          "summary": "Latent Space 报道 OpenAI 发布 GPT-6.3 Astra，将其称为 11 周年生日礼物，核心卖点包括更聪明、每任务成本约为原来的三分之一、原生音频/视频、3D 渲染能力和持久模式。内容还提到 Codex 全天使用的内核基准测试场景，用来讨论何时值得把 Codex 交给一整天。它值得读，是因为能力、成本和持久模式会直接影响工程团队对模型的实际采用方式。",
+          "failureAnalysis": "关键看点是能力提升的同时单位任务成本下降，以及原生多模态和持久模式是否会改变实际工作流；评估时应以基准表现和真实任务成本为准。"
+        },
+        "en": {
+          "highlight": "GPT-6.3 Astra: OpenAI's 11th birthday gift is smarter, 3x cheaper cost per task, native audio/video, incredible at 3D rendering, persistent mode.",
+          "summary": "Latent Space reports that OpenAI released GPT-6.3 Astra as an 11th-birthday gift, highlighting a smarter model, about one-third the cost per task, native audio/video, 3D rendering, and a persistent mode. It also references an OpenAI kernel benchmark around when it is worth giving Codex the whole day. It is worth reading because capability, cost, and persistent mode directly affect how engineering teams adopt models in practice.",
+          "failureAnalysis": "The key takeaway is the combination of stronger capability with lower cost per task, plus whether native multimodality and persistent mode change real workflows; evaluation should rely on benchmarks and real task costs.",
+          "title": "GPT-6.3 Astra: OpenAI's 11th Birthday Gift Is Smarter, 3x Cheaper per Task, Native Audio/Video, Strong 3D Rendering, Persistent Mode"
+        }
+      }
+    }
+  ]
+}
