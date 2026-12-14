@@ -1,0 +1,349 @@
+{
+  "issueDate": "2026-12-13",
+  "updateStatus": "complete",
+  "contentFingerprint": "83d5e57ca7fff09cc53b3fd59a84b49a40bcf50d898686c5204217d8cf967c63",
+  "notes": [
+    "Real news view counts are usually not public; this version uses open RSS sources and avoids paywalled links.",
+    "Add comma-separated RSS URLs to NEWS_FEED_URLS in .env.local to include TLDR-style newsletters or other readable feeds.",
+    "AI items must pass freshness and evidence-chain gates; application items need at least two anchors with one primary anchor.",
+    "First-read summaries and AI application risk analysis use DeepSeek only, not GPT; traceable source extracts are used when DeepSeek is unavailable."
+  ],
+  "articles": [
+    {
+      "id": "news-f02c1a197b954199999898e2c9be9945",
+      "category": "domestic",
+      "title": "会宁5.8级地震已致61人遇难、百余人受伤",
+      "source": "中国新闻网社会",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-14/10748230.shtml",
+      "publishedAt": "2026-12-14T04:58:19.0000000+00:00",
+      "scoreLabel": "Official RSS source",
+      "selectionReason": "Domestic priority: 5",
+      "highlight": "会宁5.8级地震已致甘肃59人遇难、116人受伤，现场搜救基本结束；宁夏2人遇难、5人受伤。",
+      "summary": "据甘肃省会宁县、宁夏回族自治区西吉县相关部门消息，此次5.8级地震共造成61人遇难、百余人受伤，其中甘肃59人遇难、116人受伤，宁夏2人遇难、5人受伤。现场搜救已基本结束，会宁当地仍持续降雪、道路结冰，甘肃省委、省政府主要负责同志已抵达震中指挥抢险救灾。报道呈现了震后人员伤亡、搜救进展和天气道路等可核实的公共影响。",
+      "failureAnalysis": "关键信息在于伤亡数字、搜救阶段和低温结冰对灾区的影响；后续应关注官方更新的伤亡与救援进展。",
+      "summarySource": "deepseek",
+      "sourceExcerpt": "记者从甘肃省会宁县、宁夏回族自治区西吉县相关部门获悉，会宁5.8级地震已致甘肃59人遇难、116人受伤，现场搜救基本结束；宁夏2人遇难、5人受伤。记者在会宁县看到，当地降雪天气仍在持续，道路结冰。甘肃省委、省政府主要负责同志已抵达震中指挥抢险救灾工作。(记者张文静、张玉洁、邹欣媛)",
+      "translations": {
+        "zh": {
+          "title": "会宁5.8级地震已致61人遇难、百余人受伤",
+          "highlight": "会宁5.8级地震已致甘肃59人遇难、116人受伤，现场搜救基本结束；宁夏2人遇难、5人受伤。",
+          "summary": "据甘肃省会宁县、宁夏回族自治区西吉县相关部门消息，此次5.8级地震共造成61人遇难、百余人受伤，其中甘肃59人遇难、116人受伤，宁夏2人遇难、5人受伤。现场搜救已基本结束，会宁当地仍持续降雪、道路结冰，甘肃省委、省政府主要负责同志已抵达震中指挥抢险救灾。报道呈现了震后人员伤亡、搜救进展和天气道路等可核实的公共影响。",
+          "failureAnalysis": "关键信息在于伤亡数字、搜救阶段和低温结冰对灾区的影响；后续应关注官方更新的伤亡与救援进展。"
+        },
+        "en": {
+          "highlight": "The 5.8-magnitude earthquake in Huining has killed 59 people and injured 116 in Gansu, with search and rescue basically over; Ningxia reports 2 deaths and 5 injuries.",
+          "summary": "According to relevant departments in Huining County, Gansu, and Xiji County, Ningxia, the earthquake has caused 61 deaths and more than 100 injuries: 59 deaths and 116 injuries in Gansu, and 2 deaths and 5 injuries in Ningxia. On-site search and rescue is basically complete, while snow and icy roads persist in Huining and provincial leaders have arrived at the epicenter to direct relief work.",
+          "failureAnalysis": "The key takeaway is the reported casualty toll, the search-and-rescue stage, and the impact of snow and icy roads; follow official updates on casualties and relief progress.",
+          "title": "5.8-Magnitude Earthquake in Huining Kills 61 and Injures Over 100"
+        }
+      }
+    },
+    {
+      "id": "news-078ef2dca60c4956a5aa1b6f26566f31",
+      "category": "domestic",
+      "title": "视频丨把握主动 实干担当 奋力开创高质量发展新局面——中央经济工作会议精神引发热烈反响",
+      "source": "中国新闻网财经",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-14/10748168.shtml",
+      "publishedAt": "2026-12-14T03:57:54.0000000+00:00",
+      "scoreLabel": "Official RSS source",
+      "selectionReason": "Domestic priority: 5",
+      "highlight": "各地干部群众深入学习贯彻习近平总书记在中央经济工作会议上的重要讲话精神",
+      "summary": "报道称，连日来各地干部群众深入学习贯彻习近平总书记在中央经济工作会议上的重要讲话精神，表达坚定发展信心、凝聚发展共识的共同态度。相关内容强调推动经济持续向新向优向好发展，并以实际行动迎接党的二十一大胜利召开。作为官方RSS来源的国内财经时政报道，可用于观察会议精神的传达与落实动向。",
+      "failureAnalysis": "可从官方报道中核验的要点是会议精神在各地干部群众中的传达与表态，而非具体政策细则或执行数据。阅读时应区分政治表态与可量化成效，后续需关注配套政策文件和落地指标。",
+      "summarySource": "deepseek",
+      "sourceExcerpt": "连日来，各地干部群众深入学习贯彻习近平总书记在中央经济工作会议上的重要讲话精神。大家表示，要进一步坚定发展信心、凝聚发展共识，推动经济持续向新向优向好发展，以实际行动迎接党的二十一大胜利召开。",
+      "translations": {
+        "zh": {
+          "title": "中央经济工作会议精神引发各地干部群众热烈反响",
+          "highlight": "各地干部群众深入学习贯彻习近平总书记在中央经济工作会议上的重要讲话精神",
+          "summary": "报道称，连日来各地干部群众深入学习贯彻习近平总书记在中央经济工作会议上的重要讲话精神，表达坚定发展信心、凝聚发展共识的共同态度。相关内容强调推动经济持续向新向优向好发展，并以实际行动迎接党的二十一大胜利召开。作为官方RSS来源的国内财经时政报道，可用于观察会议精神的传达与落实动向。",
+          "failureAnalysis": "可从官方报道中核验的要点是会议精神在各地干部群众中的传达与表态，而非具体政策细则或执行数据。阅读时应区分政治表态与可量化成效，后续需关注配套政策文件和落地指标。"
+        },
+        "en": {
+          "highlight": "Cadres and people across regions are studying and implementing General Secretary Xi Jinping's important speech at the Central Economic Work Conference.",
+          "summary": "The report says that over recent days, cadres and people in various regions have been studying and implementing Xi Jinping's important speech at the Central Economic Work Conference, expressing confidence and consensus on development. It stresses promoting economic development that is more innovative, better in quality, and improving, and welcoming the 21st Party Congress with practical action. As an official RSS-sourced domestic finance and political report, it is useful for tracking how the conference's message is communicated and implemented.",
+          "failureAnalysis": "The verifiable point is the communication of and stated response to the conference spirit, not detailed policy measures or execution data. Readers should distinguish political statements from measurable outcomes and watch for follow-up policy documents and implementation indicators.",
+          "title": "Central Economic Work Conference Spirit Draws Warm Response Across China"
+        }
+      }
+    },
+    {
+      "id": "news-f9f63fc6ecdd44749b8887af687c4b1f",
+      "category": "domestic",
+      "title": "国务院抗震救灾指挥部、应急管理部将国家地震灾害应急响应提升至二级",
+      "source": "中国新闻网国内",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-14/10748222.shtml",
+      "publishedAt": "2026-12-14T04:46:49.0000000+00:00",
+      "scoreLabel": "Official RSS source",
+      "selectionReason": "Domestic priority: 4",
+      "highlight": "2026年12月14日甘肃会宁5.8级地震造成重大人员伤亡和财产损失。",
+      "summary": "据应急管理部网站消息，甘肃会宁发生5.8级地震，造成重大人员伤亡和财产损失。依据相关预案，国务院抗震救灾指挥部、应急管理部将国家地震灾害应急响应由三级提升至二级，国家防减救灾委、应急管理部也将国家自然灾害救助应急响应由三级提升至二级。公开信息还显示，已派出救灾工作组赶赴地震灾区，这有助于了解官方应急响应和救助部署的最新进展。",
+      "failureAnalysis": "应急响应级别提升至二级，说明灾情和救助需求已被置于更高层级的应对框架下，公开信息显示已派出救灾工作组赶赴灾区。",
+      "summarySource": "deepseek",
+      "sourceExcerpt": "中新网12月14日电 据应急管理部网站消息，2026年12月14日甘肃会宁5.8级地震造成重大人员伤亡和财产损失。依据《国家地震应急预案》，国务院抗震救灾指挥部、应急管理部将国家地震灾害应急响应由三级提升至二级。依据《国家自然灾害救助应急预案》，国家防减救灾委、应急管理部将国家自然灾害救助应急响应级别由三级提升至二级，已派出救灾工作组赶赴地震灾区。",
+      "translations": {
+        "zh": {
+          "title": "国务院抗震救灾指挥部、应急管理部将国家地震灾害应急响应提升至二级",
+          "highlight": "2026年12月14日甘肃会宁5.8级地震造成重大人员伤亡和财产损失。",
+          "summary": "据应急管理部网站消息，甘肃会宁发生5.8级地震，造成重大人员伤亡和财产损失。依据相关预案，国务院抗震救灾指挥部、应急管理部将国家地震灾害应急响应由三级提升至二级，国家防减救灾委、应急管理部也将国家自然灾害救助应急响应由三级提升至二级。公开信息还显示，已派出救灾工作组赶赴地震灾区，这有助于了解官方应急响应和救助部署的最新进展。",
+          "failureAnalysis": "应急响应级别提升至二级，说明灾情和救助需求已被置于更高层级的应对框架下，公开信息显示已派出救灾工作组赶赴灾区。"
+        },
+        "en": {
+          "highlight": "On December 14, 2026, a magnitude 5.8 earthquake in Huining, Gansu, caused major casualties and property losses.",
+          "summary": "According to the Ministry of Emergency Management website, a magnitude 5.8 earthquake struck Huining, Gansu, causing major casualties and property losses. Under relevant contingency plans, the State Council Earthquake Relief Headquarters and the Ministry of Emergency Management raised the national earthquake disaster emergency response from Level III to Level II, and the National Disaster Prevention, Reduction and Relief Committee and the Ministry of Emergency Management also raised the national natural disaster relief emergency response from Level III to Level II. Public information also shows that a disaster relief working group has been dispatched to the earthquake-stricken area, offering a view of the latest official response and relief arrangements.",
+          "failureAnalysis": "The move to Level II indicates that the disaster and relief needs are being handled at a higher response level, and public information shows a relief working group has been sent to the affected area.",
+          "title": "State Council Earthquake Relief Headquarters and Ministry of Emergency Management Raise National Earthquake Disaster Emergency Response to Level II"
+        }
+      }
+    },
+    {
+      "id": "news-7ee1951ab56440b7b5ef52eea3abc618",
+      "category": "international",
+      "title": "Human rights must not be afterthought in dealings with Gulf states, EU told",
+      "source": "The Guardian World",
+      "url": "https://www.theguardian.com/world/2026/dec/14/human-rights-must-not-be-afterthought-in-dealings-with-gulf-states-eu-told",
+      "publishedAt": "2026-12-14T05:00:27.0000000+00:00",
+      "scoreLabel": "Official RSS source",
+      "selectionReason": "International class: politics",
+      "highlight": "欧盟被敦促在与海湾国家讨论安全之际推动人权改革，活动人士强调政治犯与移工权益受侵害的处境。",
+      "summary": "文章说，在布鲁塞尔举行欧盟与海湾合作委员会会议前，活动人士要求欧盟不要把人权当作与海湾国家深化关系的后置事项，并关注政治犯和移民劳工受虐待的问题。会议将由欧盟外交政策负责人卡拉斯和巴林外长共同主持，双方在中东局势动荡之际寻求加深关系。值得读之处在于，它呈现了安全合作与人权条件之间的现实张力。",
+      "failureAnalysis": "关键点：与海湾国家的安全合作越紧密，越需要把政治犯和移工权益等具体人权条件纳入议程，而不是留作事后补充。",
+      "summarySource": "deepseek",
+      "sourceExcerpt": "Campaigners highlight plight of political prisoners and abuse of migrant labour before security summit in Brussels The EU has been urged to press for human rights reforms in the Gulf as European ministers meet counterparts from that region to discuss security. The EU’s foreign policy chief, Kaja Kallas, and Bahrain’s foreign minister, Abdullatif bin Rashid Al Zayani, will chair an EU and Gulf Cooperation Council meeting in Brussels on Monday. Both sides are seeking to deepen ties at a time of acute volatility in the Middle East.",
+      "translations": {
+        "zh": {
+          "title": "人权组织敦促欧盟在与海湾国家交往中勿将人权置于事后",
+          "highlight": "欧盟被敦促在与海湾国家讨论安全之际推动人权改革，活动人士强调政治犯与移工权益受侵害的处境。",
+          "summary": "文章说，在布鲁塞尔举行欧盟与海湾合作委员会会议前，活动人士要求欧盟不要把人权当作与海湾国家深化关系的后置事项，并关注政治犯和移民劳工受虐待的问题。会议将由欧盟外交政策负责人卡拉斯和巴林外长共同主持，双方在中东局势动荡之际寻求加深关系。值得读之处在于，它呈现了安全合作与人权条件之间的现实张力。",
+          "failureAnalysis": "关键点：与海湾国家的安全合作越紧密，越需要把政治犯和移工权益等具体人权条件纳入议程，而不是留作事后补充。"
+        },
+        "en": {
+          "highlight": "The EU has been urged to press for human rights reforms in the Gulf as European ministers meet counterparts from that region to discuss security.",
+          "summary": "The article says campaigners want the EU not to treat human rights as an afterthought as it deepens ties with Gulf states before a Brussels meeting of the EU and the Gulf Cooperation Council. They highlight political prisoners and abuses of migrant labour. The meeting, chaired by EU foreign policy chief Kaja Kallas and Bahrain’s foreign minister, comes as both sides seek closer ties amid Middle East volatility.",
+          "failureAnalysis": "The key takeaway is that closer security cooperation with Gulf states makes it more important to build specific human rights conditions, including the treatment of political prisoners and migrant workers, into the agenda rather than leaving them as an afterthought.",
+          "title": "Human rights must not be an afterthought in EU dealings with Gulf states"
+        }
+      }
+    },
+    {
+      "id": "news-8ee5a3a6fb994dff82a9bb6fd1f28d06",
+      "category": "international",
+      "title": "BP agrees $3.6bn deal to exit North Sea after 60 years",
+      "source": "BBC Business",
+      "url": "https://www.bbc.co.uk/news/articles/c9zr5zyk16r5o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-14T03:42:45.0000000+00:00",
+      "scoreLabel": "Official RSS source",
+      "selectionReason": "International class: finance",
+      "highlight": "此举很可能重新引发关于英国能源战略以及该国石油和天然气行业未来的争论。",
+      "summary": "BBC Business报道，BP同意以一笔36亿美元的交易退出北海业务，结束其在那里的60年经营。报道指出，这一举动很可能重新引发关于英国能源战略以及本国油气行业未来的辩论。对非技术读者来说，这条消息的价值在于：它把一家公司的商业决策和一国能源政策的走向放在了同一个话题里。",
+      "failureAnalysis": "关键看点：企业出售资产这类事实本身很清楚，但它的意义往往体现在随后引发的战略辩论上，因此解读时先把交易事实和各方反应分开看。",
+      "summarySource": "deepseek",
+      "sourceExcerpt": "The move is likely to trigger fresh debate about Britain's energy strategy and the future of its oil and gas industry.",
+      "translations": {
+        "zh": {
+          "title": "BP达成36亿美元交易退出北海，结束60年经营",
+          "highlight": "此举很可能重新引发关于英国能源战略以及该国石油和天然气行业未来的争论。",
+          "summary": "BBC Business报道，BP同意以一笔36亿美元的交易退出北海业务，结束其在那里的60年经营。报道指出，这一举动很可能重新引发关于英国能源战略以及本国油气行业未来的辩论。对非技术读者来说，这条消息的价值在于：它把一家公司的商业决策和一国能源政策的走向放在了同一个话题里。",
+          "failureAnalysis": "关键看点：企业出售资产这类事实本身很清楚，但它的意义往往体现在随后引发的战略辩论上，因此解读时先把交易事实和各方反应分开看。"
+        },
+        "en": {
+          "highlight": "The move is likely to trigger fresh debate about Britain's energy strategy and the future of its oil and gas industry.",
+          "summary": "BBC Business reports that BP has agreed a $3.6bn deal to exit the North Sea, ending 60 years of operations there. The report says the move is likely to trigger fresh debate about Britain's energy strategy and the future of its oil and gas industry. For a non-specialist reader, its value is that it puts a corporate decision and a national energy-policy question into the same story.",
+          "failureAnalysis": "The key point: the transaction itself is a clear fact, but its significance shows up in the strategic debate that follows, so read the facts and the reactions separately.",
+          "title": "BP agrees $3.6bn deal to exit North Sea after 60 years"
+        }
+      }
+    },
+    {
+      "id": "life-3f54c8fe5432429a817ed0935afd5c0a",
+      "category": "international",
+      "title": "5 Uncommon Gifts to Bring Unabashed Delight",
+      "source": "The Marginalian",
+      "url": "https://www.themarginalian.org/2026/12/12/uncommon-gifts/",
+      "publishedAt": "2026-12-12T18:59:31.0000000+00:00",
+      "scoreLabel": "Life-skills RSS source",
+      "selectionReason": "Life-skills match score: 1",
+      "highlight": "我因她的喜悦而无比喜悦，于是我们之间传递的不再是一件物品，而是一个让我活着的明亮理由。",
+      "summary": "文章从作者与两岁教女来回滚面霜罐、只为再多玩一次的场景切入，讨论“无目的的喜悦”。它提醒读者，非常规礼物不一定是实用物件，也可以是一段共同沉浸、让彼此感到活着的时光，因此值得读。",
+      "failureAnalysis": "实用的启示是：真正难忘的礼物未必有用，投入地陪伴并与对方共享喜悦，可能比一件物品更有分量。",
+      "summarySource": "deepseek",
+      "sourceExcerpt": "Last night I sat on the floor with my two-year-old goddaughter for an hour, rolling a jar of face cream back and forth, back and forth, as she signed for one more time and one more time and more time. The activity had no purpose. It was not a means to an end.",
+      "translations": {
+        "zh": {
+          "title": "5件带来毫无保留喜悦的非常规礼物",
+          "highlight": "我因她的喜悦而无比喜悦，于是我们之间传递的不再是一件物品，而是一个让我活着的明亮理由。",
+          "summary": "文章从作者与两岁教女来回滚面霜罐、只为再多玩一次的场景切入，讨论“无目的的喜悦”。它提醒读者，非常规礼物不一定是实用物件，也可以是一段共同沉浸、让彼此感到活着的时光，因此值得读。",
+          "failureAnalysis": "实用的启示是：真正难忘的礼物未必有用，投入地陪伴并与对方共享喜悦，可能比一件物品更有分量。"
+        },
+        "en": {
+          "highlight": "I in turn took inordinate delight in her delight, so that passing between us was no longer an object but a bright reason to be alive.",
+          "summary": "The piece opens with the author rolling a jar of face cream back and forth with her two-year-old goddaughter, purely for delight. It uses this scene to reflect on uncommon gifts that are not useful objects but shared, purposeless experiences that make both people feel more alive, which makes it worth reading.",
+          "failureAnalysis": "The practical takeaway is that a memorable gift need not be useful; giving someone undivided time and shared delight can matter more than an object.",
+          "title": "5 Uncommon Gifts to Bring Unabashed Delight"
+        }
+      }
+    },
+    {
+      "id": "life-392833a7a2e549c89ec347f15cb34f89",
+      "category": "international",
+      "title": "The vindication of Ernst Mach?",
+      "source": "Aeon",
+      "url": "https://aeon.co/essays/mach-vs-planck-the-feud-over-whether-reality-exists-without-us",
+      "publishedAt": "2026-12-11T11:00:00.0000000+00:00",
+      "scoreLabel": "Life-skills RSS source",
+      "selectionReason": "Life-skills match score: 0",
+      "highlight": "物理学究竟意在描述现实，还是只描述我们所观察到的现象？",
+      "summary": "这篇 Aeon 文章围绕物理学是否旨在描述现实、还是只描述我们所观察到的现象展开，并聚焦恩斯特·马赫与马克斯·普朗克之间激烈的争论。文章称，这场争论或许终于可以有定论；它值得读，是因为它把科学实在论与可观察经验之间的分歧讲成了一个可理解的思想冲突。",
+      "failureAnalysis": "关键启示：讨论物理理论时，先分清它是在描述独立于我们的现实，还是整理可观测经验，这会直接影响我们如何理解科学结论的边界。",
+      "summarySource": "deepseek",
+      "sourceExcerpt": "Is physics meant to describe reality – or only what we observe? His explosive quarrel with Max Planck may finally be settled - by Katharine Mullen Read on Aeon",
+      "translations": {
+        "zh": {
+          "title": "恩斯特·马赫的平反？",
+          "highlight": "物理学究竟意在描述现实，还是只描述我们所观察到的现象？",
+          "summary": "这篇 Aeon 文章围绕物理学是否旨在描述现实、还是只描述我们所观察到的现象展开，并聚焦恩斯特·马赫与马克斯·普朗克之间激烈的争论。文章称，这场争论或许终于可以有定论；它值得读，是因为它把科学实在论与可观察经验之间的分歧讲成了一个可理解的思想冲突。",
+          "failureAnalysis": "关键启示：讨论物理理论时，先分清它是在描述独立于我们的现实，还是整理可观测经验，这会直接影响我们如何理解科学结论的边界。"
+        },
+        "en": {
+          "highlight": "His explosive quarrel with Max Planck over whether physics describes reality or only what we observe may finally be settled.",
+          "summary": "This Aeon essay examines whether physics is meant to describe reality or only what we observe, focusing on the intense dispute between Ernst Mach and Max Planck. It is worth reading because it frames a fundamental disagreement about scientific realism and the limits of observation in accessible terms.",
+          "failureAnalysis": "Key takeaway: when discussing a physical theory, distinguish whether it describes a reality independent of us or organizes observable experience, because that shapes how we understand the limits of scientific claims.",
+          "title": "The Vindication of Ernst Mach?"
+        }
+      }
+    },
+    {
+      "id": "paper-2612.12440",
+      "category": "paper",
+      "title": "Unified Neural Population Tokenization for Generalizable Decoding Across Recording Conditions",
+      "source": "arXiv",
+      "url": "https://arxiv.org/pdf/2612.12440v1.pdf",
+      "abstractUrl": "https://arxiv.org/abs/2612.12440",
+      "publishedAt": "2026-12-08T04:03:08.0000000Z",
+      "scoreLabel": "Quality 28/100 + topic fit 30/30",
+      "recommendationScore": 83,
+      "selectionReason": "Open full-text paper; topic brain_computer_interface; quality signal passed; application scenario is clear.",
+      "paperTopic": "brain_computer_interface",
+      "qualityScore": 28,
+      "readabilityStatus": "open",
+      "paperCard": {
+        "problem": "植入式脑机接口的电极记录会随时间漂移，导致解码器性能下降，需要每天甚至一天多次重新校准。已有的神经基础模型号称能免校准，但实际上没有一个做到真正的零样本跨会话解码。",
+        "method": "作者把问题定位在“分词器”这个前端模块上：它负责把不同数量、不同排列的神经元脉冲信号变成固定长度的令牌序列。UT 让每个神经元都过同一套时间编码器，再在神经元维度上做平均池化得到固定大小表示，最后压到低维潜空间，训练时同时用重建损失和行为预测损失。",
+        "difference": "以往方法要么给每个会话学一个读入矩阵、给每个神经元学一个嵌入（参数量随记录条件增长），要么事后做对齐（仍需每会话的校准数据）。UT 不含任何会话、被试或神经元专属参数，也不需要事后对齐或逐条件校准。",
+        "innovation": "三点：一是明确指认分词器而非数据量或模型容量是跨会话泛化的关键瓶颈；二是证明该结构的置换不变性，并在神经科学先验下推导出跨条件令牌差异随神经元数量增加而收敛的有限群体界；三是设计与骨干无关，可直接替换 NDT2、NEDS 的分词器。",
+        "implementation": "实现分三步。第一步，共享时间编码器：用一维卷积加残差把每个神经元各自的脉冲序列单独编码成时间特征，所有神经元共用同一套参数。第二步，自适应对称聚合：在神经元维度做平均池化，使输出形状与记录到的神经元数量无关，神经元顺序变化不影响结果。第三步，变分潜编码器：用变分自编码器（VAE）把聚合结果压到更低维的潜变量。训练时用重建损失加利的行为预测损失，把潜空间约束成与行为相关、与记录条件无关。使用时先预训练 UT，冻结其输出，再喂给下游骨干模型做零样本或少量微调评估。",
+        "applications": "皮层内脑机接口的长期免校准解码，如瘫痪者的语音合成、光标与机械臂控制、功能性肢体运动恢复；也适用于任何“传感器数量与排布会变、但底层规律稳定”的多会话信号建模场景。",
+        "technicalTerms": [
+          "分词器（tokenizer）：把原始信号切成模型能吃的标准化“词块”的前端模块",
+          "零样本（zero-shot）：完全不做微调，直接用到没见过的会话上",
+          "会话（session）：一次电极记录的时段，电极位置和信号特性会随时间变化",
+          "神经流形（neural manifold）：大量神经元活动其实挤在少数几个维度上的低维结构",
+          "置换不变性：把输入的神经元顺序打乱，输出结果不变",
+          "R²：衡量解码预测与真实行为吻合程度的分数，越接近 1 越好，接近 0 等于没学到",
+          "变分自编码器（VAE）：一种把数据压到低维再还原的神经网络，压缩后的低维表示较平滑连续",
+          "就绪/少样本（few-shot）：只用极少量新会话数据做快速适配"
+        ]
+      },
+      "highlight": "我们指出分词器是关键瓶颈：只替换它，平均零样本跨会话解码 R² 就从 −0.01 升到 0.31。",
+      "summary": "这篇论文针对皮层内脑机接口每次换会话就要重新校准的问题，指出真正的瓶颈在把原始神经信号转成“令牌”的前端分词器——它常带会话、被试或神经元专属参数，导致新会话落不进已学到的表示空间。作者提出统一分词器（UT），完全不含这类专属参数，在多会话脉冲数据上跨一年多的会话仍能恢复稳定潜空间，并可直接插进 NDT2、NEDS 等现有骨干模型。对非技术读者值得一读，因为它示范了一个常见思路：不换大模型、不加数据，只改一个不起眼的前端模块就可能解决系统级难题。",
+      "failureAnalysis": "证据仍有限：公开信息只到摘要、引言和方法部分，具体数据集规模、统计检验和失败案例都看不到，且来源质量信号仅 28/100。另外零样本 R²=0.31 虽从接近随机水平大幅提升，但离实用解码精度仍有距离，且预训练需要行为信号做监督。",
+      "summarySource": "deepseek",
+      "sourceExcerpt": "Unified Neural Population Tokenization for Generalizable Decoding Across Recording Conditions Ningling Ge1,2,3, Sicheng Dai1,2,3,5, Ziyi Wang1,2, Yu Zhu4∗, Shan Yu1,2,3∗ 1Institute of Automation, Chinese Academy of Sciences 2School of Artifcial Intelligence, University of Chinese Academy of Sciences 3State Key Laboratory of Brain Cognition and Brain-inspired Intelligence Technology 4Shanghai Artificial Intelligence Laboratory 5Beijing Academy of Artificial Intelligence geningling2023@ia.ac.cn, daisicheng2023@ia.ac.cn, wangziyi236@mails.ucas.ac.cn, zhuyu@pjlab.org.cn, shan.yu@nlpr.ia.ac.cn Abstract Intracortical brain-computer interfaces require frequent recalibration as neural recordings drift across sessions. Self-supervised neural foundation models aim to eliminate this burden by learning representations from large multi- session data, yet none has achieved zero-shot cross-session decoding. We identify the tokenizer as a key bottleneck.",
+      "translations": {
+        "zh": {
+          "title": "统一神经群体令牌化：跨记录条件可泛化解码",
+          "highlight": "我们指出分词器是关键瓶颈：只替换它，平均零样本跨会话解码 R² 就从 −0.01 升到 0.31。",
+          "summary": "这篇论文针对皮层内脑机接口每次换会话就要重新校准的问题，指出真正的瓶颈在把原始神经信号转成“令牌”的前端分词器——它常带会话、被试或神经元专属参数，导致新会话落不进已学到的表示空间。作者提出统一分词器（UT），完全不含这类专属参数，在多会话脉冲数据上跨一年多的会话仍能恢复稳定潜空间，并可直接插进 NDT2、NEDS 等现有骨干模型。对非技术读者值得一读，因为它示范了一个常见思路：不换大模型、不加数据，只改一个不起眼的前端模块就可能解决系统级难题。",
+          "failureAnalysis": "证据仍有限：公开信息只到摘要、引言和方法部分，具体数据集规模、统计检验和失败案例都看不到，且来源质量信号仅 28/100。另外零样本 R²=0.31 虽从接近随机水平大幅提升，但离实用解码精度仍有距离，且预训练需要行为信号做监督。",
+          "paperCard": {
+            "problem": "植入式脑机接口的电极记录会随时间漂移，导致解码器性能下降，需要每天甚至一天多次重新校准。已有的神经基础模型号称能免校准，但实际上没有一个做到真正的零样本跨会话解码。",
+            "method": "作者把问题定位在“分词器”这个前端模块上：它负责把不同数量、不同排列的神经元脉冲信号变成固定长度的令牌序列。UT 让每个神经元都过同一套时间编码器，再在神经元维度上做平均池化得到固定大小表示，最后压到低维潜空间，训练时同时用重建损失和行为预测损失。",
+            "difference": "以往方法要么给每个会话学一个读入矩阵、给每个神经元学一个嵌入（参数量随记录条件增长），要么事后做对齐（仍需每会话的校准数据）。UT 不含任何会话、被试或神经元专属参数，也不需要事后对齐或逐条件校准。",
+            "innovation": "三点：一是明确指认分词器而非数据量或模型容量是跨会话泛化的关键瓶颈；二是证明该结构的置换不变性，并在神经科学先验下推导出跨条件令牌差异随神经元数量增加而收敛的有限群体界；三是设计与骨干无关，可直接替换 NDT2、NEDS 的分词器。",
+            "implementation": "实现分三步。第一步，共享时间编码器：用一维卷积加残差把每个神经元各自的脉冲序列单独编码成时间特征，所有神经元共用同一套参数。第二步，自适应对称聚合：在神经元维度做平均池化，使输出形状与记录到的神经元数量无关，神经元顺序变化不影响结果。第三步，变分潜编码器：用变分自编码器（VAE）把聚合结果压到更低维的潜变量。训练时用重建损失加利的行为预测损失，把潜空间约束成与行为相关、与记录条件无关。使用时先预训练 UT，冻结其输出，再喂给下游骨干模型做零样本或少量微调评估。",
+            "applications": "皮层内脑机接口的长期免校准解码，如瘫痪者的语音合成、光标与机械臂控制、功能性肢体运动恢复；也适用于任何“传感器数量与排布会变、但底层规律稳定”的多会话信号建模场景。",
+            "technicalTerms": [
+              "分词器（tokenizer）：把原始信号切成模型能吃的标准化“词块”的前端模块",
+              "零样本（zero-shot）：完全不做微调，直接用到没见过的会话上",
+              "会话（session）：一次电极记录的时段，电极位置和信号特性会随时间变化",
+              "神经流形（neural manifold）：大量神经元活动其实挤在少数几个维度上的低维结构",
+              "置换不变性：把输入的神经元顺序打乱，输出结果不变",
+              "R²：衡量解码预测与真实行为吻合程度的分数，越接近 1 越好，接近 0 等于没学到",
+              "变分自编码器（VAE）：一种把数据压到低维再还原的神经网络，压缩后的低维表示较平滑连续",
+              "就绪/少样本（few-shot）：只用极少量新会话数据做快速适配"
+            ]
+          }
+        },
+        "en": {
+          "highlight": "We identify the tokenizer as a key bottleneck: replacing only the tokenizer raises mean zero-shot cross-session R² from −0.01 to 0.31.",
+          "summary": "The paper tackles the need to recalibrate intracortical brain-computer interfaces for every recording session, and argues the real bottleneck is the tokenizer — the front-end that turns raw spikes into tokens and often carries session-, subject- or unit-specific parameters. It proposes the Unified Tokenizer (UT), which has no such parameters, recovers a stable latent manifold across sessions more than a year apart, and can be dropped into existing backbones such as NDT2 and NEDS. It is worth reading because it shows a system-level problem can be fixed by changing one small front-end module rather than scaling data or models.",
+          "failureAnalysis": "Evidence is limited: only the abstract, introduction and method are visible, so dataset scale, statistical tests and failure cases are unknown, and the quality signal is only 28/100. A zero-shot R² of 0.31 is a large jump from chance but still far from practical decoding accuracy, and pretraining requires behavioral signals as supervision.",
+          "title": "Unified Neural Population Tokenization for Generalizable Decoding Across Recording Conditions",
+          "paperCard": {
+            "problem": "Implanted electrode recordings drift over time, so decoders degrade and must be recalibrated daily or more. Neural foundation models claim to remove this burden, but none has achieved true zero-shot cross-session decoding.",
+            "method": "The authors locate the problem in the tokenizer, the front-end that converts variable-size, unordered neural populations into a fixed-size token sequence. UT passes each neuron through one shared temporal encoder, averages over the neuron dimension to get a fixed-size representation regardless of population size, and compresses it into a low-dimensional latent space trained with reconstruction and behavioral prediction losses.",
+            "difference": "Prior work either learns per-session read-in matrices or per-unit embeddings (parameter count grows with recording conditions), or aligns latent spaces post hoc (still requiring per-session calibration data). UT has no session-, subject- or unit-specific parameters and needs neither per-condition calibration nor post-hoc alignment.",
+            "innovation": "First, it identifies the tokenizer rather than data scale or model capacity as the key bottleneck for cross-session generalization. Second, it proves permutation invariance and derives a finite-population bound on cross-condition token discrepancy under neuroscientific priors. Third, it is backbone-agnostic and can directly replace tokenizers in NDT2 and NEDS.",
+            "implementation": "Three stages. First, a shared temporal encoder: a 1D convolutional network with residual connections encodes each neuron's spike train separately, with parameters shared across all neurons. Second, an adaptive symmetric aggregator: average pooling along the neuron dimension makes the output shape independent of neuron count and order. Third, a variational latent encoder: a VAE compresses the pooled representation into a lower-dimensional latent. Training uses reconstruction plus behavioral prediction losses to tie the latent to behavior rather than to recording condition. In use, UT is pretrained, its latents are frozen and fed to a downstream backbone, and decoding is evaluated zero-shot or with minimal fine-tuning.",
+            "applications": "Long-term calibration-free decoding for intracortical BCIs such as speech restoration, cursor and robotic-arm control, and functional limb movement; also any multi-session signal modeling where sensor count and layout change but the underlying structure is stable.",
+            "technicalTerms": [
+              "tokenizer: the front-end module that turns raw signals into standardized chunks a model can consume",
+              "zero-shot: applied directly to an unseen session with no fine-tuning",
+              "session: one recording period; electrode placement and signal properties drift over time",
+              "neural manifold: the low-dimensional structure that most population activity actually lies on",
+              "permutation invariance: shuffling the input neuron order does not change the output",
+              "R²: a score for how well predictions match real behavior; near 1 is good, near 0 means nothing was learned",
+              "VAE: a network that compresses data to a low dimension and reconstructs it, giving a smooth latent space",
+              "few-shot: adapting with only a tiny amount of new-session data"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "ai-github-1383352074",
+      "category": "ai",
+      "title": "skyelan1999/aide",
+      "source": "GitHub Search",
+      "url": "https://github.com/skyelan1999/aide",
+      "abstractUrl": null,
+      "publishedAt": "2026-09-23T11:56:05.0000000Z",
+      "scoreLabel": "GitHub 575 stars",
+      "aiArticleType": "application_innovation",
+      "evidenceAnchors": [
+        {
+          "label": "GitHub",
+          "kind": "primary"
+        },
+        {
+          "label": "Community signal",
+          "kind": "secondary"
+        }
+      ],
+      "evidenceLabel": "GitHub + Community signal",
+      "hasPrimaryAnchor": true,
+      "requiresRiskAnalysis": true,
+      "selectionReason": "AI source passed freshness and evidence-chain gate: GitHub + Community signal",
+      "summary": "这是一个面向开发者和工程师的自托管 AI 工作台，强调自带模型、本地或 SSH 项目接入，以及用代理、插件、技能（skills）和 MCP 自动化编码与项目流程。它把文件、工具和可审查的变更放在同一处，适合用来观察 AI IDE 或工作台类产品在部署方式与工作流整合上的取舍。GitHub 575 星说明它有一定关注，但仅凭仓库描述不足以判断成熟度。",
+      "failureAnalysis": "AI 编码工具竞争激烈，如果它不能在工作流效率、可审查性和团队协作上形成明显差异，就容易只停留在“功能清单齐全”的层面。自托管和自带模型虽然降低了锁定与数据外流顾虑，却带来了安装配置、模型成本、延迟和运维负担，可能抬高采用门槛。让代理访问本地或 SSH 文件并自动修改代码时，需要严格的权限、审计和回滚机制，否则信任与安全问题会限制真实使用。575 星也还不足以证明需求强度和留存。",
+      "aiSelectionScore": 575,
+      "highlight": "自带模型，支持本地或 SSH 项目，用 AI 代理、插件和 MCP 自动化编码与项目工作流。",
+      "summarySource": "deepseek",
+      "sourceExcerpt": "GitHub repository with 575 stars and recent public activity. Description: aide, AI+IDE. Self-hosted AI workspace for developers and engineers.",
+      "translations": {
+        "zh": {
+          "title": "aide：面向开发者的自托管 AI 工作台",
+          "highlight": "自带模型，支持本地或 SSH 项目，用 AI 代理、插件和 MCP 自动化编码与项目工作流。",
+          "summary": "这是一个面向开发者和工程师的自托管 AI 工作台，强调自带模型、本地或 SSH 项目接入，以及用代理、插件、技能（skills）和 MCP 自动化编码与项目流程。它把文件、工具和可审查的变更放在同一处，适合用来观察 AI IDE 或工作台类产品在部署方式与工作流整合上的取舍。GitHub 575 星说明它有一定关注，但仅凭仓库描述不足以判断成熟度。",
+          "failureAnalysis": "AI 编码工具竞争激烈，如果它不能在工作流效率、可审查性和团队协作上形成明显差异，就容易只停留在“功能清单齐全”的层面。自托管和自带模型虽然降低了锁定与数据外流顾虑，却带来了安装配置、模型成本、延迟和运维负担，可能抬高采用门槛。让代理访问本地或 SSH 文件并自动修改代码时，需要严格的权限、审计和回滚机制，否则信任与安全问题会限制真实使用。575 星也还不足以证明需求强度和留存。"
+        },
+        "en": {
+          "highlight": "Bring your own models, work with local or SSH projects, and automate coding and project workflows with AI agents, plugins, and MCP.",
+          "summary": "This GitHub repository describes aide as a self-hosted AI workspace for developers and engineers, with bring-your-own models, local or SSH projects, and agents/plugins/skills/MCP for automating coding and project workflows. It keeps files, tools, and reviewable changes in one place, making it worth reading as an example of how AI IDE/workspace products bundle deployment, model choice, and workflow automation. Its 575 stars indicate some attention, but the repository description alone is not enough to judge maturity.",
+          "failureAnalysis": "The AI coding market is crowded, and a broad feature list will not be enough without clear gains in workflow efficiency, reviewability, and team collaboration. Self-hosting and bring-your-own-model reduce lock-in and data concerns but add setup, model cost, latency, and operational burden; agent access to local/SSH files also requires strong permissions, audit, and rollback to earn trust.",
+          "title": "aide: A Self-Hosted AI Workspace for Developers"
+        }
+      }
+    }
+  ]
+}
