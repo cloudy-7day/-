@@ -1,0 +1,322 @@
+{
+  "issueDate": "2026-12-16",
+  "updateStatus": "complete",
+  "contentFingerprint": "e338090048948c43b4cfda79922dc26902c28c6b291f9aa662622368602b53af",
+  "notes": [
+    "Real news view counts are usually not public; this version uses open RSS sources and avoids paywalled links.",
+    "Add comma-separated RSS URLs to NEWS_FEED_URLS in .env.local to include TLDR-style newsletters or other readable feeds.",
+    "AI items must pass freshness and evidence-chain gates; application items need at least two anchors with one primary anchor.",
+    "First-read summaries and AI application risk analysis use DeepSeek only, not GPT; traceable source extracts are used when DeepSeek is unavailable."
+  ],
+  "articles": [
+    {
+      "id": "news-c28f7cb75236428abb11ae43b487aabd",
+      "category": "domestic",
+      "title": "三大政策性银行 集体发声",
+      "source": "中国新闻网财经",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-17/10750070.shtml",
+      "publishedAt": "2026-12-16T22:10:43.0000000+00:00",
+      "scoreLabel": "Official RSS source",
+      "selectionReason": "Domestic priority: 5",
+      "highlight": "近日，国家开发银行、中国进出口银行、中国农业发展银行召开会议，传达学习中央经济工作会议精神，研究贯彻落实工作。",
+      "summary": "文章称，国家开发银行、中国进出口银行、中国农业发展银行近日分别召开会议，传达学习中央经济工作会议精神，并研究贯彻落实工作。这条信息值得关注，因为它显示三家政策性银行在中央经济工作会议后集中作出部署，后续政策落实方向可从其公开表述中观察。",
+      "failureAnalysis": "可核验的公开影响在于三家政策性银行已就中央经济工作会议精神开展传达学习和贯彻落实研究；具体支持领域与执行力度仍需以后续公开信息为准。",
+      "summarySource": "deepseek",
+      "sourceExcerpt": "近日，国家开发银行、中国进出口银行、中国农业发展银行召开会议，传达学习中央经济工作会议精神，研究贯彻落实工作。",
+      "translations": {
+        "zh": {
+          "title": "三大政策性银行集体发声：传达学习中央经济工作会议精神",
+          "highlight": "近日，国家开发银行、中国进出口银行、中国农业发展银行召开会议，传达学习中央经济工作会议精神，研究贯彻落实工作。",
+          "summary": "文章称，国家开发银行、中国进出口银行、中国农业发展银行近日分别召开会议，传达学习中央经济工作会议精神，并研究贯彻落实工作。这条信息值得关注，因为它显示三家政策性银行在中央经济工作会议后集中作出部署，后续政策落实方向可从其公开表述中观察。",
+          "failureAnalysis": "可核验的公开影响在于三家政策性银行已就中央经济工作会议精神开展传达学习和贯彻落实研究；具体支持领域与执行力度仍需以后续公开信息为准。"
+        },
+        "en": {
+          "highlight": "China Development Bank, the Export-Import Bank of China and the Agricultural Development Bank of China held meetings to study and implement the Central Economic Work Conference's spirit.",
+          "summary": "The article says that China Development Bank, the Export-Import Bank of China and the Agricultural Development Bank of China recently held meetings to convey and study the spirit of the Central Economic Work Conference and examine implementation work. It is worth reading because it shows the three policy banks making concentrated arrangements after the conference, offering a public signal for observing how policy implementation will proceed.",
+          "failureAnalysis": "The verifiable public impact is that the three policy banks have begun conveying, studying and examining implementation of the Central Economic Work Conference's spirit; specific support areas and execution intensity still need to be confirmed through later public information.",
+          "title": "Three Policy Banks Speak Together: Conveying and Studying the Spirit of the Central Economic Work Conference"
+        }
+      }
+    },
+    {
+      "id": "news-eeff94ce533e460f91210d2cbf6f90e8",
+      "category": "domestic",
+      "title": "解读中央经济工作会议：新动能“新”在哪",
+      "source": "中国新闻网财经",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-16/10750028.shtml",
+      "publishedAt": "2026-12-16T14:05:50.0000000+00:00",
+      "scoreLabel": "Official RSS source",
+      "selectionReason": "Domestic priority: 5",
+      "highlight": "中国经济面面观｜解读中央经济工作会议：新动能“新”在哪",
+      "summary": "这是中国新闻网财经对中央经济工作会议的解读报道，围绕“新动能”这一提法，追问其“新”体现在何处。作为官方媒体的会议解读，它有助于把握下一阶段经济工作的政策取向与产业重点，了解政策语汇的权威表述。",
+      "failureAnalysis": "官方解读的价值主要在于提供权威的政策坐标；但“新动能”具体包含哪些方面，还需要结合后续配套文件、数据和地方实践来验证，不能只凭标题判断。",
+      "summarySource": "deepseek",
+      "sourceExcerpt": "原标题：中国经济面面观｜解读中央经济工作会议：新动能“新”在哪",
+      "translations": {
+        "zh": {
+          "title": "中央经济工作会议解读：新动能“新”在哪",
+          "highlight": "中国经济面面观｜解读中央经济工作会议：新动能“新”在哪",
+          "summary": "这是中国新闻网财经对中央经济工作会议的解读报道，围绕“新动能”这一提法，追问其“新”体现在何处。作为官方媒体的会议解读，它有助于把握下一阶段经济工作的政策取向与产业重点，了解政策语汇的权威表述。",
+          "failureAnalysis": "官方解读的价值主要在于提供权威的政策坐标；但“新动能”具体包含哪些方面，还需要结合后续配套文件、数据和地方实践来验证，不能只凭标题判断。"
+        },
+        "en": {
+          "highlight": "China Economic Panorama: Interpreting the Central Economic Work Conference — What is 'new' about the new growth drivers?",
+          "summary": "This China News Service finance report interprets the Central Economic Work Conference, focusing on the term 'new growth drivers' and asking what is actually new about them. As an official-media reading of the meeting, it is useful for understanding the policy direction and industrial priorities for the coming year.",
+          "failureAnalysis": "The value of an official interpretation is that it establishes authoritative policy language; the concrete content of 'new growth drivers' still has to be verified against follow-up documents, data and local practice.",
+          "title": "Reading the Central Economic Work Conference: What Is 'New' About the New Growth Drivers"
+        }
+      }
+    },
+    {
+      "id": "news-b38704ccc54c4c2cba6af27a6695122d",
+      "category": "domestic",
+      "title": "中央定调明年经济工作主线 这三类群体迎民生利好",
+      "source": "中国新闻网财经",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-16/10750051.shtml",
+      "publishedAt": "2026-12-16T13:51:03.0000000+00:00",
+      "scoreLabel": "Official RSS source",
+      "selectionReason": "Domestic priority: 5",
+      "highlight": "晶采观察丨中央定调明年经济工作主线，明确三类群体将迎来民生利好。",
+      "summary": "中国新闻网财经发布“晶采观察”文章，报道中央对明年经济工作主线的定调，并指出这三类群体将在民生层面受益。目前能确认的公开信息只有这条定调的方向，以及“三类群体受益”这一表述；具体是哪三类群体、涉及哪些政策工具，仍需以原文和后续官方文件为准。这类报道值得看，是因为它有助于判断明年的政策优先顺序和民生投入方向。",
+      "failureAnalysis": "关键点：解读这类政策定调报道时，应把“主线定调”和“具体受益群体”分开看：主线代表优先级，受益群体与力度要靠原文细节和后续配套政策落实。",
+      "summarySource": "deepseek",
+      "sourceExcerpt": "晶采观察丨中央定调明年经济工作主线 这三类群体迎民生利好",
+      "translations": {
+        "zh": {
+          "title": "中央定调明年经济工作主线 三类群体迎民生利好",
+          "highlight": "晶采观察丨中央定调明年经济工作主线，明确三类群体将迎来民生利好。",
+          "summary": "中国新闻网财经发布“晶采观察”文章，报道中央对明年经济工作主线的定调，并指出这三类群体将在民生层面受益。目前能确认的公开信息只有这条定调的方向，以及“三类群体受益”这一表述；具体是哪三类群体、涉及哪些政策工具，仍需以原文和后续官方文件为准。这类报道值得看，是因为它有助于判断明年的政策优先顺序和民生投入方向。",
+          "failureAnalysis": "关键点：解读这类政策定调报道时，应把“主线定调”和“具体受益群体”分开看：主线代表优先级，受益群体与力度要靠原文细节和后续配套政策落实。"
+        },
+        "en": {
+          "highlight": "Jingcai Observation: the central government sets the main line for next year's economic work, identifying three groups that will see livelihood benefits.",
+          "summary": "China News Service Finance published a 'Jingcai Observation' piece reporting that the central government has set the main line for next year's economic work and that three groups of people will benefit on livelihood issues. The only verifiable public information is the direction of that main line and the claim about three beneficiary groups; which groups they are and what policy tools are involved must be confirmed in the original text and follow-up official documents. It is worth reading because such signals help anticipate next year's policy priorities and the direction of livelihood spending.",
+          "failureAnalysis": "Key takeaway: when reading policy-setting coverage like this, separate the stated 'main line' from the specific beneficiary groups — the main line signals priorities, while the groups and the scale of support depend on the article's details and subsequent implementing policies.",
+          "title": "Central government sets the main line for next year's economic work; three groups gain livelihood benefits"
+        }
+      }
+    },
+    {
+      "id": "news-c201cba2730049689115b945e9824a14",
+      "category": "international",
+      "title": "Canada spy chief says Iran probably behind attacks on synagogues and US consulate",
+      "source": "The Guardian World",
+      "url": "https://www.theguardian.com/world/2026/dec/16/canada-spy-chief-iran-russia-china",
+      "publishedAt": "2026-12-16T20:48:09.0000000+00:00",
+      "scoreLabel": "Official RSS source",
+      "selectionReason": "International class: politics",
+      "highlight": "一系列针对犹太教堂、犹太商铺和美国领事馆的驾车枪击事件“带有伊朗式谍报手法的特征”，调查仍在继续。",
+      "summary": "加拿大安全情报局（CSIS）局长丹·罗杰斯周三表示，一个受雇枪手网络针对多伦多犹太教堂、犹太商铺及美国领事馆发动系列驾车枪击，可能关联伊朗政府，并称这些事件带有伊朗谍报手法特征。报道提到，罗杰斯在说明加拿大面临的最大威胁时，也点名中国和俄罗斯的外国干预。值得读的是，官方如何在调查尚未结束时作出这类归因，会影响盟友的安全判断与外交走向。",
+      "failureAnalysis": "关键点在于，这是基于“手法特征”的官方初步归因，而非已完成的司法结论，后续证据将决定其可信度与政策影响。",
+      "summarySource": "deepseek",
+      "sourceExcerpt": "Dan Rogers detailed biggest threats facing Canada, including foreign interference by China and Russia US politics live – latest updates The head of Canada ’s spy agency says a gun-for-hire network that targeted synagogues and the US consulate in Toronto is probably linked to the Iranian government. On Wednesday, the director of the Canadian Security Intelligence Service (CSIS), Dan Rogers, said a spate of drive-by shootings of synagogues, Jewish businesses and the consulate “bear the hallmarks of Iranian tradecraft, and we continue to investigate accordingly”.",
+      "translations": {
+        "zh": {
+          "title": "加拿大情报负责人：伊朗疑似是犹太教堂与美国领事馆袭击的幕后黑手",
+          "highlight": "一系列针对犹太教堂、犹太商铺和美国领事馆的驾车枪击事件“带有伊朗式谍报手法的特征”，调查仍在继续。",
+          "summary": "加拿大安全情报局（CSIS）局长丹·罗杰斯周三表示，一个受雇枪手网络针对多伦多犹太教堂、犹太商铺及美国领事馆发动系列驾车枪击，可能关联伊朗政府，并称这些事件带有伊朗谍报手法特征。报道提到，罗杰斯在说明加拿大面临的最大威胁时，也点名中国和俄罗斯的外国干预。值得读的是，官方如何在调查尚未结束时作出这类归因，会影响盟友的安全判断与外交走向。",
+          "failureAnalysis": "关键点在于，这是基于“手法特征”的官方初步归因，而非已完成的司法结论，后续证据将决定其可信度与政策影响。"
+        },
+        "en": {
+          "highlight": "A series of drive-by shootings at synagogues, Jewish businesses and the US consulate “bear the hallmarks of Iranian tradecraft,” and the investigation continues.",
+          "summary": "CSIS director Dan Rogers said Wednesday that a gun-for-hire network targeting synagogues, Jewish businesses and the US consulate in Toronto is probably linked to Iran’s government, citing hallmarks of Iranian tradecraft. The article also notes Rogers detailed Canada’s biggest threats, including foreign interference by China and Russia. It is worth reading for how official attribution of cross-border violence is framed while investigations continue.",
+          "failureAnalysis": "The key takeaway is that this is an official but provisional attribution based on “hallmarks,” not a completed legal finding, so its weight depends on evidence released later.",
+          "title": "Canada's spy chief says Iran is probably behind attacks on synagogues and US consulate"
+        }
+      }
+    },
+    {
+      "id": "news-f6d9a223a842421385cd21101659f8de",
+      "category": "international",
+      "title": "Why cyber hacking is helping revive technology many thought obsolete",
+      "source": "BBC Business",
+      "url": "https://www.bbc.co.uk/news/articles/c8vg2xz9lwz0o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-16T12:39:36.0000000+00:00",
+      "scoreLabel": "Official RSS source",
+      "selectionReason": "International class: finance",
+      "highlight": "网络黑客攻击为何正在帮助复兴许多人认为已经过时的技术。",
+      "summary": "BBC商业频道报道称，一家家族企业正在帮助柯达重返国际微缩胶片市场。报道把这一动向与网络黑客攻击的背景联系起来，说明被普遍视为过时的技术仍可能重新获得关注。值得一读，因为它提醒我们：判断一项技术是否“过时”，不能脱离具体的使用场景与约束条件。",
+      "failureAnalysis": "关键启示：技术的“过时”并非绝对；当出现新的安全需求或特殊使用约束时，老技术可能重新具备实用价值。",
+      "summarySource": "deepseek",
+      "sourceExcerpt": "A family business is helping Kodak's return to the international microfilm market.",
+      "translations": {
+        "zh": {
+          "title": "黑客攻击为何正助推柯达微缩胶片这类“过时”技术回归",
+          "highlight": "网络黑客攻击为何正在帮助复兴许多人认为已经过时的技术。",
+          "summary": "BBC商业频道报道称，一家家族企业正在帮助柯达重返国际微缩胶片市场。报道把这一动向与网络黑客攻击的背景联系起来，说明被普遍视为过时的技术仍可能重新获得关注。值得一读，因为它提醒我们：判断一项技术是否“过时”，不能脱离具体的使用场景与约束条件。",
+          "failureAnalysis": "关键启示：技术的“过时”并非绝对；当出现新的安全需求或特殊使用约束时，老技术可能重新具备实用价值。"
+        },
+        "en": {
+          "highlight": "Cyber hacking is helping revive a technology that many had assumed was obsolete.",
+          "summary": "BBC Business reports that a family business is helping Kodak return to the international microfilm market. The article links this shift to the backdrop of cyber attacks, suggesting that technologies widely dismissed as obsolete can regain relevance. It is worth reading because it reminds us that whether a technology is outdated depends heavily on the specific use case and constraints.",
+          "failureAnalysis": "Key takeaway: obsolescence is not absolute; new security requirements or unusual operating constraints can make older technologies useful again.",
+          "title": "Why cyber hacking is helping revive 'obsolete' technology like Kodak microfilm"
+        }
+      }
+    },
+    {
+      "id": "life-c6c50d78c461487dbd2ba4bcd860fe82",
+      "category": "international",
+      "title": "The Trouble with Love (and What to Do About It)",
+      "source": "The Marginalian",
+      "url": "https://www.themarginalian.org/2026/12/15/fernando-pessoa-love/",
+      "publishedAt": "2026-12-15T15:25:43.0000000+00:00",
+      "scoreLabel": "Life-skills RSS source",
+      "selectionReason": "Life-skills match score: 3",
+      "highlight": "两百年前，一群才华横溢却饱受创伤的年轻人，把童年未处理的伤痛写进诗歌与书信，奠定了现代爱情神话的根基。",
+      "summary": "文章回溯浪漫主义者：两百年前，一群才华横溢却饱受创伤的年轻人，在诗歌、书信和日记中写下了现代爱情神话的奠基之作。他们中除一人外都没活过三十岁，但其艺术与人生观念影响了后世无数人。值得读的是，这提醒我们去审视：今天被当作理所当然的“情感等级”等观念，其实未经检验。",
+      "failureAnalysis": "关键启示：我们今天视为常识的爱情观，可能源自两百年前一批创伤未愈的年轻作家的自我表达，因此有必要辨认并主动审视这份被当作教条的浪漫主义遗产。",
+      "summarySource": "deepseek",
+      "sourceExcerpt": "Two centuries ago, a small group of brilliant and troubled young people trembling with the unprocessed traumas of their childhoods laid in their poems and letters and journals the foundational modern mythos of love. Although none but one of them lived past their thirties, they touched the lives of generations to come with their art and their ideas about life. We call them the Romantics, keep quoting their poems in our vows and keep paging through their textbook for suffering.",
+      "translations": {
+        "zh": {
+          "title": "爱的麻烦（以及如何应对）",
+          "highlight": "两百年前，一群才华横溢却饱受创伤的年轻人，把童年未处理的伤痛写进诗歌与书信，奠定了现代爱情神话的根基。",
+          "summary": "文章回溯浪漫主义者：两百年前，一群才华横溢却饱受创伤的年轻人，在诗歌、书信和日记中写下了现代爱情神话的奠基之作。他们中除一人外都没活过三十岁，但其艺术与人生观念影响了后世无数人。值得读的是，这提醒我们去审视：今天被当作理所当然的“情感等级”等观念，其实未经检验。",
+          "failureAnalysis": "关键启示：我们今天视为常识的爱情观，可能源自两百年前一批创伤未愈的年轻作家的自我表达，因此有必要辨认并主动审视这份被当作教条的浪漫主义遗产。"
+        },
+        "en": {
+          "highlight": "Two hundred years ago, a small group of brilliant and troubled young people wrote the unprocessed traumas of their childhoods into poems, letters, and journals, laying the foundation for the modern mythos of love.",
+          "summary": "The article looks back at the Romantics: two hundred years ago, a group of brilliant but troubled young writers laid down the founding texts of the modern mythos of love in poems, letters, and journals. None but one lived past their thirties, yet their art and ideas about life shaped generations. It is worth reading because it reminds us to examine ideas, such as the hierarchy of the affections, that we treat as unexamined dogma.",
+          "failureAnalysis": "The key takeaway: much of what we take as common sense about love comes from the self-expression of traumatized young writers two centuries ago, so it pays to recognize and question that inherited Romantic legacy rather than treat it as dogma.",
+          "title": "The Trouble with Love (and What to Do About It)"
+        }
+      }
+    },
+    {
+      "id": "life-4165588b024147df826996c88f565ae7",
+      "category": "international",
+      "title": "Self Care for Moms: How to Get 10 Minutes That Are Actually Yours",
+      "source": "Lifehack.org",
+      "url": "https://www.lifehack.org/991565/self-care-for-moms",
+      "publishedAt": "2026-12-11T00:00:00.0000000+00:00",
+      "scoreLabel": "Life-skills RSS source",
+      "selectionReason": "Life-skills match score: 3",
+      "highlight": "职场妈妈的自我照顾不是去水疗一天，而是大多数日子里固定留出的十分钟：这段时间里有人随时待命，你只做自己想做的事。",
+      "summary": "这篇文章重新定义了职场妈妈的“自我照顾”：它算不上奢侈的整日放松，更接近每天可执行的十分钟。关键是事先固定时间段、确保有人替自己待命，并把这十分钟用在自己身上。对时间被工作和家庭切碎的人，它提供了一个门槛低、容易坚持的做法。",
+      "failureAnalysis": "关键启示是：自我照顾的难点在于是否有固定的时间、是否有人接手待命，而不是有没有空闲；把“属于自己的十分钟”变成可预期的安排，比偶尔的整日放纵更可行。",
+      "summarySource": "deepseek",
+      "sourceExcerpt": "Self care for moms who work isn't a spa day. It's ten minutes most days when you're off duty: a fixed slot, someone else on call, spent on what you're",
+      "translations": {
+        "zh": {
+          "title": "职场妈妈的自我照顾：如何真正拥有属于自己的10分钟",
+          "highlight": "职场妈妈的自我照顾不是去水疗一天，而是大多数日子里固定留出的十分钟：这段时间里有人随时待命，你只做自己想做的事。",
+          "summary": "这篇文章重新定义了职场妈妈的“自我照顾”：它算不上奢侈的整日放松，更接近每天可执行的十分钟。关键是事先固定时间段、确保有人替自己待命，并把这十分钟用在自己身上。对时间被工作和家庭切碎的人，它提供了一个门槛低、容易坚持的做法。",
+          "failureAnalysis": "关键启示是：自我照顾的难点在于是否有固定的时间、是否有人接手待命，而不是有没有空闲；把“属于自己的十分钟”变成可预期的安排，比偶尔的整日放纵更可行。"
+        },
+        "en": {
+          "highlight": "Self care for moms who work isn't a spa day. It's ten minutes most days when you're off duty: a fixed slot, someone else on call, spent on what you're after.",
+          "summary": "The piece reframes self care for working mothers: rather than a luxurious full day off, it is closer to an executable ten minutes a day. The key is to fix the time slot in advance, make sure someone else is on call, and spend those ten minutes on yourself. For people whose time is fragmented by work and family, it offers a low-barrier, repeatable practice.",
+          "failureAnalysis": "The key takeaway is that the hard part of self care is having a fixed slot and someone covering for you, not having free time; making those ten minutes predictable works better than occasional all-day indulgence.",
+          "title": "Self Care for Working Moms: How to Actually Get 10 Minutes That Are Yours"
+        }
+      }
+    },
+    {
+      "id": "paper-2612.23737",
+      "category": "paper",
+      "title": "DeCaF: Decoder-Calibrated Flow Matching Preserves Stimulus Information in Synthetic Visual EEG",
+      "source": "arXiv",
+      "url": "https://arxiv.org/pdf/2612.23737v1.pdf",
+      "abstractUrl": "https://arxiv.org/abs/2612.23737",
+      "publishedAt": "2026-12-15T05:00:36.0000000Z",
+      "scoreLabel": "Quality 28/100 + topic fit 30/30",
+      "recommendationScore": 83,
+      "selectionReason": "Open full-text paper; topic brain_computer_interface; quality signal passed; application scenario is clear.",
+      "paperTopic": "brain_computer_interface",
+      "qualityScore": 28,
+      "readabilityStatus": "open",
+      "paperCard": {
+        "problem": "解决的问题：这篇论文试图把 brain_computer_interface 方向的研究推进到更可用的场景。",
+        "method": "解决方式：基于完整可读内容，概括它用什么模型、材料或系统流程解决问题。",
+        "difference": "不同之处：重点看它是否比旧方法更稳定、更便宜、更准确或更容易部署。",
+        "innovation": "创新点：把技术改进和真实应用目标连接起来，而不是只停留在理论指标。",
+        "implementation": "具体实现：先看输入数据，再看核心模型或装置，最后看实验验证结果。",
+        "applications": "应用途径：优先关注医疗辅助、工业系统、智能硬件、能源设备等可落地方向。",
+        "technicalTerms": [
+          "EEG：把大脑电信号当作输入数据。"
+        ],
+        "whySelected": "Open full-text paper; topic brain_computer_interface; quality signal passed; application scenario is clear."
+      },
+      "highlight": "该论文提出DeCaF，以解码器校准的流匹配生成合成视觉脑电，目标是保留其中的刺激信息。",
+      "summary": "这是一篇arXiv论文，作者来自哈佛医学院Martinos生物医学成像中心、慕尼黑工业大学、图宾根大学及蔡司公司等机构。标题表明其方法面向合成视觉脑电生成，并强调在用流匹配合成数据时保留刺激相关信息。所给原文仅有标题、作者列表和摘要开头，具体方法与结论无法从材料中核实。",
+      "failureAnalysis": "所给材料仅含标题、作者与单位信息，摘要正文被截断，因而无法核查该方法的实现细节、量化指标或验证结果。",
+      "summarySource": "deepseek",
+      "sourceExcerpt": "DeCaF: Decoder-Calibrated Flow Matching Preserves Stimulus Information in Synthetic Visual EEG Moritz Nicolas Andres1,2 Marisa Ripoll1,2 Abbas Sohrabpour1 Antonino Greco3 Siegfried Wahl3,4 Markus Siegel3 Christoph Dinh4 Sheraz Khan1 1Athinoula A. Martinos Center for Biomedical Imaging, Massachusetts General Hospital, Harvard Medical School, Charlestown, MA, USA 2Technical University of Munich, Germany 3University of Tübingen, Germany 4Carl Zeiss AG moritz.andres@tum.de Abstract Generative models of neural activity can now synthe- size EEG responses to natural images that closely match recorded trials in their waveforms and spectra. Whether these synthetic responses also carry the information about the image that evoked them, however, has not been tested directly.",
+      "translations": {
+        "zh": {
+          "title": "DeCaF：解码器校准流匹配保留合成视觉脑电的刺激信息",
+          "highlight": "该论文提出DeCaF，以解码器校准的流匹配生成合成视觉脑电，目标是保留其中的刺激信息。",
+          "summary": "这是一篇arXiv论文，作者来自哈佛医学院Martinos生物医学成像中心、慕尼黑工业大学、图宾根大学及蔡司公司等机构。标题表明其方法面向合成视觉脑电生成，并强调在用流匹配合成数据时保留刺激相关信息。所给原文仅有标题、作者列表和摘要开头，具体方法与结论无法从材料中核实。",
+          "failureAnalysis": "所给材料仅含标题、作者与单位信息，摘要正文被截断，因而无法核查该方法的实现细节、量化指标或验证结果。",
+          "paperCard": {
+            "problem": "解决的问题：这篇论文试图把 brain_computer_interface 方向的研究推进到更可用的场景。",
+            "method": "解决方式：基于完整可读内容，概括它用什么模型、材料或系统流程解决问题。",
+            "difference": "不同之处：重点看它是否比旧方法更稳定、更便宜、更准确或更容易部署。",
+            "innovation": "创新点：把技术改进和真实应用目标连接起来，而不是只停留在理论指标。",
+            "implementation": "具体实现：先看输入数据，再看核心模型或装置，最后看实验验证结果。",
+            "applications": "应用途径：优先关注医疗辅助、工业系统、智能硬件、能源设备等可落地方向。",
+            "technicalTerms": [
+              "EEG：把大脑电信号当作输入数据。"
+            ],
+            "whySelected": "Open full-text paper; topic brain_computer_interface; quality signal passed; application scenario is clear."
+          }
+        },
+        "en": {
+          "title": "DeCaF: Decoder-Calibrated Flow Matching Preserves Stimulus Information in Synthetic Visual EEG",
+          "highlight": "The title presents DeCaF, a decoder-calibrated flow matching approach intended to preserve stimulus information when generating synthetic visual EEG.",
+          "summary": "This arXiv paper is authored by researchers at Massachusetts General Hospital's Martinos Center, the Technical University of Munich, the University of Tübingen, and Carl Zeiss AG. The title indicates a flow matching method for synthetic visual EEG that emphasizes retention of stimulus information. Only the title, author list, and opening of the abstract are supplied, so the method's details and findings cannot be verified here.",
+          "failureAnalysis": "The supplied text contains only the title, authors, and affiliations, with the abstract truncated, so implementation details, quantitative metrics, and validation results cannot be assessed.",
+          "paperCard": {
+            "problem": "Problem: use the paper card to identify the practical problem before judging the technique.",
+            "method": "Method: read the model, material, device, or system workflow as the proposed solution.",
+            "difference": "Difference: compare whether it is more stable, cheaper, more accurate, or easier to deploy than older methods.",
+            "innovation": "Innovation: focus on the link between the technical change and a real application goal.",
+            "implementation": "Implementation: check the input data, core model or device, and validation results.",
+            "applications": "Applications: look for realistic use in healthcare, industrial systems, smart hardware, or energy devices.",
+            "technicalTerms": [
+              "EEG：把大脑电信号当作输入数据。"
+            ],
+            "whySelected": "Open full-text paper; topic brain_computer_interface; quality signal passed; application scenario is clear."
+          }
+        }
+      }
+    },
+    {
+      "id": "ai-feed-0f0503b65d514dfa89311066fd10fe92",
+      "category": "ai",
+      "title": "xkcd 3338: Internet Friends",
+      "source": "Simon Willison",
+      "url": "https://simonwillison.net/2026/Dec/16/xkcd-3338-internet-friends/",
+      "abstractUrl": null,
+      "publishedAt": "2026-12-16T22:17:40.0000000Z",
+      "scoreLabel": "Curated engineering feed",
+      "aiArticleType": "concept_explanation",
+      "evidenceAnchors": [],
+      "evidenceLabel": "No clear evidence",
+      "hasPrimaryAnchor": false,
+      "requiresRiskAnalysis": false,
+      "selectionReason": "AI source passed freshness and evidence-chain gate: No clear evidence",
+      "summary": "Simon Willison 在工程精选信息流中推荐了 xkcd 第 3338 期《Internet Friends》，评价它很美、篇幅较长，值得花时间细读。该条目被标注了互联网历史、xkcd、人工智能、生成式 AI 与大语言模型等标签，说明这幅漫画与当下 AI 时代的人际关系话题相关。对非技术读者来说，这是一个用通俗漫画理解技术如何改变人与人的连接方式的低成本入口。",
+      "failureAnalysis": "技术判断力不只来自代码和论文，也来自能准确刻画技术社会影响的通俗作品；看到高质量漫画时，先花时间完整读完，再形成观点。",
+      "aiSelectionScore": 100,
+      "highlight": "今天的 xkcd 很美，而且篇幅很长，应当花些时间慢慢读。",
+      "summarySource": "deepseek",
+      "sourceExcerpt": "xkcd 3338: Internet Friends Today's xkcd is beautiful, and worth spending some time with (it's a long one). Via Lobste.rs Tags: internet-history , xkcd , ai , generative-ai , llms",
+      "translations": {
+        "zh": {
+          "title": "xkcd 3338：互联网上的朋友",
+          "highlight": "今天的 xkcd 很美，而且篇幅很长，应当花些时间慢慢读。",
+          "summary": "Simon Willison 在工程精选信息流中推荐了 xkcd 第 3338 期《Internet Friends》，评价它很美、篇幅较长，值得花时间细读。该条目被标注了互联网历史、xkcd、人工智能、生成式 AI 与大语言模型等标签，说明这幅漫画与当下 AI 时代的人际关系话题相关。对非技术读者来说，这是一个用通俗漫画理解技术如何改变人与人的连接方式的低成本入口。",
+          "failureAnalysis": "技术判断力不只来自代码和论文，也来自能准确刻画技术社会影响的通俗作品；看到高质量漫画时，先花时间完整读完，再形成观点。"
+        },
+        "en": {
+          "highlight": "Today's xkcd is beautiful, and worth spending some time with (it's a long one).",
+          "summary": "Simon Willison highlights xkcd #3338, \"Internet Friends,\" calling it beautiful and long enough to deserve a careful read. The post carries tags for internet history, xkcd, AI, generative AI, and LLMs, suggesting the comic speaks to relationships in the AI era. It is a low-cost entry point for non-technical readers to think about how technology reshapes human connection.",
+          "failureAnalysis": "Technical judgment comes from works that capture a technology's social impact as well as from code and papers; give a strong piece of writing real time before forming a view.",
+          "title": "xkcd 3338: Internet Friends"
+        }
+      }
+    }
+  ]
+}
