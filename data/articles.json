@@ -1,7 +1,7 @@
 {
-  "issueDate": "2026-12-16",
+  "issueDate": "2026-12-17",
   "updateStatus": "complete",
-  "contentFingerprint": "e338090048948c43b4cfda79922dc26902c28c6b291f9aa662622368602b53af",
+  "contentFingerprint": "0d19f920bb22fd5fbc1f1af03b205dc8fb16817cca37f221db78f865c9a64c3e",
   "notes": [
     "Real news view counts are usually not public; this version uses open RSS sources and avoids paywalled links.",
     "Add comma-separated RSS URLs to NEWS_FEED_URLS in .env.local to include TLDR-style newsletters or other readable feeds.",
@@ -10,216 +10,216 @@
   ],
   "articles": [
     {
-      "id": "news-c28f7cb75236428abb11ae43b487aabd",
+      "id": "news-c03458d328464554b669c27e9fca0838",
       "category": "domestic",
-      "title": "三大政策性银行 集体发声",
-      "source": "中国新闻网财经",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-17/10750070.shtml",
-      "publishedAt": "2026-12-16T22:10:43.0000000+00:00",
+      "title": "第十三届大江论坛吁推动两岸交流、共图民族复兴",
+      "source": "中国新闻网国内",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-17/10750723.shtml",
+      "publishedAt": "2026-12-17T14:45:47.0000000+00:00",
       "scoreLabel": "Official RSS source",
       "selectionReason": "Domestic priority: 5",
-      "highlight": "近日，国家开发银行、中国进出口银行、中国农业发展银行召开会议，传达学习中央经济工作会议精神，研究贯彻落实工作。",
-      "summary": "文章称，国家开发银行、中国进出口银行、中国农业发展银行近日分别召开会议，传达学习中央经济工作会议精神，并研究贯彻落实工作。这条信息值得关注，因为它显示三家政策性银行在中央经济工作会议后集中作出部署，后续政策落实方向可从其公开表述中观察。",
-      "failureAnalysis": "可核验的公开影响在于三家政策性银行已就中央经济工作会议精神开展传达学习和贯彻落实研究；具体支持领域与执行力度仍需以后续公开信息为准。",
+      "highlight": "第十三届大江论坛在北京开幕，主题为“推动两岸交流 共图民族复兴”，两岸学者、台湾政党及协会代表等300余人与会。",
+      "summary": "由台盟中央主办的第十三届大江论坛于12月17日在北京开幕，主题为“推动两岸交流 共图民族复兴”，两岸学者、台湾政党及协会代表、台胞代表等300余人出席。报道呈现的是两岸民间交流的平台性、规模与参会主体构成，可作为观察两岸交流活动组织方式与参与面的一手信息。",
+      "failureAnalysis": "关键看点在于参会主体的代表性与论坛的延续性，而非单次活动的规模数字；评估两岸交流类活动，应关注常态化机制与后续落地议题，而非一次性会议本身。",
       "summarySource": "deepseek",
-      "sourceExcerpt": "近日，国家开发银行、中国进出口银行、中国农业发展银行召开会议，传达学习中央经济工作会议精神，研究贯彻落实工作。",
+      "sourceExcerpt": "中新社北京12月17日电 (记者 李百加)由台盟中央举办的第十三届大江论坛17日在北京开幕。活动以“推动两岸交流 共图民族复兴”为主题，吸引两岸学者、台湾政党及协会代表、台胞代表等300余人与会。",
       "translations": {
         "zh": {
-          "title": "三大政策性银行集体发声：传达学习中央经济工作会议精神",
-          "highlight": "近日，国家开发银行、中国进出口银行、中国农业发展银行召开会议，传达学习中央经济工作会议精神，研究贯彻落实工作。",
-          "summary": "文章称，国家开发银行、中国进出口银行、中国农业发展银行近日分别召开会议，传达学习中央经济工作会议精神，并研究贯彻落实工作。这条信息值得关注，因为它显示三家政策性银行在中央经济工作会议后集中作出部署，后续政策落实方向可从其公开表述中观察。",
-          "failureAnalysis": "可核验的公开影响在于三家政策性银行已就中央经济工作会议精神开展传达学习和贯彻落实研究；具体支持领域与执行力度仍需以后续公开信息为准。"
+          "title": "第十三届大江论坛在北京开幕：推动两岸交流、共图民族复兴",
+          "highlight": "第十三届大江论坛在北京开幕，主题为“推动两岸交流 共图民族复兴”，两岸学者、台湾政党及协会代表等300余人与会。",
+          "summary": "由台盟中央主办的第十三届大江论坛于12月17日在北京开幕，主题为“推动两岸交流 共图民族复兴”，两岸学者、台湾政党及协会代表、台胞代表等300余人出席。报道呈现的是两岸民间交流的平台性、规模与参会主体构成，可作为观察两岸交流活动组织方式与参与面的一手信息。",
+          "failureAnalysis": "关键看点在于参会主体的代表性与论坛的延续性，而非单次活动的规模数字；评估两岸交流类活动，应关注常态化机制与后续落地议题，而非一次性会议本身。"
         },
         "en": {
-          "highlight": "China Development Bank, the Export-Import Bank of China and the Agricultural Development Bank of China held meetings to study and implement the Central Economic Work Conference's spirit.",
-          "summary": "The article says that China Development Bank, the Export-Import Bank of China and the Agricultural Development Bank of China recently held meetings to convey and study the spirit of the Central Economic Work Conference and examine implementation work. It is worth reading because it shows the three policy banks making concentrated arrangements after the conference, offering a public signal for observing how policy implementation will proceed.",
-          "failureAnalysis": "The verifiable public impact is that the three policy banks have begun conveying, studying and examining implementation of the Central Economic Work Conference's spirit; specific support areas and execution intensity still need to be confirmed through later public information.",
-          "title": "Three Policy Banks Speak Together: Conveying and Studying the Spirit of the Central Economic Work Conference"
+          "highlight": "The 13th Dajiang Forum opened in Beijing under the theme of promoting cross-strait exchanges and joint national rejuvenation, drawing more than 300 scholars, Taiwanese party and association representatives and compatriots.",
+          "summary": "Hosted by the Central Committee of the Taiwan Democratic Self-Government League, the 13th Dajiang Forum opened in Beijing on December 17 under the theme of promoting cross-strait exchanges and joint national rejuvenation, with more than 300 participants including scholars from both sides, Taiwanese party and association representatives, and Taiwanese compatriots. The report mainly signals the scale and composition of this cross-strait people-to-people exchange platform, offering a concrete data point for observing how such exchanges are organized and who takes part.",
+          "failureAnalysis": "The point to watch is the representativeness of participants and the forum's continuity rather than the headcount of a single event; judging exchange-oriented activities means looking at whether mechanisms and follow-up agendas are sustained.",
+          "title": "13th Dajiang Forum Opens in Beijing on Promoting Cross-Strait Exchanges and National Rejuvenation"
         }
       }
     },
     {
-      "id": "news-eeff94ce533e460f91210d2cbf6f90e8",
+      "id": "news-84afea18d6dd45fc9448c3ec7406c15f",
       "category": "domestic",
-      "title": "解读中央经济工作会议：新动能“新”在哪",
-      "source": "中国新闻网财经",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-16/10750028.shtml",
-      "publishedAt": "2026-12-16T14:05:50.0000000+00:00",
+      "title": "博主伪造百万捐款截图、实际仅捐0.1元，法律责任如何认定？",
+      "source": "中国新闻网社会",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-17/10750722.shtml",
+      "publishedAt": "2026-12-17T14:44:01.0000000+00:00",
       "scoreLabel": "Official RSS source",
       "selectionReason": "Domestic priority: 5",
-      "highlight": "中国经济面面观｜解读中央经济工作会议：新动能“新”在哪",
-      "summary": "这是中国新闻网财经对中央经济工作会议的解读报道，围绕“新动能”这一提法，追问其“新”体现在何处。作为官方媒体的会议解读，它有助于把握下一阶段经济工作的政策取向与产业重点，了解政策语汇的权威表述。",
-      "failureAnalysis": "官方解读的价值主要在于提供权威的政策坐标；但“新动能”具体包含哪些方面，还需要结合后续配套文件、数据和地方实践来验证，不能只凭标题判断。",
+      "highlight": "一名博主在社交平台发布捐款截图，声称已向甘肃省红十字会捐赠100万元，经核实，该博主的实际捐款金额仅为0.1元。",
+      "summary": "甘肃会宁发生5.8级地震后，一名博主在社交平台发布捐款截图，声称已向甘肃省红十字会捐赠100万元，引发网络关注；经核实，其实际捐款金额仅为0.1元。文章由此提出这类伪造捐赠凭证的行为应如何认定法律责任的问题。对非技术读者而言，它展示了公共事件中善款信息披露与核实机制的重要性。",
+      "failureAnalysis": "关键提示：公益捐赠的金额可被红十字会等受赠方核实，公开宣称与实际不符会同时带来法律风险与信誉代价；对平台和机构来说，建立可查证的捐赠信息核验渠道，是低成本且有效的治理手段。",
       "summarySource": "deepseek",
-      "sourceExcerpt": "原标题：中国经济面面观｜解读中央经济工作会议：新动能“新”在哪",
+      "sourceExcerpt": "中新网北京12月17日电(王诗尧)近日，甘肃会宁发生5.8级地震，一名博主在社交平台发布捐款截图，声称已向甘肃省红十字会捐赠100万元，引发网络关注。然而，经核实，该博主的实际捐款金额仅为0.1元。",
       "translations": {
         "zh": {
-          "title": "中央经济工作会议解读：新动能“新”在哪",
-          "highlight": "中国经济面面观｜解读中央经济工作会议：新动能“新”在哪",
-          "summary": "这是中国新闻网财经对中央经济工作会议的解读报道，围绕“新动能”这一提法，追问其“新”体现在何处。作为官方媒体的会议解读，它有助于把握下一阶段经济工作的政策取向与产业重点，了解政策语汇的权威表述。",
-          "failureAnalysis": "官方解读的价值主要在于提供权威的政策坐标；但“新动能”具体包含哪些方面，还需要结合后续配套文件、数据和地方实践来验证，不能只凭标题判断。"
+          "title": "博主伪造百万捐款截图、实际仅捐0.1元，法律责任如何认定？",
+          "highlight": "一名博主在社交平台发布捐款截图，声称已向甘肃省红十字会捐赠100万元，经核实，该博主的实际捐款金额仅为0.1元。",
+          "summary": "甘肃会宁发生5.8级地震后，一名博主在社交平台发布捐款截图，声称已向甘肃省红十字会捐赠100万元，引发网络关注；经核实，其实际捐款金额仅为0.1元。文章由此提出这类伪造捐赠凭证的行为应如何认定法律责任的问题。对非技术读者而言，它展示了公共事件中善款信息披露与核实机制的重要性。",
+          "failureAnalysis": "关键提示：公益捐赠的金额可被红十字会等受赠方核实，公开宣称与实际不符会同时带来法律风险与信誉代价；对平台和机构来说，建立可查证的捐赠信息核验渠道，是低成本且有效的治理手段。"
         },
         "en": {
-          "highlight": "China Economic Panorama: Interpreting the Central Economic Work Conference — What is 'new' about the new growth drivers?",
-          "summary": "This China News Service finance report interprets the Central Economic Work Conference, focusing on the term 'new growth drivers' and asking what is actually new about them. As an official-media reading of the meeting, it is useful for understanding the policy direction and industrial priorities for the coming year.",
-          "failureAnalysis": "The value of an official interpretation is that it establishes authoritative policy language; the concrete content of 'new growth drivers' still has to be verified against follow-up documents, data and local practice.",
-          "title": "Reading the Central Economic Work Conference: What Is 'New' About the New Growth Drivers"
+          "highlight": "A blogger posted a donation screenshot on social media claiming to have given 1 million yuan to the Gansu Provincial Red Cross; verification showed the actual donation was only 0.1 yuan.",
+          "summary": "After a magnitude 5.8 earthquake in Huining, Gansu, a blogger posted a donation screenshot claiming a 1 million yuan gift to the Gansu Provincial Red Cross, drawing wide attention; checks confirmed the actual amount was just 0.1 yuan. The article raises the question of how legal liability should be determined for such faked donation proof. For non-technical readers, it shows why verifiable disclosure of charitable giving matters in public emergencies.",
+          "failureAnalysis": "Key takeaway: donation amounts can be checked with recipients such as the Red Cross, so public claims that diverge from reality carry both legal and reputational costs; for platforms and institutions, a low-cost, checkable verification channel for donation claims is an effective safeguard.",
+          "title": "Blogger Fakes Million-Yuan Donation Screenshot While Actually Donating 0.1 Yuan: How Is Legal Liability Determined?"
         }
       }
     },
     {
-      "id": "news-b38704ccc54c4c2cba6af27a6695122d",
+      "id": "news-d3d0b86a485a40bfa29ddef38d224076",
       "category": "domestic",
-      "title": "中央定调明年经济工作主线 这三类群体迎民生利好",
-      "source": "中国新闻网财经",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-16/10750051.shtml",
-      "publishedAt": "2026-12-16T13:51:03.0000000+00:00",
+      "title": "《淮河历史图谱》出版 收录已知最早淮河全程地图",
+      "source": "中国新闻网社会",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-17/10750717.shtml",
+      "publishedAt": "2026-12-17T14:01:50.0000000+00:00",
       "scoreLabel": "Official RSS source",
       "selectionReason": "Domestic priority: 5",
-      "highlight": "晶采观察丨中央定调明年经济工作主线，明确三类群体将迎来民生利好。",
-      "summary": "中国新闻网财经发布“晶采观察”文章，报道中央对明年经济工作主线的定调，并指出这三类群体将在民生层面受益。目前能确认的公开信息只有这条定调的方向，以及“三类群体受益”这一表述；具体是哪三类群体、涉及哪些政策工具，仍需以原文和后续官方文件为准。这类报道值得看，是因为它有助于判断明年的政策优先顺序和民生投入方向。",
-      "failureAnalysis": "关键点：解读这类政策定调报道时，应把“主线定调”和“具体受益群体”分开看：主线代表优先级，受益群体与力度要靠原文细节和后续配套政策落实。",
+      "highlight": "以淮河全线为编纂线索，选编历代文献中的淮河河道图、沿河风物图、治淮工程图，系统反映淮河全域历史风貌。",
+      "summary": "江苏省人民政府在南京召开新闻发布会，介绍近日出版的《淮河历史图谱》；据报道，该书收录了已知最早的淮河全程地图。该书以淮河全线为编纂线索，从历代文献中选编河道图、风物图和治淮工程图，系统呈现淮河全域的历史面貌，适合关心历史地理、水利与地方文化的读者了解这一基础资料。",
+      "failureAnalysis": "关键点在于，这是官方发布的文化出版信息，可作为了解淮河历史与治淮脉络的入口；但发布会通稿未披露图谱的编纂机构、收录图幅数量和学术考订方式，实际价值仍需翻阅原书或查看出版方详情来验证。",
       "summarySource": "deepseek",
-      "sourceExcerpt": "晶采观察丨中央定调明年经济工作主线 这三类群体迎民生利好",
+      "sourceExcerpt": "中新网南京12月17日电 (记者 徐珊珊)17日，江苏省人民政府在南京召开新闻发布会，介绍近日出版的《淮河历史图谱》。这部作品以淮河全线为编纂线索，选编自历代文献的淮河河道图、沿河风物图、治淮工程图，系统反映淮河全域历史风貌。",
       "translations": {
         "zh": {
-          "title": "中央定调明年经济工作主线 三类群体迎民生利好",
-          "highlight": "晶采观察丨中央定调明年经济工作主线，明确三类群体将迎来民生利好。",
-          "summary": "中国新闻网财经发布“晶采观察”文章，报道中央对明年经济工作主线的定调，并指出这三类群体将在民生层面受益。目前能确认的公开信息只有这条定调的方向，以及“三类群体受益”这一表述；具体是哪三类群体、涉及哪些政策工具，仍需以原文和后续官方文件为准。这类报道值得看，是因为它有助于判断明年的政策优先顺序和民生投入方向。",
-          "failureAnalysis": "关键点：解读这类政策定调报道时，应把“主线定调”和“具体受益群体”分开看：主线代表优先级，受益群体与力度要靠原文细节和后续配套政策落实。"
+          "title": "《淮河历史图谱》出版 收录已知最早淮河全程地图",
+          "highlight": "以淮河全线为编纂线索，选编历代文献中的淮河河道图、沿河风物图、治淮工程图，系统反映淮河全域历史风貌。",
+          "summary": "江苏省人民政府在南京召开新闻发布会，介绍近日出版的《淮河历史图谱》；据报道，该书收录了已知最早的淮河全程地图。该书以淮河全线为编纂线索，从历代文献中选编河道图、风物图和治淮工程图，系统呈现淮河全域的历史面貌，适合关心历史地理、水利与地方文化的读者了解这一基础资料。",
+          "failureAnalysis": "关键点在于，这是官方发布的文化出版信息，可作为了解淮河历史与治淮脉络的入口；但发布会通稿未披露图谱的编纂机构、收录图幅数量和学术考订方式，实际价值仍需翻阅原书或查看出版方详情来验证。"
         },
         "en": {
-          "highlight": "Jingcai Observation: the central government sets the main line for next year's economic work, identifying three groups that will see livelihood benefits.",
-          "summary": "China News Service Finance published a 'Jingcai Observation' piece reporting that the central government has set the main line for next year's economic work and that three groups of people will benefit on livelihood issues. The only verifiable public information is the direction of that main line and the claim about three beneficiary groups; which groups they are and what policy tools are involved must be confirmed in the original text and follow-up official documents. It is worth reading because such signals help anticipate next year's policy priorities and the direction of livelihood spending.",
-          "failureAnalysis": "Key takeaway: when reading policy-setting coverage like this, separate the stated 'main line' from the specific beneficiary groups — the main line signals priorities, while the groups and the scale of support depend on the article's details and subsequent implementing policies.",
-          "title": "Central government sets the main line for next year's economic work; three groups gain livelihood benefits"
+          "highlight": "The atlas takes the whole Huai River as its editorial thread, compiling river-channel maps, local scenery illustrations and flood-control drawings from historical documents to show the basin's historical landscape.",
+          "summary": "The Jiangsu provincial government held a press conference in Nanjing to present the newly published Atlas of Huai River History, which reportedly includes the earliest known map covering the entire Huai River. Organized around the full river course, the work selects channel maps, local scenery illustrations and flood-control engineering drawings from historical documents, offering a systematic view of the river basin's past. It is worth reading for anyone interested in historical geography, water management and regional culture.",
+          "failureAnalysis": "The key point is that this is an official cultural-publishing announcement that works as an entry point to Huai River history and flood-control efforts; however, the release gives no details on the editorial team, the number of plates or the scholarly apparatus, so its real value needs to be checked against the book itself or publisher materials.",
+          "title": "Atlas of Huai River History Published, Including the Earliest Known Full-Course Map of the Huai River"
         }
       }
     },
     {
-      "id": "news-c201cba2730049689115b945e9824a14",
+      "id": "news-9052af7c2dd3449d8a3c011199bebc88",
       "category": "international",
-      "title": "Canada spy chief says Iran probably behind attacks on synagogues and US consulate",
+      "title": "Maduro’s lawyer urges US judge to grant ousted Venezuelan president immunity",
       "source": "The Guardian World",
-      "url": "https://www.theguardian.com/world/2026/dec/16/canada-spy-chief-iran-russia-china",
-      "publishedAt": "2026-12-16T20:48:09.0000000+00:00",
+      "url": "https://www.theguardian.com/world/2026/dec/17/nicolas-maduro-venezuela-immunity-court",
+      "publishedAt": "2026-12-17T17:52:54.0000000+00:00",
       "scoreLabel": "Official RSS source",
       "selectionReason": "International class: politics",
-      "highlight": "一系列针对犹太教堂、犹太商铺和美国领事馆的驾车枪击事件“带有伊朗式谍报手法的特征”，调查仍在继续。",
-      "summary": "加拿大安全情报局（CSIS）局长丹·罗杰斯周三表示，一个受雇枪手网络针对多伦多犹太教堂、犹太商铺及美国领事馆发动系列驾车枪击，可能关联伊朗政府，并称这些事件带有伊朗谍报手法特征。报道提到，罗杰斯在说明加拿大面临的最大威胁时，也点名中国和俄罗斯的外国干预。值得读的是，官方如何在调查尚未结束时作出这类归因，会影响盟友的安全判断与外交走向。",
-      "failureAnalysis": "关键点在于，这是基于“手法特征”的官方初步归因，而非已完成的司法结论，后续证据将决定其可信度与政策影响。",
+      "highlight": "马杜罗的律师周四敦促联邦法官驳回针对他的毒品贩运与酷刑指控，主张他作为主权国家元首应享有起诉豁免。",
+      "summary": "文章报道，被罢免的委内瑞拉总统马杜罗与妻子西莉亚·弗洛雷斯将在曼哈顿出席听证，面对毒品贩运和酷刑指控。其律师主张，现任国家元首在外国法院享有起诉豁免，这是国际法中维护外交关系的基本惯例。这条新闻值得关注，因为它折射出国际法中的元首豁免原则与跨国刑事追诉之间的现实张力。",
+      "failureAnalysis": "关键看点：元首豁免是国际法长期惯例，但当涉及严重犯罪的跨国指控时，司法与外交边界会成为争议焦点；阅读时应关注法院如何界定“主权豁免”的适用条件。",
       "summarySource": "deepseek",
-      "sourceExcerpt": "Dan Rogers detailed biggest threats facing Canada, including foreign interference by China and Russia US politics live – latest updates The head of Canada ’s spy agency says a gun-for-hire network that targeted synagogues and the US consulate in Toronto is probably linked to the Iranian government. On Wednesday, the director of the Canadian Security Intelligence Service (CSIS), Dan Rogers, said a spate of drive-by shootings of synagogues, Jewish businesses and the consulate “bear the hallmarks of Iranian tradecraft, and we continue to investigate accordingly”.",
+      "sourceExcerpt": "Nicolás Maduro and wife Cilia Flores face Manhattan hearing on drug-trafficking and torture charges A lawyer for ousted Venezuelan president Nicolás Maduro urged a federal judge on Thursday to dismiss the criminal drug trafficking and torture charges against him, arguing he should be immune from prosecution ⁠as the head of a sovereign ⁠country. Sitting heads of state are ​immune from prosecution in foreign courts under a longstanding tenet of international law that is seen as fundamental to diplomacy.",
       "translations": {
         "zh": {
-          "title": "加拿大情报负责人：伊朗疑似是犹太教堂与美国领事馆袭击的幕后黑手",
-          "highlight": "一系列针对犹太教堂、犹太商铺和美国领事馆的驾车枪击事件“带有伊朗式谍报手法的特征”，调查仍在继续。",
-          "summary": "加拿大安全情报局（CSIS）局长丹·罗杰斯周三表示，一个受雇枪手网络针对多伦多犹太教堂、犹太商铺及美国领事馆发动系列驾车枪击，可能关联伊朗政府，并称这些事件带有伊朗谍报手法特征。报道提到，罗杰斯在说明加拿大面临的最大威胁时，也点名中国和俄罗斯的外国干预。值得读的是，官方如何在调查尚未结束时作出这类归因，会影响盟友的安全判断与外交走向。",
-          "failureAnalysis": "关键点在于，这是基于“手法特征”的官方初步归因，而非已完成的司法结论，后续证据将决定其可信度与政策影响。"
+          "title": "马杜罗律师请求美国法官承认其豁免权",
+          "highlight": "马杜罗的律师周四敦促联邦法官驳回针对他的毒品贩运与酷刑指控，主张他作为主权国家元首应享有起诉豁免。",
+          "summary": "文章报道，被罢免的委内瑞拉总统马杜罗与妻子西莉亚·弗洛雷斯将在曼哈顿出席听证，面对毒品贩运和酷刑指控。其律师主张，现任国家元首在外国法院享有起诉豁免，这是国际法中维护外交关系的基本惯例。这条新闻值得关注，因为它折射出国际法中的元首豁免原则与跨国刑事追诉之间的现实张力。",
+          "failureAnalysis": "关键看点：元首豁免是国际法长期惯例，但当涉及严重犯罪的跨国指控时，司法与外交边界会成为争议焦点；阅读时应关注法院如何界定“主权豁免”的适用条件。"
         },
         "en": {
-          "highlight": "A series of drive-by shootings at synagogues, Jewish businesses and the US consulate “bear the hallmarks of Iranian tradecraft,” and the investigation continues.",
-          "summary": "CSIS director Dan Rogers said Wednesday that a gun-for-hire network targeting synagogues, Jewish businesses and the US consulate in Toronto is probably linked to Iran’s government, citing hallmarks of Iranian tradecraft. The article also notes Rogers detailed Canada’s biggest threats, including foreign interference by China and Russia. It is worth reading for how official attribution of cross-border violence is framed while investigations continue.",
-          "failureAnalysis": "The key takeaway is that this is an official but provisional attribution based on “hallmarks,” not a completed legal finding, so its weight depends on evidence released later.",
-          "title": "Canada's spy chief says Iran is probably behind attacks on synagogues and US consulate"
+          "highlight": "A lawyer for ousted Venezuelan president Nicolás Maduro urged a federal judge on Thursday to dismiss the criminal drug trafficking and torture charges against him, arguing he should be immune from prosecution as the head of a sovereign country.",
+          "summary": "The article reports that Nicolás Maduro and his wife, Cilia Flores, face a Manhattan hearing on drug-trafficking and torture charges after Maduro was ousted from power. His lawyer argues that sitting heads of state are immune from prosecution in foreign courts under a longstanding tenet of international law seen as fundamental to diplomacy. It is worth reading because it shows the tension between head-of-state immunity and transnational criminal prosecution.",
+          "failureAnalysis": "Key takeaway: head-of-state immunity is a long-standing international law principle, but serious cross-border criminal charges push courts to define where judicial process ends and diplomacy begins.",
+          "title": "Maduro's lawyer asks US judge to grant ousted Venezuelan president immunity"
         }
       }
     },
     {
-      "id": "news-f6d9a223a842421385cd21101659f8de",
+      "id": "news-243e4b077e8844fb8b7e18ff9cd8d792",
       "category": "international",
-      "title": "Why cyber hacking is helping revive technology many thought obsolete",
+      "title": "US lawmakers vote to ban Chinese vehicle sales until 2042",
       "source": "BBC Business",
-      "url": "https://www.bbc.co.uk/news/articles/c8vg2xz9lwz0o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-16T12:39:36.0000000+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/c6g7llryv48ko?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-17T16:30:26.0000000+00:00",
       "scoreLabel": "Official RSS source",
       "selectionReason": "International class: finance",
-      "highlight": "网络黑客攻击为何正在帮助复兴许多人认为已经过时的技术。",
-      "summary": "BBC商业频道报道称，一家家族企业正在帮助柯达重返国际微缩胶片市场。报道把这一动向与网络黑客攻击的背景联系起来，说明被普遍视为过时的技术仍可能重新获得关注。值得一读，因为它提醒我们：判断一项技术是否“过时”，不能脱离具体的使用场景与约束条件。",
-      "failureAnalysis": "关键启示：技术的“过时”并非绝对；当出现新的安全需求或特殊使用约束时，老技术可能重新具备实用价值。",
+      "highlight": "这项措施在很大程度上只具象征意义，因为高额关税已使中国汽车实际上无法进入美国市场。",
+      "summary": "美国国会立法者投票通过一项措施，在2042年之前禁止销售中国产汽车。报道指出，由于现行高额关税已使中国汽车实际上被挡在美国市场之外，该措施更多是象征性表态。它值得关注，因为它反映了美国在汽车产业与贸易政策上对华立场的长期化倾向。",
+      "failureAnalysis": "关键点在于：该禁令的实际市场影响有限，真正起作用的是关税等既有壁垒，因此解读此类政策时应区分象征性表态与实际经济效果。",
       "summarySource": "deepseek",
-      "sourceExcerpt": "A family business is helping Kodak's return to the international microfilm market.",
+      "sourceExcerpt": "The measure is mostly symbolic as Chinese cars are already effectively banned in the US due to high tariffs.",
       "translations": {
         "zh": {
-          "title": "黑客攻击为何正助推柯达微缩胶片这类“过时”技术回归",
-          "highlight": "网络黑客攻击为何正在帮助复兴许多人认为已经过时的技术。",
-          "summary": "BBC商业频道报道称，一家家族企业正在帮助柯达重返国际微缩胶片市场。报道把这一动向与网络黑客攻击的背景联系起来，说明被普遍视为过时的技术仍可能重新获得关注。值得一读，因为它提醒我们：判断一项技术是否“过时”，不能脱离具体的使用场景与约束条件。",
-          "failureAnalysis": "关键启示：技术的“过时”并非绝对；当出现新的安全需求或特殊使用约束时，老技术可能重新具备实用价值。"
+          "title": "美国议员投票通过：2042年前禁止在美销售中国汽车",
+          "highlight": "这项措施在很大程度上只具象征意义，因为高额关税已使中国汽车实际上无法进入美国市场。",
+          "summary": "美国国会立法者投票通过一项措施，在2042年之前禁止销售中国产汽车。报道指出，由于现行高额关税已使中国汽车实际上被挡在美国市场之外，该措施更多是象征性表态。它值得关注，因为它反映了美国在汽车产业与贸易政策上对华立场的长期化倾向。",
+          "failureAnalysis": "关键点在于：该禁令的实际市场影响有限，真正起作用的是关税等既有壁垒，因此解读此类政策时应区分象征性表态与实际经济效果。"
         },
         "en": {
-          "highlight": "Cyber hacking is helping revive a technology that many had assumed was obsolete.",
-          "summary": "BBC Business reports that a family business is helping Kodak return to the international microfilm market. The article links this shift to the backdrop of cyber attacks, suggesting that technologies widely dismissed as obsolete can regain relevance. It is worth reading because it reminds us that whether a technology is outdated depends heavily on the specific use case and constraints.",
-          "failureAnalysis": "Key takeaway: obsolescence is not absolute; new security requirements or unusual operating constraints can make older technologies useful again.",
-          "title": "Why cyber hacking is helping revive 'obsolete' technology like Kodak microfilm"
+          "highlight": "The measure is mostly symbolic as Chinese cars are already effectively banned in the US due to high tariffs.",
+          "summary": "US lawmakers voted to approve a measure banning the sale of Chinese-made vehicles until 2042. The report notes that because high tariffs already effectively keep Chinese cars out of the US market, the measure is largely symbolic. It is worth reading as a signal of how US trade and industrial policy toward China is becoming long-term in orientation.",
+          "failureAnalysis": "The key takeaway: the ban's practical market impact is limited, since tariffs and other existing barriers do the real work — so distinguish symbolic gestures from actual economic effects when reading such policies.",
+          "title": "US lawmakers vote to ban Chinese vehicle sales until 2042"
         }
       }
     },
     {
-      "id": "life-c6c50d78c461487dbd2ba4bcd860fe82",
+      "id": "life-55e5d23ab1584f0abfa943f62295eb3e",
       "category": "international",
-      "title": "The Trouble with Love (and What to Do About It)",
-      "source": "The Marginalian",
-      "url": "https://www.themarginalian.org/2026/12/15/fernando-pessoa-love/",
-      "publishedAt": "2026-12-15T15:25:43.0000000+00:00",
+      "title": "Year In Review: The Knowledge Project",
+      "source": "Farnam Street",
+      "url": "https://fs.blog/knowledge-project-podcast/2026-year-in-review/",
+      "publishedAt": "2026-12-17T10:55:00.0000000+00:00",
+      "scoreLabel": "Life-skills RSS source",
+      "selectionReason": "Life-skills match score: 4",
+      "highlight": "回顾本年度最有价值的建议与经验，为你的2027年思考提供指引。",
+      "summary": "这是 Farnam Street 旗下播客《The Knowledge Project》的年度回顾单集，汇总了全年节目中最值得记住的建议与经验，帮助听众为2027年做准备。节目内容涵盖：借用《原子习惯》作者詹姆斯·克莱尔的“两分钟法则”建立真正坚持得下去的习惯；特斯拉前总裁乔恩·麦克尼尔分享马斯克式“速度文化”的打造方式；以及关于成长与维持的更多方法。它值得一读，因为它把分散在一年访谈中的生活技能与思维方法压缩成一份可快速回看的清单。",
+      "failureAnalysis": "关键提醒是：好建议的价值在于能否被落到一个简单可执行的动作上，比如用“两分钟法则”把起步门槛降到最低。年度回顾类内容更适合当作清单反复回看，而不是一次性消费。",
+      "summarySource": "deepseek",
+      "sourceExcerpt": "We’re revisiting the best advice and lessons from this year to guide your thinking in 2027. In this episode you’ll learn how to: Build habits that actually stick using the “two-minute rule” (James Clear, author of Atomic Habits) Create a winning culture of speed like Elon (Jon McNeill, Former President of Tesla) Grow and maintain … The post Year In Review: The Knowledge Project appeared first on Farnam Street .",
+      "translations": {
+        "zh": {
+          "title": "年度回顾：《知识计划》年度最佳建议精选",
+          "highlight": "回顾本年度最有价值的建议与经验，为你的2027年思考提供指引。",
+          "summary": "这是 Farnam Street 旗下播客《The Knowledge Project》的年度回顾单集，汇总了全年节目中最值得记住的建议与经验，帮助听众为2027年做准备。节目内容涵盖：借用《原子习惯》作者詹姆斯·克莱尔的“两分钟法则”建立真正坚持得下去的习惯；特斯拉前总裁乔恩·麦克尼尔分享马斯克式“速度文化”的打造方式；以及关于成长与维持的更多方法。它值得一读，因为它把分散在一年访谈中的生活技能与思维方法压缩成一份可快速回看的清单。",
+          "failureAnalysis": "关键提醒是：好建议的价值在于能否被落到一个简单可执行的动作上，比如用“两分钟法则”把起步门槛降到最低。年度回顾类内容更适合当作清单反复回看，而不是一次性消费。"
+        },
+        "en": {
+          "highlight": "We’re revisiting the best advice and lessons from this year to guide your thinking in 2027.",
+          "summary": "This is the year-in-review episode of Farnam Street’s The Knowledge Project podcast, collecting the most memorable advice and lessons from the year to help listeners think ahead to 2027. Highlights include James Clear’s “two-minute rule” for habits that stick and Tesla’s former president Jon McNeill on building a culture of speed like Elon. It is worth reading because it compresses a year of interviews into a quickly reviewable list of life skills and thinking tools.",
+          "failureAnalysis": "The key takeaway is that good advice only matters when it is reduced to a simple executable step, such as the two-minute rule lowering the cost of starting. Year-in-review collections are best used as a checklist to revisit rather than a one-time read.",
+          "title": "Year in Review: The Best Advice from The Knowledge Project"
+        }
+      }
+    },
+    {
+      "id": "life-d0f6b2c179264820b6f7dcb21f755c1a",
+      "category": "international",
+      "title": "Learning Paradox: Faster Learning Feels Slower",
+      "source": "Scott H Young",
+      "url": "https://www.scotthyoung.com/blog/2026/12/17/why-faster-learning-feels-slower/",
+      "publishedAt": "2026-12-17T19:19:35.0000000+00:00",
       "scoreLabel": "Life-skills RSS source",
       "selectionReason": "Life-skills match score: 3",
-      "highlight": "两百年前，一群才华横溢却饱受创伤的年轻人，把童年未处理的伤痛写进诗歌与书信，奠定了现代爱情神话的根基。",
-      "summary": "文章回溯浪漫主义者：两百年前，一群才华横溢却饱受创伤的年轻人，在诗歌、书信和日记中写下了现代爱情神话的奠基之作。他们中除一人外都没活过三十岁，但其艺术与人生观念影响了后世无数人。值得读的是，这提醒我们去审视：今天被当作理所当然的“情感等级”等观念，其实未经检验。",
-      "failureAnalysis": "关键启示：我们今天视为常识的爱情观，可能源自两百年前一批创伤未愈的年轻作家的自我表达，因此有必要辨认并主动审视这份被当作教条的浪漫主义遗产。",
+      "highlight": "学习科学深处存在一个悖论：让我们感觉学到最多的策略，往往反而让我们学得更少。",
+      "summary": "文章讨论学习科学中的一个悖论：让人感觉学到最多的策略，往往反而让人学得更少。作者表示将解释“合意困难”背后的科学，以及学生为何常误判哪种学习方法更有效。它值得读，因为有助于理解这种学习判断偏差。",
+      "failureAnalysis": "关键提醒是：学习时的主观感受不等于真实学习效果，判断方法好坏需要警惕这种误判。",
       "summarySource": "deepseek",
-      "sourceExcerpt": "Two centuries ago, a small group of brilliant and troubled young people trembling with the unprocessed traumas of their childhoods laid in their poems and letters and journals the foundational modern mythos of love. Although none but one of them lived past their thirties, they touched the lives of generations to come with their art and their ideas about life. We call them the Romantics, keep quoting their poems in our vows and keep paging through their textbook for suffering.",
+      "sourceExcerpt": "There’s a paradox deep within the science of learning: Often, the strategies that make us feel like we’re learning the most actually leave us learning less. In this essay, I want to explain the science behind desirable difficulties and why students typically misjudge which approach leads to the most learning. I’ll explain what desirable difficulties […] The post Learning Paradox: Faster Learning Feels Slower appeared first on Scott H Young .",
       "translations": {
         "zh": {
-          "title": "爱的麻烦（以及如何应对）",
-          "highlight": "两百年前，一群才华横溢却饱受创伤的年轻人，把童年未处理的伤痛写进诗歌与书信，奠定了现代爱情神话的根基。",
-          "summary": "文章回溯浪漫主义者：两百年前，一群才华横溢却饱受创伤的年轻人，在诗歌、书信和日记中写下了现代爱情神话的奠基之作。他们中除一人外都没活过三十岁，但其艺术与人生观念影响了后世无数人。值得读的是，这提醒我们去审视：今天被当作理所当然的“情感等级”等观念，其实未经检验。",
-          "failureAnalysis": "关键启示：我们今天视为常识的爱情观，可能源自两百年前一批创伤未愈的年轻作家的自我表达，因此有必要辨认并主动审视这份被当作教条的浪漫主义遗产。"
+          "title": "学习悖论：学得更快，感觉反而更慢",
+          "highlight": "学习科学深处存在一个悖论：让我们感觉学到最多的策略，往往反而让我们学得更少。",
+          "summary": "文章讨论学习科学中的一个悖论：让人感觉学到最多的策略，往往反而让人学得更少。作者表示将解释“合意困难”背后的科学，以及学生为何常误判哪种学习方法更有效。它值得读，因为有助于理解这种学习判断偏差。",
+          "failureAnalysis": "关键提醒是：学习时的主观感受不等于真实学习效果，判断方法好坏需要警惕这种误判。"
         },
         "en": {
-          "highlight": "Two hundred years ago, a small group of brilliant and troubled young people wrote the unprocessed traumas of their childhoods into poems, letters, and journals, laying the foundation for the modern mythos of love.",
-          "summary": "The article looks back at the Romantics: two hundred years ago, a group of brilliant but troubled young writers laid down the founding texts of the modern mythos of love in poems, letters, and journals. None but one lived past their thirties, yet their art and ideas about life shaped generations. It is worth reading because it reminds us to examine ideas, such as the hierarchy of the affections, that we treat as unexamined dogma.",
-          "failureAnalysis": "The key takeaway: much of what we take as common sense about love comes from the self-expression of traumatized young writers two centuries ago, so it pays to recognize and question that inherited Romantic legacy rather than treat it as dogma.",
-          "title": "The Trouble with Love (and What to Do About It)"
+          "highlight": "Often, the strategies that make us feel like we’re learning the most actually leave us learning less.",
+          "summary": "The essay discusses a paradox in learning science: strategies that make us feel like we are learning the most can actually leave us learning less. The author says he will explain the science behind desirable difficulties and why students often misjudge which study approach is most effective. It is worth reading as a way to understand this misjudgment in learning.",
+          "failureAnalysis": "The key takeaway is that feeling like you are learning more is not reliable evidence of actual learning; students need to be wary of that misjudgment.",
+          "title": "Learning Paradox: Faster Learning Feels Slower"
         }
       }
     },
     {
-      "id": "life-4165588b024147df826996c88f565ae7",
-      "category": "international",
-      "title": "Self Care for Moms: How to Get 10 Minutes That Are Actually Yours",
-      "source": "Lifehack.org",
-      "url": "https://www.lifehack.org/991565/self-care-for-moms",
-      "publishedAt": "2026-12-11T00:00:00.0000000+00:00",
-      "scoreLabel": "Life-skills RSS source",
-      "selectionReason": "Life-skills match score: 3",
-      "highlight": "职场妈妈的自我照顾不是去水疗一天，而是大多数日子里固定留出的十分钟：这段时间里有人随时待命，你只做自己想做的事。",
-      "summary": "这篇文章重新定义了职场妈妈的“自我照顾”：它算不上奢侈的整日放松，更接近每天可执行的十分钟。关键是事先固定时间段、确保有人替自己待命，并把这十分钟用在自己身上。对时间被工作和家庭切碎的人，它提供了一个门槛低、容易坚持的做法。",
-      "failureAnalysis": "关键启示是：自我照顾的难点在于是否有固定的时间、是否有人接手待命，而不是有没有空闲；把“属于自己的十分钟”变成可预期的安排，比偶尔的整日放纵更可行。",
-      "summarySource": "deepseek",
-      "sourceExcerpt": "Self care for moms who work isn't a spa day. It's ten minutes most days when you're off duty: a fixed slot, someone else on call, spent on what you're",
-      "translations": {
-        "zh": {
-          "title": "职场妈妈的自我照顾：如何真正拥有属于自己的10分钟",
-          "highlight": "职场妈妈的自我照顾不是去水疗一天，而是大多数日子里固定留出的十分钟：这段时间里有人随时待命，你只做自己想做的事。",
-          "summary": "这篇文章重新定义了职场妈妈的“自我照顾”：它算不上奢侈的整日放松，更接近每天可执行的十分钟。关键是事先固定时间段、确保有人替自己待命，并把这十分钟用在自己身上。对时间被工作和家庭切碎的人，它提供了一个门槛低、容易坚持的做法。",
-          "failureAnalysis": "关键启示是：自我照顾的难点在于是否有固定的时间、是否有人接手待命，而不是有没有空闲；把“属于自己的十分钟”变成可预期的安排，比偶尔的整日放纵更可行。"
-        },
-        "en": {
-          "highlight": "Self care for moms who work isn't a spa day. It's ten minutes most days when you're off duty: a fixed slot, someone else on call, spent on what you're after.",
-          "summary": "The piece reframes self care for working mothers: rather than a luxurious full day off, it is closer to an executable ten minutes a day. The key is to fix the time slot in advance, make sure someone else is on call, and spend those ten minutes on yourself. For people whose time is fragmented by work and family, it offers a low-barrier, repeatable practice.",
-          "failureAnalysis": "The key takeaway is that the hard part of self care is having a fixed slot and someone covering for you, not having free time; making those ten minutes predictable works better than occasional all-day indulgence.",
-          "title": "Self Care for Working Moms: How to Actually Get 10 Minutes That Are Yours"
-        }
-      }
-    },
-    {
-      "id": "paper-2612.23737",
+      "id": "paper-2612.25948",
       "category": "paper",
-      "title": "DeCaF: Decoder-Calibrated Flow Matching Preserves Stimulus Information in Synthetic Visual EEG",
+      "title": "Few-Shot Cross-Day Neural Decoding of Attempted Handwriting",
       "source": "arXiv",
-      "url": "https://arxiv.org/pdf/2612.23737v1.pdf",
-      "abstractUrl": "https://arxiv.org/abs/2612.23737",
-      "publishedAt": "2026-12-15T05:00:36.0000000Z",
+      "url": "https://arxiv.org/pdf/2612.25948v1.pdf",
+      "abstractUrl": "https://arxiv.org/abs/2612.25948",
+      "publishedAt": "2026-12-16T05:51:43.0000000Z",
       "scoreLabel": "Quality 28/100 + topic fit 30/30",
       "recommendationScore": 83,
       "selectionReason": "Open full-text paper; topic brain_computer_interface; quality signal passed; application scenario is clear.",
@@ -238,17 +238,17 @@
         ],
         "whySelected": "Open full-text paper; topic brain_computer_interface; quality signal passed; application scenario is clear."
       },
-      "highlight": "该论文提出DeCaF，以解码器校准的流匹配生成合成视觉脑电，目标是保留其中的刺激信息。",
-      "summary": "这是一篇arXiv论文，作者来自哈佛医学院Martinos生物医学成像中心、慕尼黑工业大学、图宾根大学及蔡司公司等机构。标题表明其方法面向合成视觉脑电生成，并强调在用流匹配合成数据时保留刺激相关信息。所给原文仅有标题、作者列表和摘要开头，具体方法与结论无法从材料中核实。",
-      "failureAnalysis": "所给材料仅含标题、作者与单位信息，摘要正文被截断，因而无法核查该方法的实现细节、量化指标或验证结果。",
+      "highlight": "皮层内脑机接口可恢复运动与交流，但神经漂移会削弱跨记录会话的表现，并带来频繁重校准的负担。",
+      "summary": "该arXiv论文题为《尝试手写的少样本跨日神经解码》，作者隶属北京脑科学与类脑研究所、中国医学科学院北京协和医学院及北京航空航天大学等机构。摘要指出神经漂移会使跨会话解码性能下降、导致频繁重校准，研究据此聚焦少样本条件下的跨日解码。所给摘要在关键处被截断，具体方法与结果无从确认。",
+      "failureAnalysis": "提供的源文本仅为摘要开头且末尾截断，缺少被试数量、数据规模与量化指标，无法评估少样本跨日解码的实际性能。",
       "summarySource": "deepseek",
-      "sourceExcerpt": "DeCaF: Decoder-Calibrated Flow Matching Preserves Stimulus Information in Synthetic Visual EEG Moritz Nicolas Andres1,2 Marisa Ripoll1,2 Abbas Sohrabpour1 Antonino Greco3 Siegfried Wahl3,4 Markus Siegel3 Christoph Dinh4 Sheraz Khan1 1Athinoula A. Martinos Center for Biomedical Imaging, Massachusetts General Hospital, Harvard Medical School, Charlestown, MA, USA 2Technical University of Munich, Germany 3University of Tübingen, Germany 4Carl Zeiss AG moritz.andres@tum.de Abstract Generative models of neural activity can now synthe- size EEG responses to natural images that closely match recorded trials in their waveforms and spectra. Whether these synthetic responses also carry the information about the image that evoked them, however, has not been tested directly.",
+      "sourceExcerpt": "Few-Shot Cross-Day Neural Decoding of Attempted Handwriting Yue Chen1,2, Menghan Li2,3, Tatsuo S. Okubo1,2 1Beijing Institute for Brain Research, Chinese Academy of Medical Sciences & Peking Union Medical College (CAMS & PUMC) 2Chinese Institute for Brain Research, Beijing (CIBR) 3Beihang University Abstract Intracortical brain-computer interfaces (iBCIs) can restore movement and commu- nication, but neural drift can degrade performance across recording sessions and make frequent recalibration burdensome. Conventional approaches jointly train a shared decoder with session-specific input layers, but their effectiveness when only limited calibration data are available for a new session remains unclear.",
       "translations": {
         "zh": {
-          "title": "DeCaF：解码器校准流匹配保留合成视觉脑电的刺激信息",
-          "highlight": "该论文提出DeCaF，以解码器校准的流匹配生成合成视觉脑电，目标是保留其中的刺激信息。",
-          "summary": "这是一篇arXiv论文，作者来自哈佛医学院Martinos生物医学成像中心、慕尼黑工业大学、图宾根大学及蔡司公司等机构。标题表明其方法面向合成视觉脑电生成，并强调在用流匹配合成数据时保留刺激相关信息。所给原文仅有标题、作者列表和摘要开头，具体方法与结论无法从材料中核实。",
-          "failureAnalysis": "所给材料仅含标题、作者与单位信息，摘要正文被截断，因而无法核查该方法的实现细节、量化指标或验证结果。",
+          "title": "尝试手写的少样本跨日神经解码",
+          "highlight": "皮层内脑机接口可恢复运动与交流，但神经漂移会削弱跨记录会话的表现，并带来频繁重校准的负担。",
+          "summary": "该arXiv论文题为《尝试手写的少样本跨日神经解码》，作者隶属北京脑科学与类脑研究所、中国医学科学院北京协和医学院及北京航空航天大学等机构。摘要指出神经漂移会使跨会话解码性能下降、导致频繁重校准，研究据此聚焦少样本条件下的跨日解码。所给摘要在关键处被截断，具体方法与结果无从确认。",
+          "failureAnalysis": "提供的源文本仅为摘要开头且末尾截断，缺少被试数量、数据规模与量化指标，无法评估少样本跨日解码的实际性能。",
           "paperCard": {
             "problem": "解决的问题：这篇论文试图把 brain_computer_interface 方向的研究推进到更可用的场景。",
             "method": "解决方式：基于完整可读内容，概括它用什么模型、材料或系统流程解决问题。",
@@ -263,10 +263,10 @@
           }
         },
         "en": {
-          "title": "DeCaF: Decoder-Calibrated Flow Matching Preserves Stimulus Information in Synthetic Visual EEG",
-          "highlight": "The title presents DeCaF, a decoder-calibrated flow matching approach intended to preserve stimulus information when generating synthetic visual EEG.",
-          "summary": "This arXiv paper is authored by researchers at Massachusetts General Hospital's Martinos Center, the Technical University of Munich, the University of Tübingen, and Carl Zeiss AG. The title indicates a flow matching method for synthetic visual EEG that emphasizes retention of stimulus information. Only the title, author list, and opening of the abstract are supplied, so the method's details and findings cannot be verified here.",
-          "failureAnalysis": "The supplied text contains only the title, authors, and affiliations, with the abstract truncated, so implementation details, quantitative metrics, and validation results cannot be assessed.",
+          "title": "Few-Shot Cross-Day Neural Decoding of Attempted Handwriting",
+          "highlight": "Intracortical brain-computer interfaces can restore movement and communication, but neural drift degrades performance across recording sessions and requires frequent recalibration.",
+          "summary": "This arXiv paper, \"Few-Shot Cross-Day Neural Decoding of Attempted Handwriting,\" is by authors affiliated with the Beijing Institute for Brain Research, CAMS & PUMC, the Chinese Institute for Brain Research, and Beihang University. The abstract states that neural drift degrades decoding performance across sessions and forces frequent recalibration, motivating a few-shot cross-day decoding approach. The supplied abstract is truncated, so the methods and results cannot be verified.",
+          "failureAnalysis": "The supplied source contains only the opening of the abstract and is cut off mid-word, with no subject counts, dataset details, or quantitative results, so the real-world performance of few-shot cross-day decoding cannot be assessed.",
           "paperCard": {
             "problem": "Problem: use the paper card to identify the practical problem before judging the technique.",
             "method": "Method: read the model, material, device, or system workflow as the proposed solution.",
@@ -283,13 +283,13 @@
       }
     },
     {
-      "id": "ai-feed-0f0503b65d514dfa89311066fd10fe92",
+      "id": "ai-feed-f3ddb8ca78df4ddf965ca8870f087661",
       "category": "ai",
-      "title": "xkcd 3338: Internet Friends",
-      "source": "Simon Willison",
-      "url": "https://simonwillison.net/2026/Dec/16/xkcd-3338-internet-friends/",
+      "title": "Top 5 AI Software Development Trends of 2026",
+      "source": "Latent Space",
+      "url": "https://latent.space/p/top-5-ai-dev-trends-2026/",
       "abstractUrl": null,
-      "publishedAt": "2026-12-16T22:17:40.0000000Z",
+      "publishedAt": "2026-12-17T15:00:00.0000000Z",
       "scoreLabel": "Curated engineering feed",
       "aiArticleType": "concept_explanation",
       "evidenceAnchors": [],
@@ -297,24 +297,24 @@
       "hasPrimaryAnchor": false,
       "requiresRiskAnalysis": false,
       "selectionReason": "AI source passed freshness and evidence-chain gate: No clear evidence",
-      "summary": "Simon Willison 在工程精选信息流中推荐了 xkcd 第 3338 期《Internet Friends》，评价它很美、篇幅较长，值得花时间细读。该条目被标注了互联网历史、xkcd、人工智能、生成式 AI 与大语言模型等标签，说明这幅漫画与当下 AI 时代的人际关系话题相关。对非技术读者来说，这是一个用通俗漫画理解技术如何改变人与人的连接方式的低成本入口。",
-      "failureAnalysis": "技术判断力不只来自代码和论文，也来自能准确刻画技术社会影响的通俗作品；看到高质量漫画时，先花时间完整读完，再形成观点。",
+      "summary": "文章给出其评选的2026年五项关键AI工程趋势，涵盖暗工厂、token最大化、失控智能体与SaaS末日等概念。它可帮助读者快速把握AI软件开发在工程实践与产业格局上的可能变化方向，适合作为趋势观察的入口。",
+      "failureAnalysis": "关键提示：这些趋势名称指向工程实践与产业格局的潜在拐点，理解其含义有助于团队提前判断在工具链、成本与安全上的准备重点。",
       "aiSelectionScore": 100,
-      "highlight": "今天的 xkcd 很美，而且篇幅很长，应当花些时间慢慢读。",
+      "highlight": "我们对2026年具有定义意义的AI工程趋势的挑选，包括暗工厂、token最大化、失控智能体和SaaS末日！",
       "summarySource": "deepseek",
-      "sourceExcerpt": "xkcd 3338: Internet Friends Today's xkcd is beautiful, and worth spending some time with (it's a long one). Via Lobste.rs Tags: internet-history , xkcd , ai , generative-ai , llms",
+      "sourceExcerpt": "Our picks for the defining AI engineering trends of 2026, including dim factories, token-maxxing, rogue agents, and the SaaSpocalypse!",
       "translations": {
         "zh": {
-          "title": "xkcd 3338：互联网上的朋友",
-          "highlight": "今天的 xkcd 很美，而且篇幅很长，应当花些时间慢慢读。",
-          "summary": "Simon Willison 在工程精选信息流中推荐了 xkcd 第 3338 期《Internet Friends》，评价它很美、篇幅较长，值得花时间细读。该条目被标注了互联网历史、xkcd、人工智能、生成式 AI 与大语言模型等标签，说明这幅漫画与当下 AI 时代的人际关系话题相关。对非技术读者来说，这是一个用通俗漫画理解技术如何改变人与人的连接方式的低成本入口。",
-          "failureAnalysis": "技术判断力不只来自代码和论文，也来自能准确刻画技术社会影响的通俗作品；看到高质量漫画时，先花时间完整读完，再形成观点。"
+          "title": "2026年AI软件开发的五大趋势",
+          "highlight": "我们对2026年具有定义意义的AI工程趋势的挑选，包括暗工厂、token最大化、失控智能体和SaaS末日！",
+          "summary": "文章给出其评选的2026年五项关键AI工程趋势，涵盖暗工厂、token最大化、失控智能体与SaaS末日等概念。它可帮助读者快速把握AI软件开发在工程实践与产业格局上的可能变化方向，适合作为趋势观察的入口。",
+          "failureAnalysis": "关键提示：这些趋势名称指向工程实践与产业格局的潜在拐点，理解其含义有助于团队提前判断在工具链、成本与安全上的准备重点。"
         },
         "en": {
-          "highlight": "Today's xkcd is beautiful, and worth spending some time with (it's a long one).",
-          "summary": "Simon Willison highlights xkcd #3338, \"Internet Friends,\" calling it beautiful and long enough to deserve a careful read. The post carries tags for internet history, xkcd, AI, generative AI, and LLMs, suggesting the comic speaks to relationships in the AI era. It is a low-cost entry point for non-technical readers to think about how technology reshapes human connection.",
-          "failureAnalysis": "Technical judgment comes from works that capture a technology's social impact as well as from code and papers; give a strong piece of writing real time before forming a view.",
-          "title": "xkcd 3338: Internet Friends"
+          "highlight": "Our picks for the defining AI engineering trends of 2026, including dim factories, token-maxxing, rogue agents, and the SaaSpocalypse!",
+          "summary": "The article presents its picks for the five defining AI engineering trends of 2026, covering concepts such as dim factories, token-maxxing, rogue agents, and the SaaSpocalypse. It is worth reading as a concise map of possible shifts in AI software development practices and industry structure.",
+          "failureAnalysis": "Key takeaway: these trend labels point to potential inflection points in engineering practice and industry structure, so understanding them can help teams anticipate where to prepare in tooling, cost, and safety.",
+          "title": "Top 5 AI Software Development Trends of 2026"
         }
       }
     }
