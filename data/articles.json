@@ -1,7 +1,7 @@
 {
-  "issueDate": "2026-12-17",
+  "issueDate": "2026-12-18",
   "updateStatus": "complete",
-  "contentFingerprint": "0d19f920bb22fd5fbc1f1af03b205dc8fb16817cca37f221db78f865c9a64c3e",
+  "contentFingerprint": "7a239e618ff453cb22f393ba4f6e886c45e8fd95389f9f9de3c1254308aea643",
   "notes": [
     "Real news view counts are usually not public; this version uses open RSS sources and avoids paywalled links.",
     "Add comma-separated RSS URLs to NEWS_FEED_URLS in .env.local to include TLDR-style newsletters or other readable feeds.",
@@ -10,216 +10,216 @@
   ],
   "articles": [
     {
-      "id": "news-c03458d328464554b669c27e9fca0838",
+      "id": "news-e837314693ad47b3884f5c3523d63efd",
       "category": "domestic",
-      "title": "第十三届大江论坛吁推动两岸交流、共图民族复兴",
+      "title": "中方回应日本通过新版“安保三文件”：坚决反对，已提出严正交涉",
       "source": "中国新闻网国内",
-      "url": "https://www.chinanews.com.cn/gn/2026/12-17/10750723.shtml",
-      "publishedAt": "2026-12-17T14:45:47.0000000+00:00",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-18/10751439.shtml",
+      "publishedAt": "2026-12-18T15:45:39.0000000+00:00",
       "scoreLabel": "Official RSS source",
       "selectionReason": "Domestic priority: 5",
-      "highlight": "第十三届大江论坛在北京开幕，主题为“推动两岸交流 共图民族复兴”，两岸学者、台湾政党及协会代表等300余人与会。",
-      "summary": "由台盟中央主办的第十三届大江论坛于12月17日在北京开幕，主题为“推动两岸交流 共图民族复兴”，两岸学者、台湾政党及协会代表、台胞代表等300余人出席。报道呈现的是两岸民间交流的平台性、规模与参会主体构成，可作为观察两岸交流活动组织方式与参与面的一手信息。",
-      "failureAnalysis": "关键看点在于参会主体的代表性与论坛的延续性，而非单次活动的规模数字；评估两岸交流类活动，应关注常态化机制与后续落地议题，而非一次性会议本身。",
+      "highlight": "针对日本政府通过新版“安保三文件”，中国外交部发言人表示，中方对此强烈不满、坚决反对，已向日方提出严正交涉。",
+      "summary": "该报道来自中国新闻网国内频道，记述日本政府通过新版“安保三文件”后，中国外交部发言人于12月18日答记者问时作出回应。报道还说明，中方通过正式渠道向日本提出了严正交涉。这是一条官方表态类快讯，适合用来跟踪中日安全政策互动的最新公开信号。",
+      "failureAnalysis": "关键点：此类快讯中可核实的事实仅限于官方表态和交涉动作本身，后续影响要看是否有具体措施或进一步披露，不宜据此过度推断政策走向。",
       "summarySource": "deepseek",
-      "sourceExcerpt": "中新社北京12月17日电 (记者 李百加)由台盟中央举办的第十三届大江论坛17日在北京开幕。活动以“推动两岸交流 共图民族复兴”为主题，吸引两岸学者、台湾政党及协会代表、台胞代表等300余人与会。",
+      "sourceExcerpt": "中新社北京12月18日电 针对日本政府通过新版“安保三文件”，中国外交部发言人18日答记者问时表示，中方对此强烈不满、坚决反对，已向日方提出严正交涉。",
       "translations": {
         "zh": {
-          "title": "第十三届大江论坛在北京开幕：推动两岸交流、共图民族复兴",
-          "highlight": "第十三届大江论坛在北京开幕，主题为“推动两岸交流 共图民族复兴”，两岸学者、台湾政党及协会代表等300余人与会。",
-          "summary": "由台盟中央主办的第十三届大江论坛于12月17日在北京开幕，主题为“推动两岸交流 共图民族复兴”，两岸学者、台湾政党及协会代表、台胞代表等300余人出席。报道呈现的是两岸民间交流的平台性、规模与参会主体构成，可作为观察两岸交流活动组织方式与参与面的一手信息。",
-          "failureAnalysis": "关键看点在于参会主体的代表性与论坛的延续性，而非单次活动的规模数字；评估两岸交流类活动，应关注常态化机制与后续落地议题，而非一次性会议本身。"
+          "title": "中方回应日本通过新版“安保三文件”：坚决反对并已提出严正交涉",
+          "highlight": "针对日本政府通过新版“安保三文件”，中国外交部发言人表示，中方对此强烈不满、坚决反对，已向日方提出严正交涉。",
+          "summary": "该报道来自中国新闻网国内频道，记述日本政府通过新版“安保三文件”后，中国外交部发言人于12月18日答记者问时作出回应。报道还说明，中方通过正式渠道向日本提出了严正交涉。这是一条官方表态类快讯，适合用来跟踪中日安全政策互动的最新公开信号。",
+          "failureAnalysis": "关键点：此类快讯中可核实的事实仅限于官方表态和交涉动作本身，后续影响要看是否有具体措施或进一步披露，不宜据此过度推断政策走向。"
         },
         "en": {
-          "highlight": "The 13th Dajiang Forum opened in Beijing under the theme of promoting cross-strait exchanges and joint national rejuvenation, drawing more than 300 scholars, Taiwanese party and association representatives and compatriots.",
-          "summary": "Hosted by the Central Committee of the Taiwan Democratic Self-Government League, the 13th Dajiang Forum opened in Beijing on December 17 under the theme of promoting cross-strait exchanges and joint national rejuvenation, with more than 300 participants including scholars from both sides, Taiwanese party and association representatives, and Taiwanese compatriots. The report mainly signals the scale and composition of this cross-strait people-to-people exchange platform, offering a concrete data point for observing how such exchanges are organized and who takes part.",
-          "failureAnalysis": "The point to watch is the representativeness of participants and the forum's continuity rather than the headcount of a single event; judging exchange-oriented activities means looking at whether mechanisms and follow-up agendas are sustained.",
-          "title": "13th Dajiang Forum Opens in Beijing on Promoting Cross-Strait Exchanges and National Rejuvenation"
+          "highlight": "In response to the Japanese government's passage of the new \"three security documents,\" a Chinese Foreign Ministry spokesperson said China strongly deplores and firmly opposes it and has lodged solemn representations with Japan.",
+          "summary": "This China News Service domestic report states that after the Japanese government approved its new \"three security documents,\" a Chinese Foreign Ministry spokesperson responded to questions on December 18. The spokesperson said Beijing strongly deplores and firmly opposes the move and has lodged solemn representations with Tokyo. As an official-statement news item, it is useful for tracking the latest public signals in China-Japan security policy interactions.",
+          "failureAnalysis": "Key takeaway: the verifiable facts here are limited to the official statement and the diplomatic action itself. Real-world impact depends on whether concrete measures or further details follow, so readers should avoid over-reading the item as a policy shift.",
+          "title": "China Responds to Japan's Passage of New \"Three Security Documents\": Firm Opposition and Formal Representations"
         }
       }
     },
     {
-      "id": "news-84afea18d6dd45fc9448c3ec7406c15f",
+      "id": "news-533343e416bb49799a3c89a4e2e643bd",
       "category": "domestic",
-      "title": "博主伪造百万捐款截图、实际仅捐0.1元，法律责任如何认定？",
-      "source": "中国新闻网社会",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-17/10750722.shtml",
-      "publishedAt": "2026-12-17T14:44:01.0000000+00:00",
+      "title": "多部门增加调拨5万件中央救灾物资 支持皖鄂湘低温雨雪冰冻救灾救助工作",
+      "source": "中国新闻网国内",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-18/10751435.shtml",
+      "publishedAt": "2026-12-18T14:43:29.0000000+00:00",
       "scoreLabel": "Official RSS source",
       "selectionReason": "Domestic priority: 5",
-      "highlight": "一名博主在社交平台发布捐款截图，声称已向甘肃省红十字会捐赠100万元，经核实，该博主的实际捐款金额仅为0.1元。",
-      "summary": "甘肃会宁发生5.8级地震后，一名博主在社交平台发布捐款截图，声称已向甘肃省红十字会捐赠100万元，引发网络关注；经核实，其实际捐款金额仅为0.1元。文章由此提出这类伪造捐赠凭证的行为应如何认定法律责任的问题。对非技术读者而言，它展示了公共事件中善款信息披露与核实机制的重要性。",
-      "failureAnalysis": "关键提示：公益捐赠的金额可被红十字会等受赠方核实，公开宣称与实际不符会同时带来法律风险与信誉代价；对平台和机构来说，建立可查证的捐赠信息核验渠道，是低成本且有效的治理手段。",
+      "highlight": "在前期调拨1.5万件中央救灾物资基础上，三部门向安徽、湖北、湖南增加调拨防寒服、棉被等5万件中央救灾物资。",
+      "summary": "12月18日，针对新一轮雨雪冰冻天气，国家防灾减灾救灾委员会办公室、应急管理部会同国家粮食和物资储备局，向安徽、湖北、湖南增加调拨防寒服、棉被等5万件中央救灾物资，支持当地做好低温雨雪冰冻灾害处置工作。此前已调拨1.5万件中央救灾物资，本轮为追加投放，目标是保障灾区群众安全温暖过冬。值得关注的是，这是官方渠道披露的、可核验的救灾物资投放规模与区域指向。",
+      "failureAnalysis": "关键看点在于救灾物资的分级、分批投放节奏：先期1.5万件、随即追加5万件，体现出随天气过程滚动预判、按需增拨的应急保障机制；后续可关注物资是否实际到位与发放。",
       "summarySource": "deepseek",
-      "sourceExcerpt": "中新网北京12月17日电(王诗尧)近日，甘肃会宁发生5.8级地震，一名博主在社交平台发布捐款截图，声称已向甘肃省红十字会捐赠100万元，引发网络关注。然而，经核实，该博主的实际捐款金额仅为0.1元。",
+      "sourceExcerpt": "12月18日，国家防灾减灾救灾委员会办公室、应急管理部针对新一轮雨雪冰冻天气影响，在前期调拨1.5万件中央救灾物资基础上，会同国家粮食和物资储备局向安徽、湖北、湖南增加调拨防寒服、棉被等5万件中央救灾物资，支持当地妥善做好低温雨雪冰冻灾害处置工作，确保灾区群众安全温暖过冬。",
       "translations": {
         "zh": {
-          "title": "博主伪造百万捐款截图、实际仅捐0.1元，法律责任如何认定？",
-          "highlight": "一名博主在社交平台发布捐款截图，声称已向甘肃省红十字会捐赠100万元，经核实，该博主的实际捐款金额仅为0.1元。",
-          "summary": "甘肃会宁发生5.8级地震后，一名博主在社交平台发布捐款截图，声称已向甘肃省红十字会捐赠100万元，引发网络关注；经核实，其实际捐款金额仅为0.1元。文章由此提出这类伪造捐赠凭证的行为应如何认定法律责任的问题。对非技术读者而言，它展示了公共事件中善款信息披露与核实机制的重要性。",
-          "failureAnalysis": "关键提示：公益捐赠的金额可被红十字会等受赠方核实，公开宣称与实际不符会同时带来法律风险与信誉代价；对平台和机构来说，建立可查证的捐赠信息核验渠道，是低成本且有效的治理手段。"
+          "title": "多部门增加调拨5万件中央救灾物资 支持皖鄂湘低温雨雪冰冻救灾救助工作",
+          "highlight": "在前期调拨1.5万件中央救灾物资基础上，三部门向安徽、湖北、湖南增加调拨防寒服、棉被等5万件中央救灾物资。",
+          "summary": "12月18日，针对新一轮雨雪冰冻天气，国家防灾减灾救灾委员会办公室、应急管理部会同国家粮食和物资储备局，向安徽、湖北、湖南增加调拨防寒服、棉被等5万件中央救灾物资，支持当地做好低温雨雪冰冻灾害处置工作。此前已调拨1.5万件中央救灾物资，本轮为追加投放，目标是保障灾区群众安全温暖过冬。值得关注的是，这是官方渠道披露的、可核验的救灾物资投放规模与区域指向。",
+          "failureAnalysis": "关键看点在于救灾物资的分级、分批投放节奏：先期1.5万件、随即追加5万件，体现出随天气过程滚动预判、按需增拨的应急保障机制；后续可关注物资是否实际到位与发放。"
         },
         "en": {
-          "highlight": "A blogger posted a donation screenshot on social media claiming to have given 1 million yuan to the Gansu Provincial Red Cross; verification showed the actual donation was only 0.1 yuan.",
-          "summary": "After a magnitude 5.8 earthquake in Huining, Gansu, a blogger posted a donation screenshot claiming a 1 million yuan gift to the Gansu Provincial Red Cross, drawing wide attention; checks confirmed the actual amount was just 0.1 yuan. The article raises the question of how legal liability should be determined for such faked donation proof. For non-technical readers, it shows why verifiable disclosure of charitable giving matters in public emergencies.",
-          "failureAnalysis": "Key takeaway: donation amounts can be checked with recipients such as the Red Cross, so public claims that diverge from reality carry both legal and reputational costs; for platforms and institutions, a low-cost, checkable verification channel for donation claims is an effective safeguard.",
-          "title": "Blogger Fakes Million-Yuan Donation Screenshot While Actually Donating 0.1 Yuan: How Is Legal Liability Determined?"
+          "highlight": "On top of an earlier allocation of 15,000 central relief items, three departments added 50,000 items, including cold-weather clothing and quilts, to Anhui, Hubei and Hunan.",
+          "summary": "On December 18, responding to a new round of rain, snow and freezing weather, the State Commission for Disaster Prevention, Reduction and Relief Office and the Ministry of Emergency Management, together with the National Food and Strategic Reserves Administration, added 50,000 central relief items such as cold-weather clothing and quilts for Anhui, Hubei and Hunan. This follows an earlier allocation of 15,000 items, with the stated aim of ensuring affected residents stay safe and warm through the winter. It is a verifiable, officially disclosed figure on relief supply deployment and its geographic targeting.",
+          "failureAnalysis": "The practical point is the staged, escalating deployment logic: 15,000 items first, then an additional 50,000 as the weather event developed, showing rolling assessment and on-demand replenishment; follow-up worth watching is whether the supplies actually arrive and reach households.",
+          "title": "Multiple departments add 50,000 central disaster-relief items to support low-temperature, rain-snow and freezing relief in Anhui, Hubei and Hunan"
         }
       }
     },
     {
-      "id": "news-d3d0b86a485a40bfa29ddef38d224076",
+      "id": "news-3290e52231764abf90de51e61756385f",
       "category": "domestic",
-      "title": "《淮河历史图谱》出版 收录已知最早淮河全程地图",
-      "source": "中国新闻网社会",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-17/10750717.shtml",
-      "publishedAt": "2026-12-17T14:01:50.0000000+00:00",
+      "title": "王毅同塔吉克斯坦外长穆赫里丁会谈",
+      "source": "中国新闻网国内",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-18/10751416.shtml",
+      "publishedAt": "2026-12-18T14:10:45.0000000+00:00",
       "scoreLabel": "Official RSS source",
       "selectionReason": "Domestic priority: 5",
-      "highlight": "以淮河全线为编纂线索，选编历代文献中的淮河河道图、沿河风物图、治淮工程图，系统反映淮河全域历史风貌。",
-      "summary": "江苏省人民政府在南京召开新闻发布会，介绍近日出版的《淮河历史图谱》；据报道，该书收录了已知最早的淮河全程地图。该书以淮河全线为编纂线索，从历代文献中选编河道图、风物图和治淮工程图，系统呈现淮河全域的历史面貌，适合关心历史地理、水利与地方文化的读者了解这一基础资料。",
-      "failureAnalysis": "关键点在于，这是官方发布的文化出版信息，可作为了解淮河历史与治淮脉络的入口；但发布会通稿未披露图谱的编纂机构、收录图幅数量和学术考订方式，实际价值仍需翻阅原书或查看出版方详情来验证。",
+      "highlight": "12月18日，中共中央政治局委员、外交部长王毅在北京同塔吉克斯坦外长穆赫里丁举行会谈。",
+      "summary": "中新社报道，12月18日，中共中央政治局委员、外交部长王毅在北京同塔吉克斯坦外长穆赫里丁举行会谈。这条来自官方 RSS 的国内要闻记录了一次明确的外长级双边会见，可用于追踪中塔关系的公开议程与高层交往节奏。",
+      "failureAnalysis": "就现有内容而言，公开信息只能确认会谈的时间、地点与双方身份；具体议题与成果需等待后续通稿，阅读时应区分已确认事实与延伸解读。",
       "summarySource": "deepseek",
-      "sourceExcerpt": "中新网南京12月17日电 (记者 徐珊珊)17日，江苏省人民政府在南京召开新闻发布会，介绍近日出版的《淮河历史图谱》。这部作品以淮河全线为编纂线索，选编自历代文献的淮河河道图、沿河风物图、治淮工程图，系统反映淮河全域历史风貌。",
+      "sourceExcerpt": "中新社北京12月18日电 12月18日，中共中央政治局委员、外交部长王毅在北京同塔吉克斯坦外长穆赫里丁举行会谈。",
       "translations": {
         "zh": {
-          "title": "《淮河历史图谱》出版 收录已知最早淮河全程地图",
-          "highlight": "以淮河全线为编纂线索，选编历代文献中的淮河河道图、沿河风物图、治淮工程图，系统反映淮河全域历史风貌。",
-          "summary": "江苏省人民政府在南京召开新闻发布会，介绍近日出版的《淮河历史图谱》；据报道，该书收录了已知最早的淮河全程地图。该书以淮河全线为编纂线索，从历代文献中选编河道图、风物图和治淮工程图，系统呈现淮河全域的历史面貌，适合关心历史地理、水利与地方文化的读者了解这一基础资料。",
-          "failureAnalysis": "关键点在于，这是官方发布的文化出版信息，可作为了解淮河历史与治淮脉络的入口；但发布会通稿未披露图谱的编纂机构、收录图幅数量和学术考订方式，实际价值仍需翻阅原书或查看出版方详情来验证。"
+          "title": "王毅在北京同塔吉克斯坦外长穆赫里丁举行会谈",
+          "highlight": "12月18日，中共中央政治局委员、外交部长王毅在北京同塔吉克斯坦外长穆赫里丁举行会谈。",
+          "summary": "中新社报道，12月18日，中共中央政治局委员、外交部长王毅在北京同塔吉克斯坦外长穆赫里丁举行会谈。这条来自官方 RSS 的国内要闻记录了一次明确的外长级双边会见，可用于追踪中塔关系的公开议程与高层交往节奏。",
+          "failureAnalysis": "就现有内容而言，公开信息只能确认会谈的时间、地点与双方身份；具体议题与成果需等待后续通稿，阅读时应区分已确认事实与延伸解读。"
         },
         "en": {
-          "highlight": "The atlas takes the whole Huai River as its editorial thread, compiling river-channel maps, local scenery illustrations and flood-control drawings from historical documents to show the basin's historical landscape.",
-          "summary": "The Jiangsu provincial government held a press conference in Nanjing to present the newly published Atlas of Huai River History, which reportedly includes the earliest known map covering the entire Huai River. Organized around the full river course, the work selects channel maps, local scenery illustrations and flood-control engineering drawings from historical documents, offering a systematic view of the river basin's past. It is worth reading for anyone interested in historical geography, water management and regional culture.",
-          "failureAnalysis": "The key point is that this is an official cultural-publishing announcement that works as an entry point to Huai River history and flood-control efforts; however, the release gives no details on the editorial team, the number of plates or the scholarly apparatus, so its real value needs to be checked against the book itself or publisher materials.",
-          "title": "Atlas of Huai River History Published, Including the Earliest Known Full-Course Map of the Huai River"
+          "highlight": "On Dec. 18, Wang Yi, China's foreign minister and Politburo member, held talks in Beijing with Tajik Foreign Minister Muhriddin.",
+          "summary": "China News Service reports that on Dec. 18, Wang Yi held talks in Beijing with Tajik Foreign Minister Muhriddin. This official-RSS domestic item records a clearly identified foreign-minister-level bilateral meeting, useful for tracking the public agenda and rhythm of China-Tajikistan high-level exchanges.",
+          "failureAnalysis": "Based on the available text, only the time, place and identities of the participants can be confirmed; the specific agenda and outcomes require later official readouts, so readers should separate confirmed facts from later interpretation.",
+          "title": "Wang Yi Holds Talks with Tajik Foreign Minister Muhriddin in Beijing"
         }
       }
     },
     {
-      "id": "news-9052af7c2dd3449d8a3c011199bebc88",
+      "id": "news-5c885dd257124374b5a998d72a93b6d8",
       "category": "international",
-      "title": "Maduro’s lawyer urges US judge to grant ousted Venezuelan president immunity",
+      "title": "Guardian publishes US government records on RFK Jr’s trip to Samoa",
       "source": "The Guardian World",
-      "url": "https://www.theguardian.com/world/2026/dec/17/nicolas-maduro-venezuela-immunity-court",
-      "publishedAt": "2026-12-17T17:52:54.0000000+00:00",
+      "url": "https://www.theguardian.com/us-news/2026/dec/18/rfk-jr-government-records-samoa-trip",
+      "publishedAt": "2026-12-18T17:58:54.0000000+00:00",
       "scoreLabel": "Official RSS source",
       "selectionReason": "International class: politics",
-      "highlight": "马杜罗的律师周四敦促联邦法官驳回针对他的毒品贩运与酷刑指控，主张他作为主权国家元首应享有起诉豁免。",
-      "summary": "文章报道，被罢免的委内瑞拉总统马杜罗与妻子西莉亚·弗洛雷斯将在曼哈顿出席听证，面对毒品贩运和酷刑指控。其律师主张，现任国家元首在外国法院享有起诉豁免，这是国际法中维护外交关系的基本惯例。这条新闻值得关注，因为它折射出国际法中的元首豁免原则与跨国刑事追诉之间的现实张力。",
-      "failureAnalysis": "关键看点：元首豁免是国际法长期惯例，但当涉及严重犯罪的跨国指控时，司法与外交边界会成为争议焦点；阅读时应关注法院如何界定“主权豁免”的适用条件。",
+      "highlight": "肯尼迪称其2019年萨摩亚之行“与疫苗无关”，如今他的证词成为参议院调查对象。",
+      "summary": "卫报依据信息自由法公布了多批美国政府记录，内容涉及小罗伯特·F·肯尼迪2019年5月至6月访问萨摩亚；当时小肯尼迪是全球主要反疫苗组织“儿童健康防御”的主席兼首席法律顾问。数月后，萨摩亚爆发麻疹疫情，造成83人死亡，其中多为未接种疫苗的五岁以下儿童。小肯尼迪后来被特朗普提名为美国卫生与公众服务部部长，并在提名听证会上因这次访问受到参议员质询。",
+      "failureAnalysis": "值得注意的要点：信息自由法公开的官方记录，能把公众人物的公开表态与当时的通信、行程相互核对，是验证“与疫苗无关”这类否认的常用方法。",
       "summarySource": "deepseek",
-      "sourceExcerpt": "Nicolás Maduro and wife Cilia Flores face Manhattan hearing on drug-trafficking and torture charges A lawyer for ousted Venezuelan president Nicolás Maduro urged a federal judge on Thursday to dismiss the criminal drug trafficking and torture charges against him, arguing he should be immune from prosecution ⁠as the head of a sovereign ⁠country. Sitting heads of state are ​immune from prosecution in foreign courts under a longstanding tenet of international law that is seen as fundamental to diplomacy.",
+      "sourceExcerpt": "Kennedy said his 2019 Samoa trip ‘had nothing to do with vaccines’. Now his testimony is subject of Senate inquiry RFK Jr said a tragedy in Samoa created a ‘natural experiment’, then tried to exploit it Robert F Kennedy Jr traveled to Samoa in May and June 2019, when he was chair and chief legal counsel of one of the world’s leading anti-vaccine groups, Children’s Health Defense. Months later, a measles outbreak killed 83 people in the Pacific island country, mostly children under the age of five who had not received a vaccine.",
       "translations": {
         "zh": {
-          "title": "马杜罗律师请求美国法官承认其豁免权",
-          "highlight": "马杜罗的律师周四敦促联邦法官驳回针对他的毒品贩运与酷刑指控，主张他作为主权国家元首应享有起诉豁免。",
-          "summary": "文章报道，被罢免的委内瑞拉总统马杜罗与妻子西莉亚·弗洛雷斯将在曼哈顿出席听证，面对毒品贩运和酷刑指控。其律师主张，现任国家元首在外国法院享有起诉豁免，这是国际法中维护外交关系的基本惯例。这条新闻值得关注，因为它折射出国际法中的元首豁免原则与跨国刑事追诉之间的现实张力。",
-          "failureAnalysis": "关键看点：元首豁免是国际法长期惯例，但当涉及严重犯罪的跨国指控时，司法与外交边界会成为争议焦点；阅读时应关注法院如何界定“主权豁免”的适用条件。"
+          "title": "卫报公布美国政府关于小肯尼迪萨摩亚之行的记录",
+          "highlight": "肯尼迪称其2019年萨摩亚之行“与疫苗无关”，如今他的证词成为参议院调查对象。",
+          "summary": "卫报依据信息自由法公布了多批美国政府记录，内容涉及小罗伯特·F·肯尼迪2019年5月至6月访问萨摩亚；当时小肯尼迪是全球主要反疫苗组织“儿童健康防御”的主席兼首席法律顾问。数月后，萨摩亚爆发麻疹疫情，造成83人死亡，其中多为未接种疫苗的五岁以下儿童。小肯尼迪后来被特朗普提名为美国卫生与公众服务部部长，并在提名听证会上因这次访问受到参议员质询。",
+          "failureAnalysis": "值得注意的要点：信息自由法公开的官方记录，能把公众人物的公开表态与当时的通信、行程相互核对，是验证“与疫苗无关”这类否认的常用方法。"
         },
         "en": {
-          "highlight": "A lawyer for ousted Venezuelan president Nicolás Maduro urged a federal judge on Thursday to dismiss the criminal drug trafficking and torture charges against him, arguing he should be immune from prosecution as the head of a sovereign country.",
-          "summary": "The article reports that Nicolás Maduro and his wife, Cilia Flores, face a Manhattan hearing on drug-trafficking and torture charges after Maduro was ousted from power. His lawyer argues that sitting heads of state are immune from prosecution in foreign courts under a longstanding tenet of international law seen as fundamental to diplomacy. It is worth reading because it shows the tension between head-of-state immunity and transnational criminal prosecution.",
-          "failureAnalysis": "Key takeaway: head-of-state immunity is a long-standing international law principle, but serious cross-border criminal charges push courts to define where judicial process ends and diplomacy begins.",
-          "title": "Maduro's lawyer asks US judge to grant ousted Venezuelan president immunity"
+          "highlight": "Kennedy said his 2019 Samoa trip 'had nothing to do with vaccines'; his testimony is now the subject of a Senate inquiry.",
+          "summary": "The Guardian has released batches of US government records obtained through Freedom of Information Act requests about Robert F. Kennedy Jr.'s May and June 2019 visit to Samoa, when he was chair and chief legal counsel of the anti-vaccine group Children's Health Defense. Months later, a measles outbreak killed 83 people in Samoa, most of them children under five who had not been vaccinated. Kennedy was later questioned about the visit by senators during his confirmation hearing after Donald Trump picked him to lead the US Department of Health and Human Services, and his testimony is now the subject of a Senate inquiry.",
+          "failureAnalysis": "Key takeaway: official records released under freedom-of-information law allow the public statements of public figures to be checked against their communications and travel, which is a standard way to test denials such as 'it had nothing to do with vaccines.'",
+          "title": "Guardian publishes US government records on RFK Jr's trip to Samoa"
         }
       }
     },
     {
-      "id": "news-243e4b077e8844fb8b7e18ff9cd8d792",
+      "id": "news-43eadbd969a4437ca20670b9f50758ba",
       "category": "international",
-      "title": "US lawmakers vote to ban Chinese vehicle sales until 2042",
+      "title": "Cartel of building firms overcharged for schools and hospitals, regulator says",
       "source": "BBC Business",
-      "url": "https://www.bbc.co.uk/news/articles/c6g7llryv48ko?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-17T16:30:26.0000000+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/c9n70004py6ko?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-18T12:20:42.0000000+00:00",
       "scoreLabel": "Official RSS source",
       "selectionReason": "International class: finance",
-      "highlight": "这项措施在很大程度上只具象征意义，因为高额关税已使中国汽车实际上无法进入美国市场。",
-      "summary": "美国国会立法者投票通过一项措施，在2042年之前禁止销售中国产汽车。报道指出，由于现行高额关税已使中国汽车实际上被挡在美国市场之外，该措施更多是象征性表态。它值得关注，因为它反映了美国在汽车产业与贸易政策上对华立场的长期化倾向。",
-      "failureAnalysis": "关键点在于：该禁令的实际市场影响有限，真正起作用的是关税等既有壁垒，因此解读此类政策时应区分象征性表态与实际经济效果。",
+      "highlight": "英国竞争与市场管理局发现，建筑行业一个非法卡特尔在公共项目招标中操纵投标。",
+      "summary": "英国竞争与市场管理局认定，建筑行业存在非法卡特尔，通过操纵公共项目招标，在学校和医院等项目上多收费。这条国际新闻值得关注，因为它揭示了公共采购中的串标风险，以及监管机构对此类行为的认定。",
+      "failureAnalysis": "关键要点：公共项目招标若缺乏竞争约束，可能让串标者抬高成本；监管机构的认定是识别和遏制此类行为的重要信号。",
       "summarySource": "deepseek",
-      "sourceExcerpt": "The measure is mostly symbolic as Chinese cars are already effectively banned in the US due to high tariffs.",
+      "sourceExcerpt": "An illegal cartel in the construction industry rigged bids for public projects, the Competition and Markets Authority has found.",
       "translations": {
         "zh": {
-          "title": "美国议员投票通过：2042年前禁止在美销售中国汽车",
-          "highlight": "这项措施在很大程度上只具象征意义，因为高额关税已使中国汽车实际上无法进入美国市场。",
-          "summary": "美国国会立法者投票通过一项措施，在2042年之前禁止销售中国产汽车。报道指出，由于现行高额关税已使中国汽车实际上被挡在美国市场之外，该措施更多是象征性表态。它值得关注，因为它反映了美国在汽车产业与贸易政策上对华立场的长期化倾向。",
-          "failureAnalysis": "关键点在于：该禁令的实际市场影响有限，真正起作用的是关税等既有壁垒，因此解读此类政策时应区分象征性表态与实际经济效果。"
+          "title": "监管机构称建筑企业卡特尔在学校和医院项目上多收费",
+          "highlight": "英国竞争与市场管理局发现，建筑行业一个非法卡特尔在公共项目招标中操纵投标。",
+          "summary": "英国竞争与市场管理局认定，建筑行业存在非法卡特尔，通过操纵公共项目招标，在学校和医院等项目上多收费。这条国际新闻值得关注，因为它揭示了公共采购中的串标风险，以及监管机构对此类行为的认定。",
+          "failureAnalysis": "关键要点：公共项目招标若缺乏竞争约束，可能让串标者抬高成本；监管机构的认定是识别和遏制此类行为的重要信号。"
         },
         "en": {
-          "highlight": "The measure is mostly symbolic as Chinese cars are already effectively banned in the US due to high tariffs.",
-          "summary": "US lawmakers voted to approve a measure banning the sale of Chinese-made vehicles until 2042. The report notes that because high tariffs already effectively keep Chinese cars out of the US market, the measure is largely symbolic. It is worth reading as a signal of how US trade and industrial policy toward China is becoming long-term in orientation.",
-          "failureAnalysis": "The key takeaway: the ban's practical market impact is limited, since tariffs and other existing barriers do the real work — so distinguish symbolic gestures from actual economic effects when reading such policies.",
-          "title": "US lawmakers vote to ban Chinese vehicle sales until 2042"
+          "highlight": "An illegal cartel in the construction industry rigged bids for public projects, the Competition and Markets Authority has found.",
+          "summary": "The UK Competition and Markets Authority has found that an illegal cartel in the construction industry rigged bids for public projects, leading to overcharging for schools and hospitals. This international story is worth reading because it highlights bid-rigging risks in public procurement and how regulators identify such conduct.",
+          "failureAnalysis": "Key takeaway: weak competition in public tenders can let colluding firms raise costs, and a regulator's findings are an important signal for detecting and deterring such conduct.",
+          "title": "Regulator says building firms' cartel overcharged for schools and hospitals"
         }
       }
     },
     {
-      "id": "life-55e5d23ab1584f0abfa943f62295eb3e",
+      "id": "life-6f77bcbac39f463d84e48c630bfecdc1",
       "category": "international",
-      "title": "Year In Review: The Knowledge Project",
-      "source": "Farnam Street",
-      "url": "https://fs.blog/knowledge-project-podcast/2026-year-in-review/",
-      "publishedAt": "2026-12-17T10:55:00.0000000+00:00",
-      "scoreLabel": "Life-skills RSS source",
-      "selectionReason": "Life-skills match score: 4",
-      "highlight": "回顾本年度最有价值的建议与经验，为你的2027年思考提供指引。",
-      "summary": "这是 Farnam Street 旗下播客《The Knowledge Project》的年度回顾单集，汇总了全年节目中最值得记住的建议与经验，帮助听众为2027年做准备。节目内容涵盖：借用《原子习惯》作者詹姆斯·克莱尔的“两分钟法则”建立真正坚持得下去的习惯；特斯拉前总裁乔恩·麦克尼尔分享马斯克式“速度文化”的打造方式；以及关于成长与维持的更多方法。它值得一读，因为它把分散在一年访谈中的生活技能与思维方法压缩成一份可快速回看的清单。",
-      "failureAnalysis": "关键提醒是：好建议的价值在于能否被落到一个简单可执行的动作上，比如用“两分钟法则”把起步门槛降到最低。年度回顾类内容更适合当作清单反复回看，而不是一次性消费。",
-      "summarySource": "deepseek",
-      "sourceExcerpt": "We’re revisiting the best advice and lessons from this year to guide your thinking in 2027. In this episode you’ll learn how to: Build habits that actually stick using the “two-minute rule” (James Clear, author of Atomic Habits) Create a winning culture of speed like Elon (Jon McNeill, Former President of Tesla) Grow and maintain … The post Year In Review: The Knowledge Project appeared first on Farnam Street .",
-      "translations": {
-        "zh": {
-          "title": "年度回顾：《知识计划》年度最佳建议精选",
-          "highlight": "回顾本年度最有价值的建议与经验，为你的2027年思考提供指引。",
-          "summary": "这是 Farnam Street 旗下播客《The Knowledge Project》的年度回顾单集，汇总了全年节目中最值得记住的建议与经验，帮助听众为2027年做准备。节目内容涵盖：借用《原子习惯》作者詹姆斯·克莱尔的“两分钟法则”建立真正坚持得下去的习惯；特斯拉前总裁乔恩·麦克尼尔分享马斯克式“速度文化”的打造方式；以及关于成长与维持的更多方法。它值得一读，因为它把分散在一年访谈中的生活技能与思维方法压缩成一份可快速回看的清单。",
-          "failureAnalysis": "关键提醒是：好建议的价值在于能否被落到一个简单可执行的动作上，比如用“两分钟法则”把起步门槛降到最低。年度回顾类内容更适合当作清单反复回看，而不是一次性消费。"
-        },
-        "en": {
-          "highlight": "We’re revisiting the best advice and lessons from this year to guide your thinking in 2027.",
-          "summary": "This is the year-in-review episode of Farnam Street’s The Knowledge Project podcast, collecting the most memorable advice and lessons from the year to help listeners think ahead to 2027. Highlights include James Clear’s “two-minute rule” for habits that stick and Tesla’s former president Jon McNeill on building a culture of speed like Elon. It is worth reading because it compresses a year of interviews into a quickly reviewable list of life skills and thinking tools.",
-          "failureAnalysis": "The key takeaway is that good advice only matters when it is reduced to a simple executable step, such as the two-minute rule lowering the cost of starting. Year-in-review collections are best used as a checklist to revisit rather than a one-time read.",
-          "title": "Year in Review: The Best Advice from The Knowledge Project"
-        }
-      }
-    },
-    {
-      "id": "life-d0f6b2c179264820b6f7dcb21f755c1a",
-      "category": "international",
-      "title": "Learning Paradox: Faster Learning Feels Slower",
-      "source": "Scott H Young",
-      "url": "https://www.scotthyoung.com/blog/2026/12/17/why-faster-learning-feels-slower/",
-      "publishedAt": "2026-12-17T19:19:35.0000000+00:00",
+      "title": "How Love (Finally) Comes to You",
+      "source": "The Marginalian",
+      "url": "https://www.themarginalian.org/2026/12/16/how-love-comes-to-you/",
+      "publishedAt": "2026-12-16T16:43:45.0000000+00:00",
       "scoreLabel": "Life-skills RSS source",
       "selectionReason": "Life-skills match score: 3",
-      "highlight": "学习科学深处存在一个悖论：让我们感觉学到最多的策略，往往反而让我们学得更少。",
-      "summary": "文章讨论学习科学中的一个悖论：让人感觉学到最多的策略，往往反而让人学得更少。作者表示将解释“合意困难”背后的科学，以及学生为何常误判哪种学习方法更有效。它值得读，因为有助于理解这种学习判断偏差。",
-      "failureAnalysis": "关键提醒是：学习时的主观感受不等于真实学习效果，判断方法好坏需要警惕这种误判。",
+      "highlight": "放弃任何事物——一个梦想、一位所爱之人、爱本身——都是对生命最不可压抑脉搏的否认。",
+      "summary": "文章从“生活总比活着的人更有想象力”出发，谈到计划、承诺与预测之外，生活仍不断带来意外，最疯狂的赌注有时反而获胜。因此，不应放弃梦想、所爱之人或爱本身；这与我们作为“活着的谜团”不断让自己惊讶的经验相呼应。值得读在于它提醒我们，活着本身有一种不可压抑的冲动，应对不确定性保持开放。",
+      "failureAnalysis": "核心提醒是：不要轻易放弃梦想、所爱之人或爱本身，因为生活常以超出计划的方式带来惊喜。",
       "summarySource": "deepseek",
-      "sourceExcerpt": "There’s a paradox deep within the science of learning: Often, the strategies that make us feel like we’re learning the most actually leave us learning less. In this essay, I want to explain the science behind desirable difficulties and why students typically misjudge which approach leads to the most learning. I’ll explain what desirable difficulties […] The post Learning Paradox: Faster Learning Feels Slower appeared first on Scott H Young .",
+      "sourceExcerpt": "We spend our days making plans, making promises, making predictions about the possible, and yet the most bewildering thing about life is that its imagination is always greater than that of the living — life keeps surprising us, keeps reminding us that all too often the wildest bet is the winning bet. And all the while, we, living mysteries, keep surprising ourselves. To give up on anything — a dream, a loved one, love itself — is to deny this most irrepressible pulse-beat of being alive.",
       "translations": {
         "zh": {
-          "title": "学习悖论：学得更快，感觉反而更慢",
-          "highlight": "学习科学深处存在一个悖论：让我们感觉学到最多的策略，往往反而让我们学得更少。",
-          "summary": "文章讨论学习科学中的一个悖论：让人感觉学到最多的策略，往往反而让人学得更少。作者表示将解释“合意困难”背后的科学，以及学生为何常误判哪种学习方法更有效。它值得读，因为有助于理解这种学习判断偏差。",
-          "failureAnalysis": "关键提醒是：学习时的主观感受不等于真实学习效果，判断方法好坏需要警惕这种误判。"
+          "title": "爱如何（终于）降临到你身上",
+          "highlight": "放弃任何事物——一个梦想、一位所爱之人、爱本身——都是对生命最不可压抑脉搏的否认。",
+          "summary": "文章从“生活总比活着的人更有想象力”出发，谈到计划、承诺与预测之外，生活仍不断带来意外，最疯狂的赌注有时反而获胜。因此，不应放弃梦想、所爱之人或爱本身；这与我们作为“活着的谜团”不断让自己惊讶的经验相呼应。值得读在于它提醒我们，活着本身有一种不可压抑的冲动，应对不确定性保持开放。",
+          "failureAnalysis": "核心提醒是：不要轻易放弃梦想、所爱之人或爱本身，因为生活常以超出计划的方式带来惊喜。"
         },
         "en": {
-          "highlight": "Often, the strategies that make us feel like we’re learning the most actually leave us learning less.",
-          "summary": "The essay discusses a paradox in learning science: strategies that make us feel like we are learning the most can actually leave us learning less. The author says he will explain the science behind desirable difficulties and why students often misjudge which study approach is most effective. It is worth reading as a way to understand this misjudgment in learning.",
-          "failureAnalysis": "The key takeaway is that feeling like you are learning more is not reliable evidence of actual learning; students need to be wary of that misjudgment.",
-          "title": "Learning Paradox: Faster Learning Feels Slower"
+          "highlight": "To give up on anything — a dream, a loved one, love itself — is to deny this most irrepressible pulse-beat of being alive.",
+          "summary": "Starting from the idea that life's imagination is greater than that of the living, the piece reflects on how plans, promises, and predictions cannot contain life's surprises—and how the wildest bet can sometimes win. It is worth reading as a reminder not to give up on a dream, a loved one, or love itself, and to stay open to uncertainty.",
+          "failureAnalysis": "The key takeaway: do not lightly give up on a dream, a loved one, or love itself, because life often surprises us beyond our plans.",
+          "title": "How Love (Finally) Comes to You"
         }
       }
     },
     {
-      "id": "paper-2612.25948",
+      "id": "life-d3950c212ba84aba9efb3f8519ed6610",
+      "category": "international",
+      "title": "Notes on lucidity",
+      "source": "Psyche",
+      "url": "https://psyche.co/turning-points/my-lucid-dreaming-began-as-an-escape-but-morphed-into-a-trap",
+      "publishedAt": "2026-12-18T11:00:00.0000000+00:00",
+      "scoreLabel": "Life-skills RSS source",
+      "selectionReason": "Life-skills match score: 2",
+      "highlight": "学会清醒梦之后，我的意识延伸进了睡眠；醒来时，等待我的东西变少了。",
+      "summary": "这是 Lyndsey Garrett 发表在 Psyche 的清醒梦笔记：她学会清醒梦后，意识延伸进睡眠，醒来时等待自己的东西变少。文章将清醒梦描述为起初的逃避，后来却变成陷阱。值得读，因为它以个人经验提示，看似可控的意识练习也可能改变醒着的生活。",
+      "failureAnalysis": "关键提醒：清醒梦不只是夜间技巧，它会改变睡眠与清醒的边界，需要留意其对日常心理状态的影响。",
+      "summarySource": "deepseek",
+      "sourceExcerpt": "After learning to lucid dream, my consciousness stretched into sleep. Less was waiting when I awoke - by Lyndsey Garrett Read on Psyche",
+      "translations": {
+        "zh": {
+          "title": "清醒梦笔记：从逃离变成陷阱",
+          "highlight": "学会清醒梦之后，我的意识延伸进了睡眠；醒来时，等待我的东西变少了。",
+          "summary": "这是 Lyndsey Garrett 发表在 Psyche 的清醒梦笔记：她学会清醒梦后，意识延伸进睡眠，醒来时等待自己的东西变少。文章将清醒梦描述为起初的逃避，后来却变成陷阱。值得读，因为它以个人经验提示，看似可控的意识练习也可能改变醒着的生活。",
+          "failureAnalysis": "关键提醒：清醒梦不只是夜间技巧，它会改变睡眠与清醒的边界，需要留意其对日常心理状态的影响。"
+        },
+        "en": {
+          "highlight": "After learning to lucid dream, my consciousness stretched into sleep; less was waiting when I awoke.",
+          "summary": "In this Psyche piece, Lyndsey Garrett reflects on learning to lucid dream: her consciousness stretched into sleep, and less was waiting when she awoke. What began as an escape, she suggests, morphed into a trap. It is worth reading as a personal warning that a seemingly controllable practice of consciousness can reshape waking life.",
+          "failureAnalysis": "Key takeaway: lucid dreaming is not just a nighttime skill; it can blur the boundary between sleep and waking, so its effects on everyday mental state deserve attention.",
+          "title": "Notes on lucidity: when lucid dreaming turns from escape into a trap"
+        }
+      }
+    },
+    {
+      "id": "paper-2612.25261",
       "category": "paper",
-      "title": "Few-Shot Cross-Day Neural Decoding of Attempted Handwriting",
+      "title": "2.5D registration for functional ultrasound brain-computer interfaces: a novel, computationally feasible approach towards reliable and consistent functional recording",
       "source": "arXiv",
-      "url": "https://arxiv.org/pdf/2612.25948v1.pdf",
-      "abstractUrl": "https://arxiv.org/abs/2612.25948",
-      "publishedAt": "2026-12-16T05:51:43.0000000Z",
+      "url": "https://arxiv.org/pdf/2612.25261v1.pdf",
+      "abstractUrl": "https://arxiv.org/abs/2612.25261",
+      "publishedAt": "2026-12-14T20:51:14.0000000Z",
       "scoreLabel": "Quality 28/100 + topic fit 30/30",
       "recommendationScore": 83,
       "selectionReason": "Open full-text paper; topic brain_computer_interface; quality signal passed; application scenario is clear.",
@@ -234,21 +234,21 @@
         "implementation": "具体实现：先看输入数据，再看核心模型或装置，最后看实验验证结果。",
         "applications": "应用途径：优先关注医疗辅助、工业系统、智能硬件、能源设备等可落地方向。",
         "technicalTerms": [
-          "EEG：把大脑电信号当作输入数据。"
+          "关键技术词：保留原论文术语，并用白话解释其作用。"
         ],
         "whySelected": "Open full-text paper; topic brain_computer_interface; quality signal passed; application scenario is clear."
       },
-      "highlight": "皮层内脑机接口可恢复运动与交流，但神经漂移会削弱跨记录会话的表现，并带来频繁重校准的负担。",
-      "summary": "该arXiv论文题为《尝试手写的少样本跨日神经解码》，作者隶属北京脑科学与类脑研究所、中国医学科学院北京协和医学院及北京航空航天大学等机构。摘要指出神经漂移会使跨会话解码性能下降、导致频繁重校准，研究据此聚焦少样本条件下的跨日解码。所给摘要在关键处被截断，具体方法与结果无从确认。",
-      "failureAnalysis": "提供的源文本仅为摘要开头且末尾截断，缺少被试数量、数据规模与量化指标，无法评估少样本跨日解码的实际性能。",
+      "highlight": "为在完整颅骨下重复记录同一块皮层，作者提出一种计算可行的2.5D配准方法，用于功能性超声脑机接口。",
+      "summary": "该论文聚焦功能性超声脑机接口的跨会话配准问题：每次实验都需记录同一块皮层，但经完整颅骨看不到脑组织，成像平面仅数毫米宽。作者来自Emphron Labs等机构，提出一种计算可行的2.5D配准思路，目标是使功能记录更可靠、更一致。所提供文本仅为摘要开头，未包含方法细节与实验结果。",
+      "failureAnalysis": "所给来源文本在摘要开头即被截断，缺少方法细节、定量结果与验证条件，无法据此评估其记录可靠性与计算可行性。",
       "summarySource": "deepseek",
-      "sourceExcerpt": "Few-Shot Cross-Day Neural Decoding of Attempted Handwriting Yue Chen1,2, Menghan Li2,3, Tatsuo S. Okubo1,2 1Beijing Institute for Brain Research, Chinese Academy of Medical Sciences & Peking Union Medical College (CAMS & PUMC) 2Chinese Institute for Brain Research, Beijing (CIBR) 3Beihang University Abstract Intracortical brain-computer interfaces (iBCIs) can restore movement and commu- nication, but neural drift can degrade performance across recording sessions and make frequent recalibration burdensome. Conventional approaches jointly train a shared decoder with session-specific input layers, but their effectiveness when only limited calibration data are available for a new session remains unclear.",
+      "sourceExcerpt": "2.5D registration for functional ultrasound brain–computer interfaces: a novel, computationally feasible approach towards reliable and consistent functional recording Omer Shalev¹*, Yuval Tamir¹ & Omri Ben Zion² ¹ Emphron Labs ² Independent researcher * Corresponding author: Omer Shalev Objective. A brain–computer interface based on functional ultrasound must record the same patch of cortex in every session. Through the intact skull the brain cannot be seen and the imaging plane is only a few millimetres thick, so a probe put back slightly oﬀ records a diﬀerent slice.",
       "translations": {
         "zh": {
-          "title": "尝试手写的少样本跨日神经解码",
-          "highlight": "皮层内脑机接口可恢复运动与交流，但神经漂移会削弱跨记录会话的表现，并带来频繁重校准的负担。",
-          "summary": "该arXiv论文题为《尝试手写的少样本跨日神经解码》，作者隶属北京脑科学与类脑研究所、中国医学科学院北京协和医学院及北京航空航天大学等机构。摘要指出神经漂移会使跨会话解码性能下降、导致频繁重校准，研究据此聚焦少样本条件下的跨日解码。所给摘要在关键处被截断，具体方法与结果无从确认。",
-          "failureAnalysis": "提供的源文本仅为摘要开头且末尾截断，缺少被试数量、数据规模与量化指标，无法评估少样本跨日解码的实际性能。",
+          "title": "功能性超声脑机接口的2.5D配准方法",
+          "highlight": "为在完整颅骨下重复记录同一块皮层，作者提出一种计算可行的2.5D配准方法，用于功能性超声脑机接口。",
+          "summary": "该论文聚焦功能性超声脑机接口的跨会话配准问题：每次实验都需记录同一块皮层，但经完整颅骨看不到脑组织，成像平面仅数毫米宽。作者来自Emphron Labs等机构，提出一种计算可行的2.5D配准思路，目标是使功能记录更可靠、更一致。所提供文本仅为摘要开头，未包含方法细节与实验结果。",
+          "failureAnalysis": "所给来源文本在摘要开头即被截断，缺少方法细节、定量结果与验证条件，无法据此评估其记录可靠性与计算可行性。",
           "paperCard": {
             "problem": "解决的问题：这篇论文试图把 brain_computer_interface 方向的研究推进到更可用的场景。",
             "method": "解决方式：基于完整可读内容，概括它用什么模型、材料或系统流程解决问题。",
@@ -257,16 +257,16 @@
             "implementation": "具体实现：先看输入数据，再看核心模型或装置，最后看实验验证结果。",
             "applications": "应用途径：优先关注医疗辅助、工业系统、智能硬件、能源设备等可落地方向。",
             "technicalTerms": [
-              "EEG：把大脑电信号当作输入数据。"
+              "关键技术词：保留原论文术语，并用白话解释其作用。"
             ],
             "whySelected": "Open full-text paper; topic brain_computer_interface; quality signal passed; application scenario is clear."
           }
         },
         "en": {
-          "title": "Few-Shot Cross-Day Neural Decoding of Attempted Handwriting",
-          "highlight": "Intracortical brain-computer interfaces can restore movement and communication, but neural drift degrades performance across recording sessions and requires frequent recalibration.",
-          "summary": "This arXiv paper, \"Few-Shot Cross-Day Neural Decoding of Attempted Handwriting,\" is by authors affiliated with the Beijing Institute for Brain Research, CAMS & PUMC, the Chinese Institute for Brain Research, and Beihang University. The abstract states that neural drift degrades decoding performance across sessions and forces frequent recalibration, motivating a few-shot cross-day decoding approach. The supplied abstract is truncated, so the methods and results cannot be verified.",
-          "failureAnalysis": "The supplied source contains only the opening of the abstract and is cut off mid-word, with no subject counts, dataset details, or quantitative results, so the real-world performance of few-shot cross-day decoding cannot be assessed.",
+          "title": "2.5D Registration for Functional Ultrasound Brain–Computer Interfaces",
+          "highlight": "To record the same cortical patch across sessions through intact skull, the authors propose a computationally feasible 2.5D registration approach for functional ultrasound brain–computer interfaces.",
+          "summary": "The paper addresses cross-session registration in functional ultrasound brain–computer interfaces: the same cortical area must be recorded each session, yet brain tissue cannot be seen through the intact skull and the imaging plane is only a few millimeters wide. The authors, from Emphron Labs and an independent researcher, present a computationally feasible 2.5D registration approach aimed at reliable and consistent functional recording. The supplied text is only the beginning of the abstract, so no methods or results are available.",
+          "failureAnalysis": "The supplied source is truncated at the start of the abstract, with no method details, quantitative results, or validation conditions; reliability and computational feasibility cannot be assessed from it.",
           "paperCard": {
             "problem": "Problem: use the paper card to identify the practical problem before judging the technique.",
             "method": "Method: read the model, material, device, or system workflow as the proposed solution.",
@@ -275,7 +275,7 @@
             "implementation": "Implementation: check the input data, core model or device, and validation results.",
             "applications": "Applications: look for realistic use in healthcare, industrial systems, smart hardware, or energy devices.",
             "technicalTerms": [
-              "EEG：把大脑电信号当作输入数据。"
+              "关键技术词：保留原论文术语，并用白话解释其作用。"
             ],
             "whySelected": "Open full-text paper; topic brain_computer_interface; quality signal passed; application scenario is clear."
           }
@@ -283,38 +283,51 @@
       }
     },
     {
-      "id": "ai-feed-f3ddb8ca78df4ddf965ca8870f087661",
+      "id": "ai-github-1491887366",
       "category": "ai",
-      "title": "Top 5 AI Software Development Trends of 2026",
-      "source": "Latent Space",
-      "url": "https://latent.space/p/top-5-ai-dev-trends-2026/",
+      "title": "O2eg/prompt-and-agent-engineering",
+      "source": "GitHub Search",
+      "url": "https://github.com/O2eg/prompt-and-agent-engineering",
       "abstractUrl": null,
-      "publishedAt": "2026-12-17T15:00:00.0000000Z",
-      "scoreLabel": "Curated engineering feed",
-      "aiArticleType": "concept_explanation",
-      "evidenceAnchors": [],
-      "evidenceLabel": "No clear evidence",
-      "hasPrimaryAnchor": false,
-      "requiresRiskAnalysis": false,
-      "selectionReason": "AI source passed freshness and evidence-chain gate: No clear evidence",
-      "summary": "文章给出其评选的2026年五项关键AI工程趋势，涵盖暗工厂、token最大化、失控智能体与SaaS末日等概念。它可帮助读者快速把握AI软件开发在工程实践与产业格局上的可能变化方向，适合作为趋势观察的入口。",
-      "failureAnalysis": "关键提示：这些趋势名称指向工程实践与产业格局的潜在拐点，理解其含义有助于团队提前判断在工具链、成本与安全上的准备重点。",
-      "aiSelectionScore": 100,
-      "highlight": "我们对2026年具有定义意义的AI工程趋势的挑选，包括暗工厂、token最大化、失控智能体和SaaS末日！",
+      "publishedAt": "2026-12-10T21:52:25.0000000Z",
+      "scoreLabel": "GitHub 1008 stars",
+      "aiArticleType": "application_innovation",
+      "evidenceAnchors": [
+        {
+          "label": "GitHub",
+          "kind": "primary"
+        },
+        {
+          "label": "Community signal",
+          "kind": "secondary"
+        },
+        {
+          "label": "Expert analysis",
+          "kind": "secondary"
+        }
+      ],
+      "evidenceLabel": "GitHub + Community signal + Expert analysis",
+      "hasPrimaryAnchor": true,
+      "requiresRiskAnalysis": true,
+      "selectionReason": "AI source passed freshness and evidence-chain gate: GitHub + Community signal + Expert analysis",
+      "summary": "该 GitHub 仓库是一份面向提示词工程与智能体式软件开发的实践指南，内容从提示词的编写与评估，延伸到用规格说明、项目指令和代码审查来约束编码智能体。它获得 1008 星且有近期公开活动，说明“如何把编码智能体稳定用于真实项目”是当前工程团队的普遍痛点，值得关注其方法沉淀。",
+      "failureAnalysis": "这类实践指南的核心风险是内容泛化：提示词与智能体的最佳实践高度依赖具体模型版本和工具链，官方文档与厂商示例更新更快，指南容易迅速过时。其次是效果难以验证，仓库缺少可量化的评测数据与对照实验时，读者很难判断建议是否真的提升了交付质量。此外，星标数反映的是关注度而非生产落地，若没有配套的模板、检查清单或案例代码，企业团队仍需大量二次适配工作。",
+      "aiSelectionScore": 1008,
+      "highlight": "一份实用指南，覆盖从提示词编写与评估，到用规格说明、项目指令和代码审查来引导编码智能体。",
       "summarySource": "deepseek",
-      "sourceExcerpt": "Our picks for the defining AI engineering trends of 2026, including dim factories, token-maxxing, rogue agents, and the SaaSpocalypse!",
+      "sourceExcerpt": "GitHub repository with 1008 stars and recent public activity. Description: A practical guide to prompt engineering and agentic software development, from writing and evaluating prompts to guiding coding agents with specs, project instructions, and code review.",
       "translations": {
         "zh": {
-          "title": "2026年AI软件开发的五大趋势",
-          "highlight": "我们对2026年具有定义意义的AI工程趋势的挑选，包括暗工厂、token最大化、失控智能体和SaaS末日！",
-          "summary": "文章给出其评选的2026年五项关键AI工程趋势，涵盖暗工厂、token最大化、失控智能体与SaaS末日等概念。它可帮助读者快速把握AI软件开发在工程实践与产业格局上的可能变化方向，适合作为趋势观察的入口。",
-          "failureAnalysis": "关键提示：这些趋势名称指向工程实践与产业格局的潜在拐点，理解其含义有助于团队提前判断在工具链、成本与安全上的准备重点。"
+          "title": "提示词与智能体工程实践指南：GitHub 获 1008 星",
+          "highlight": "一份实用指南，覆盖从提示词编写与评估，到用规格说明、项目指令和代码审查来引导编码智能体。",
+          "summary": "该 GitHub 仓库是一份面向提示词工程与智能体式软件开发的实践指南，内容从提示词的编写与评估，延伸到用规格说明、项目指令和代码审查来约束编码智能体。它获得 1008 星且有近期公开活动，说明“如何把编码智能体稳定用于真实项目”是当前工程团队的普遍痛点，值得关注其方法沉淀。",
+          "failureAnalysis": "这类实践指南的核心风险是内容泛化：提示词与智能体的最佳实践高度依赖具体模型版本和工具链，官方文档与厂商示例更新更快，指南容易迅速过时。其次是效果难以验证，仓库缺少可量化的评测数据与对照实验时，读者很难判断建议是否真的提升了交付质量。此外，星标数反映的是关注度而非生产落地，若没有配套的模板、检查清单或案例代码，企业团队仍需大量二次适配工作。"
         },
         "en": {
-          "highlight": "Our picks for the defining AI engineering trends of 2026, including dim factories, token-maxxing, rogue agents, and the SaaSpocalypse!",
-          "summary": "The article presents its picks for the five defining AI engineering trends of 2026, covering concepts such as dim factories, token-maxxing, rogue agents, and the SaaSpocalypse. It is worth reading as a concise map of possible shifts in AI software development practices and industry structure.",
-          "failureAnalysis": "Key takeaway: these trend labels point to potential inflection points in engineering practice and industry structure, so understanding them can help teams anticipate where to prepare in tooling, cost, and safety.",
-          "title": "Top 5 AI Software Development Trends of 2026"
+          "highlight": "A practical guide covering prompt writing and evaluation, then steering coding agents with specs, project instructions, and code review.",
+          "summary": "This GitHub repository is a practical guide to prompt engineering and agentic software development, spanning prompt authoring and evaluation through specs, project instructions, and code review for coding agents. With 1008 stars and recent public activity, it reflects a widespread engineering pain point: making coding agents reliable in real projects.",
+          "failureAnalysis": "The main risk is generic content: best practices for prompts and agents depend heavily on specific model versions and toolchains, so the guide may age quickly against faster-moving vendor documentation. Without measurable evaluations, case code, or templates, star count signals attention rather than proven production adoption.",
+          "title": "Practical Guide to Prompt and Agent Engineering: 1008 GitHub Stars"
         }
       }
     }
