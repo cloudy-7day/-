@@ -1,7 +1,7 @@
 {
-  "issueDate": "2026-12-18",
+  "issueDate": "2026-12-19",
   "updateStatus": "complete",
-  "contentFingerprint": "7a239e618ff453cb22f393ba4f6e886c45e8fd95389f9f9de3c1254308aea643",
+  "contentFingerprint": "cc84329bcd1038224f7459fd13857f5aab1e8d848c75ac7182b877bcab19e3f7",
   "notes": [
     "Real news view counts are usually not public; this version uses open RSS sources and avoids paywalled links.",
     "Add comma-separated RSS URLs to NEWS_FEED_URLS in .env.local to include TLDR-style newsletters or other readable feeds.",
@@ -10,287 +10,217 @@
   ],
   "articles": [
     {
-      "id": "news-e837314693ad47b3884f5c3523d63efd",
+      "id": "news-65f315c7ce474851afefa4a0392fbbb0",
       "category": "domestic",
-      "title": "中方回应日本通过新版“安保三文件”：坚决反对，已提出严正交涉",
-      "source": "中国新闻网国内",
-      "url": "https://www.chinanews.com.cn/gn/2026/12-18/10751439.shtml",
-      "publishedAt": "2026-12-18T15:45:39.0000000+00:00",
+      "title": "2026年全国网络执法规范化“大比武”活动暨网络执法技能竞赛决赛在四川成都举行",
+      "source": "中国新闻网社会",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-19/10751820.shtml",
+      "publishedAt": "2026-12-19T14:48:04.0000000+00:00",
       "scoreLabel": "Official RSS source",
       "selectionReason": "Domestic priority: 5",
-      "highlight": "针对日本政府通过新版“安保三文件”，中国外交部发言人表示，中方对此强烈不满、坚决反对，已向日方提出严正交涉。",
-      "summary": "该报道来自中国新闻网国内频道，记述日本政府通过新版“安保三文件”后，中国外交部发言人于12月18日答记者问时作出回应。报道还说明，中方通过正式渠道向日本提出了严正交涉。这是一条官方表态类快讯，适合用来跟踪中日安全政策互动的最新公开信号。",
-      "failureAnalysis": "关键点：此类快讯中可核实的事实仅限于官方表态和交涉动作本身，后续影响要看是否有具体措施或进一步披露，不宜据此过度推断政策走向。",
+      "highlight": "12月16日至18日，2026年全国网络执法规范化“大比武”活动暨网络执法技能竞赛决赛在四川成都举行。",
+      "summary": "该报道称，2026年全国网络执法规范化“大比武”活动暨网络执法技能竞赛决赛于12月16日至18日在四川成都举行。这是面向网络执法规范化与执法技能的全国性竞赛活动，对观察执法队伍能力建设具有参考价值。已知内容未披露参赛规模、赛果或具体举措，阅读时需留意后续官方信息。",
+      "failureAnalysis": "目前可核查的公开信息仅限活动名称、时间和地点，判断其实际成效还需等待赛果、参与范围及制度化成果的进一步披露。",
       "summarySource": "deepseek",
-      "sourceExcerpt": "中新社北京12月18日电 针对日本政府通过新版“安保三文件”，中国外交部发言人18日答记者问时表示，中方对此强烈不满、坚决反对，已向日方提出严正交涉。",
+      "sourceExcerpt": "12月16日至18日，2026年全国网络执法规范化“大比武”活动暨网络执法技能竞赛决赛在四川成都举行。",
       "translations": {
         "zh": {
-          "title": "中方回应日本通过新版“安保三文件”：坚决反对并已提出严正交涉",
-          "highlight": "针对日本政府通过新版“安保三文件”，中国外交部发言人表示，中方对此强烈不满、坚决反对，已向日方提出严正交涉。",
-          "summary": "该报道来自中国新闻网国内频道，记述日本政府通过新版“安保三文件”后，中国外交部发言人于12月18日答记者问时作出回应。报道还说明，中方通过正式渠道向日本提出了严正交涉。这是一条官方表态类快讯，适合用来跟踪中日安全政策互动的最新公开信号。",
-          "failureAnalysis": "关键点：此类快讯中可核实的事实仅限于官方表态和交涉动作本身，后续影响要看是否有具体措施或进一步披露，不宜据此过度推断政策走向。"
+          "title": "2026年全国网络执法规范化“大比武”活动暨网络执法技能竞赛决赛在四川成都举行",
+          "highlight": "12月16日至18日，2026年全国网络执法规范化“大比武”活动暨网络执法技能竞赛决赛在四川成都举行。",
+          "summary": "该报道称，2026年全国网络执法规范化“大比武”活动暨网络执法技能竞赛决赛于12月16日至18日在四川成都举行。这是面向网络执法规范化与执法技能的全国性竞赛活动，对观察执法队伍能力建设具有参考价值。已知内容未披露参赛规模、赛果或具体举措，阅读时需留意后续官方信息。",
+          "failureAnalysis": "目前可核查的公开信息仅限活动名称、时间和地点，判断其实际成效还需等待赛果、参与范围及制度化成果的进一步披露。"
         },
         "en": {
-          "highlight": "In response to the Japanese government's passage of the new \"three security documents,\" a Chinese Foreign Ministry spokesperson said China strongly deplores and firmly opposes it and has lodged solemn representations with Japan.",
-          "summary": "This China News Service domestic report states that after the Japanese government approved its new \"three security documents,\" a Chinese Foreign Ministry spokesperson responded to questions on December 18. The spokesperson said Beijing strongly deplores and firmly opposes the move and has lodged solemn representations with Tokyo. As an official-statement news item, it is useful for tracking the latest public signals in China-Japan security policy interactions.",
-          "failureAnalysis": "Key takeaway: the verifiable facts here are limited to the official statement and the diplomatic action itself. Real-world impact depends on whether concrete measures or further details follow, so readers should avoid over-reading the item as a policy shift.",
-          "title": "China Responds to Japan's Passage of New \"Three Security Documents\": Firm Opposition and Formal Representations"
+          "highlight": "From December 16 to 18, the finals of the 2026 national online law enforcement standardization and skills competition were held in Chengdu, Sichuan.",
+          "summary": "The report states that the finals of the 2026 national online law enforcement standardization 'grand competition' and online law enforcement skills contest took place in Chengdu, Sichuan, from December 16 to 18. It is a national event focused on standardizing online law enforcement and testing enforcement skills, making it a useful signal for tracking capacity building among enforcement teams. The known content does not disclose participant scale, results, or specific measures, so follow-up official information is needed.",
+          "failureAnalysis": "The verifiable public information is limited to the event name, dates, and location; judging its practical effect requires further disclosure of results, participation scope, and institutional outcomes.",
+          "title": "2026 National Online Law Enforcement Standardization Competition and Skills Contest Finals Held in Chengdu, Sichuan"
         }
       }
     },
     {
-      "id": "news-533343e416bb49799a3c89a4e2e643bd",
+      "id": "news-951c157af0d74996808a17d4f3db56a8",
       "category": "domestic",
-      "title": "多部门增加调拨5万件中央救灾物资 支持皖鄂湘低温雨雪冰冻救灾救助工作",
-      "source": "中国新闻网国内",
-      "url": "https://www.chinanews.com.cn/gn/2026/12-18/10751435.shtml",
-      "publishedAt": "2026-12-18T14:43:29.0000000+00:00",
+      "title": "解读中央经济工作会议：进出口增长如何延续？",
+      "source": "中国新闻网财经",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-19/10751817.shtml",
+      "publishedAt": "2026-12-19T14:33:47.0000000+00:00",
       "scoreLabel": "Official RSS source",
       "selectionReason": "Domestic priority: 5",
-      "highlight": "在前期调拨1.5万件中央救灾物资基础上，三部门向安徽、湖北、湖南增加调拨防寒服、棉被等5万件中央救灾物资。",
-      "summary": "12月18日，针对新一轮雨雪冰冻天气，国家防灾减灾救灾委员会办公室、应急管理部会同国家粮食和物资储备局，向安徽、湖北、湖南增加调拨防寒服、棉被等5万件中央救灾物资，支持当地做好低温雨雪冰冻灾害处置工作。此前已调拨1.5万件中央救灾物资，本轮为追加投放，目标是保障灾区群众安全温暖过冬。值得关注的是，这是官方渠道披露的、可核验的救灾物资投放规模与区域指向。",
-      "failureAnalysis": "关键看点在于救灾物资的分级、分批投放节奏：先期1.5万件、随即追加5万件，体现出随天气过程滚动预判、按需增拨的应急保障机制；后续可关注物资是否实际到位与发放。",
+      "highlight": "中国经济面面观丨解读中央经济工作会议：进出口增长如何延续？",
+      "summary": "这是中国新闻网财经对中央经济工作会议的解读，聚焦进出口增长如何延续。对非技术读者而言，其价值在于从官方媒体视角理解外贸增长这一宏观议题。",
+      "failureAnalysis": "核心看点是进出口增长延续的政策路径；具体措施与效果仍需以全文和官方数据为准。",
       "summarySource": "deepseek",
-      "sourceExcerpt": "12月18日，国家防灾减灾救灾委员会办公室、应急管理部针对新一轮雨雪冰冻天气影响，在前期调拨1.5万件中央救灾物资基础上，会同国家粮食和物资储备局向安徽、湖北、湖南增加调拨防寒服、棉被等5万件中央救灾物资，支持当地妥善做好低温雨雪冰冻灾害处置工作，确保灾区群众安全温暖过冬。",
+      "sourceExcerpt": "中国经济面面观丨解读中央经济工作会议：进出口增长如何延续？",
       "translations": {
         "zh": {
-          "title": "多部门增加调拨5万件中央救灾物资 支持皖鄂湘低温雨雪冰冻救灾救助工作",
-          "highlight": "在前期调拨1.5万件中央救灾物资基础上，三部门向安徽、湖北、湖南增加调拨防寒服、棉被等5万件中央救灾物资。",
-          "summary": "12月18日，针对新一轮雨雪冰冻天气，国家防灾减灾救灾委员会办公室、应急管理部会同国家粮食和物资储备局，向安徽、湖北、湖南增加调拨防寒服、棉被等5万件中央救灾物资，支持当地做好低温雨雪冰冻灾害处置工作。此前已调拨1.5万件中央救灾物资，本轮为追加投放，目标是保障灾区群众安全温暖过冬。值得关注的是，这是官方渠道披露的、可核验的救灾物资投放规模与区域指向。",
-          "failureAnalysis": "关键看点在于救灾物资的分级、分批投放节奏：先期1.5万件、随即追加5万件，体现出随天气过程滚动预判、按需增拨的应急保障机制；后续可关注物资是否实际到位与发放。"
+          "title": "解读中央经济工作会议：进出口增长如何延续？",
+          "highlight": "中国经济面面观丨解读中央经济工作会议：进出口增长如何延续？",
+          "summary": "这是中国新闻网财经对中央经济工作会议的解读，聚焦进出口增长如何延续。对非技术读者而言，其价值在于从官方媒体视角理解外贸增长这一宏观议题。",
+          "failureAnalysis": "核心看点是进出口增长延续的政策路径；具体措施与效果仍需以全文和官方数据为准。"
         },
         "en": {
-          "highlight": "On top of an earlier allocation of 15,000 central relief items, three departments added 50,000 items, including cold-weather clothing and quilts, to Anhui, Hubei and Hunan.",
-          "summary": "On December 18, responding to a new round of rain, snow and freezing weather, the State Commission for Disaster Prevention, Reduction and Relief Office and the Ministry of Emergency Management, together with the National Food and Strategic Reserves Administration, added 50,000 central relief items such as cold-weather clothing and quilts for Anhui, Hubei and Hunan. This follows an earlier allocation of 15,000 items, with the stated aim of ensuring affected residents stay safe and warm through the winter. It is a verifiable, officially disclosed figure on relief supply deployment and its geographic targeting.",
-          "failureAnalysis": "The practical point is the staged, escalating deployment logic: 15,000 items first, then an additional 50,000 as the weather event developed, showing rolling assessment and on-demand replenishment; follow-up worth watching is whether the supplies actually arrive and reach households.",
-          "title": "Multiple departments add 50,000 central disaster-relief items to support low-temperature, rain-snow and freezing relief in Anhui, Hubei and Hunan"
+          "highlight": "China Economic Panorama | Decoding the Central Economic Work Conference: How Can Import and Export Growth Continue?",
+          "summary": "This is China News Finance's interpretation of the Central Economic Work Conference, focusing on how import and export growth can be sustained. For non-specialist readers, its value lies in framing foreign trade growth from an official media perspective.",
+          "failureAnalysis": "The key question is the policy path for sustaining import and export growth; specific measures and effects should be checked against the full article and official data.",
+          "title": "Decoding the Central Economic Work Conference: How Can Import and Export Growth Continue?"
         }
       }
     },
     {
-      "id": "news-3290e52231764abf90de51e61756385f",
+      "id": "news-865b4bb3fae54898b31136bd085b69a1",
       "category": "domestic",
-      "title": "王毅同塔吉克斯坦外长穆赫里丁会谈",
+      "title": "持续筑牢农业农村发展基础",
       "source": "中国新闻网国内",
-      "url": "https://www.chinanews.com.cn/gn/2026/12-18/10751416.shtml",
-      "publishedAt": "2026-12-18T14:10:45.0000000+00:00",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-19/10751804.shtml",
+      "publishedAt": "2026-12-19T14:12:11.0000000+00:00",
       "scoreLabel": "Official RSS source",
       "selectionReason": "Domestic priority: 5",
-      "highlight": "12月18日，中共中央政治局委员、外交部长王毅在北京同塔吉克斯坦外长穆赫里丁举行会谈。",
-      "summary": "中新社报道，12月18日，中共中央政治局委员、外交部长王毅在北京同塔吉克斯坦外长穆赫里丁举行会谈。这条来自官方 RSS 的国内要闻记录了一次明确的外长级双边会见，可用于追踪中塔关系的公开议程与高层交往节奏。",
-      "failureAnalysis": "就现有内容而言，公开信息只能确认会谈的时间、地点与双方身份；具体议题与成果需等待后续通稿，阅读时应区分已确认事实与延伸解读。",
+      "highlight": "中央农村工作会议分析当前“三农”工作面临的形势，对做好明年“三农”工作作出重要部署。",
+      "summary": "中国新闻网国内报道，刚刚闭幕的中央农村工作会议全面贯彻习近平总书记关于“三农”工作的重要论述和重要指示精神，落实中央经济工作会议精神。会议分析了当前“三农”工作面临的形势，并对明年工作作出重要部署。作为官方信息源发布的国内要闻，它可用于了解明年农业农村工作的政策基调。",
+      "failureAnalysis": "这是一条政策部署类报道，可核实的事实是会议已就“三农”工作定调并作出部署；具体的资金安排、试点名单和量化目标仍需等待后续配套文件，阅读时宜把会议定调与落地细则区分开。",
       "summarySource": "deepseek",
-      "sourceExcerpt": "中新社北京12月18日电 12月18日，中共中央政治局委员、外交部长王毅在北京同塔吉克斯坦外长穆赫里丁举行会谈。",
+      "sourceExcerpt": "刚刚闭幕的中央农村工作会议，全面贯彻习近平总书记关于“三农”工作的重要论述和重要指示精神，落实中央经济工作会议精神，分析当前“三农”工作面临的形势，对做好明年“三农”工作作出重要部署。",
       "translations": {
         "zh": {
-          "title": "王毅在北京同塔吉克斯坦外长穆赫里丁举行会谈",
-          "highlight": "12月18日，中共中央政治局委员、外交部长王毅在北京同塔吉克斯坦外长穆赫里丁举行会谈。",
-          "summary": "中新社报道，12月18日，中共中央政治局委员、外交部长王毅在北京同塔吉克斯坦外长穆赫里丁举行会谈。这条来自官方 RSS 的国内要闻记录了一次明确的外长级双边会见，可用于追踪中塔关系的公开议程与高层交往节奏。",
-          "failureAnalysis": "就现有内容而言，公开信息只能确认会谈的时间、地点与双方身份；具体议题与成果需等待后续通稿，阅读时应区分已确认事实与延伸解读。"
+          "title": "中央农村工作会议部署明年“三农”工作",
+          "highlight": "中央农村工作会议分析当前“三农”工作面临的形势，对做好明年“三农”工作作出重要部署。",
+          "summary": "中国新闻网国内报道，刚刚闭幕的中央农村工作会议全面贯彻习近平总书记关于“三农”工作的重要论述和重要指示精神，落实中央经济工作会议精神。会议分析了当前“三农”工作面临的形势，并对明年工作作出重要部署。作为官方信息源发布的国内要闻，它可用于了解明年农业农村工作的政策基调。",
+          "failureAnalysis": "这是一条政策部署类报道，可核实的事实是会议已就“三农”工作定调并作出部署；具体的资金安排、试点名单和量化目标仍需等待后续配套文件，阅读时宜把会议定调与落地细则区分开。"
         },
         "en": {
-          "highlight": "On Dec. 18, Wang Yi, China's foreign minister and Politburo member, held talks in Beijing with Tajik Foreign Minister Muhriddin.",
-          "summary": "China News Service reports that on Dec. 18, Wang Yi held talks in Beijing with Tajik Foreign Minister Muhriddin. This official-RSS domestic item records a clearly identified foreign-minister-level bilateral meeting, useful for tracking the public agenda and rhythm of China-Tajikistan high-level exchanges.",
-          "failureAnalysis": "Based on the available text, only the time, place and identities of the participants can be confirmed; the specific agenda and outcomes require later official readouts, so readers should separate confirmed facts from later interpretation.",
-          "title": "Wang Yi Holds Talks with Tajik Foreign Minister Muhriddin in Beijing"
+          "highlight": "The Central Rural Work Conference analyzed the current situation facing agriculture, rural areas and farmers, and made key deployments for next year's work.",
+          "summary": "China News Service's domestic desk reports that the just-concluded Central Rural Work Conference fully implemented Xi Jinping's important expositions and instructions on 'san nong' work and carried out the spirit of the Central Economic Work Conference. The meeting analyzed the current situation facing agriculture, rural areas and farmers and made important deployments for next year. As an official-source domestic news item, it is worth reading for the policy tone of next year's rural work.",
+          "failureAnalysis": "This is a policy-deployment report: the verifiable fact is that the meeting set the tone and made deployments, while specific funding, pilot lists and quantitative targets await follow-up documents, so readers should separate the meeting's direction from implementation details.",
+          "title": "Central Rural Work Conference Deploys Next Year's 'San Nong' Work"
         }
       }
     },
     {
-      "id": "news-5c885dd257124374b5a998d72a93b6d8",
+      "id": "news-06b3a56ae20c4201afb97683bd4f09eb",
       "category": "international",
-      "title": "Guardian publishes US government records on RFK Jr’s trip to Samoa",
+      "title": "At least 12 dead in Ecuador after catastrophic rains fuelled by El Niño",
       "source": "The Guardian World",
-      "url": "https://www.theguardian.com/us-news/2026/dec/18/rfk-jr-government-records-samoa-trip",
-      "publishedAt": "2026-12-18T17:58:54.0000000+00:00",
+      "url": "https://www.theguardian.com/world/2026/dec/19/many-dead-ecuador-catastrophic-rains-el-nino",
+      "publishedAt": "2026-12-19T18:33:08.0000000+00:00",
       "scoreLabel": "Official RSS source",
       "selectionReason": "International class: politics",
-      "highlight": "肯尼迪称其2019年萨摩亚之行“与疫苗无关”，如今他的证词成为参议院调查对象。",
-      "summary": "卫报依据信息自由法公布了多批美国政府记录，内容涉及小罗伯特·F·肯尼迪2019年5月至6月访问萨摩亚；当时小肯尼迪是全球主要反疫苗组织“儿童健康防御”的主席兼首席法律顾问。数月后，萨摩亚爆发麻疹疫情，造成83人死亡，其中多为未接种疫苗的五岁以下儿童。小肯尼迪后来被特朗普提名为美国卫生与公众服务部部长，并在提名听证会上因这次访问受到参议员质询。",
-      "failureAnalysis": "值得注意的要点：信息自由法公开的官方记录，能把公众人物的公开表态与当时的通信、行程相互核对，是验证“与疫苗无关”这类否认的常用方法。",
+      "highlight": "厄瓜多尔总统诺沃亚说，救援人员正在圣维森特搜寻幸存者，这座沿海城镇遭到特别强烈的厄尔尼诺所加剧的暴雨重创。",
+      "summary": "文章报道，厄瓜多尔沿海城镇圣维森特及其他地区遭遇持续暴雨和山洪，社区被毁，至少12人死亡，其中圣维森特周五至少有9人死亡，曼塔有3人死亡。文章值得关注，因为它呈现了厄尔尼诺背景下极端降雨对沿海社区的直接冲击和救援压力。",
+      "failureAnalysis": "关键启示是极端天气风险会在沿海社区集中放大，防灾资源应优先用于预警、疏散和救援。",
       "summarySource": "deepseek",
-      "sourceExcerpt": "Kennedy said his 2019 Samoa trip ‘had nothing to do with vaccines’. Now his testimony is subject of Senate inquiry RFK Jr said a tragedy in Samoa created a ‘natural experiment’, then tried to exploit it Robert F Kennedy Jr traveled to Samoa in May and June 2019, when he was chair and chief legal counsel of one of the world’s leading anti-vaccine groups, Children’s Health Defense. Months later, a measles outbreak killed 83 people in the Pacific island country, mostly children under the age of five who had not received a vaccine.",
+      "sourceExcerpt": "Coastal town of San Vicente and other regions hit by continuous downpours and flash flooding that have destroyed communities Rescuers are searching for survivors in San Vicente, a coastal town battered by heavy rains fuelled by a particularly powerful El Niño , Ecuador’s president, Daniel Noboa, has said. At least nine people died on Friday in San Vicente, in the western province of Manabí, after hours of continuous rainfall, overflowing streams and a flash flood that swept away several homes. Three also died in the nearby port city of Manta, also in Manabí.",
       "translations": {
         "zh": {
-          "title": "卫报公布美国政府关于小肯尼迪萨摩亚之行的记录",
-          "highlight": "肯尼迪称其2019年萨摩亚之行“与疫苗无关”，如今他的证词成为参议院调查对象。",
-          "summary": "卫报依据信息自由法公布了多批美国政府记录，内容涉及小罗伯特·F·肯尼迪2019年5月至6月访问萨摩亚；当时小肯尼迪是全球主要反疫苗组织“儿童健康防御”的主席兼首席法律顾问。数月后，萨摩亚爆发麻疹疫情，造成83人死亡，其中多为未接种疫苗的五岁以下儿童。小肯尼迪后来被特朗普提名为美国卫生与公众服务部部长，并在提名听证会上因这次访问受到参议员质询。",
-          "failureAnalysis": "值得注意的要点：信息自由法公开的官方记录，能把公众人物的公开表态与当时的通信、行程相互核对，是验证“与疫苗无关”这类否认的常用方法。"
+          "title": "厄瓜多尔强降雨致至少12人死亡，厄尔尼诺加剧灾情",
+          "highlight": "厄瓜多尔总统诺沃亚说，救援人员正在圣维森特搜寻幸存者，这座沿海城镇遭到特别强烈的厄尔尼诺所加剧的暴雨重创。",
+          "summary": "文章报道，厄瓜多尔沿海城镇圣维森特及其他地区遭遇持续暴雨和山洪，社区被毁，至少12人死亡，其中圣维森特周五至少有9人死亡，曼塔有3人死亡。文章值得关注，因为它呈现了厄尔尼诺背景下极端降雨对沿海社区的直接冲击和救援压力。",
+          "failureAnalysis": "关键启示是极端天气风险会在沿海社区集中放大，防灾资源应优先用于预警、疏散和救援。"
         },
         "en": {
-          "highlight": "Kennedy said his 2019 Samoa trip 'had nothing to do with vaccines'; his testimony is now the subject of a Senate inquiry.",
-          "summary": "The Guardian has released batches of US government records obtained through Freedom of Information Act requests about Robert F. Kennedy Jr.'s May and June 2019 visit to Samoa, when he was chair and chief legal counsel of the anti-vaccine group Children's Health Defense. Months later, a measles outbreak killed 83 people in Samoa, most of them children under five who had not been vaccinated. Kennedy was later questioned about the visit by senators during his confirmation hearing after Donald Trump picked him to lead the US Department of Health and Human Services, and his testimony is now the subject of a Senate inquiry.",
-          "failureAnalysis": "Key takeaway: official records released under freedom-of-information law allow the public statements of public figures to be checked against their communications and travel, which is a standard way to test denials such as 'it had nothing to do with vaccines.'",
-          "title": "Guardian publishes US government records on RFK Jr's trip to Samoa"
+          "highlight": "Rescuers are searching for survivors in San Vicente, a coastal town battered by heavy rains fuelled by a particularly powerful El Niño, Ecuador’s president, Daniel Noboa, has said.",
+          "summary": "The article reports that continuous downpours and flash flooding have destroyed communities in San Vicente and other parts of Ecuador, killing at least 12 people, including at least nine in San Vicente on Friday and three in Manta. It is worth reading because it shows the direct impact of extreme rainfall on coastal communities and the pressure on rescue efforts amid a particularly powerful El Niño.",
+          "failureAnalysis": "The key takeaway is that extreme-weather risk concentrates in coastal communities, so disaster resources should prioritize early warning, evacuation, and rescue.",
+          "title": "At least 12 dead in Ecuador after catastrophic rains fuelled by El Niño"
         }
       }
     },
     {
-      "id": "news-43eadbd969a4437ca20670b9f50758ba",
+      "id": "news-e867d40a2c614d09b0a937d3f5c14395",
       "category": "international",
-      "title": "Cartel of building firms overcharged for schools and hospitals, regulator says",
-      "source": "BBC Business",
-      "url": "https://www.bbc.co.uk/news/articles/c9n70004py6ko?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-18T12:20:42.0000000+00:00",
+      "title": "Trump tells South Korean president US troops will be pulled unless trade deficit reduced",
+      "source": "The Guardian World",
+      "url": "https://www.theguardian.com/world/2026/dec/19/trump-tells-south-korean-president-us-troops-will-be-pulled-unless-trade-deficit-reduced",
+      "publishedAt": "2026-12-19T01:17:07.0000000+00:00",
       "scoreLabel": "Official RSS source",
       "selectionReason": "International class: finance",
-      "highlight": "英国竞争与市场管理局发现，建筑行业一个非法卡特尔在公共项目招标中操纵投标。",
-      "summary": "英国竞争与市场管理局认定，建筑行业存在非法卡特尔，通过操纵公共项目招标，在学校和医院等项目上多收费。这条国际新闻值得关注，因为它揭示了公共采购中的串标风险，以及监管机构对此类行为的认定。",
-      "failureAnalysis": "关键要点：公共项目招标若缺乏竞争约束，可能让串标者抬高成本；监管机构的认定是识别和遏制此类行为的重要信号。",
+      "highlight": "特朗普警告韩国总统：除非首尔减少对美贸易逆差并承担更多费用，否则美国将撤出驻韩美军。",
+      "summary": "报道说，特朗普在海湖庄园会见韩国总统李在明时再次提出这一威胁，但表述更明确，并公开把撤出驻韩美军当作推动韩国减少对美贸易逆差的谈判手段；他还提到计划“明年某个时候”与朝鲜领导人金正恩会面。值得读在于，这显示美国把安全承诺与贸易、费用分担直接挂钩，驻军成为可交易筹码。",
+      "failureAnalysis": "关键看点：安全同盟承诺被公开当作贸易谈判杠杆，驻军规模与费用分担变成可议价变量；相关方需要评估这种不确定性带来的防务与经贸风险。",
       "summarySource": "deepseek",
-      "sourceExcerpt": "An illegal cartel in the construction industry rigged bids for public projects, the Competition and Markets Authority has found.",
+      "sourceExcerpt": "In his Mar-a-Lago meeting with Lee Jae Myung, the US president also said he planned to meet with North Korea’s Kim Jong-un ‘sometime next year’ Donald Trump warned South Korea’s president that he would pull American troops out of the country unless Seoul reduces the US trade deficit and takes more of the financial burden, as he also teased a future meeting with North Korean leader Kim Jong-un. During a meeting at his Mar-a-Lago estate with president Lee Jae Myung, Trump repeated a threat he has made since his first term , but was more explicit – offering public comments that appeared to use removing US troops as a negotiating tactic with South Korea in hopes of reducing a trade deficit.",
       "translations": {
         "zh": {
-          "title": "监管机构称建筑企业卡特尔在学校和医院项目上多收费",
-          "highlight": "英国竞争与市场管理局发现，建筑行业一个非法卡特尔在公共项目招标中操纵投标。",
-          "summary": "英国竞争与市场管理局认定，建筑行业存在非法卡特尔，通过操纵公共项目招标，在学校和医院等项目上多收费。这条国际新闻值得关注，因为它揭示了公共采购中的串标风险，以及监管机构对此类行为的认定。",
-          "failureAnalysis": "关键要点：公共项目招标若缺乏竞争约束，可能让串标者抬高成本；监管机构的认定是识别和遏制此类行为的重要信号。"
+          "title": "特朗普警告韩国总统：不减少贸易逆差就撤走驻韩美军",
+          "highlight": "特朗普警告韩国总统：除非首尔减少对美贸易逆差并承担更多费用，否则美国将撤出驻韩美军。",
+          "summary": "报道说，特朗普在海湖庄园会见韩国总统李在明时再次提出这一威胁，但表述更明确，并公开把撤出驻韩美军当作推动韩国减少对美贸易逆差的谈判手段；他还提到计划“明年某个时候”与朝鲜领导人金正恩会面。值得读在于，这显示美国把安全承诺与贸易、费用分担直接挂钩，驻军成为可交易筹码。",
+          "failureAnalysis": "关键看点：安全同盟承诺被公开当作贸易谈判杠杆，驻军规模与费用分担变成可议价变量；相关方需要评估这种不确定性带来的防务与经贸风险。"
         },
         "en": {
-          "highlight": "An illegal cartel in the construction industry rigged bids for public projects, the Competition and Markets Authority has found.",
-          "summary": "The UK Competition and Markets Authority has found that an illegal cartel in the construction industry rigged bids for public projects, leading to overcharging for schools and hospitals. This international story is worth reading because it highlights bid-rigging risks in public procurement and how regulators identify such conduct.",
-          "failureAnalysis": "Key takeaway: weak competition in public tenders can let colluding firms raise costs, and a regulator's findings are an important signal for detecting and deterring such conduct.",
-          "title": "Regulator says building firms' cartel overcharged for schools and hospitals"
+          "highlight": "Trump warned South Korea's president he would pull US troops unless Seoul reduces the US trade deficit and takes more financial burden.",
+          "summary": "The report says Trump repeated the threat during a Mar-a-Lago meeting with South Korean president Lee Jae Myung, but was more explicit, publicly using the removal of US troops as a negotiating tactic to push Seoul to cut the US trade deficit; he also teased a meeting with North Korea's Kim Jong-un 'sometime next year'. It is worth reading because it shows a security commitment being tied directly to trade and burden-sharing, making troop presence a bargaining chip.",
+          "failureAnalysis": "Key takeaway: a security alliance commitment is openly used as trade leverage, turning troop levels and cost-sharing into negotiable variables; stakeholders should weigh the defense and economic risks of that uncertainty.",
+          "title": "Trump warns South Korea's president: US troops will be pulled unless trade deficit is reduced"
         }
       }
     },
     {
-      "id": "life-6f77bcbac39f463d84e48c630bfecdc1",
+      "id": "life-99a48b58dc2542898bfa9004292e7936",
       "category": "international",
-      "title": "How Love (Finally) Comes to You",
+      "title": "Bertrand Russell on the Two Ingredients of Sanity in a Crazy World",
       "source": "The Marginalian",
-      "url": "https://www.themarginalian.org/2026/12/16/how-love-comes-to-you/",
-      "publishedAt": "2026-12-16T16:43:45.0000000+00:00",
+      "url": "https://www.themarginalian.org/2026/12/18/bertrand-russell-sanity/",
+      "publishedAt": "2026-12-18T17:27:28.0000000+00:00",
       "scoreLabel": "Life-skills RSS source",
-      "selectionReason": "Life-skills match score: 3",
-      "highlight": "放弃任何事物——一个梦想、一位所爱之人、爱本身——都是对生命最不可压抑脉搏的否认。",
-      "summary": "文章从“生活总比活着的人更有想象力”出发，谈到计划、承诺与预测之外，生活仍不断带来意外，最疯狂的赌注有时反而获胜。因此，不应放弃梦想、所爱之人或爱本身；这与我们作为“活着的谜团”不断让自己惊讶的经验相呼应。值得读在于它提醒我们，活着本身有一种不可压抑的冲动，应对不确定性保持开放。",
-      "failureAnalysis": "核心提醒是：不要轻易放弃梦想、所爱之人或爱本身，因为生活常以超出计划的方式带来惊喜。",
+      "selectionReason": "Life-skills match score: 1",
+      "highlight": "詹姆斯·鲍德温写道：“据说他的时代比我们的更容易，但我对此表示怀疑——只要身处其中，没有哪个时代是轻松的。”",
+      "summary": "The Marginalian 这篇文章借鲍德温这句话切入，列举塞内加、开普勒、南丁格尔等人在战乱与崩坏中仍坚持思考与建设的例子，说明“世界要完了”的感觉从来不是今天独有的。随后文章转向伯特兰·罗素关于“在疯狂世界中保持清醒”的两种成分的论述。摘要没有直接点明这两种成分是什么，但仅凭历史视角本身就已具有阅读价值：它提醒人们，每个时代都有自己的难处，清醒是一种可训练的品质。",
+      "failureAnalysis": "关键启示：把眼前的动荡放回历史坐标里，焦虑并非这一代人的专利，真正稀缺的是在时代喧嚣中保持清醒的能力。由于所给内容只到引文和铺垫部分，罗素所说的“两种成分”需读原文才能确认。",
       "summarySource": "deepseek",
-      "sourceExcerpt": "We spend our days making plans, making promises, making predictions about the possible, and yet the most bewildering thing about life is that its imagination is always greater than that of the living — life keeps surprising us, keeps reminding us that all too often the wildest bet is the winning bet. And all the while, we, living mysteries, keep surprising ourselves. To give up on anything — a dream, a loved one, love itself — is to deny this most irrepressible pulse-beat of being alive.",
+      "sourceExcerpt": "“It is said that his time was easier than ours,” James Baldwin wrote in his magnificent essay on Shakespeare, “but I doubt it — no time can be easy if one is living through it.” The world has always been ending. It was ending when the asteroid erased the dinosaurs so that the contours of us could begin. It was ending when Seneca was building his eternal cathedral of meaning while Rome was burning, ending when Kepler was discerning the laws of planetary motion while the Thirty Years’ War was raging about him, ending when Florence Nightingale was inventing hygiene… read article",
       "translations": {
         "zh": {
-          "title": "爱如何（终于）降临到你身上",
-          "highlight": "放弃任何事物——一个梦想、一位所爱之人、爱本身——都是对生命最不可压抑脉搏的否认。",
-          "summary": "文章从“生活总比活着的人更有想象力”出发，谈到计划、承诺与预测之外，生活仍不断带来意外，最疯狂的赌注有时反而获胜。因此，不应放弃梦想、所爱之人或爱本身；这与我们作为“活着的谜团”不断让自己惊讶的经验相呼应。值得读在于它提醒我们，活着本身有一种不可压抑的冲动，应对不确定性保持开放。",
-          "failureAnalysis": "核心提醒是：不要轻易放弃梦想、所爱之人或爱本身，因为生活常以超出计划的方式带来惊喜。"
+          "title": "罗素论乱世中的清醒：理智需要哪两种成分",
+          "highlight": "詹姆斯·鲍德温写道：“据说他的时代比我们的更容易，但我对此表示怀疑——只要身处其中，没有哪个时代是轻松的。”",
+          "summary": "The Marginalian 这篇文章借鲍德温这句话切入，列举塞内加、开普勒、南丁格尔等人在战乱与崩坏中仍坚持思考与建设的例子，说明“世界要完了”的感觉从来不是今天独有的。随后文章转向伯特兰·罗素关于“在疯狂世界中保持清醒”的两种成分的论述。摘要没有直接点明这两种成分是什么，但仅凭历史视角本身就已具有阅读价值：它提醒人们，每个时代都有自己的难处，清醒是一种可训练的品质。",
+          "failureAnalysis": "关键启示：把眼前的动荡放回历史坐标里，焦虑并非这一代人的专利，真正稀缺的是在时代喧嚣中保持清醒的能力。由于所给内容只到引文和铺垫部分，罗素所说的“两种成分”需读原文才能确认。"
         },
         "en": {
-          "highlight": "To give up on anything — a dream, a loved one, love itself — is to deny this most irrepressible pulse-beat of being alive.",
-          "summary": "Starting from the idea that life's imagination is greater than that of the living, the piece reflects on how plans, promises, and predictions cannot contain life's surprises—and how the wildest bet can sometimes win. It is worth reading as a reminder not to give up on a dream, a loved one, or love itself, and to stay open to uncertainty.",
-          "failureAnalysis": "The key takeaway: do not lightly give up on a dream, a loved one, or love itself, because life often surprises us beyond our plans.",
-          "title": "How Love (Finally) Comes to You"
+          "highlight": "James Baldwin wrote: “It is said that his time was easier than ours, but I doubt it — no time can be easy if one is living through it.”",
+          "summary": "The Marginalian uses Baldwin's line to frame the piece, citing Seneca, Kepler, and Nightingale as people who kept thinking and building while their worlds seemed to collapse, showing that the feeling of an ending is not unique to our era. The article then turns to Bertrand Russell's account of the two ingredients of sanity in a crazy world. The excerpt does not name those two ingredients, yet the historical perspective alone is worth reading: every age has its own difficulty, and sanity is a trainable quality.",
+          "failureAnalysis": "Key takeaway: placing today's turmoil in historical context shows that anxiety is not unique to this generation; what is rare is the ability to stay clear-headed amid the noise. Because the excerpt stops at the framing, Russell's two ingredients would require reading the full piece.",
+          "title": "Russell on Sanity in a Crazy World: The Two Ingredients of a Clear Mind"
         }
       }
     },
     {
-      "id": "life-d3950c212ba84aba9efb3f8519ed6610",
+      "id": "life-1050109136e8463ea606f8734f6f08df",
       "category": "international",
-      "title": "Notes on lucidity",
+      "title": "The popular idea of ‘masked’ autism and ADHD doesn’t add up",
       "source": "Psyche",
-      "url": "https://psyche.co/turning-points/my-lucid-dreaming-began-as-an-escape-but-morphed-into-a-trap",
-      "publishedAt": "2026-12-18T11:00:00.0000000+00:00",
+      "url": "https://psyche.co/ideas/the-popular-idea-of-masked-autism-and-adhd-doesnt-add-up",
+      "publishedAt": "2026-12-17T11:00:00.0000000+00:00",
       "scoreLabel": "Life-skills RSS source",
-      "selectionReason": "Life-skills match score: 2",
-      "highlight": "学会清醒梦之后，我的意识延伸进了睡眠；醒来时，等待我的东西变少了。",
-      "summary": "这是 Lyndsey Garrett 发表在 Psyche 的清醒梦笔记：她学会清醒梦后，意识延伸进睡眠，醒来时等待自己的东西变少。文章将清醒梦描述为起初的逃避，后来却变成陷阱。值得读，因为它以个人经验提示，看似可控的意识练习也可能改变醒着的生活。",
-      "failureAnalysis": "关键提醒：清醒梦不只是夜间技巧，它会改变睡眠与清醒的边界，需要留意其对日常心理状态的影响。",
+      "selectionReason": "Life-skills match score: 1",
+      "highlight": "当几乎任何行为都能被解读为隐藏症状时，诊断就失去了意义，人们也可能被贴错标签。",
+      "summary": "针对当下流行的“伪装”自闭症与ADHD的说法，Ben Lovett 在 Psyche 撰文质疑其逻辑：如果几乎所有行为都能被解释成隐藏症状，诊断的边界就被无限扩张。文章提醒读者，诊断一旦失去可证伪的判断标准，就可能造成误判。对于非专业读者，这是一篇有助于警惕“过度解读行为”的健康素养文章。",
+      "failureAnalysis": "核心要点在于：没有边界的概念会让诊断失去意义，把普通行为解释成“隐藏症状”反而可能给不该被贴标签的人贴上标签。",
       "summarySource": "deepseek",
-      "sourceExcerpt": "After learning to lucid dream, my consciousness stretched into sleep. Less was waiting when I awoke - by Lyndsey Garrett Read on Psyche",
+      "sourceExcerpt": "When almost any behaviour can be read as a hidden symptom, diagnosis loses its meaning and people can get mislabelled - by Ben Lovett Read on Psyche",
       "translations": {
         "zh": {
-          "title": "清醒梦笔记：从逃离变成陷阱",
-          "highlight": "学会清醒梦之后，我的意识延伸进了睡眠；醒来时，等待我的东西变少了。",
-          "summary": "这是 Lyndsey Garrett 发表在 Psyche 的清醒梦笔记：她学会清醒梦后，意识延伸进睡眠，醒来时等待自己的东西变少。文章将清醒梦描述为起初的逃避，后来却变成陷阱。值得读，因为它以个人经验提示，看似可控的意识练习也可能改变醒着的生活。",
-          "failureAnalysis": "关键提醒：清醒梦不只是夜间技巧，它会改变睡眠与清醒的边界，需要留意其对日常心理状态的影响。"
+          "title": "“伪装”自闭症与ADHD的流行说法站不住脚",
+          "highlight": "当几乎任何行为都能被解读为隐藏症状时，诊断就失去了意义，人们也可能被贴错标签。",
+          "summary": "针对当下流行的“伪装”自闭症与ADHD的说法，Ben Lovett 在 Psyche 撰文质疑其逻辑：如果几乎所有行为都能被解释成隐藏症状，诊断的边界就被无限扩张。文章提醒读者，诊断一旦失去可证伪的判断标准，就可能造成误判。对于非专业读者，这是一篇有助于警惕“过度解读行为”的健康素养文章。",
+          "failureAnalysis": "核心要点在于：没有边界的概念会让诊断失去意义，把普通行为解释成“隐藏症状”反而可能给不该被贴标签的人贴上标签。"
         },
         "en": {
-          "highlight": "After learning to lucid dream, my consciousness stretched into sleep; less was waiting when I awoke.",
-          "summary": "In this Psyche piece, Lyndsey Garrett reflects on learning to lucid dream: her consciousness stretched into sleep, and less was waiting when she awoke. What began as an escape, she suggests, morphed into a trap. It is worth reading as a personal warning that a seemingly controllable practice of consciousness can reshape waking life.",
-          "failureAnalysis": "Key takeaway: lucid dreaming is not just a nighttime skill; it can blur the boundary between sleep and waking, so its effects on everyday mental state deserve attention.",
-          "title": "Notes on lucidity: when lucid dreaming turns from escape into a trap"
+          "highlight": "When almost any behaviour can be read as a hidden symptom, diagnosis loses its meaning and people can get mislabelled.",
+          "summary": "In Psyche, Ben Lovett questions the widely circulated notion of 'masked' autism and ADHD: if nearly any behaviour can be explained as a hidden symptom, the diagnostic boundary expands without limit. The piece warns that losing a falsifiable standard can result in mislabelling. It is a useful read for non-specialists who want to be wary of over-interpreting behaviour.",
+          "failureAnalysis": "The key takeaway: a concept without boundaries forfeits its diagnostic meaning, and reading ordinary behaviour as a 'hidden symptom' can end up labelling people who should not be labelled.",
+          "title": "The popular idea of 'masked' autism and ADHD doesn't add up"
         }
       }
     },
     {
-      "id": "paper-2612.25261",
-      "category": "paper",
-      "title": "2.5D registration for functional ultrasound brain-computer interfaces: a novel, computationally feasible approach towards reliable and consistent functional recording",
-      "source": "arXiv",
-      "url": "https://arxiv.org/pdf/2612.25261v1.pdf",
-      "abstractUrl": "https://arxiv.org/abs/2612.25261",
-      "publishedAt": "2026-12-14T20:51:14.0000000Z",
-      "scoreLabel": "Quality 28/100 + topic fit 30/30",
-      "recommendationScore": 83,
-      "selectionReason": "Open full-text paper; topic brain_computer_interface; quality signal passed; application scenario is clear.",
-      "paperTopic": "brain_computer_interface",
-      "qualityScore": 28,
-      "readabilityStatus": "open",
-      "paperCard": {
-        "problem": "解决的问题：这篇论文试图把 brain_computer_interface 方向的研究推进到更可用的场景。",
-        "method": "解决方式：基于完整可读内容，概括它用什么模型、材料或系统流程解决问题。",
-        "difference": "不同之处：重点看它是否比旧方法更稳定、更便宜、更准确或更容易部署。",
-        "innovation": "创新点：把技术改进和真实应用目标连接起来，而不是只停留在理论指标。",
-        "implementation": "具体实现：先看输入数据，再看核心模型或装置，最后看实验验证结果。",
-        "applications": "应用途径：优先关注医疗辅助、工业系统、智能硬件、能源设备等可落地方向。",
-        "technicalTerms": [
-          "关键技术词：保留原论文术语，并用白话解释其作用。"
-        ],
-        "whySelected": "Open full-text paper; topic brain_computer_interface; quality signal passed; application scenario is clear."
-      },
-      "highlight": "为在完整颅骨下重复记录同一块皮层，作者提出一种计算可行的2.5D配准方法，用于功能性超声脑机接口。",
-      "summary": "该论文聚焦功能性超声脑机接口的跨会话配准问题：每次实验都需记录同一块皮层，但经完整颅骨看不到脑组织，成像平面仅数毫米宽。作者来自Emphron Labs等机构，提出一种计算可行的2.5D配准思路，目标是使功能记录更可靠、更一致。所提供文本仅为摘要开头，未包含方法细节与实验结果。",
-      "failureAnalysis": "所给来源文本在摘要开头即被截断，缺少方法细节、定量结果与验证条件，无法据此评估其记录可靠性与计算可行性。",
-      "summarySource": "deepseek",
-      "sourceExcerpt": "2.5D registration for functional ultrasound brain–computer interfaces: a novel, computationally feasible approach towards reliable and consistent functional recording Omer Shalev¹*, Yuval Tamir¹ & Omri Ben Zion² ¹ Emphron Labs ² Independent researcher * Corresponding author: Omer Shalev Objective. A brain–computer interface based on functional ultrasound must record the same patch of cortex in every session. Through the intact skull the brain cannot be seen and the imaging plane is only a few millimetres thick, so a probe put back slightly oﬀ records a diﬀerent slice.",
-      "translations": {
-        "zh": {
-          "title": "功能性超声脑机接口的2.5D配准方法",
-          "highlight": "为在完整颅骨下重复记录同一块皮层，作者提出一种计算可行的2.5D配准方法，用于功能性超声脑机接口。",
-          "summary": "该论文聚焦功能性超声脑机接口的跨会话配准问题：每次实验都需记录同一块皮层，但经完整颅骨看不到脑组织，成像平面仅数毫米宽。作者来自Emphron Labs等机构，提出一种计算可行的2.5D配准思路，目标是使功能记录更可靠、更一致。所提供文本仅为摘要开头，未包含方法细节与实验结果。",
-          "failureAnalysis": "所给来源文本在摘要开头即被截断，缺少方法细节、定量结果与验证条件，无法据此评估其记录可靠性与计算可行性。",
-          "paperCard": {
-            "problem": "解决的问题：这篇论文试图把 brain_computer_interface 方向的研究推进到更可用的场景。",
-            "method": "解决方式：基于完整可读内容，概括它用什么模型、材料或系统流程解决问题。",
-            "difference": "不同之处：重点看它是否比旧方法更稳定、更便宜、更准确或更容易部署。",
-            "innovation": "创新点：把技术改进和真实应用目标连接起来，而不是只停留在理论指标。",
-            "implementation": "具体实现：先看输入数据，再看核心模型或装置，最后看实验验证结果。",
-            "applications": "应用途径：优先关注医疗辅助、工业系统、智能硬件、能源设备等可落地方向。",
-            "technicalTerms": [
-              "关键技术词：保留原论文术语，并用白话解释其作用。"
-            ],
-            "whySelected": "Open full-text paper; topic brain_computer_interface; quality signal passed; application scenario is clear."
-          }
-        },
-        "en": {
-          "title": "2.5D Registration for Functional Ultrasound Brain–Computer Interfaces",
-          "highlight": "To record the same cortical patch across sessions through intact skull, the authors propose a computationally feasible 2.5D registration approach for functional ultrasound brain–computer interfaces.",
-          "summary": "The paper addresses cross-session registration in functional ultrasound brain–computer interfaces: the same cortical area must be recorded each session, yet brain tissue cannot be seen through the intact skull and the imaging plane is only a few millimeters wide. The authors, from Emphron Labs and an independent researcher, present a computationally feasible 2.5D registration approach aimed at reliable and consistent functional recording. The supplied text is only the beginning of the abstract, so no methods or results are available.",
-          "failureAnalysis": "The supplied source is truncated at the start of the abstract, with no method details, quantitative results, or validation conditions; reliability and computational feasibility cannot be assessed from it.",
-          "paperCard": {
-            "problem": "Problem: use the paper card to identify the practical problem before judging the technique.",
-            "method": "Method: read the model, material, device, or system workflow as the proposed solution.",
-            "difference": "Difference: compare whether it is more stable, cheaper, more accurate, or easier to deploy than older methods.",
-            "innovation": "Innovation: focus on the link between the technical change and a real application goal.",
-            "implementation": "Implementation: check the input data, core model or device, and validation results.",
-            "applications": "Applications: look for realistic use in healthcare, industrial systems, smart hardware, or energy devices.",
-            "technicalTerms": [
-              "关键技术词：保留原论文术语，并用白话解释其作用。"
-            ],
-            "whySelected": "Open full-text paper; topic brain_computer_interface; quality signal passed; application scenario is clear."
-          }
-        }
-      }
-    },
-    {
-      "id": "ai-github-1491887366",
+      "id": "ai-github-1385896447",
       "category": "ai",
-      "title": "O2eg/prompt-and-agent-engineering",
+      "title": "Ebony-Vinyl/dsh-our-free-model",
       "source": "GitHub Search",
-      "url": "https://github.com/O2eg/prompt-and-agent-engineering",
+      "url": "https://github.com/Ebony-Vinyl/dsh-our-free-model",
       "abstractUrl": null,
-      "publishedAt": "2026-12-10T21:52:25.0000000Z",
-      "scoreLabel": "GitHub 1008 stars",
+      "publishedAt": "2026-09-24T16:17:19.0000000Z",
+      "scoreLabel": "GitHub 99932 stars",
       "aiArticleType": "application_innovation",
       "evidenceAnchors": [
         {
@@ -300,34 +230,66 @@
         {
           "label": "Community signal",
           "kind": "secondary"
-        },
-        {
-          "label": "Expert analysis",
-          "kind": "secondary"
         }
       ],
-      "evidenceLabel": "GitHub + Community signal + Expert analysis",
+      "evidenceLabel": "GitHub + Community signal",
       "hasPrimaryAnchor": true,
       "requiresRiskAnalysis": true,
-      "selectionReason": "AI source passed freshness and evidence-chain gate: GitHub + Community signal + Expert analysis",
-      "summary": "该 GitHub 仓库是一份面向提示词工程与智能体式软件开发的实践指南，内容从提示词的编写与评估，延伸到用规格说明、项目指令和代码审查来约束编码智能体。它获得 1008 星且有近期公开活动，说明“如何把编码智能体稳定用于真实项目”是当前工程团队的普遍痛点，值得关注其方法沉淀。",
-      "failureAnalysis": "这类实践指南的核心风险是内容泛化：提示词与智能体的最佳实践高度依赖具体模型版本和工具链，官方文档与厂商示例更新更快，指南容易迅速过时。其次是效果难以验证，仓库缺少可量化的评测数据与对照实验时，读者很难判断建议是否真的提升了交付质量。此外，星标数反映的是关注度而非生产落地，若没有配套的模板、检查清单或案例代码，企业团队仍需大量二次适配工作。",
-      "aiSelectionScore": 1008,
-      "highlight": "一份实用指南，覆盖从提示词编写与评估，到用规格说明、项目指令和代码审查来引导编码智能体。",
+      "selectionReason": "AI source passed freshness and evidence-chain gate: GitHub + Community signal",
+      "summary": "该开源仓库描述了一个本地 AI 路由网关，能复用各家客户端登录态，为本地 Agent 统一接入 170 多家模型的额度，并提供多账号路由、签到、余额与请求报表、长期记忆，以及本地对话、TTS、生图、视频模型的一键部署。仓库标称近 10 万星且有近期公开活动，但它之所以值得关注，是因为它反映了开发者对“免费且不限量的模型额度”的真实需求；不过这条采用路径在授权和安全方面存在明显风险。",
+      "failureAnalysis": "核心卖点“完全免费不限量”高度依赖复用各家客户端登录态和多账号签到，这通常不符模型服务的条款，账号可能被限流或封禁，额度来源随时中断，因此项目无法被当作稳定基础设施来规划。本地网关统一保管多账号凭证并集中转发流量，一旦泄露或被滥用，安全风险远高于省下的费用；企业场景还涉及合规审计难题。另外，仓库只提供自述描述，标称近 10 万星却缺少关键技术细节佐证，存在被当作引流或“薅额度”包装的可能，需要先验证代码质量、维护活跃度和实际可选模型的清单，再判断能否用于真实生产。",
+      "aiSelectionScore": 99932,
+      "highlight": "安装即可免费使用 kimi k3.1pro、deepseek v4.1 flash 等前沿模型，号称完全免费不限量。",
       "summarySource": "deepseek",
-      "sourceExcerpt": "GitHub repository with 1008 stars and recent public activity. Description: A practical guide to prompt engineering and agentic software development, from writing and evaluating prompts to guiding coding agents with specs, project instructions, and code review.",
+      "sourceExcerpt": "GitHub repository with 99932 stars and recent public activity. Description: 无需其它操作，安装即可免费使用kimi k3.1pro，deepseek v4.1 flash等前沿模型，完全免费不限量，本地 AI 路由网关 + Agent 客户端接管：复用各家客户端登录态，一键为你设备本地的agent接入 170+ 家模型额度，统一 OpenAI / Anthropic / 接口，多账号路由、签到、余额与请求报表统一管理，长期记忆，智能决策模型选择，支持一键在你的设备上选择并部署开源本地对话/TTS/生图/视频模型，多种主流推理引擎自由选择",
       "translations": {
         "zh": {
-          "title": "提示词与智能体工程实践指南：GitHub 获 1008 星",
-          "highlight": "一份实用指南，覆盖从提示词编写与评估，到用规格说明、项目指令和代码审查来引导编码智能体。",
-          "summary": "该 GitHub 仓库是一份面向提示词工程与智能体式软件开发的实践指南，内容从提示词的编写与评估，延伸到用规格说明、项目指令和代码审查来约束编码智能体。它获得 1008 星且有近期公开活动，说明“如何把编码智能体稳定用于真实项目”是当前工程团队的普遍痛点，值得关注其方法沉淀。",
-          "failureAnalysis": "这类实践指南的核心风险是内容泛化：提示词与智能体的最佳实践高度依赖具体模型版本和工具链，官方文档与厂商示例更新更快，指南容易迅速过时。其次是效果难以验证，仓库缺少可量化的评测数据与对照实验时，读者很难判断建议是否真的提升了交付质量。此外，星标数反映的是关注度而非生产落地，若没有配套的模板、检查清单或案例代码，企业团队仍需大量二次适配工作。"
+          "title": "本地 AI 路由网关：复用客户端登录态接入 170+ 家模型额度",
+          "highlight": "安装即可免费使用 kimi k3.1pro、deepseek v4.1 flash 等前沿模型，号称完全免费不限量。",
+          "summary": "该开源仓库描述了一个本地 AI 路由网关，能复用各家客户端登录态，为本地 Agent 统一接入 170 多家模型的额度，并提供多账号路由、签到、余额与请求报表、长期记忆，以及本地对话、TTS、生图、视频模型的一键部署。仓库标称近 10 万星且有近期公开活动，但它之所以值得关注，是因为它反映了开发者对“免费且不限量的模型额度”的真实需求；不过这条采用路径在授权和安全方面存在明显风险。",
+          "failureAnalysis": "核心卖点“完全免费不限量”高度依赖复用各家客户端登录态和多账号签到，这通常不符模型服务的条款，账号可能被限流或封禁，额度来源随时中断，因此项目无法被当作稳定基础设施来规划。本地网关统一保管多账号凭证并集中转发流量，一旦泄露或被滥用，安全风险远高于省下的费用；企业场景还涉及合规审计难题。另外，仓库只提供自述描述，标称近 10 万星却缺少关键技术细节佐证，存在被当作引流或“薅额度”包装的可能，需要先验证代码质量、维护活跃度和实际可选模型的清单，再判断能否用于真实生产。"
         },
         "en": {
-          "highlight": "A practical guide covering prompt writing and evaluation, then steering coding agents with specs, project instructions, and code review.",
-          "summary": "This GitHub repository is a practical guide to prompt engineering and agentic software development, spanning prompt authoring and evaluation through specs, project instructions, and code review for coding agents. With 1008 stars and recent public activity, it reflects a widespread engineering pain point: making coding agents reliable in real projects.",
-          "failureAnalysis": "The main risk is generic content: best practices for prompts and agents depend heavily on specific model versions and toolchains, so the guide may age quickly against faster-moving vendor documentation. Without measurable evaluations, case code, or templates, star count signals attention rather than proven production adoption.",
-          "title": "Practical Guide to Prompt and Agent Engineering: 1008 GitHub Stars"
+          "highlight": "It claims one install gives unlimited free access to frontier models such as kimi k3.1pro and deepseek v4.1 flash.",
+          "summary": "This repository describes a local AI routing gateway that reuses existing client logins to give a local agent access to quotas across 170-plus model providers, adding multi-account routing, check-ins, balance and request dashboards, long-term memory, and one-click deployment of local chat, TTS, image and video models. It is worth reading because it reflects real developer demand for free, unmetered model capacity, but the path it proposes carries clear authorization and security risks.",
+          "failureAnalysis": "The unlimited-free promise depends on reusing client login sessions and farming multiple accounts, which typically violates provider terms and can be throttled or banned at any time. A local gateway holding many credentials also concentrates security and compliance risk, and the roughly 100k star count comes with little technical detail, so code quality and real model coverage need verification before any reliance.",
+          "title": "Local AI routing gateway reusing client login sessions to tap 170+ models"
+        }
+      }
+    },
+    {
+      "id": "ai-feed-bf62ceb446f343dbaed221eb74c3a92e",
+      "category": "ai",
+      "title": "Anthropic’s guardrails against open science will rapidly increase AI risk",
+      "source": "Interconnects",
+      "url": "https://www.interconnects.ai/p/anthropics-guardrails-against-open",
+      "abstractUrl": null,
+      "publishedAt": "2026-12-19T14:24:43.0000000Z",
+      "scoreLabel": "Curated engineering feed",
+      "aiArticleType": "concept_explanation",
+      "evidenceAnchors": [],
+      "evidenceLabel": "No clear evidence",
+      "hasPrimaryAnchor": false,
+      "requiresRiskAnalysis": false,
+      "selectionReason": "AI source passed freshness and evidence-chain gate: No clear evidence",
+      "summary": "文章以直接致信Anthropic的口吻提出质疑：知识集中在少数机构手中并不天然更安全，安全治理也无法由单一机构独自完成。文章主张，针对开放科学的护栏将迅速加剧AI风险，这值得关注，因为它触及AI安全治理中开放与管控的边界。",
+      "failureAnalysis": "关键结论在于：安全不是某一家机构能单独解决的问题，把知识集中掌控并不等于更安全。",
+      "aiSelectionScore": 100,
+      "highlight": "亲爱的Anthropic：知识掌握在你们手中，并不比掌握在我们手中更安全；安全不是你们能独自解决的问题。",
+      "summarySource": "deepseek",
+      "sourceExcerpt": "Dear Anthropic: Knowledge in your hands isn’t safer than knowledge in ours. Safety is a problem you cannot solve on your own.",
+      "translations": {
+        "zh": {
+          "title": "Anthropic针对开放科学的护栏将迅速加剧AI风险",
+          "highlight": "亲爱的Anthropic：知识掌握在你们手中，并不比掌握在我们手中更安全；安全不是你们能独自解决的问题。",
+          "summary": "文章以直接致信Anthropic的口吻提出质疑：知识集中在少数机构手中并不天然更安全，安全治理也无法由单一机构独自完成。文章主张，针对开放科学的护栏将迅速加剧AI风险，这值得关注，因为它触及AI安全治理中开放与管控的边界。",
+          "failureAnalysis": "关键结论在于：安全不是某一家机构能单独解决的问题，把知识集中掌控并不等于更安全。"
+        },
+        "en": {
+          "highlight": "Dear Anthropic: Knowledge in your hands isn’t safer than knowledge in ours. Safety is a problem you cannot solve on your own.",
+          "summary": "The article challenges Anthropic directly: knowledge held by a few institutions is not inherently safer, and safety governance cannot be solved by one organization alone. It argues that guardrails against open science will rapidly increase AI risk, making it worth reading as a question about the boundary between openness and control in AI safety governance.",
+          "failureAnalysis": "The key takeaway is that safety cannot be solved by any single institution, and concentrating knowledge does not by itself make it safer.",
+          "title": "Anthropic’s guardrails against open science will rapidly increase AI risk"
         }
       }
     }

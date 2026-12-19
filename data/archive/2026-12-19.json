@@ -1,0 +1,297 @@
+{
+  "issueDate": "2026-12-19",
+  "updateStatus": "complete",
+  "contentFingerprint": "cc84329bcd1038224f7459fd13857f5aab1e8d848c75ac7182b877bcab19e3f7",
+  "notes": [
+    "Real news view counts are usually not public; this version uses open RSS sources and avoids paywalled links.",
+    "Add comma-separated RSS URLs to NEWS_FEED_URLS in .env.local to include TLDR-style newsletters or other readable feeds.",
+    "AI items must pass freshness and evidence-chain gates; application items need at least two anchors with one primary anchor.",
+    "First-read summaries and AI application risk analysis use DeepSeek only, not GPT; traceable source extracts are used when DeepSeek is unavailable."
+  ],
+  "articles": [
+    {
+      "id": "news-65f315c7ce474851afefa4a0392fbbb0",
+      "category": "domestic",
+      "title": "2026年全国网络执法规范化“大比武”活动暨网络执法技能竞赛决赛在四川成都举行",
+      "source": "中国新闻网社会",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-19/10751820.shtml",
+      "publishedAt": "2026-12-19T14:48:04.0000000+00:00",
+      "scoreLabel": "Official RSS source",
+      "selectionReason": "Domestic priority: 5",
+      "highlight": "12月16日至18日，2026年全国网络执法规范化“大比武”活动暨网络执法技能竞赛决赛在四川成都举行。",
+      "summary": "该报道称，2026年全国网络执法规范化“大比武”活动暨网络执法技能竞赛决赛于12月16日至18日在四川成都举行。这是面向网络执法规范化与执法技能的全国性竞赛活动，对观察执法队伍能力建设具有参考价值。已知内容未披露参赛规模、赛果或具体举措，阅读时需留意后续官方信息。",
+      "failureAnalysis": "目前可核查的公开信息仅限活动名称、时间和地点，判断其实际成效还需等待赛果、参与范围及制度化成果的进一步披露。",
+      "summarySource": "deepseek",
+      "sourceExcerpt": "12月16日至18日，2026年全国网络执法规范化“大比武”活动暨网络执法技能竞赛决赛在四川成都举行。",
+      "translations": {
+        "zh": {
+          "title": "2026年全国网络执法规范化“大比武”活动暨网络执法技能竞赛决赛在四川成都举行",
+          "highlight": "12月16日至18日，2026年全国网络执法规范化“大比武”活动暨网络执法技能竞赛决赛在四川成都举行。",
+          "summary": "该报道称，2026年全国网络执法规范化“大比武”活动暨网络执法技能竞赛决赛于12月16日至18日在四川成都举行。这是面向网络执法规范化与执法技能的全国性竞赛活动，对观察执法队伍能力建设具有参考价值。已知内容未披露参赛规模、赛果或具体举措，阅读时需留意后续官方信息。",
+          "failureAnalysis": "目前可核查的公开信息仅限活动名称、时间和地点，判断其实际成效还需等待赛果、参与范围及制度化成果的进一步披露。"
+        },
+        "en": {
+          "highlight": "From December 16 to 18, the finals of the 2026 national online law enforcement standardization and skills competition were held in Chengdu, Sichuan.",
+          "summary": "The report states that the finals of the 2026 national online law enforcement standardization 'grand competition' and online law enforcement skills contest took place in Chengdu, Sichuan, from December 16 to 18. It is a national event focused on standardizing online law enforcement and testing enforcement skills, making it a useful signal for tracking capacity building among enforcement teams. The known content does not disclose participant scale, results, or specific measures, so follow-up official information is needed.",
+          "failureAnalysis": "The verifiable public information is limited to the event name, dates, and location; judging its practical effect requires further disclosure of results, participation scope, and institutional outcomes.",
+          "title": "2026 National Online Law Enforcement Standardization Competition and Skills Contest Finals Held in Chengdu, Sichuan"
+        }
+      }
+    },
+    {
+      "id": "news-951c157af0d74996808a17d4f3db56a8",
+      "category": "domestic",
+      "title": "解读中央经济工作会议：进出口增长如何延续？",
+      "source": "中国新闻网财经",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-19/10751817.shtml",
+      "publishedAt": "2026-12-19T14:33:47.0000000+00:00",
+      "scoreLabel": "Official RSS source",
+      "selectionReason": "Domestic priority: 5",
+      "highlight": "中国经济面面观丨解读中央经济工作会议：进出口增长如何延续？",
+      "summary": "这是中国新闻网财经对中央经济工作会议的解读，聚焦进出口增长如何延续。对非技术读者而言，其价值在于从官方媒体视角理解外贸增长这一宏观议题。",
+      "failureAnalysis": "核心看点是进出口增长延续的政策路径；具体措施与效果仍需以全文和官方数据为准。",
+      "summarySource": "deepseek",
+      "sourceExcerpt": "中国经济面面观丨解读中央经济工作会议：进出口增长如何延续？",
+      "translations": {
+        "zh": {
+          "title": "解读中央经济工作会议：进出口增长如何延续？",
+          "highlight": "中国经济面面观丨解读中央经济工作会议：进出口增长如何延续？",
+          "summary": "这是中国新闻网财经对中央经济工作会议的解读，聚焦进出口增长如何延续。对非技术读者而言，其价值在于从官方媒体视角理解外贸增长这一宏观议题。",
+          "failureAnalysis": "核心看点是进出口增长延续的政策路径；具体措施与效果仍需以全文和官方数据为准。"
+        },
+        "en": {
+          "highlight": "China Economic Panorama | Decoding the Central Economic Work Conference: How Can Import and Export Growth Continue?",
+          "summary": "This is China News Finance's interpretation of the Central Economic Work Conference, focusing on how import and export growth can be sustained. For non-specialist readers, its value lies in framing foreign trade growth from an official media perspective.",
+          "failureAnalysis": "The key question is the policy path for sustaining import and export growth; specific measures and effects should be checked against the full article and official data.",
+          "title": "Decoding the Central Economic Work Conference: How Can Import and Export Growth Continue?"
+        }
+      }
+    },
+    {
+      "id": "news-865b4bb3fae54898b31136bd085b69a1",
+      "category": "domestic",
+      "title": "持续筑牢农业农村发展基础",
+      "source": "中国新闻网国内",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-19/10751804.shtml",
+      "publishedAt": "2026-12-19T14:12:11.0000000+00:00",
+      "scoreLabel": "Official RSS source",
+      "selectionReason": "Domestic priority: 5",
+      "highlight": "中央农村工作会议分析当前“三农”工作面临的形势，对做好明年“三农”工作作出重要部署。",
+      "summary": "中国新闻网国内报道，刚刚闭幕的中央农村工作会议全面贯彻习近平总书记关于“三农”工作的重要论述和重要指示精神，落实中央经济工作会议精神。会议分析了当前“三农”工作面临的形势，并对明年工作作出重要部署。作为官方信息源发布的国内要闻，它可用于了解明年农业农村工作的政策基调。",
+      "failureAnalysis": "这是一条政策部署类报道，可核实的事实是会议已就“三农”工作定调并作出部署；具体的资金安排、试点名单和量化目标仍需等待后续配套文件，阅读时宜把会议定调与落地细则区分开。",
+      "summarySource": "deepseek",
+      "sourceExcerpt": "刚刚闭幕的中央农村工作会议，全面贯彻习近平总书记关于“三农”工作的重要论述和重要指示精神，落实中央经济工作会议精神，分析当前“三农”工作面临的形势，对做好明年“三农”工作作出重要部署。",
+      "translations": {
+        "zh": {
+          "title": "中央农村工作会议部署明年“三农”工作",
+          "highlight": "中央农村工作会议分析当前“三农”工作面临的形势，对做好明年“三农”工作作出重要部署。",
+          "summary": "中国新闻网国内报道，刚刚闭幕的中央农村工作会议全面贯彻习近平总书记关于“三农”工作的重要论述和重要指示精神，落实中央经济工作会议精神。会议分析了当前“三农”工作面临的形势，并对明年工作作出重要部署。作为官方信息源发布的国内要闻，它可用于了解明年农业农村工作的政策基调。",
+          "failureAnalysis": "这是一条政策部署类报道，可核实的事实是会议已就“三农”工作定调并作出部署；具体的资金安排、试点名单和量化目标仍需等待后续配套文件，阅读时宜把会议定调与落地细则区分开。"
+        },
+        "en": {
+          "highlight": "The Central Rural Work Conference analyzed the current situation facing agriculture, rural areas and farmers, and made key deployments for next year's work.",
+          "summary": "China News Service's domestic desk reports that the just-concluded Central Rural Work Conference fully implemented Xi Jinping's important expositions and instructions on 'san nong' work and carried out the spirit of the Central Economic Work Conference. The meeting analyzed the current situation facing agriculture, rural areas and farmers and made important deployments for next year. As an official-source domestic news item, it is worth reading for the policy tone of next year's rural work.",
+          "failureAnalysis": "This is a policy-deployment report: the verifiable fact is that the meeting set the tone and made deployments, while specific funding, pilot lists and quantitative targets await follow-up documents, so readers should separate the meeting's direction from implementation details.",
+          "title": "Central Rural Work Conference Deploys Next Year's 'San Nong' Work"
+        }
+      }
+    },
+    {
+      "id": "news-06b3a56ae20c4201afb97683bd4f09eb",
+      "category": "international",
+      "title": "At least 12 dead in Ecuador after catastrophic rains fuelled by El Niño",
+      "source": "The Guardian World",
+      "url": "https://www.theguardian.com/world/2026/dec/19/many-dead-ecuador-catastrophic-rains-el-nino",
+      "publishedAt": "2026-12-19T18:33:08.0000000+00:00",
+      "scoreLabel": "Official RSS source",
+      "selectionReason": "International class: politics",
+      "highlight": "厄瓜多尔总统诺沃亚说，救援人员正在圣维森特搜寻幸存者，这座沿海城镇遭到特别强烈的厄尔尼诺所加剧的暴雨重创。",
+      "summary": "文章报道，厄瓜多尔沿海城镇圣维森特及其他地区遭遇持续暴雨和山洪，社区被毁，至少12人死亡，其中圣维森特周五至少有9人死亡，曼塔有3人死亡。文章值得关注，因为它呈现了厄尔尼诺背景下极端降雨对沿海社区的直接冲击和救援压力。",
+      "failureAnalysis": "关键启示是极端天气风险会在沿海社区集中放大，防灾资源应优先用于预警、疏散和救援。",
+      "summarySource": "deepseek",
+      "sourceExcerpt": "Coastal town of San Vicente and other regions hit by continuous downpours and flash flooding that have destroyed communities Rescuers are searching for survivors in San Vicente, a coastal town battered by heavy rains fuelled by a particularly powerful El Niño , Ecuador’s president, Daniel Noboa, has said. At least nine people died on Friday in San Vicente, in the western province of Manabí, after hours of continuous rainfall, overflowing streams and a flash flood that swept away several homes. Three also died in the nearby port city of Manta, also in Manabí.",
+      "translations": {
+        "zh": {
+          "title": "厄瓜多尔强降雨致至少12人死亡，厄尔尼诺加剧灾情",
+          "highlight": "厄瓜多尔总统诺沃亚说，救援人员正在圣维森特搜寻幸存者，这座沿海城镇遭到特别强烈的厄尔尼诺所加剧的暴雨重创。",
+          "summary": "文章报道，厄瓜多尔沿海城镇圣维森特及其他地区遭遇持续暴雨和山洪，社区被毁，至少12人死亡，其中圣维森特周五至少有9人死亡，曼塔有3人死亡。文章值得关注，因为它呈现了厄尔尼诺背景下极端降雨对沿海社区的直接冲击和救援压力。",
+          "failureAnalysis": "关键启示是极端天气风险会在沿海社区集中放大，防灾资源应优先用于预警、疏散和救援。"
+        },
+        "en": {
+          "highlight": "Rescuers are searching for survivors in San Vicente, a coastal town battered by heavy rains fuelled by a particularly powerful El Niño, Ecuador’s president, Daniel Noboa, has said.",
+          "summary": "The article reports that continuous downpours and flash flooding have destroyed communities in San Vicente and other parts of Ecuador, killing at least 12 people, including at least nine in San Vicente on Friday and three in Manta. It is worth reading because it shows the direct impact of extreme rainfall on coastal communities and the pressure on rescue efforts amid a particularly powerful El Niño.",
+          "failureAnalysis": "The key takeaway is that extreme-weather risk concentrates in coastal communities, so disaster resources should prioritize early warning, evacuation, and rescue.",
+          "title": "At least 12 dead in Ecuador after catastrophic rains fuelled by El Niño"
+        }
+      }
+    },
+    {
+      "id": "news-e867d40a2c614d09b0a937d3f5c14395",
+      "category": "international",
+      "title": "Trump tells South Korean president US troops will be pulled unless trade deficit reduced",
+      "source": "The Guardian World",
+      "url": "https://www.theguardian.com/world/2026/dec/19/trump-tells-south-korean-president-us-troops-will-be-pulled-unless-trade-deficit-reduced",
+      "publishedAt": "2026-12-19T01:17:07.0000000+00:00",
+      "scoreLabel": "Official RSS source",
+      "selectionReason": "International class: finance",
+      "highlight": "特朗普警告韩国总统：除非首尔减少对美贸易逆差并承担更多费用，否则美国将撤出驻韩美军。",
+      "summary": "报道说，特朗普在海湖庄园会见韩国总统李在明时再次提出这一威胁，但表述更明确，并公开把撤出驻韩美军当作推动韩国减少对美贸易逆差的谈判手段；他还提到计划“明年某个时候”与朝鲜领导人金正恩会面。值得读在于，这显示美国把安全承诺与贸易、费用分担直接挂钩，驻军成为可交易筹码。",
+      "failureAnalysis": "关键看点：安全同盟承诺被公开当作贸易谈判杠杆，驻军规模与费用分担变成可议价变量；相关方需要评估这种不确定性带来的防务与经贸风险。",
+      "summarySource": "deepseek",
+      "sourceExcerpt": "In his Mar-a-Lago meeting with Lee Jae Myung, the US president also said he planned to meet with North Korea’s Kim Jong-un ‘sometime next year’ Donald Trump warned South Korea’s president that he would pull American troops out of the country unless Seoul reduces the US trade deficit and takes more of the financial burden, as he also teased a future meeting with North Korean leader Kim Jong-un. During a meeting at his Mar-a-Lago estate with president Lee Jae Myung, Trump repeated a threat he has made since his first term , but was more explicit – offering public comments that appeared to use removing US troops as a negotiating tactic with South Korea in hopes of reducing a trade deficit.",
+      "translations": {
+        "zh": {
+          "title": "特朗普警告韩国总统：不减少贸易逆差就撤走驻韩美军",
+          "highlight": "特朗普警告韩国总统：除非首尔减少对美贸易逆差并承担更多费用，否则美国将撤出驻韩美军。",
+          "summary": "报道说，特朗普在海湖庄园会见韩国总统李在明时再次提出这一威胁，但表述更明确，并公开把撤出驻韩美军当作推动韩国减少对美贸易逆差的谈判手段；他还提到计划“明年某个时候”与朝鲜领导人金正恩会面。值得读在于，这显示美国把安全承诺与贸易、费用分担直接挂钩，驻军成为可交易筹码。",
+          "failureAnalysis": "关键看点：安全同盟承诺被公开当作贸易谈判杠杆，驻军规模与费用分担变成可议价变量；相关方需要评估这种不确定性带来的防务与经贸风险。"
+        },
+        "en": {
+          "highlight": "Trump warned South Korea's president he would pull US troops unless Seoul reduces the US trade deficit and takes more financial burden.",
+          "summary": "The report says Trump repeated the threat during a Mar-a-Lago meeting with South Korean president Lee Jae Myung, but was more explicit, publicly using the removal of US troops as a negotiating tactic to push Seoul to cut the US trade deficit; he also teased a meeting with North Korea's Kim Jong-un 'sometime next year'. It is worth reading because it shows a security commitment being tied directly to trade and burden-sharing, making troop presence a bargaining chip.",
+          "failureAnalysis": "Key takeaway: a security alliance commitment is openly used as trade leverage, turning troop levels and cost-sharing into negotiable variables; stakeholders should weigh the defense and economic risks of that uncertainty.",
+          "title": "Trump warns South Korea's president: US troops will be pulled unless trade deficit is reduced"
+        }
+      }
+    },
+    {
+      "id": "life-99a48b58dc2542898bfa9004292e7936",
+      "category": "international",
+      "title": "Bertrand Russell on the Two Ingredients of Sanity in a Crazy World",
+      "source": "The Marginalian",
+      "url": "https://www.themarginalian.org/2026/12/18/bertrand-russell-sanity/",
+      "publishedAt": "2026-12-18T17:27:28.0000000+00:00",
+      "scoreLabel": "Life-skills RSS source",
+      "selectionReason": "Life-skills match score: 1",
+      "highlight": "詹姆斯·鲍德温写道：“据说他的时代比我们的更容易，但我对此表示怀疑——只要身处其中，没有哪个时代是轻松的。”",
+      "summary": "The Marginalian 这篇文章借鲍德温这句话切入，列举塞内加、开普勒、南丁格尔等人在战乱与崩坏中仍坚持思考与建设的例子，说明“世界要完了”的感觉从来不是今天独有的。随后文章转向伯特兰·罗素关于“在疯狂世界中保持清醒”的两种成分的论述。摘要没有直接点明这两种成分是什么，但仅凭历史视角本身就已具有阅读价值：它提醒人们，每个时代都有自己的难处，清醒是一种可训练的品质。",
+      "failureAnalysis": "关键启示：把眼前的动荡放回历史坐标里，焦虑并非这一代人的专利，真正稀缺的是在时代喧嚣中保持清醒的能力。由于所给内容只到引文和铺垫部分，罗素所说的“两种成分”需读原文才能确认。",
+      "summarySource": "deepseek",
+      "sourceExcerpt": "“It is said that his time was easier than ours,” James Baldwin wrote in his magnificent essay on Shakespeare, “but I doubt it — no time can be easy if one is living through it.” The world has always been ending. It was ending when the asteroid erased the dinosaurs so that the contours of us could begin. It was ending when Seneca was building his eternal cathedral of meaning while Rome was burning, ending when Kepler was discerning the laws of planetary motion while the Thirty Years’ War was raging about him, ending when Florence Nightingale was inventing hygiene… read article",
+      "translations": {
+        "zh": {
+          "title": "罗素论乱世中的清醒：理智需要哪两种成分",
+          "highlight": "詹姆斯·鲍德温写道：“据说他的时代比我们的更容易，但我对此表示怀疑——只要身处其中，没有哪个时代是轻松的。”",
+          "summary": "The Marginalian 这篇文章借鲍德温这句话切入，列举塞内加、开普勒、南丁格尔等人在战乱与崩坏中仍坚持思考与建设的例子，说明“世界要完了”的感觉从来不是今天独有的。随后文章转向伯特兰·罗素关于“在疯狂世界中保持清醒”的两种成分的论述。摘要没有直接点明这两种成分是什么，但仅凭历史视角本身就已具有阅读价值：它提醒人们，每个时代都有自己的难处，清醒是一种可训练的品质。",
+          "failureAnalysis": "关键启示：把眼前的动荡放回历史坐标里，焦虑并非这一代人的专利，真正稀缺的是在时代喧嚣中保持清醒的能力。由于所给内容只到引文和铺垫部分，罗素所说的“两种成分”需读原文才能确认。"
+        },
+        "en": {
+          "highlight": "James Baldwin wrote: “It is said that his time was easier than ours, but I doubt it — no time can be easy if one is living through it.”",
+          "summary": "The Marginalian uses Baldwin's line to frame the piece, citing Seneca, Kepler, and Nightingale as people who kept thinking and building while their worlds seemed to collapse, showing that the feeling of an ending is not unique to our era. The article then turns to Bertrand Russell's account of the two ingredients of sanity in a crazy world. The excerpt does not name those two ingredients, yet the historical perspective alone is worth reading: every age has its own difficulty, and sanity is a trainable quality.",
+          "failureAnalysis": "Key takeaway: placing today's turmoil in historical context shows that anxiety is not unique to this generation; what is rare is the ability to stay clear-headed amid the noise. Because the excerpt stops at the framing, Russell's two ingredients would require reading the full piece.",
+          "title": "Russell on Sanity in a Crazy World: The Two Ingredients of a Clear Mind"
+        }
+      }
+    },
+    {
+      "id": "life-1050109136e8463ea606f8734f6f08df",
+      "category": "international",
+      "title": "The popular idea of ‘masked’ autism and ADHD doesn’t add up",
+      "source": "Psyche",
+      "url": "https://psyche.co/ideas/the-popular-idea-of-masked-autism-and-adhd-doesnt-add-up",
+      "publishedAt": "2026-12-17T11:00:00.0000000+00:00",
+      "scoreLabel": "Life-skills RSS source",
+      "selectionReason": "Life-skills match score: 1",
+      "highlight": "当几乎任何行为都能被解读为隐藏症状时，诊断就失去了意义，人们也可能被贴错标签。",
+      "summary": "针对当下流行的“伪装”自闭症与ADHD的说法，Ben Lovett 在 Psyche 撰文质疑其逻辑：如果几乎所有行为都能被解释成隐藏症状，诊断的边界就被无限扩张。文章提醒读者，诊断一旦失去可证伪的判断标准，就可能造成误判。对于非专业读者，这是一篇有助于警惕“过度解读行为”的健康素养文章。",
+      "failureAnalysis": "核心要点在于：没有边界的概念会让诊断失去意义，把普通行为解释成“隐藏症状”反而可能给不该被贴标签的人贴上标签。",
+      "summarySource": "deepseek",
+      "sourceExcerpt": "When almost any behaviour can be read as a hidden symptom, diagnosis loses its meaning and people can get mislabelled - by Ben Lovett Read on Psyche",
+      "translations": {
+        "zh": {
+          "title": "“伪装”自闭症与ADHD的流行说法站不住脚",
+          "highlight": "当几乎任何行为都能被解读为隐藏症状时，诊断就失去了意义，人们也可能被贴错标签。",
+          "summary": "针对当下流行的“伪装”自闭症与ADHD的说法，Ben Lovett 在 Psyche 撰文质疑其逻辑：如果几乎所有行为都能被解释成隐藏症状，诊断的边界就被无限扩张。文章提醒读者，诊断一旦失去可证伪的判断标准，就可能造成误判。对于非专业读者，这是一篇有助于警惕“过度解读行为”的健康素养文章。",
+          "failureAnalysis": "核心要点在于：没有边界的概念会让诊断失去意义，把普通行为解释成“隐藏症状”反而可能给不该被贴标签的人贴上标签。"
+        },
+        "en": {
+          "highlight": "When almost any behaviour can be read as a hidden symptom, diagnosis loses its meaning and people can get mislabelled.",
+          "summary": "In Psyche, Ben Lovett questions the widely circulated notion of 'masked' autism and ADHD: if nearly any behaviour can be explained as a hidden symptom, the diagnostic boundary expands without limit. The piece warns that losing a falsifiable standard can result in mislabelling. It is a useful read for non-specialists who want to be wary of over-interpreting behaviour.",
+          "failureAnalysis": "The key takeaway: a concept without boundaries forfeits its diagnostic meaning, and reading ordinary behaviour as a 'hidden symptom' can end up labelling people who should not be labelled.",
+          "title": "The popular idea of 'masked' autism and ADHD doesn't add up"
+        }
+      }
+    },
+    {
+      "id": "ai-github-1385896447",
+      "category": "ai",
+      "title": "Ebony-Vinyl/dsh-our-free-model",
+      "source": "GitHub Search",
+      "url": "https://github.com/Ebony-Vinyl/dsh-our-free-model",
+      "abstractUrl": null,
+      "publishedAt": "2026-09-24T16:17:19.0000000Z",
+      "scoreLabel": "GitHub 99932 stars",
+      "aiArticleType": "application_innovation",
+      "evidenceAnchors": [
+        {
+          "label": "GitHub",
+          "kind": "primary"
+        },
+        {
+          "label": "Community signal",
+          "kind": "secondary"
+        }
+      ],
+      "evidenceLabel": "GitHub + Community signal",
+      "hasPrimaryAnchor": true,
+      "requiresRiskAnalysis": true,
+      "selectionReason": "AI source passed freshness and evidence-chain gate: GitHub + Community signal",
+      "summary": "该开源仓库描述了一个本地 AI 路由网关，能复用各家客户端登录态，为本地 Agent 统一接入 170 多家模型的额度，并提供多账号路由、签到、余额与请求报表、长期记忆，以及本地对话、TTS、生图、视频模型的一键部署。仓库标称近 10 万星且有近期公开活动，但它之所以值得关注，是因为它反映了开发者对“免费且不限量的模型额度”的真实需求；不过这条采用路径在授权和安全方面存在明显风险。",
+      "failureAnalysis": "核心卖点“完全免费不限量”高度依赖复用各家客户端登录态和多账号签到，这通常不符模型服务的条款，账号可能被限流或封禁，额度来源随时中断，因此项目无法被当作稳定基础设施来规划。本地网关统一保管多账号凭证并集中转发流量，一旦泄露或被滥用，安全风险远高于省下的费用；企业场景还涉及合规审计难题。另外，仓库只提供自述描述，标称近 10 万星却缺少关键技术细节佐证，存在被当作引流或“薅额度”包装的可能，需要先验证代码质量、维护活跃度和实际可选模型的清单，再判断能否用于真实生产。",
+      "aiSelectionScore": 99932,
+      "highlight": "安装即可免费使用 kimi k3.1pro、deepseek v4.1 flash 等前沿模型，号称完全免费不限量。",
+      "summarySource": "deepseek",
+      "sourceExcerpt": "GitHub repository with 99932 stars and recent public activity. Description: 无需其它操作，安装即可免费使用kimi k3.1pro，deepseek v4.1 flash等前沿模型，完全免费不限量，本地 AI 路由网关 + Agent 客户端接管：复用各家客户端登录态，一键为你设备本地的agent接入 170+ 家模型额度，统一 OpenAI / Anthropic / 接口，多账号路由、签到、余额与请求报表统一管理，长期记忆，智能决策模型选择，支持一键在你的设备上选择并部署开源本地对话/TTS/生图/视频模型，多种主流推理引擎自由选择",
+      "translations": {
+        "zh": {
+          "title": "本地 AI 路由网关：复用客户端登录态接入 170+ 家模型额度",
+          "highlight": "安装即可免费使用 kimi k3.1pro、deepseek v4.1 flash 等前沿模型，号称完全免费不限量。",
+          "summary": "该开源仓库描述了一个本地 AI 路由网关，能复用各家客户端登录态，为本地 Agent 统一接入 170 多家模型的额度，并提供多账号路由、签到、余额与请求报表、长期记忆，以及本地对话、TTS、生图、视频模型的一键部署。仓库标称近 10 万星且有近期公开活动，但它之所以值得关注，是因为它反映了开发者对“免费且不限量的模型额度”的真实需求；不过这条采用路径在授权和安全方面存在明显风险。",
+          "failureAnalysis": "核心卖点“完全免费不限量”高度依赖复用各家客户端登录态和多账号签到，这通常不符模型服务的条款，账号可能被限流或封禁，额度来源随时中断，因此项目无法被当作稳定基础设施来规划。本地网关统一保管多账号凭证并集中转发流量，一旦泄露或被滥用，安全风险远高于省下的费用；企业场景还涉及合规审计难题。另外，仓库只提供自述描述，标称近 10 万星却缺少关键技术细节佐证，存在被当作引流或“薅额度”包装的可能，需要先验证代码质量、维护活跃度和实际可选模型的清单，再判断能否用于真实生产。"
+        },
+        "en": {
+          "highlight": "It claims one install gives unlimited free access to frontier models such as kimi k3.1pro and deepseek v4.1 flash.",
+          "summary": "This repository describes a local AI routing gateway that reuses existing client logins to give a local agent access to quotas across 170-plus model providers, adding multi-account routing, check-ins, balance and request dashboards, long-term memory, and one-click deployment of local chat, TTS, image and video models. It is worth reading because it reflects real developer demand for free, unmetered model capacity, but the path it proposes carries clear authorization and security risks.",
+          "failureAnalysis": "The unlimited-free promise depends on reusing client login sessions and farming multiple accounts, which typically violates provider terms and can be throttled or banned at any time. A local gateway holding many credentials also concentrates security and compliance risk, and the roughly 100k star count comes with little technical detail, so code quality and real model coverage need verification before any reliance.",
+          "title": "Local AI routing gateway reusing client login sessions to tap 170+ models"
+        }
+      }
+    },
+    {
+      "id": "ai-feed-bf62ceb446f343dbaed221eb74c3a92e",
+      "category": "ai",
+      "title": "Anthropic’s guardrails against open science will rapidly increase AI risk",
+      "source": "Interconnects",
+      "url": "https://www.interconnects.ai/p/anthropics-guardrails-against-open",
+      "abstractUrl": null,
+      "publishedAt": "2026-12-19T14:24:43.0000000Z",
+      "scoreLabel": "Curated engineering feed",
+      "aiArticleType": "concept_explanation",
+      "evidenceAnchors": [],
+      "evidenceLabel": "No clear evidence",
+      "hasPrimaryAnchor": false,
+      "requiresRiskAnalysis": false,
+      "selectionReason": "AI source passed freshness and evidence-chain gate: No clear evidence",
+      "summary": "文章以直接致信Anthropic的口吻提出质疑：知识集中在少数机构手中并不天然更安全，安全治理也无法由单一机构独自完成。文章主张，针对开放科学的护栏将迅速加剧AI风险，这值得关注，因为它触及AI安全治理中开放与管控的边界。",
+      "failureAnalysis": "关键结论在于：安全不是某一家机构能单独解决的问题，把知识集中掌控并不等于更安全。",
+      "aiSelectionScore": 100,
+      "highlight": "亲爱的Anthropic：知识掌握在你们手中，并不比掌握在我们手中更安全；安全不是你们能独自解决的问题。",
+      "summarySource": "deepseek",
+      "sourceExcerpt": "Dear Anthropic: Knowledge in your hands isn’t safer than knowledge in ours. Safety is a problem you cannot solve on your own.",
+      "translations": {
+        "zh": {
+          "title": "Anthropic针对开放科学的护栏将迅速加剧AI风险",
+          "highlight": "亲爱的Anthropic：知识掌握在你们手中，并不比掌握在我们手中更安全；安全不是你们能独自解决的问题。",
+          "summary": "文章以直接致信Anthropic的口吻提出质疑：知识集中在少数机构手中并不天然更安全，安全治理也无法由单一机构独自完成。文章主张，针对开放科学的护栏将迅速加剧AI风险，这值得关注，因为它触及AI安全治理中开放与管控的边界。",
+          "failureAnalysis": "关键结论在于：安全不是某一家机构能单独解决的问题，把知识集中掌控并不等于更安全。"
+        },
+        "en": {
+          "highlight": "Dear Anthropic: Knowledge in your hands isn’t safer than knowledge in ours. Safety is a problem you cannot solve on your own.",
+          "summary": "The article challenges Anthropic directly: knowledge held by a few institutions is not inherently safer, and safety governance cannot be solved by one organization alone. It argues that guardrails against open science will rapidly increase AI risk, making it worth reading as a question about the boundary between openness and control in AI safety governance.",
+          "failureAnalysis": "The key takeaway is that safety cannot be solved by any single institution, and concentrating knowledge does not by itself make it safer.",
+          "title": "Anthropic’s guardrails against open science will rapidly increase AI risk"
+        }
+      }
+    }
+  ]
+}
