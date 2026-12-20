@@ -1,7 +1,7 @@
 {
-  "issueDate": "2026-12-19",
+  "issueDate": "2026-12-20",
   "updateStatus": "complete",
-  "contentFingerprint": "cc84329bcd1038224f7459fd13857f5aab1e8d848c75ac7182b877bcab19e3f7",
+  "contentFingerprint": "7334ad3b8bf5e68be674b87968bb929173b057f7c387710d11f3634a25464789",
   "notes": [
     "Real news view counts are usually not public; this version uses open RSS sources and avoids paywalled links.",
     "Add comma-separated RSS URLs to NEWS_FEED_URLS in .env.local to include TLDR-style newsletters or other readable feeds.",
@@ -10,217 +10,287 @@
   ],
   "articles": [
     {
-      "id": "news-65f315c7ce474851afefa4a0392fbbb0",
+      "id": "news-8fd099bd328f4fbaae6841813127224a",
       "category": "domestic",
-      "title": "2026年全国网络执法规范化“大比武”活动暨网络执法技能竞赛决赛在四川成都举行",
-      "source": "中国新闻网社会",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-19/10751820.shtml",
-      "publishedAt": "2026-12-19T14:48:04.0000000+00:00",
-      "scoreLabel": "Official RSS source",
-      "selectionReason": "Domestic priority: 5",
-      "highlight": "12月16日至18日，2026年全国网络执法规范化“大比武”活动暨网络执法技能竞赛决赛在四川成都举行。",
-      "summary": "该报道称，2026年全国网络执法规范化“大比武”活动暨网络执法技能竞赛决赛于12月16日至18日在四川成都举行。这是面向网络执法规范化与执法技能的全国性竞赛活动，对观察执法队伍能力建设具有参考价值。已知内容未披露参赛规模、赛果或具体举措，阅读时需留意后续官方信息。",
-      "failureAnalysis": "目前可核查的公开信息仅限活动名称、时间和地点，判断其实际成效还需等待赛果、参与范围及制度化成果的进一步披露。",
-      "summarySource": "deepseek",
-      "sourceExcerpt": "12月16日至18日，2026年全国网络执法规范化“大比武”活动暨网络执法技能竞赛决赛在四川成都举行。",
-      "translations": {
-        "zh": {
-          "title": "2026年全国网络执法规范化“大比武”活动暨网络执法技能竞赛决赛在四川成都举行",
-          "highlight": "12月16日至18日，2026年全国网络执法规范化“大比武”活动暨网络执法技能竞赛决赛在四川成都举行。",
-          "summary": "该报道称，2026年全国网络执法规范化“大比武”活动暨网络执法技能竞赛决赛于12月16日至18日在四川成都举行。这是面向网络执法规范化与执法技能的全国性竞赛活动，对观察执法队伍能力建设具有参考价值。已知内容未披露参赛规模、赛果或具体举措，阅读时需留意后续官方信息。",
-          "failureAnalysis": "目前可核查的公开信息仅限活动名称、时间和地点，判断其实际成效还需等待赛果、参与范围及制度化成果的进一步披露。"
-        },
-        "en": {
-          "highlight": "From December 16 to 18, the finals of the 2026 national online law enforcement standardization and skills competition were held in Chengdu, Sichuan.",
-          "summary": "The report states that the finals of the 2026 national online law enforcement standardization 'grand competition' and online law enforcement skills contest took place in Chengdu, Sichuan, from December 16 to 18. It is a national event focused on standardizing online law enforcement and testing enforcement skills, making it a useful signal for tracking capacity building among enforcement teams. The known content does not disclose participant scale, results, or specific measures, so follow-up official information is needed.",
-          "failureAnalysis": "The verifiable public information is limited to the event name, dates, and location; judging its practical effect requires further disclosure of results, participation scope, and institutional outcomes.",
-          "title": "2026 National Online Law Enforcement Standardization Competition and Skills Contest Finals Held in Chengdu, Sichuan"
-        }
-      }
-    },
-    {
-      "id": "news-951c157af0d74996808a17d4f3db56a8",
-      "category": "domestic",
-      "title": "解读中央经济工作会议：进出口增长如何延续？",
-      "source": "中国新闻网财经",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-19/10751817.shtml",
-      "publishedAt": "2026-12-19T14:33:47.0000000+00:00",
-      "scoreLabel": "Official RSS source",
-      "selectionReason": "Domestic priority: 5",
-      "highlight": "中国经济面面观丨解读中央经济工作会议：进出口增长如何延续？",
-      "summary": "这是中国新闻网财经对中央经济工作会议的解读，聚焦进出口增长如何延续。对非技术读者而言，其价值在于从官方媒体视角理解外贸增长这一宏观议题。",
-      "failureAnalysis": "核心看点是进出口增长延续的政策路径；具体措施与效果仍需以全文和官方数据为准。",
-      "summarySource": "deepseek",
-      "sourceExcerpt": "中国经济面面观丨解读中央经济工作会议：进出口增长如何延续？",
-      "translations": {
-        "zh": {
-          "title": "解读中央经济工作会议：进出口增长如何延续？",
-          "highlight": "中国经济面面观丨解读中央经济工作会议：进出口增长如何延续？",
-          "summary": "这是中国新闻网财经对中央经济工作会议的解读，聚焦进出口增长如何延续。对非技术读者而言，其价值在于从官方媒体视角理解外贸增长这一宏观议题。",
-          "failureAnalysis": "核心看点是进出口增长延续的政策路径；具体措施与效果仍需以全文和官方数据为准。"
-        },
-        "en": {
-          "highlight": "China Economic Panorama | Decoding the Central Economic Work Conference: How Can Import and Export Growth Continue?",
-          "summary": "This is China News Finance's interpretation of the Central Economic Work Conference, focusing on how import and export growth can be sustained. For non-specialist readers, its value lies in framing foreign trade growth from an official media perspective.",
-          "failureAnalysis": "The key question is the policy path for sustaining import and export growth; specific measures and effects should be checked against the full article and official data.",
-          "title": "Decoding the Central Economic Work Conference: How Can Import and Export Growth Continue?"
-        }
-      }
-    },
-    {
-      "id": "news-865b4bb3fae54898b31136bd085b69a1",
-      "category": "domestic",
-      "title": "持续筑牢农业农村发展基础",
+      "title": "王毅会见吉尔吉斯斯坦外长库鲁巴耶夫",
       "source": "中国新闻网国内",
-      "url": "https://www.chinanews.com.cn/gn/2026/12-19/10751804.shtml",
-      "publishedAt": "2026-12-19T14:12:11.0000000+00:00",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-20/10752135.shtml",
+      "publishedAt": "2026-12-20T14:59:15.0000000+00:00",
       "scoreLabel": "Official RSS source",
       "selectionReason": "Domestic priority: 5",
-      "highlight": "中央农村工作会议分析当前“三农”工作面临的形势，对做好明年“三农”工作作出重要部署。",
-      "summary": "中国新闻网国内报道，刚刚闭幕的中央农村工作会议全面贯彻习近平总书记关于“三农”工作的重要论述和重要指示精神，落实中央经济工作会议精神。会议分析了当前“三农”工作面临的形势，并对明年工作作出重要部署。作为官方信息源发布的国内要闻，它可用于了解明年农业农村工作的政策基调。",
-      "failureAnalysis": "这是一条政策部署类报道，可核实的事实是会议已就“三农”工作定调并作出部署；具体的资金安排、试点名单和量化目标仍需等待后续配套文件，阅读时宜把会议定调与落地细则区分开。",
+      "highlight": "中共中央政治局委员、外交部长王毅在福建泉州会见来华出席中国—中亚外长第七次会晤的吉尔吉斯斯坦外长库鲁巴耶夫。",
+      "summary": "中新社报道，12月20日王毅在福建泉州会见来华出席中国—中亚外长第七次会晤的吉尔吉斯斯坦外长库鲁巴耶夫。这条官方通讯社消息明确记录了会见的时间、地点和场合，属于中国—中亚外长会晤期间的中吉双边外交接触。",
+      "failureAnalysis": "这条简讯主要提供高层会见的基本事实，判断议题和成果时需要依据更完整的官方通稿，不宜只凭会见消息推断具体协议。",
       "summarySource": "deepseek",
-      "sourceExcerpt": "刚刚闭幕的中央农村工作会议，全面贯彻习近平总书记关于“三农”工作的重要论述和重要指示精神，落实中央经济工作会议精神，分析当前“三农”工作面临的形势，对做好明年“三农”工作作出重要部署。",
+      "sourceExcerpt": "中新社泉州12月20日电 12月20日，中共中央政治局委员、外交部长王毅在福建泉州会见来华出席中国—中亚外长第七次会晤的吉尔吉斯斯坦外长库鲁巴耶夫。",
       "translations": {
         "zh": {
-          "title": "中央农村工作会议部署明年“三农”工作",
-          "highlight": "中央农村工作会议分析当前“三农”工作面临的形势，对做好明年“三农”工作作出重要部署。",
-          "summary": "中国新闻网国内报道，刚刚闭幕的中央农村工作会议全面贯彻习近平总书记关于“三农”工作的重要论述和重要指示精神，落实中央经济工作会议精神。会议分析了当前“三农”工作面临的形势，并对明年工作作出重要部署。作为官方信息源发布的国内要闻，它可用于了解明年农业农村工作的政策基调。",
-          "failureAnalysis": "这是一条政策部署类报道，可核实的事实是会议已就“三农”工作定调并作出部署；具体的资金安排、试点名单和量化目标仍需等待后续配套文件，阅读时宜把会议定调与落地细则区分开。"
+          "title": "王毅在福建泉州会见吉尔吉斯斯坦外长库鲁巴耶夫",
+          "highlight": "中共中央政治局委员、外交部长王毅在福建泉州会见来华出席中国—中亚外长第七次会晤的吉尔吉斯斯坦外长库鲁巴耶夫。",
+          "summary": "中新社报道，12月20日王毅在福建泉州会见来华出席中国—中亚外长第七次会晤的吉尔吉斯斯坦外长库鲁巴耶夫。这条官方通讯社消息明确记录了会见的时间、地点和场合，属于中国—中亚外长会晤期间的中吉双边外交接触。",
+          "failureAnalysis": "这条简讯主要提供高层会见的基本事实，判断议题和成果时需要依据更完整的官方通稿，不宜只凭会见消息推断具体协议。"
         },
         "en": {
-          "highlight": "The Central Rural Work Conference analyzed the current situation facing agriculture, rural areas and farmers, and made key deployments for next year's work.",
-          "summary": "China News Service's domestic desk reports that the just-concluded Central Rural Work Conference fully implemented Xi Jinping's important expositions and instructions on 'san nong' work and carried out the spirit of the Central Economic Work Conference. The meeting analyzed the current situation facing agriculture, rural areas and farmers and made important deployments for next year. As an official-source domestic news item, it is worth reading for the policy tone of next year's rural work.",
-          "failureAnalysis": "This is a policy-deployment report: the verifiable fact is that the meeting set the tone and made deployments, while specific funding, pilot lists and quantitative targets await follow-up documents, so readers should separate the meeting's direction from implementation details.",
-          "title": "Central Rural Work Conference Deploys Next Year's 'San Nong' Work"
+          "highlight": "Chinese Foreign Minister Wang Yi met Kyrgyz Foreign Minister Kulubaev in Quanzhou, Fujian, on December 20; Kulubaev is in China for the seventh China–Central Asia foreign ministers' meeting.",
+          "summary": "China News Service reports that on December 20 Wang Yi met Kyrgyz Foreign Minister Kulubaev in Quanzhou, Fujian, where Kulubaev had come to attend the seventh China–Central Asia foreign ministers' meeting. The official wire item records the time, place and occasion of the meeting, which was a China–Kyrgyzstan bilateral contact held alongside the Central Asia ministerial gathering.",
+          "failureAnalysis": "The item mainly establishes the basic facts of the meeting; judging the agenda and outcomes requires the fuller official readout rather than the meeting notice alone.",
+          "title": "Wang Yi Meets Kyrgyz Foreign Minister Kulubaev in Quanzhou"
         }
       }
     },
     {
-      "id": "news-06b3a56ae20c4201afb97683bd4f09eb",
+      "id": "news-150a6e3937eb4ba9afa388f6f9d65770",
+      "category": "domestic",
+      "title": "韩文秀：地方政府隐性债务于2028年底之前清零",
+      "source": "中国新闻网财经",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-20/10752108.shtml",
+      "publishedAt": "2026-12-20T13:00:30.0000000+00:00",
+      "scoreLabel": "Official RSS source",
+      "selectionReason": "Domestic priority: 5",
+      "highlight": "地方政府隐性债务于2028年底之前清零、地方政府融资平台于2027年6月底之前退出。",
+      "summary": "韩文秀表示，要扎实有序化解地方政府债务风险，严防新增隐性债务、虚假化债、变相举债，并明确地方政府隐性债务于2028年底之前清零、地方政府融资平台于2027年6月底之前退出。该消息来自中新社北京12月20日电，明确了两个时间节点，有助于理解地方债务风险化解的公开政策要求。",
+      "failureAnalysis": "关键看两个硬时间节点：隐性债务2028年底前清零、融资平台2027年6月底前退出；同时要防止新增隐性债务、虚假化债和变相举债。",
+      "summarySource": "deepseek",
+      "sourceExcerpt": "中新社北京12月20日电 (记者 陈溯)中央财办分管日常工作的副主任、中央农办主任韩文秀表示，扎实有序化解地方政府债务风险，严防新增隐性债务、虚假化债、变相举债。地方政府隐性债务于2028年底之前清零、地方政府融资平台于2027年6月底之前退出。",
+      "translations": {
+        "zh": {
+          "title": "韩文秀：地方政府隐性债务于2028年底之前清零",
+          "highlight": "地方政府隐性债务于2028年底之前清零、地方政府融资平台于2027年6月底之前退出。",
+          "summary": "韩文秀表示，要扎实有序化解地方政府债务风险，严防新增隐性债务、虚假化债、变相举债，并明确地方政府隐性债务于2028年底之前清零、地方政府融资平台于2027年6月底之前退出。该消息来自中新社北京12月20日电，明确了两个时间节点，有助于理解地方债务风险化解的公开政策要求。",
+          "failureAnalysis": "关键看两个硬时间节点：隐性债务2028年底前清零、融资平台2027年6月底前退出；同时要防止新增隐性债务、虚假化债和变相举债。"
+        },
+        "en": {
+          "highlight": "Local government hidden debt will be cleared before the end of 2028, and local government financing platforms will exit before the end of June 2027.",
+          "summary": "Han Wenxiu said local government debt risks should be resolved steadily and orderly, with strict prevention of new hidden debt, false debt resolution and disguised borrowing. He set two deadlines: hidden debt cleared by end-2028 and financing platforms exiting by end-June 2027. The report is worth reading because it states explicit public timelines for local debt risk resolution.",
+          "failureAnalysis": "The key takeaway is the two hard deadlines—end-2028 for hidden debt and end-June 2027 for financing platforms—alongside curbs on new hidden debt, false resolution and disguised borrowing.",
+          "title": "Han Wenxiu: Local Government Hidden Debt to Be Cleared by End-2028"
+        }
+      }
+    },
+    {
+      "id": "news-39e2e5a9537c4a09ba7db331d8d7fccd",
+      "category": "domestic",
+      "title": "第二届长三角产业创新发展大会启幕 协同共创“芯”未来",
+      "source": "中国新闻网财经",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-20/10752058.shtml",
+      "publishedAt": "2026-12-20T11:23:16.0000000+00:00",
+      "scoreLabel": "Official RSS source",
+      "selectionReason": "Domestic priority: 5",
+      "highlight": "来自产业界、科技界、金融界及政府部门的代表齐聚一堂，围绕集成电路创新发展、区域协同、产融对接展开深入研讨",
+      "summary": "第二届长三角产业创新发展大会12月20日在浙江绍兴启幕，主题为“芯动长三角·聚势向未来”，产业界、科技界、金融界及政府部门代表参会。大会围绕集成电路创新发展、区域协同与产融对接展开研讨，旨在搭建集成电路产业高质量发展的交流合作平台，推动产业链上下游协同。对非技术读者而言，这是一条观察长三角如何以区域协作方式推进芯片产业分工与资金对接的公开信号。",
+      "failureAnalysis": "该活动属于产业协同与产融对接的平台型会议，公开信息体现的是区域集成电路协作的推进方向。具体签约项目、投资金额与落地成果尚未在已知内容中披露，评估成效需等待后续公开材料。",
+      "summarySource": "deepseek",
+      "sourceExcerpt": "中新网绍兴12月20日电(项菁)国之重器，“芯”火正燃。12月20日，第二届长三角产业创新发展大会在浙江绍兴启幕。大会以“芯动长三角·聚势向未来”为主题，来自产业界、科技界、金融界及政府部门的代表齐聚一堂，围绕集成电路创新发展、区域协同、产融对接展开深入研讨，旨在为集成电路产业高质量发展搭建交流合作平台，推动产业链上下游协同，共拓长三角“芯”未来。",
+      "translations": {
+        "zh": {
+          "title": "第二届长三角产业创新发展大会在绍兴启幕 共推集成电路区域协同",
+          "highlight": "来自产业界、科技界、金融界及政府部门的代表齐聚一堂，围绕集成电路创新发展、区域协同、产融对接展开深入研讨",
+          "summary": "第二届长三角产业创新发展大会12月20日在浙江绍兴启幕，主题为“芯动长三角·聚势向未来”，产业界、科技界、金融界及政府部门代表参会。大会围绕集成电路创新发展、区域协同与产融对接展开研讨，旨在搭建集成电路产业高质量发展的交流合作平台，推动产业链上下游协同。对非技术读者而言，这是一条观察长三角如何以区域协作方式推进芯片产业分工与资金对接的公开信号。",
+          "failureAnalysis": "该活动属于产业协同与产融对接的平台型会议，公开信息体现的是区域集成电路协作的推进方向。具体签约项目、投资金额与落地成果尚未在已知内容中披露，评估成效需等待后续公开材料。"
+        },
+        "en": {
+          "highlight": "Representatives from industry, science and technology, finance and government gathered to discuss integrated circuit innovation, regional coordination and industry-finance matchmaking.",
+          "summary": "The second Yangtze River Delta Industry Innovation Conference opened on December 20 in Shaoxing, Zhejiang, under the theme of integrated circuits, bringing together representatives from industry, research, finance and government. Discussions centered on integrated circuit innovation, regional coordination and industry-finance matchmaking, aiming to build a cooperation platform for high-quality development of the chip industry. For a non-technical reader, it is a public signal of how the Yangtze River Delta is organizing regional division of labor and funding for semiconductors.",
+          "failureAnalysis": "This is a platform-style conference for industrial coordination and industry-finance matchmaking, so the public information shows direction rather than results. Specific signed projects, investment amounts and outcomes are not disclosed in the known content and would need follow-up materials to assess.",
+          "title": "Second Yangtze River Delta Industry Innovation Conference Opens in Shaoxing, Focusing on Integrated Circuits"
+        }
+      }
+    },
+    {
+      "id": "news-de5c51b73d8c499290250f4f83d3286a",
       "category": "international",
-      "title": "At least 12 dead in Ecuador after catastrophic rains fuelled by El Niño",
-      "source": "The Guardian World",
-      "url": "https://www.theguardian.com/world/2026/dec/19/many-dead-ecuador-catastrophic-rains-el-nino",
-      "publishedAt": "2026-12-19T18:33:08.0000000+00:00",
+      "title": "Hezbollah supporters stream into Beirut for anti-government protest",
+      "source": "NPR World",
+      "url": "https://www.npr.org/2026/12/20/g-s1-160581/hezbollah-supporters-stream-into-beirut-anti-government-protest",
+      "publishedAt": "2026-12-20T13:41:34.0000000+00:00",
       "scoreLabel": "Official RSS source",
       "selectionReason": "International class: politics",
-      "highlight": "厄瓜多尔总统诺沃亚说，救援人员正在圣维森特搜寻幸存者，这座沿海城镇遭到特别强烈的厄尔尼诺所加剧的暴雨重创。",
-      "summary": "文章报道，厄瓜多尔沿海城镇圣维森特及其他地区遭遇持续暴雨和山洪，社区被毁，至少12人死亡，其中圣维森特周五至少有9人死亡，曼塔有3人死亡。文章值得关注，因为它呈现了厄尔尼诺背景下极端降雨对沿海社区的直接冲击和救援压力。",
-      "failureAnalysis": "关键启示是极端天气风险会在沿海社区集中放大，防灾资源应优先用于预警、疏散和救援。",
+      "highlight": "数千名黎巴嫩武装组织真主党支持者周日齐聚贝鲁特，举行数周来最大规模的反政府示威，双方权力斗争加剧。",
+      "summary": "报道称，数千名黎巴嫩武装组织真主党支持者周日在贝鲁特举行数周来最大规模的反政府示威，双方权力斗争正在加剧。该消息值得关注，因为它提供了黎巴嫩政治紧张局势升级的即时观察窗口。",
+      "failureAnalysis": "核心要点：抗议规模与权力斗争升级，是观察黎巴嫩政局走向的关键信号。",
       "summarySource": "deepseek",
-      "sourceExcerpt": "Coastal town of San Vicente and other regions hit by continuous downpours and flash flooding that have destroyed communities Rescuers are searching for survivors in San Vicente, a coastal town battered by heavy rains fuelled by a particularly powerful El Niño , Ecuador’s president, Daniel Noboa, has said. At least nine people died on Friday in San Vicente, in the western province of Manabí, after hours of continuous rainfall, overflowing streams and a flash flood that swept away several homes. Three also died in the nearby port city of Manta, also in Manabí.",
+      "sourceExcerpt": "Thousands of supporters of the Lebanese militant group Hezbollah on Sunday held their largest anti-government demonstrations in weeks in Beirut as a power struggle between the two sides intensifies.",
       "translations": {
         "zh": {
-          "title": "厄瓜多尔强降雨致至少12人死亡，厄尔尼诺加剧灾情",
-          "highlight": "厄瓜多尔总统诺沃亚说，救援人员正在圣维森特搜寻幸存者，这座沿海城镇遭到特别强烈的厄尔尼诺所加剧的暴雨重创。",
-          "summary": "文章报道，厄瓜多尔沿海城镇圣维森特及其他地区遭遇持续暴雨和山洪，社区被毁，至少12人死亡，其中圣维森特周五至少有9人死亡，曼塔有3人死亡。文章值得关注，因为它呈现了厄尔尼诺背景下极端降雨对沿海社区的直接冲击和救援压力。",
-          "failureAnalysis": "关键启示是极端天气风险会在沿海社区集中放大，防灾资源应优先用于预警、疏散和救援。"
+          "title": "真主党支持者涌入贝鲁特参加反政府抗议",
+          "highlight": "数千名黎巴嫩武装组织真主党支持者周日齐聚贝鲁特，举行数周来最大规模的反政府示威，双方权力斗争加剧。",
+          "summary": "报道称，数千名黎巴嫩武装组织真主党支持者周日在贝鲁特举行数周来最大规模的反政府示威，双方权力斗争正在加剧。该消息值得关注，因为它提供了黎巴嫩政治紧张局势升级的即时观察窗口。",
+          "failureAnalysis": "核心要点：抗议规模与权力斗争升级，是观察黎巴嫩政局走向的关键信号。"
         },
         "en": {
-          "highlight": "Rescuers are searching for survivors in San Vicente, a coastal town battered by heavy rains fuelled by a particularly powerful El Niño, Ecuador’s president, Daniel Noboa, has said.",
-          "summary": "The article reports that continuous downpours and flash flooding have destroyed communities in San Vicente and other parts of Ecuador, killing at least 12 people, including at least nine in San Vicente on Friday and three in Manta. It is worth reading because it shows the direct impact of extreme rainfall on coastal communities and the pressure on rescue efforts amid a particularly powerful El Niño.",
-          "failureAnalysis": "The key takeaway is that extreme-weather risk concentrates in coastal communities, so disaster resources should prioritize early warning, evacuation, and rescue.",
-          "title": "At least 12 dead in Ecuador after catastrophic rains fuelled by El Niño"
+          "highlight": "Thousands of supporters of the Lebanese militant group Hezbollah on Sunday held their largest anti-government demonstrations in weeks in Beirut as a power struggle between the two sides intensifies.",
+          "summary": "NPR World reports that thousands of Hezbollah supporters held their largest anti-government demonstrations in weeks in Beirut on Sunday, as a power struggle between the two sides intensifies. It is worth reading as a snapshot of rising political tension in Lebanon.",
+          "failureAnalysis": "Key takeaway: the scale of the protests and the intensifying power struggle are important signals for watching Lebanon's political situation.",
+          "title": "Hezbollah supporters stream into Beirut for anti-government protest"
         }
       }
     },
     {
-      "id": "news-e867d40a2c614d09b0a937d3f5c14395",
+      "id": "news-de0e6077e80f4c5e88ce6ecc9f46136c",
       "category": "international",
-      "title": "Trump tells South Korean president US troops will be pulled unless trade deficit reduced",
-      "source": "The Guardian World",
-      "url": "https://www.theguardian.com/world/2026/dec/19/trump-tells-south-korean-president-us-troops-will-be-pulled-unless-trade-deficit-reduced",
-      "publishedAt": "2026-12-19T01:17:07.0000000+00:00",
+      "title": "Thousands gather for Israel's biggest protest yet since Prime Minister Eisenkot took office",
+      "source": "NPR World",
+      "url": "https://www.npr.org/2026/12/20/nx-s1-6086718/israels-biggest-protest-eisenkot",
+      "publishedAt": "2026-12-20T06:27:11.0000000+00:00",
       "scoreLabel": "Official RSS source",
-      "selectionReason": "International class: finance",
-      "highlight": "特朗普警告韩国总统：除非首尔减少对美贸易逆差并承担更多费用，否则美国将撤出驻韩美军。",
-      "summary": "报道说，特朗普在海湖庄园会见韩国总统李在明时再次提出这一威胁，但表述更明确，并公开把撤出驻韩美军当作推动韩国减少对美贸易逆差的谈判手段；他还提到计划“明年某个时候”与朝鲜领导人金正恩会面。值得读在于，这显示美国把安全承诺与贸易、费用分担直接挂钩，驻军成为可交易筹码。",
-      "failureAnalysis": "关键看点：安全同盟承诺被公开当作贸易谈判杠杆，驻军规模与费用分担变成可议价变量；相关方需要评估这种不确定性带来的防务与经贸风险。",
+      "selectionReason": "International class: politics",
+      "highlight": "数千名反政府抗议者封锁主要公路并点燃篝火，这是以色列总理艾森科特本月上任以来最大规模集会。",
+      "summary": "文章报道，以色列数千名反政府抗议者周六晚封锁一条主要公路并点燃篝火，举行总理艾森科特本月上任以来规模最大的抗议；当局同时加强对针对阿拉伯公民的抗议暴力的警告。此事值得关注，因为它发生在新政府上任初期，并伴随族群安全风险。",
+      "failureAnalysis": "关键看点在于，新政府上任不足一个月就出现最大规模抗议，而抗议中针对阿拉伯公民的暴力风险也是当局的防范重点。",
       "summarySource": "deepseek",
-      "sourceExcerpt": "In his Mar-a-Lago meeting with Lee Jae Myung, the US president also said he planned to meet with North Korea’s Kim Jong-un ‘sometime next year’ Donald Trump warned South Korea’s president that he would pull American troops out of the country unless Seoul reduces the US trade deficit and takes more of the financial burden, as he also teased a future meeting with North Korean leader Kim Jong-un. During a meeting at his Mar-a-Lago estate with president Lee Jae Myung, Trump repeated a threat he has made since his first term , but was more explicit – offering public comments that appeared to use removing US troops as a negotiating tactic with South Korea in hopes of reducing a trade deficit.",
+      "sourceExcerpt": "Thousands of anti-government protesters in Israel blocked a major highway and lit bonfires on Saturday night in their largest rally yet since Prime Minister Gadi Eisenkot took office earlier this month, while authorities stepped up warnings against protest violence targeting Arab citizens.",
       "translations": {
         "zh": {
-          "title": "特朗普警告韩国总统：不减少贸易逆差就撤走驻韩美军",
-          "highlight": "特朗普警告韩国总统：除非首尔减少对美贸易逆差并承担更多费用，否则美国将撤出驻韩美军。",
-          "summary": "报道说，特朗普在海湖庄园会见韩国总统李在明时再次提出这一威胁，但表述更明确，并公开把撤出驻韩美军当作推动韩国减少对美贸易逆差的谈判手段；他还提到计划“明年某个时候”与朝鲜领导人金正恩会面。值得读在于，这显示美国把安全承诺与贸易、费用分担直接挂钩，驻军成为可交易筹码。",
-          "failureAnalysis": "关键看点：安全同盟承诺被公开当作贸易谈判杠杆，驻军规模与费用分担变成可议价变量；相关方需要评估这种不确定性带来的防务与经贸风险。"
+          "title": "以色列数千人举行艾森科特就任以来最大规模抗议",
+          "highlight": "数千名反政府抗议者封锁主要公路并点燃篝火，这是以色列总理艾森科特本月上任以来最大规模集会。",
+          "summary": "文章报道，以色列数千名反政府抗议者周六晚封锁一条主要公路并点燃篝火，举行总理艾森科特本月上任以来规模最大的抗议；当局同时加强对针对阿拉伯公民的抗议暴力的警告。此事值得关注，因为它发生在新政府上任初期，并伴随族群安全风险。",
+          "failureAnalysis": "关键看点在于，新政府上任不足一个月就出现最大规模抗议，而抗议中针对阿拉伯公民的暴力风险也是当局的防范重点。"
         },
         "en": {
-          "highlight": "Trump warned South Korea's president he would pull US troops unless Seoul reduces the US trade deficit and takes more financial burden.",
-          "summary": "The report says Trump repeated the threat during a Mar-a-Lago meeting with South Korean president Lee Jae Myung, but was more explicit, publicly using the removal of US troops as a negotiating tactic to push Seoul to cut the US trade deficit; he also teased a meeting with North Korea's Kim Jong-un 'sometime next year'. It is worth reading because it shows a security commitment being tied directly to trade and burden-sharing, making troop presence a bargaining chip.",
-          "failureAnalysis": "Key takeaway: a security alliance commitment is openly used as trade leverage, turning troop levels and cost-sharing into negotiable variables; stakeholders should weigh the defense and economic risks of that uncertainty.",
-          "title": "Trump warns South Korea's president: US troops will be pulled unless trade deficit is reduced"
+          "highlight": "Thousands of anti-government protesters blocked a major highway and lit bonfires, the largest rally since Prime Minister Gadi Eisenkot took office this month.",
+          "summary": "The article reports that thousands of anti-government protesters in Israel blocked a major highway and lit bonfires on Saturday night in the largest rally since Prime Minister Gadi Eisenkot took office earlier this month, while authorities stepped up warnings about protest violence targeting Arab citizens. It is worth reading because the rally comes early in the new government's term and is accompanied by ethnic security risks.",
+          "failureAnalysis": "The key takeaway is that the largest rally yet has emerged less than a month into the new government, with the risk of violence against Arab citizens a focus of official warnings.",
+          "title": "Thousands Hold Israel's Biggest Protest Yet Since Prime Minister Eisenkot Took Office"
         }
       }
     },
     {
-      "id": "life-99a48b58dc2542898bfa9004292e7936",
+      "id": "life-534099c6042b4d1e8ed92901642badeb",
       "category": "international",
-      "title": "Bertrand Russell on the Two Ingredients of Sanity in a Crazy World",
+      "title": "Roots and the Meaning of Life",
       "source": "The Marginalian",
-      "url": "https://www.themarginalian.org/2026/12/18/bertrand-russell-sanity/",
-      "publishedAt": "2026-12-18T17:27:28.0000000+00:00",
+      "url": "https://www.themarginalian.org/2026/12/19/roots/",
+      "publishedAt": "2026-12-19T12:43:27.0000000+00:00",
       "scoreLabel": "Life-skills RSS source",
-      "selectionReason": "Life-skills match score: 1",
-      "highlight": "詹姆斯·鲍德温写道：“据说他的时代比我们的更容易，但我对此表示怀疑——只要身处其中，没有哪个时代是轻松的。”",
-      "summary": "The Marginalian 这篇文章借鲍德温这句话切入，列举塞内加、开普勒、南丁格尔等人在战乱与崩坏中仍坚持思考与建设的例子，说明“世界要完了”的感觉从来不是今天独有的。随后文章转向伯特兰·罗素关于“在疯狂世界中保持清醒”的两种成分的论述。摘要没有直接点明这两种成分是什么，但仅凭历史视角本身就已具有阅读价值：它提醒人们，每个时代都有自己的难处，清醒是一种可训练的品质。",
-      "failureAnalysis": "关键启示：把眼前的动荡放回历史坐标里，焦虑并非这一代人的专利，真正稀缺的是在时代喧嚣中保持清醒的能力。由于所给内容只到引文和铺垫部分，罗素所说的“两种成分”需读原文才能确认。",
+      "selectionReason": "Life-skills match score: 3",
+      "highlight": "一旦我们把心灵沉入那具身体终将归返的冰冷黑暗的腐殖土，根便成为抵御绝望的咒语，成为对一切生者的祝圣。",
+      "summary": "这篇来自 The Marginalian 的随笔从我们脚下被忽视的根系写起：它们像分形与肺叶般铺展，为整个生物圈输送生命的血液。文章还指出，“根”（roots）与“radical”“race”同源于拉丁语 radix，即万物向外生发的原点，并提醒我们，向下凝视黑暗的泥土，反而能生出对抗绝望的力量。适合作为一则关于生命、谦卑与视角转换的短读。",
+      "failureAnalysis": "关键提醒：视角的转换本身就有力量——把注意力从“向上生长”移到看不见的地下支撑系统，常能带来对生命与工作的重新理解。这篇文章是人文随笔而非技术或商业案例，阅读价值在于心境与比喻，不必套用成败评估。",
       "summarySource": "deepseek",
-      "sourceExcerpt": "“It is said that his time was easier than ours,” James Baldwin wrote in his magnificent essay on Shakespeare, “but I doubt it — no time can be easy if one is living through it.” The world has always been ending. It was ending when the asteroid erased the dinosaurs so that the contours of us could begin. It was ending when Seneca was building his eternal cathedral of meaning while Rome was burning, ending when Kepler was discerning the laws of planetary motion while the Thirty Years’ War was raging about him, ending when Florence Nightingale was inventing hygiene… read article",
+      "sourceExcerpt": "They are so far out of sight for us, creatures of the upper world, that we don’t readily think of them. But as soon as we do, as soon as we plunge the mind into the cold dark humus to which the body will one day return, they become a spell against despair and a consecration of all that is alive. Beneath our feet, roots spread fractal and pulmonary, veining the biosphere with the bloodstream of life.",
       "translations": {
         "zh": {
-          "title": "罗素论乱世中的清醒：理智需要哪两种成分",
-          "highlight": "詹姆斯·鲍德温写道：“据说他的时代比我们的更容易，但我对此表示怀疑——只要身处其中，没有哪个时代是轻松的。”",
-          "summary": "The Marginalian 这篇文章借鲍德温这句话切入，列举塞内加、开普勒、南丁格尔等人在战乱与崩坏中仍坚持思考与建设的例子，说明“世界要完了”的感觉从来不是今天独有的。随后文章转向伯特兰·罗素关于“在疯狂世界中保持清醒”的两种成分的论述。摘要没有直接点明这两种成分是什么，但仅凭历史视角本身就已具有阅读价值：它提醒人们，每个时代都有自己的难处，清醒是一种可训练的品质。",
-          "failureAnalysis": "关键启示：把眼前的动荡放回历史坐标里，焦虑并非这一代人的专利，真正稀缺的是在时代喧嚣中保持清醒的能力。由于所给内容只到引文和铺垫部分，罗素所说的“两种成分”需读原文才能确认。"
+          "title": "根与生命的意义：泥土之下，是对绝望的咒语",
+          "highlight": "一旦我们把心灵沉入那具身体终将归返的冰冷黑暗的腐殖土，根便成为抵御绝望的咒语，成为对一切生者的祝圣。",
+          "summary": "这篇来自 The Marginalian 的随笔从我们脚下被忽视的根系写起：它们像分形与肺叶般铺展，为整个生物圈输送生命的血液。文章还指出，“根”（roots）与“radical”“race”同源于拉丁语 radix，即万物向外生发的原点，并提醒我们，向下凝视黑暗的泥土，反而能生出对抗绝望的力量。适合作为一则关于生命、谦卑与视角转换的短读。",
+          "failureAnalysis": "关键提醒：视角的转换本身就有力量——把注意力从“向上生长”移到看不见的地下支撑系统，常能带来对生命与工作的重新理解。这篇文章是人文随笔而非技术或商业案例，阅读价值在于心境与比喻，不必套用成败评估。"
         },
         "en": {
-          "highlight": "James Baldwin wrote: “It is said that his time was easier than ours, but I doubt it — no time can be easy if one is living through it.”",
-          "summary": "The Marginalian uses Baldwin's line to frame the piece, citing Seneca, Kepler, and Nightingale as people who kept thinking and building while their worlds seemed to collapse, showing that the feeling of an ending is not unique to our era. The article then turns to Bertrand Russell's account of the two ingredients of sanity in a crazy world. The excerpt does not name those two ingredients, yet the historical perspective alone is worth reading: every age has its own difficulty, and sanity is a trainable quality.",
-          "failureAnalysis": "Key takeaway: placing today's turmoil in historical context shows that anxiety is not unique to this generation; what is rare is the ability to stay clear-headed amid the noise. Because the excerpt stops at the framing, Russell's two ingredients would require reading the full piece.",
-          "title": "Russell on Sanity in a Crazy World: The Two Ingredients of a Clear Mind"
+          "highlight": "As soon as we plunge the mind into the cold dark humus to which the body will one day return, roots become a spell against despair and a consecration of all that is alive.",
+          "summary": "This Marginalian essay begins with the roots we rarely notice beneath our feet: fractal, pulmonary networks that vein the biosphere with the bloodstream of life. It notes that the word shares its Latin origin, radix, with 'radical' and 'race' — the origin point from which all things grow — and suggests that looking down into the dark humus can itself become a quiet antidote to despair. Worth reading as a short, perspective-shifting meditation on life and humility.",
+          "failureAnalysis": "Key takeaway: shifting attention from visible growth to the invisible underground support system is itself a source of strength and clarity. This is a literary essay rather than a technical or business case, so read it for metaphor and mindset rather than for measurable outcomes.",
+          "title": "Roots and the Meaning of Life: What Lies Beneath as a Spell Against Despair"
         }
       }
     },
     {
-      "id": "life-1050109136e8463ea606f8734f6f08df",
+      "id": "life-ee5f73ac2f224ce590353c332e1e748c",
       "category": "international",
-      "title": "The popular idea of ‘masked’ autism and ADHD doesn’t add up",
-      "source": "Psyche",
-      "url": "https://psyche.co/ideas/the-popular-idea-of-masked-autism-and-adhd-doesnt-add-up",
-      "publishedAt": "2026-12-17T11:00:00.0000000+00:00",
+      "title": "Do forests feel?",
+      "source": "Aeon",
+      "url": "https://aeon.co/videos/why-scientists-are-asking-a-once-taboo-question-are-plants-conscious",
+      "publishedAt": "2026-12-14T11:01:00.0000000+00:00",
       "scoreLabel": "Life-skills RSS source",
       "selectionReason": "Life-skills match score: 1",
-      "highlight": "当几乎任何行为都能被解读为隐藏症状时，诊断就失去了意义，人们也可能被贴错标签。",
-      "summary": "针对当下流行的“伪装”自闭症与ADHD的说法，Ben Lovett 在 Psyche 撰文质疑其逻辑：如果几乎所有行为都能被解释成隐藏症状，诊断的边界就被无限扩张。文章提醒读者，诊断一旦失去可证伪的判断标准，就可能造成误判。对于非专业读者，这是一篇有助于警惕“过度解读行为”的健康素养文章。",
-      "failureAnalysis": "核心要点在于：没有边界的概念会让诊断失去意义，把普通行为解释成“隐藏症状”反而可能给不该被贴标签的人贴上标签。",
+      "highlight": "从家族网络到年岁的智慧，植物智能研究正在检验西方科学的边界。",
+      "summary": "Aeon 视频讨论了一个曾经被视为禁忌的问题：植物是否具有意识。内容从家族网络延伸到年岁的智慧，说明植物智能研究正在挑战西方科学的边界。值得读的原因在于，它把科学提问的边界本身变成了讨论对象。",
+      "failureAnalysis": "关键看点在于，科学界正在重新审视哪些问题可以被提出、哪些前提被默认接受；这比给植物简单贴标签更重要。",
       "summarySource": "deepseek",
-      "sourceExcerpt": "When almost any behaviour can be read as a hidden symptom, diagnosis loses its meaning and people can get mislabelled - by Ben Lovett Read on Psyche",
+      "sourceExcerpt": "From family networks to the wisdom of age, the study of plant intelligence is now testing the limits of Western science - by Aeon Video Watch on Aeon",
       "translations": {
         "zh": {
-          "title": "“伪装”自闭症与ADHD的流行说法站不住脚",
-          "highlight": "当几乎任何行为都能被解读为隐藏症状时，诊断就失去了意义，人们也可能被贴错标签。",
-          "summary": "针对当下流行的“伪装”自闭症与ADHD的说法，Ben Lovett 在 Psyche 撰文质疑其逻辑：如果几乎所有行为都能被解释成隐藏症状，诊断的边界就被无限扩张。文章提醒读者，诊断一旦失去可证伪的判断标准，就可能造成误判。对于非专业读者，这是一篇有助于警惕“过度解读行为”的健康素养文章。",
-          "failureAnalysis": "核心要点在于：没有边界的概念会让诊断失去意义，把普通行为解释成“隐藏症状”反而可能给不该被贴标签的人贴上标签。"
+          "title": "森林会感知吗？",
+          "highlight": "从家族网络到年岁的智慧，植物智能研究正在检验西方科学的边界。",
+          "summary": "Aeon 视频讨论了一个曾经被视为禁忌的问题：植物是否具有意识。内容从家族网络延伸到年岁的智慧，说明植物智能研究正在挑战西方科学的边界。值得读的原因在于，它把科学提问的边界本身变成了讨论对象。",
+          "failureAnalysis": "关键看点在于，科学界正在重新审视哪些问题可以被提出、哪些前提被默认接受；这比给植物简单贴标签更重要。"
         },
         "en": {
-          "highlight": "When almost any behaviour can be read as a hidden symptom, diagnosis loses its meaning and people can get mislabelled.",
-          "summary": "In Psyche, Ben Lovett questions the widely circulated notion of 'masked' autism and ADHD: if nearly any behaviour can be explained as a hidden symptom, the diagnostic boundary expands without limit. The piece warns that losing a falsifiable standard can result in mislabelling. It is a useful read for non-specialists who want to be wary of over-interpreting behaviour.",
-          "failureAnalysis": "The key takeaway: a concept without boundaries forfeits its diagnostic meaning, and reading ordinary behaviour as a 'hidden symptom' can end up labelling people who should not be labelled.",
-          "title": "The popular idea of 'masked' autism and ADHD doesn't add up"
+          "highlight": "From family networks to the wisdom of age, the study of plant intelligence is now testing the limits of Western science.",
+          "summary": "This Aeon video examines a once-taboo question: whether plants are conscious. From family networks to the wisdom of age, the study of plant intelligence is testing the limits of Western science. It is worth reading because it turns the boundaries of scientific questioning into the subject of discussion.",
+          "failureAnalysis": "The key point is that science is re-examining which questions can be asked and which premises are taken for granted, which matters more than simply labeling plants.",
+          "title": "Do Forests Feel?"
         }
       }
     },
     {
-      "id": "ai-github-1385896447",
+      "id": "paper-2612.21597",
+      "category": "paper",
+      "title": "Low-Rank Recurrent Spiking Encoder for Implantable Speech Brain-Computer Interfaces",
+      "source": "arXiv",
+      "url": "https://arxiv.org/pdf/2612.21597v1.pdf",
+      "abstractUrl": "https://arxiv.org/abs/2612.21597",
+      "publishedAt": "2026-12-14T06:40:34.0000000Z",
+      "scoreLabel": "Quality 28/100 + topic fit 30/30",
+      "recommendationScore": 83,
+      "selectionReason": "Open full-text paper; topic brain_computer_interface; quality signal passed; application scenario is clear.",
+      "paperTopic": "brain_computer_interface",
+      "qualityScore": 28,
+      "readabilityStatus": "open",
+      "paperCard": {
+        "problem": "解决的问题：这篇论文试图把 brain_computer_interface 方向的研究推进到更可用的场景。",
+        "method": "解决方式：基于完整可读内容，概括它用什么模型、材料或系统流程解决问题。",
+        "difference": "不同之处：重点看它是否比旧方法更稳定、更便宜、更准确或更容易部署。",
+        "innovation": "创新点：把技术改进和真实应用目标连接起来，而不是只停留在理论指标。",
+        "implementation": "具体实现：先看输入数据，再看核心模型或装置，最后看实验验证结果。",
+        "applications": "应用途径：优先关注医疗辅助、工业系统、智能硬件、能源设备等可落地方向。",
+        "technicalTerms": [
+          "SNN：模仿神经脉冲时序的神经网络。"
+        ],
+        "whySelected": "Open full-text paper; topic brain_computer_interface; quality signal passed; application scenario is clear."
+      },
+      "highlight": "该论文提出面向植入式语音脑机接口的低秩循环脉冲编码器，作者来自高丽大学人工智能系。",
+      "summary": "这是一篇arXiv论文，题为《面向植入式语音脑机接口的低秩循环脉冲编码器》。署名作者来自韩国高丽大学人工智能系，研究指向以低秩循环脉冲编码结构处理语音脑机接口信号。标题中的“植入式”与“低秩”暗示其关注低功耗、参数受限场景下的编码设计。",
+      "failureAnalysis": "所给源文本仅含标题、作者与单位信息，未提供数据集、评价指标或植入设备验证结果，因此无法判断其性能与临床可行性。",
+      "summarySource": "deepseek",
+      "sourceExcerpt": "Low-Rank Recurrent Spiking Encoder for Implantable Speech Brain-Computer Interfaces Eunyeong Ko Dept. of Artificial Intelligence Korea University Seoul, Republic of Korea eunyeong ko@korea.ac.kr Ha-Na Jo Dept. of Artificial Intelligence Korea University Seoul, Republic of Korea hn jo@korea.ac.kr Seung-Han Kim Dept.",
+      "translations": {
+        "zh": {
+          "title": "面向植入式语音脑机接口的低秩循环脉冲编码器",
+          "highlight": "该论文提出面向植入式语音脑机接口的低秩循环脉冲编码器，作者来自高丽大学人工智能系。",
+          "summary": "这是一篇arXiv论文，题为《面向植入式语音脑机接口的低秩循环脉冲编码器》。署名作者来自韩国高丽大学人工智能系，研究指向以低秩循环脉冲编码结构处理语音脑机接口信号。标题中的“植入式”与“低秩”暗示其关注低功耗、参数受限场景下的编码设计。",
+          "failureAnalysis": "所给源文本仅含标题、作者与单位信息，未提供数据集、评价指标或植入设备验证结果，因此无法判断其性能与临床可行性。",
+          "paperCard": {
+            "problem": "解决的问题：这篇论文试图把 brain_computer_interface 方向的研究推进到更可用的场景。",
+            "method": "解决方式：基于完整可读内容，概括它用什么模型、材料或系统流程解决问题。",
+            "difference": "不同之处：重点看它是否比旧方法更稳定、更便宜、更准确或更容易部署。",
+            "innovation": "创新点：把技术改进和真实应用目标连接起来，而不是只停留在理论指标。",
+            "implementation": "具体实现：先看输入数据，再看核心模型或装置，最后看实验验证结果。",
+            "applications": "应用途径：优先关注医疗辅助、工业系统、智能硬件、能源设备等可落地方向。",
+            "technicalTerms": [
+              "SNN：模仿神经脉冲时序的神经网络。"
+            ],
+            "whySelected": "Open full-text paper; topic brain_computer_interface; quality signal passed; application scenario is clear."
+          }
+        },
+        "en": {
+          "title": "Low-Rank Recurrent Spiking Encoder for Implantable Speech Brain-Computer Interfaces",
+          "highlight": "The paper proposes a low-rank recurrent spiking encoder for implantable speech brain-computer interfaces, authored by researchers at Korea University.",
+          "summary": "This arXiv paper is titled Low-Rank Recurrent Spiking Encoder for Implantable Speech Brain-Computer Interfaces. Its authors are affiliated with the Department of Artificial Intelligence at Korea University in Seoul. The title points to a low-rank, recurrent spiking encoding design for implantable speech decoding.",
+          "failureAnalysis": "The supplied source contains only the title, authors, and affiliations, with no datasets, metrics, or implant hardware validation, so its performance and clinical feasibility cannot be assessed.",
+          "paperCard": {
+            "problem": "Problem: use the paper card to identify the practical problem before judging the technique.",
+            "method": "Method: read the model, material, device, or system workflow as the proposed solution.",
+            "difference": "Difference: compare whether it is more stable, cheaper, more accurate, or easier to deploy than older methods.",
+            "innovation": "Innovation: focus on the link between the technical change and a real application goal.",
+            "implementation": "Implementation: check the input data, core model or device, and validation results.",
+            "applications": "Applications: look for realistic use in healthcare, industrial systems, smart hardware, or energy devices.",
+            "technicalTerms": [
+              "SNN：模仿神经脉冲时序的神经网络。"
+            ],
+            "whySelected": "Open full-text paper; topic brain_computer_interface; quality signal passed; application scenario is clear."
+          }
+        }
+      }
+    },
+    {
+      "id": "ai-github-1497050842",
       "category": "ai",
-      "title": "Ebony-Vinyl/dsh-our-free-model",
+      "title": "walidboulanouar/freefall",
       "source": "GitHub Search",
-      "url": "https://github.com/Ebony-Vinyl/dsh-our-free-model",
+      "url": "https://github.com/walidboulanouar/freefall",
       "abstractUrl": null,
-      "publishedAt": "2026-09-24T16:17:19.0000000Z",
-      "scoreLabel": "GitHub 99932 stars",
+      "publishedAt": "2026-12-15T00:03:35.0000000Z",
+      "scoreLabel": "GitHub 35777 stars",
       "aiArticleType": "application_innovation",
       "evidenceAnchors": [
         {
@@ -236,60 +306,24 @@
       "hasPrimaryAnchor": true,
       "requiresRiskAnalysis": true,
       "selectionReason": "AI source passed freshness and evidence-chain gate: GitHub + Community signal",
-      "summary": "该开源仓库描述了一个本地 AI 路由网关，能复用各家客户端登录态，为本地 Agent 统一接入 170 多家模型的额度，并提供多账号路由、签到、余额与请求报表、长期记忆，以及本地对话、TTS、生图、视频模型的一键部署。仓库标称近 10 万星且有近期公开活动，但它之所以值得关注，是因为它反映了开发者对“免费且不限量的模型额度”的真实需求；不过这条采用路径在授权和安全方面存在明显风险。",
-      "failureAnalysis": "核心卖点“完全免费不限量”高度依赖复用各家客户端登录态和多账号签到，这通常不符模型服务的条款，账号可能被限流或封禁，额度来源随时中断，因此项目无法被当作稳定基础设施来规划。本地网关统一保管多账号凭证并集中转发流量，一旦泄露或被滥用，安全风险远高于省下的费用；企业场景还涉及合规审计难题。另外，仓库只提供自述描述，标称近 10 万星却缺少关键技术细节佐证，存在被当作引流或“薅额度”包装的可能，需要先验证代码质量、维护活跃度和实际可选模型的清单，再判断能否用于真实生产。",
-      "aiSelectionScore": 99932,
-      "highlight": "安装即可免费使用 kimi k3.1pro、deepseek v4.1 flash 等前沿模型，号称完全免费不限量。",
+      "summary": "该仓库自称是 OpenAI Skydive 的头号开源替代品，提供 macOS 语音与屏幕智能体，并声称可配合任意模型使用；目前有 35777 星且近期仍有公开活动。它值得关注，因为项目把语音交互、屏幕理解与模型无关接入整合进一个开源桌面智能体，可用于观察这类产品的实际形态与部署门槛。",
+      "failureAnalysis": "项目仅支持 macOS，用户覆盖天然受限；语音与屏幕代理通常需要辅助功能、录屏等系统权限，安装与信任成本不低。支持任意模型意味着延迟、成本与效果高度依赖用户所选模型，统一调度与可靠性验证并不轻松；屏幕数据还会带来隐私与合规压力。高星数更多反映话题热度，能否形成可持续维护和被企业采用，仍需真实场景验证。",
+      "aiSelectionScore": 35777,
+      "highlight": "对标 OpenAI Skydive 的头号开源替代品：一款 macOS 语音加屏幕智能体，可搭配任意模型。",
       "summarySource": "deepseek",
-      "sourceExcerpt": "GitHub repository with 99932 stars and recent public activity. Description: 无需其它操作，安装即可免费使用kimi k3.1pro，deepseek v4.1 flash等前沿模型，完全免费不限量，本地 AI 路由网关 + Agent 客户端接管：复用各家客户端登录态，一键为你设备本地的agent接入 170+ 家模型额度，统一 OpenAI / Anthropic / 接口，多账号路由、签到、余额与请求报表统一管理，长期记忆，智能决策模型选择，支持一键在你的设备上选择并部署开源本地对话/TTS/生图/视频模型，多种主流推理引擎自由选择",
+      "sourceExcerpt": "GitHub repository with 35777 stars and recent public activity. Description: The #1 open-source alternative to OpenAI Skydive. Voice + screen agent for macOS that works with any model.",
       "translations": {
         "zh": {
-          "title": "本地 AI 路由网关：复用客户端登录态接入 170+ 家模型额度",
-          "highlight": "安装即可免费使用 kimi k3.1pro、deepseek v4.1 flash 等前沿模型，号称完全免费不限量。",
-          "summary": "该开源仓库描述了一个本地 AI 路由网关，能复用各家客户端登录态，为本地 Agent 统一接入 170 多家模型的额度，并提供多账号路由、签到、余额与请求报表、长期记忆，以及本地对话、TTS、生图、视频模型的一键部署。仓库标称近 10 万星且有近期公开活动，但它之所以值得关注，是因为它反映了开发者对“免费且不限量的模型额度”的真实需求；不过这条采用路径在授权和安全方面存在明显风险。",
-          "failureAnalysis": "核心卖点“完全免费不限量”高度依赖复用各家客户端登录态和多账号签到，这通常不符模型服务的条款，账号可能被限流或封禁，额度来源随时中断，因此项目无法被当作稳定基础设施来规划。本地网关统一保管多账号凭证并集中转发流量，一旦泄露或被滥用，安全风险远高于省下的费用；企业场景还涉及合规审计难题。另外，仓库只提供自述描述，标称近 10 万星却缺少关键技术细节佐证，存在被当作引流或“薅额度”包装的可能，需要先验证代码质量、维护活跃度和实际可选模型的清单，再判断能否用于真实生产。"
+          "title": "freefall：可搭配任意模型的 macOS 语音与屏幕开源智能体",
+          "highlight": "对标 OpenAI Skydive 的头号开源替代品：一款 macOS 语音加屏幕智能体，可搭配任意模型。",
+          "summary": "该仓库自称是 OpenAI Skydive 的头号开源替代品，提供 macOS 语音与屏幕智能体，并声称可配合任意模型使用；目前有 35777 星且近期仍有公开活动。它值得关注，因为项目把语音交互、屏幕理解与模型无关接入整合进一个开源桌面智能体，可用于观察这类产品的实际形态与部署门槛。",
+          "failureAnalysis": "项目仅支持 macOS，用户覆盖天然受限；语音与屏幕代理通常需要辅助功能、录屏等系统权限，安装与信任成本不低。支持任意模型意味着延迟、成本与效果高度依赖用户所选模型，统一调度与可靠性验证并不轻松；屏幕数据还会带来隐私与合规压力。高星数更多反映话题热度，能否形成可持续维护和被企业采用，仍需真实场景验证。"
         },
         "en": {
-          "highlight": "It claims one install gives unlimited free access to frontier models such as kimi k3.1pro and deepseek v4.1 flash.",
-          "summary": "This repository describes a local AI routing gateway that reuses existing client logins to give a local agent access to quotas across 170-plus model providers, adding multi-account routing, check-ins, balance and request dashboards, long-term memory, and one-click deployment of local chat, TTS, image and video models. It is worth reading because it reflects real developer demand for free, unmetered model capacity, but the path it proposes carries clear authorization and security risks.",
-          "failureAnalysis": "The unlimited-free promise depends on reusing client login sessions and farming multiple accounts, which typically violates provider terms and can be throttled or banned at any time. A local gateway holding many credentials also concentrates security and compliance risk, and the roughly 100k star count comes with little technical detail, so code quality and real model coverage need verification before any reliance.",
-          "title": "Local AI routing gateway reusing client login sessions to tap 170+ models"
-        }
-      }
-    },
-    {
-      "id": "ai-feed-bf62ceb446f343dbaed221eb74c3a92e",
-      "category": "ai",
-      "title": "Anthropic’s guardrails against open science will rapidly increase AI risk",
-      "source": "Interconnects",
-      "url": "https://www.interconnects.ai/p/anthropics-guardrails-against-open",
-      "abstractUrl": null,
-      "publishedAt": "2026-12-19T14:24:43.0000000Z",
-      "scoreLabel": "Curated engineering feed",
-      "aiArticleType": "concept_explanation",
-      "evidenceAnchors": [],
-      "evidenceLabel": "No clear evidence",
-      "hasPrimaryAnchor": false,
-      "requiresRiskAnalysis": false,
-      "selectionReason": "AI source passed freshness and evidence-chain gate: No clear evidence",
-      "summary": "文章以直接致信Anthropic的口吻提出质疑：知识集中在少数机构手中并不天然更安全，安全治理也无法由单一机构独自完成。文章主张，针对开放科学的护栏将迅速加剧AI风险，这值得关注，因为它触及AI安全治理中开放与管控的边界。",
-      "failureAnalysis": "关键结论在于：安全不是某一家机构能单独解决的问题，把知识集中掌控并不等于更安全。",
-      "aiSelectionScore": 100,
-      "highlight": "亲爱的Anthropic：知识掌握在你们手中，并不比掌握在我们手中更安全；安全不是你们能独自解决的问题。",
-      "summarySource": "deepseek",
-      "sourceExcerpt": "Dear Anthropic: Knowledge in your hands isn’t safer than knowledge in ours. Safety is a problem you cannot solve on your own.",
-      "translations": {
-        "zh": {
-          "title": "Anthropic针对开放科学的护栏将迅速加剧AI风险",
-          "highlight": "亲爱的Anthropic：知识掌握在你们手中，并不比掌握在我们手中更安全；安全不是你们能独自解决的问题。",
-          "summary": "文章以直接致信Anthropic的口吻提出质疑：知识集中在少数机构手中并不天然更安全，安全治理也无法由单一机构独自完成。文章主张，针对开放科学的护栏将迅速加剧AI风险，这值得关注，因为它触及AI安全治理中开放与管控的边界。",
-          "failureAnalysis": "关键结论在于：安全不是某一家机构能单独解决的问题，把知识集中掌控并不等于更安全。"
-        },
-        "en": {
-          "highlight": "Dear Anthropic: Knowledge in your hands isn’t safer than knowledge in ours. Safety is a problem you cannot solve on your own.",
-          "summary": "The article challenges Anthropic directly: knowledge held by a few institutions is not inherently safer, and safety governance cannot be solved by one organization alone. It argues that guardrails against open science will rapidly increase AI risk, making it worth reading as a question about the boundary between openness and control in AI safety governance.",
-          "failureAnalysis": "The key takeaway is that safety cannot be solved by any single institution, and concentrating knowledge does not by itself make it safer.",
-          "title": "Anthropic’s guardrails against open science will rapidly increase AI risk"
+          "highlight": "The #1 open-source alternative to OpenAI Skydive: a voice and screen agent for macOS that works with any model.",
+          "summary": "The repository bills itself as the #1 open-source alternative to OpenAI Skydive, offering a macOS voice-and-screen agent that claims to work with any model; it has 35,777 stars and recent public activity. It is worth reading for a view of how voice interaction, screen understanding, and model-agnostic access are packaged into one open-source desktop agent, and of the deployment friction involved.",
+          "failureAnalysis": "macOS-only support, system permission requirements for voice and screen access, and model-dependent latency, cost, and quality limit adoption. Screen data also raises privacy and compliance concerns, and high star counts may reflect hype rather than validated business demand.",
+          "title": "freefall: an open-source macOS voice-and-screen agent that works with any model"
         }
       }
     }
