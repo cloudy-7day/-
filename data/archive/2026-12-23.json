@@ -1,0 +1,322 @@
+{
+  "issueDate": "2026-12-23",
+  "updateStatus": "complete",
+  "contentFingerprint": "5109fe5339897e826ebba42c695e4b3a9dd630c7bad142db82daaf0de0bf61ad",
+  "notes": [
+    "Real news view counts are usually not public; this version uses open RSS sources and avoids paywalled links.",
+    "Add comma-separated RSS URLs to NEWS_FEED_URLS in .env.local to include TLDR-style newsletters or other readable feeds.",
+    "AI items must pass freshness and evidence-chain gates; application items need at least two anchors with one primary anchor.",
+    "First-read summaries and AI application risk analysis use DeepSeek only, not GPT; traceable source extracts are used when DeepSeek is unavailable."
+  ],
+  "articles": [
+    {
+      "id": "news-a53a41a81a8e439cbc2ad773f68b88bc",
+      "category": "domestic",
+      "title": "一“码”一“单”见证金融高水平开放步伐加快",
+      "source": "中国新闻网财经",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-23/10753836.shtml",
+      "publishedAt": "2026-12-23T15:32:58.0000000+00:00",
+      "scoreLabel": "Official RSS source",
+      "selectionReason": "Domestic priority: 5",
+      "highlight": "外籍人士来华扫码支付体验改善，首家中资新能源车险落地欧洲，一“码”一“单”，金融高水平开放步伐加快。",
+      "summary": "文章提到中央经济工作会议提出，在百年变局下推进高水平对外开放、稳步推进人民币国际化。并用两个具体现象作为例子：一是外籍人士来华扫码支付体验的改善，二是首家中资新能源车险落地欧洲，用以说明金融高水平开放正在提速。值得读之处在于：文章把宏观政策提法对应到普通人能感知、企业能落地的具体场景上，便于判断开放进展的真实程度。",
+      "failureAnalysis": "关键提示：判断金融开放水平时，可优先观察能验证的具体场景，如跨境支付是否便利、金融产品是否真正落地；政策表述只是其中一方面。本文并未提及具体数据或时间表，仍需以后续官方披露为准。",
+      "summarySource": "deepseek",
+      "sourceExcerpt": "央视网消息：中央经济工作会议提出，推进百年变局下高水平对外开放，稳步推进人民币国际化。外籍人士来华扫码支付体验改善，首家中资新能源车险落地欧洲，一“码”一“单”，金融高水平开放步伐加快。",
+      "translations": {
+        "zh": {
+          "title": "一“码”一“单”见证金融高水平开放步伐加快",
+          "highlight": "外籍人士来华扫码支付体验改善，首家中资新能源车险落地欧洲，一“码”一“单”，金融高水平开放步伐加快。",
+          "summary": "文章提到中央经济工作会议提出，在百年变局下推进高水平对外开放、稳步推进人民币国际化。并用两个具体现象作为例子：一是外籍人士来华扫码支付体验的改善，二是首家中资新能源车险落地欧洲，用以说明金融高水平开放正在提速。值得读之处在于：文章把宏观政策提法对应到普通人能感知、企业能落地的具体场景上，便于判断开放进展的真实程度。",
+          "failureAnalysis": "关键提示：判断金融开放水平时，可优先观察能验证的具体场景，如跨境支付是否便利、金融产品是否真正落地；政策表述只是其中一方面。本文并未提及具体数据或时间表，仍需以后续官方披露为准。"
+        },
+        "en": {
+          "highlight": "Foreign visitors' mobile payment experience in China has improved, and the first Chinese-funded new energy vehicle insurance landed in Europe; one “code” and one “policy” show financial opening-up is accelerating.",
+          "summary": "The article notes that the Central Economic Work Conference called for advancing high-level opening-up amid century-spanning changes and steadily promoting RMB internationalization. It illustrates the trend with two concrete examples: better QR-code payment experiences for foreign visitors to China, and the first Chinese-funded new energy vehicle insurance product launching in Europe. It is worth reading because it maps broad policy language onto tangible scenarios that ordinary people and companies can actually feel and use.",
+          "failureAnalysis": "Key takeaway: to gauge financial opening-up, watch verifiable scenarios such as cross-border payment convenience and whether products truly launch, rather than policy phrasing alone. The item cites no specific figures or timetable, so official follow-up disclosures are still needed.",
+          "title": "One “Code” and One “Policy” Showcase the Accelerating Pace of High-Level Financial Opening-Up"
+        }
+      }
+    },
+    {
+      "id": "news-0f36f265988b4ae189b58a8feebab855",
+      "category": "domestic",
+      "title": "三亚加速布局黄金产业链 打造国际化高端化珠宝产业高地",
+      "source": "中国新闻网财经",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-23/10753807.shtml",
+      "publishedAt": "2026-12-23T14:14:21.0000000+00:00",
+      "scoreLabel": "Official RSS source",
+      "selectionReason": "Domestic priority: 5",
+      "highlight": "三亚市黄金产业发展研讨会23日举行，其间三亚市人民政府与中国黄金协会等分别签署战略合作协议，覆盖产业协同、项目落地、综合金融服务等领域。",
+      "summary": "三亚市黄金产业发展研讨会于12月23日举行，会上三亚市人民政府与中国黄金协会、三亚金谷园开发建设有限公司与周大生珠宝（海南）有限公司、紫金国际控股有限公司与民生银行海口分行分别签署战略合作协议，覆盖产业协同、项目落地、综合金融服务等领域。报道呈现三亚正加速布局黄金产业链，并朝着国际化、高端化珠宝产业高地方向推进，值得关注其产业链招商与金融配套的组合方式。",
+      "failureAnalysis": "这条新闻的关键信息是签约主体与覆盖领域，并未披露协议金额或项目时间表。判断其实际成效还需观察后续项目落地与金融服务的推进情况。",
+      "summarySource": "deepseek",
+      "sourceExcerpt": "中新网三亚12月23日电 (张月和)三亚市黄金产业发展研讨会23日举行。其间，三亚市人民政府与中国黄金协会、三亚金谷园开发建设有限公司与周大生珠宝(海南)有限公司、紫金国际控股有限公司与民生银行海口分行分别签署战略合作协议，覆盖产业协同、项目落地、综合金融服务等领域。",
+      "translations": {
+        "zh": {
+          "title": "三亚加速布局黄金产业链 打造国际化高端化珠宝产业高地",
+          "highlight": "三亚市黄金产业发展研讨会23日举行，其间三亚市人民政府与中国黄金协会等分别签署战略合作协议，覆盖产业协同、项目落地、综合金融服务等领域。",
+          "summary": "三亚市黄金产业发展研讨会于12月23日举行，会上三亚市人民政府与中国黄金协会、三亚金谷园开发建设有限公司与周大生珠宝（海南）有限公司、紫金国际控股有限公司与民生银行海口分行分别签署战略合作协议，覆盖产业协同、项目落地、综合金融服务等领域。报道呈现三亚正加速布局黄金产业链，并朝着国际化、高端化珠宝产业高地方向推进，值得关注其产业链招商与金融配套的组合方式。",
+          "failureAnalysis": "这条新闻的关键信息是签约主体与覆盖领域，并未披露协议金额或项目时间表。判断其实际成效还需观察后续项目落地与金融服务的推进情况。"
+        },
+        "en": {
+          "highlight": "At the Dec 23 Sanya gold industry symposium, the city government, the China Gold Association and others signed strategic cooperation agreements on industry coordination, projects and financial services.",
+          "summary": "The Sanya gold industry development symposium was held on December 23, where the Sanya municipal government signed a strategic cooperation agreement with the China Gold Association, Sanya Jingu Yuan Development and Construction Co. with Chow Tai Seng Jewelry (Hainan), and Zijin International Holdings with Minsheng Bank Haikou Branch, covering industry coordination, project implementation and integrated financial services. The report shows Sanya is accelerating its gold industry chain layout toward an international, high-end jewelry industry hub, and it is worth watching how industrial-chain investment promotion is paired with financial support.",
+          "failureAnalysis": "The key information is who signed and in which areas, with no agreement amounts or project timelines disclosed. Judging real results requires watching how the projects and financial services actually proceed.",
+          "title": "Sanya Accelerates Gold Industry Chain Layout, Aiming to Build an International, High-End Jewelry Industry Hub"
+        }
+      }
+    },
+    {
+      "id": "news-b3e0baa3ff8842f389b04df463f0a98f",
+      "category": "domestic",
+      "title": "山西新绛化工厂爆炸 目前已救出9人",
+      "source": "中国新闻网社会",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-24/10753849.shtml",
+      "publishedAt": "2026-12-23T18:00:01.0000000+00:00",
+      "scoreLabel": "Official RSS source",
+      "selectionReason": "Domestic priority: 4",
+      "highlight": "记者从山西省运城市新绛县相关部门了解到，德鑫化工有限公司发生爆炸，工厂当班15人，目前已救出9人。",
+      "summary": "据中国新闻网社会频道报道，山西运城市新绛县德鑫化工有限公司发生爆炸，事发时工厂当班15人，目前已救出9人，救援仍在紧张进行。报道援引当地相关部门信息，呈现了事故救援的阶段性进展。现有内容未涉及事故原因、伤亡总数或环境影响，相关情况仍需等待权威通报。",
+      "failureAnalysis": "目前可核实的信息是当班15人、已救出9人且救援持续进行；事故原因与最终伤亡等关键信息尚未披露，不宜据此推断。",
+      "summarySource": "deepseek",
+      "sourceExcerpt": "记者从山西省运城市新绛县相关部门了解到，德鑫化工有限公司发生爆炸，工厂当班15人，目前已救出9人。救援正在紧张进行。",
+      "translations": {
+        "zh": {
+          "title": "山西新绛德鑫化工发生爆炸 已救出9人",
+          "highlight": "记者从山西省运城市新绛县相关部门了解到，德鑫化工有限公司发生爆炸，工厂当班15人，目前已救出9人。",
+          "summary": "据中国新闻网社会频道报道，山西运城市新绛县德鑫化工有限公司发生爆炸，事发时工厂当班15人，目前已救出9人，救援仍在紧张进行。报道援引当地相关部门信息，呈现了事故救援的阶段性进展。现有内容未涉及事故原因、伤亡总数或环境影响，相关情况仍需等待权威通报。",
+          "failureAnalysis": "目前可核实的信息是当班15人、已救出9人且救援持续进行；事故原因与最终伤亡等关键信息尚未披露，不宜据此推断。"
+        },
+        "en": {
+          "highlight": "Authorities in Xinjiang County, Yuncheng, Shanxi, said an explosion occurred at Dexin Chemical Co.; 15 workers were on duty and 9 have been rescued.",
+          "summary": "China News Service's society channel reports that an explosion occurred at Dexin Chemical Co. in Xinjiang County, Yuncheng, Shanxi, with 15 workers on duty and 9 rescued so far as rescue efforts continue. The report cites local authorities and provides a snapshot of the ongoing emergency response. It does not cover the cause, total casualties, or environmental impact, which await authoritative updates.",
+          "failureAnalysis": "The verifiable facts are that 15 workers were on duty and 9 have been rescued while rescue continues; the cause and final casualties have not been disclosed, so speculation is unwarranted.",
+          "title": "Explosion at Dexin Chemical in Xinjiang, Shanxi; 9 Rescued"
+        }
+      }
+    },
+    {
+      "id": "news-bdd8394ea48046c29e06f20be2f9a179",
+      "category": "international",
+      "title": "Outcry as Mexican vampire author charged with inciting real-life murder",
+      "source": "The Guardian World",
+      "url": "https://www.theguardian.com/world/2026/dec/23/vampire-horror-author-charged-inciting-murder-sergio-jesus-rodriguez-mexico",
+      "publishedAt": "2026-12-23T12:38:02.0000000+00:00",
+      "scoreLabel": "Official RSS source",
+      "selectionReason": "International class: politics",
+      "highlight": "墨西哥检察官逮捕并起诉一名恐怖小说作家，指称他十多年前出版的吸血鬼小说促使一名年轻人去年杀害了一名女性。",
+      "summary": "墨西哥哈利斯科州检方在瓜达拉哈拉逮捕了59岁的恐怖小说作家塞尔吉奥-赫苏斯·罗德里格斯，并以墨西哥法律中的“美化和煽动犯罪”（apología del delito）罪名正式起诉他，理由是他在十多年前出版的一部吸血鬼小说据称影响了一名年轻男子去年杀害一名女性。墨西哥总统对这次逮捕提出质疑，事件引发关于虚构作品能否为真实犯罪承担法律责任的激烈争论。",
+      "failureAnalysis": "核心看点在于：把一部十多年前的虚构小说与真实凶案建立因果链，在证据与言论自由层面都极具争议，连总统也公开质疑逮捕的正当性。",
+      "summarySource": "deepseek",
+      "sourceExcerpt": "President questions arrest of Sergio-Jesús Rodríguez over allegations one of his books inspired a reader to kill Mexican prosecutors have arrested and charged a horror author after alleging that a vampire novel he published more than a decade ago inspired a young man to murder a woman last year. Authorities in the western state of Jalisco arrested 59-year-old Sergio-Jesús Rodríguez last Friday in the city of Guadalajara. On Monday, prosecutors formally charged him with “glorifying or inciting a crime”, known in Mexican law as apología del delito .",
+      "translations": {
+        "zh": {
+          "title": "墨西哥吸血鬼小说作者因涉嫌煽动真实谋杀被起诉，引发舆论哗然",
+          "highlight": "墨西哥检察官逮捕并起诉一名恐怖小说作家，指称他十多年前出版的吸血鬼小说促使一名年轻人去年杀害了一名女性。",
+          "summary": "墨西哥哈利斯科州检方在瓜达拉哈拉逮捕了59岁的恐怖小说作家塞尔吉奥-赫苏斯·罗德里格斯，并以墨西哥法律中的“美化和煽动犯罪”（apología del delito）罪名正式起诉他，理由是他在十多年前出版的一部吸血鬼小说据称影响了一名年轻男子去年杀害一名女性。墨西哥总统对这次逮捕提出质疑，事件引发关于虚构作品能否为真实犯罪承担法律责任的激烈争论。",
+          "failureAnalysis": "核心看点在于：把一部十多年前的虚构小说与真实凶案建立因果链，在证据与言论自由层面都极具争议，连总统也公开质疑逮捕的正当性。"
+        },
+        "en": {
+          "highlight": "Mexican prosecutors have arrested and charged a horror author, alleging that a vampire novel he published more than a decade ago inspired a young man to murder a woman last year.",
+          "summary": "Authorities in Mexico's Jalisco state arrested 59-year-old Sergio-Jesús Rodríguez in Guadalajara and formally charged him with 'glorifying or inciting a crime' (apología del delito), alleging that a vampire novel he published over a decade ago led a young man to kill a woman last year. Mexico's president has questioned the arrest, and the case has triggered an outcry over whether fiction can be held legally responsible for real violence.",
+          "failureAnalysis": "The key point is that linking a decade-old work of fiction causally to a real killing is legally and free-speech-wise highly contestable — the president himself has questioned the arrest.",
+          "title": "Outcry as Mexican vampire novelist is charged over an alleged real-life murder"
+        }
+      }
+    },
+    {
+      "id": "news-a13e1622073b49b591651304f3f2cc1c",
+      "category": "international",
+      "title": "Australia says criminal groups, not state actors, are behind a wave of cyberattacks",
+      "source": "NPR World",
+      "url": "https://www.npr.org/2026/12/22/g-s1-160806/australia-says-criminal-groups-not-state-actors-are-behind-a-wave-of-cyberattacks",
+      "publishedAt": "2026-12-22T13:10:33.0000000+00:00",
+      "scoreLabel": "Official RSS source",
+      "selectionReason": "International class: finance",
+      "highlight": "澳大利亚认为，这波网络攻击由犯罪团伙而非国家行为体发起，黑客追求经济收益，而非大范围破坏。",
+      "summary": "澳大利亚官方将近期一波网络攻击归因于以牟利为目的的犯罪团伙，并排除了国家行为体主导的猜测。报道强调，这些黑客的目标是经济收益，而非造成大范围社会瘫痪。对管理者来说，这提供了一个归因与威胁定性的样本：攻击者的动机决定该重点防范什么。",
+      "failureAnalysis": "关键判断是，攻击者是逐利团伙而非国家行为体，因此防御重点应放在资金链路、勒索变现和身份被盗用后的流转拦截上，而非地缘政治对抗。",
+      "summarySource": "deepseek",
+      "sourceExcerpt": "Officials believe the hackers seek financial gain, not widespread disruption.",
+      "translations": {
+        "zh": {
+          "title": "澳大利亚称连环网络攻击由犯罪团伙而非国家行为体发起",
+          "highlight": "澳大利亚认为，这波网络攻击由犯罪团伙而非国家行为体发起，黑客追求经济收益，而非大范围破坏。",
+          "summary": "澳大利亚官方将近期一波网络攻击归因于以牟利为目的的犯罪团伙，并排除了国家行为体主导的猜测。报道强调，这些黑客的目标是经济收益，而非造成大范围社会瘫痪。对管理者来说，这提供了一个归因与威胁定性的样本：攻击者的动机决定该重点防范什么。",
+          "failureAnalysis": "关键判断是，攻击者是逐利团伙而非国家行为体，因此防御重点应放在资金链路、勒索变现和身份被盗用后的流转拦截上，而非地缘政治对抗。"
+        },
+        "en": {
+          "highlight": "Officials believe the hackers seek financial gain, not widespread disruption.",
+          "summary": "Australian officials attribute a recent wave of cyberattacks to financially motivated criminal groups rather than state actors. The reporting stresses that the hackers are after money, not broad disruption. For managers, it is a useful example of threat attribution: the attacker's motive should shape what you defend first.",
+          "failureAnalysis": "The key takeaway is that the attackers are profit-driven criminals, not state actors, so defenses should focus on the money trail, ransomware monetization, and blocking the reuse of stolen credentials rather than on geopolitical confrontation.",
+          "title": "Australia says criminal groups, not state actors, are behind a wave of cyberattacks"
+        }
+      }
+    },
+    {
+      "id": "life-18403d78d5f34b32a0c471497250b406",
+      "category": "international",
+      "title": "从习惯养成的视角，重新设计 2027 年的「年度计划」",
+      "source": "少数派 sspai",
+      "url": "https://sspai.com/post/120381",
+      "publishedAt": "2026-12-23T09:31:30.0000000+00:00",
+      "scoreLabel": "Life-skills RSS source",
+      "selectionReason": "Life-skills match score: 3",
+      "highlight": "从习惯养成的视角，重新设计 2027 年的「年度计划」：目标就是用来实现的，计划就是用来完成的。",
+      "summary": "少数派这篇面向生活技能的文章，主张换一个角度——习惯养成——来重新设计 2027 年的年度计划。它把年度计划当成一份确实要去完成的清单，而不只是写在纸上的愿望。适合那些每年都制定计划、却总难以坚持的人，在制定 2027 年计划前参考。",
+      "failureAnalysis": "关键提醒：年度计划写得好不好，并不取决于决心大小，而取决于它能否变成可以持续的习惯；以“完成”为标准做计划，比堆叠宏大目标更实在。",
+      "summarySource": "deepseek",
+      "sourceExcerpt": "目标就是用来实现的。计划就是用来完成的。 查看全文",
+      "translations": {
+        "zh": {
+          "title": "从习惯养成的视角，重新设计 2027 年的「年度计划」",
+          "highlight": "从习惯养成的视角，重新设计 2027 年的「年度计划」：目标就是用来实现的，计划就是用来完成的。",
+          "summary": "少数派这篇面向生活技能的文章，主张换一个角度——习惯养成——来重新设计 2027 年的年度计划。它把年度计划当成一份确实要去完成的清单，而不只是写在纸上的愿望。适合那些每年都制定计划、却总难以坚持的人，在制定 2027 年计划前参考。",
+          "failureAnalysis": "关键提醒：年度计划写得好不好，并不取决于决心大小，而取决于它能否变成可以持续的习惯；以“完成”为标准做计划，比堆叠宏大目标更实在。"
+        },
+        "en": {
+          "highlight": "Redesigning the 2027 annual plan from the perspective of habit formation: goals are meant to be achieved, and plans are meant to be completed.",
+          "summary": "This sspai life-skills piece argues for rebuilding the 2027 annual plan around habit formation rather than around wishes. It treats the yearly plan as a list of things actually meant to be completed. It is worth reading before drafting next year's plan, especially for people who set plans every year but struggle to follow through.",
+          "failureAnalysis": "The key takeaway is to judge a yearly plan by whether it becomes a sustainable habit, rather than by how ambitious the goals look; a plan built to be completed beats a pile of grand targets.",
+          "title": "Redesigning the 2027 Annual Plan from the Perspective of Habit Formation"
+        }
+      }
+    },
+    {
+      "id": "life-45ebce0d8b0b4eeda780dfd3b8946aa6",
+      "category": "international",
+      "title": "The Art of Aimlessness: A Japanese Archery Master on How to Let Go of Yourself in Order to Lay Hold of Your Goal",
+      "source": "The Marginalian",
+      "url": "https://www.themarginalian.org/2026/12/22/zen-archery/",
+      "publishedAt": "2026-12-22T18:29:20.0000000+00:00",
+      "scoreLabel": "Life-skills RSS source",
+      "selectionReason": "Life-skills match score: 2",
+      "highlight": "它们不是靠努力争取来的，而是当努力的拳头松开时，落入张开的手掌。",
+      "summary": "文章指出，在以成就替代宗教来消解死亡焦虑的文化中，朝梦想方向持续用力虽值得敬佩，但创造力、临在与爱这类最值得拥有的东西，恰恰是越刻意追逐越远离。它们不是“争取”来的结果，而是当努力的拳头终于松开时自然落入掌心的礼物。文章借百年前德国哲学家欧根·赫里格尔与日本弓道相关的思想展开讨论，值得一读的地方在于，它为“目标导向”近乎唯一的选择提供了一种反直觉的视角。",
+      "failureAnalysis": "关键启示：对某些最值得拥有的东西，减少功利性的用力、保持开放与专注，可能比紧盯目标更有效——但这并不意味着放弃自律与练习，而是不要把“用力”本身当作唯一手段。",
+      "summarySource": "deepseek",
+      "sourceExcerpt": "It is an admirable thing, exerting a disciplined effort along the vector of your dreams and desires. A rewarded thing, in a culture that has replaced religion with achievement as its chief distraction from mortality. But some of the things most worth having — creativity, presence, love — slip further and further away the more purposefully you reach for them.",
+      "translations": {
+        "zh": {
+          "title": "无为的艺术：日本弓道大师谈如何放下自我以抵达目标",
+          "highlight": "它们不是靠努力争取来的，而是当努力的拳头松开时，落入张开的手掌。",
+          "summary": "文章指出，在以成就替代宗教来消解死亡焦虑的文化中，朝梦想方向持续用力虽值得敬佩，但创造力、临在与爱这类最值得拥有的东西，恰恰是越刻意追逐越远离。它们不是“争取”来的结果，而是当努力的拳头终于松开时自然落入掌心的礼物。文章借百年前德国哲学家欧根·赫里格尔与日本弓道相关的思想展开讨论，值得一读的地方在于，它为“目标导向”近乎唯一的选择提供了一种反直觉的视角。",
+          "failureAnalysis": "关键启示：对某些最值得拥有的东西，减少功利性的用力、保持开放与专注，可能比紧盯目标更有效——但这并不意味着放弃自律与练习，而是不要把“用力”本身当作唯一手段。"
+        },
+        "en": {
+          "highlight": "They are not things achieved by striving, not things achieved at all, but things that fall into the open palm once the fist of effort is finally released.",
+          "summary": "The article argues that in a culture that has replaced religion with achievement as its chief distraction from mortality, disciplined striving toward dreams is admirable, yet the things most worth having — creativity, presence, love — slip further away the more purposefully you reach for them. They are not achieved by effort at all, but fall into the open palm once the fist of effort is released. It draws on the century-old thought of German philosopher Eugen Herrigel in connection with Japanese archery, and is worth reading as a counterintuitive counterweight to purely goal-driven thinking.",
+          "failureAnalysis": "Key takeaway: for certain things most worth having, less instrumental effort and more open attention may work better than fixating on the goal — not a case for abandoning discipline and practice, but for not treating effort itself as the only means.",
+          "title": "The Art of Aimlessness: A Japanese Archery Master on Letting Go of Yourself to Reach Your Goal"
+        }
+      }
+    },
+    {
+      "id": "paper-2612.34320",
+      "category": "paper",
+      "title": "A generalisable foundation model of human electrophysiology with a shared cortical representation",
+      "source": "arXiv",
+      "url": "https://arxiv.org/pdf/2612.34320v1.pdf",
+      "abstractUrl": "https://arxiv.org/abs/2612.34320",
+      "publishedAt": "2026-12-21T08:49:46.0000000Z",
+      "scoreLabel": "Quality 28/100 + topic fit 30/30",
+      "recommendationScore": 83,
+      "selectionReason": "Open full-text paper; topic brain_computer_interface; quality signal passed; application scenario is clear.",
+      "paperTopic": "brain_computer_interface",
+      "qualityScore": 28,
+      "readabilityStatus": "open",
+      "paperCard": {
+        "problem": "解决的问题：这篇论文试图把 brain_computer_interface 方向的研究推进到更可用的场景。",
+        "method": "解决方式：基于完整可读内容，概括它用什么模型、材料或系统流程解决问题。",
+        "difference": "不同之处：重点看它是否比旧方法更稳定、更便宜、更准确或更容易部署。",
+        "innovation": "创新点：把技术改进和真实应用目标连接起来，而不是只停留在理论指标。",
+        "implementation": "具体实现：先看输入数据，再看核心模型或装置，最后看实验验证结果。",
+        "applications": "应用途径：优先关注医疗辅助、工业系统、智能硬件、能源设备等可落地方向。",
+        "technicalTerms": [
+          "EEG：把大脑电信号当作输入数据。"
+        ],
+        "whySelected": "Open full-text paper; topic brain_computer_interface; quality signal passed; application scenario is clear."
+      },
+      "highlight": "该研究提出一个可泛化的人类电生理基础模型，并以共享的皮层表征为核心。",
+      "summary": "该条目来自 arXiv，题名为《带共享皮层表征的可泛化人类电生理基础模型》，作者单位包括上海人工智能实验室、清华大学和伦敦大学学院。题名显示其目标是构建面向人类电生理的通用基础模型，并以共享皮层表征为核心，这一方向关系到电生理数据能否形成可迁移的表征。所给材料没有摘要、方法或结果，因而无法判断其泛化能力与实际表现。",
+      "failureAnalysis": "所给材料仅含题名、作者与单位，缺少摘要、方法、数据和结果，无法核实其“通用性”和共享皮层表征的证据。对这类模型的评价需等待完整论文与可复现实验。",
+      "summarySource": "deepseek",
+      "sourceExcerpt": "A generalisable foundation model of human electrophysiology with a shared cortical representation Qinfan Xiao 1,2, Zheqi Yuan 2, Jimin Zhuang 1,2, Zhonghao Zhai 2, Chao Zhang 1, Wen Wu 1, Yifu Cao 5, Ming Ding 5, Xing Xie 1, Bowen Zhou1,2, Yuanning Li 4, Andrew Thwaites 3, Chao Zhang 1,2,3* 1Shanghai Artificial Intelligence Laboratory, China. 2Department of Electronic Engineering, Tsinghua University, China. 3Department of Human Communication Sciences, University College London, UK.",
+      "translations": {
+        "zh": {
+          "title": "带共享皮层表征的可泛化人类电生理基础模型",
+          "highlight": "该研究提出一个可泛化的人类电生理基础模型，并以共享的皮层表征为核心。",
+          "summary": "该条目来自 arXiv，题名为《带共享皮层表征的可泛化人类电生理基础模型》，作者单位包括上海人工智能实验室、清华大学和伦敦大学学院。题名显示其目标是构建面向人类电生理的通用基础模型，并以共享皮层表征为核心，这一方向关系到电生理数据能否形成可迁移的表征。所给材料没有摘要、方法或结果，因而无法判断其泛化能力与实际表现。",
+          "failureAnalysis": "所给材料仅含题名、作者与单位，缺少摘要、方法、数据和结果，无法核实其“通用性”和共享皮层表征的证据。对这类模型的评价需等待完整论文与可复现实验。",
+          "paperCard": {
+            "problem": "解决的问题：这篇论文试图把 brain_computer_interface 方向的研究推进到更可用的场景。",
+            "method": "解决方式：基于完整可读内容，概括它用什么模型、材料或系统流程解决问题。",
+            "difference": "不同之处：重点看它是否比旧方法更稳定、更便宜、更准确或更容易部署。",
+            "innovation": "创新点：把技术改进和真实应用目标连接起来，而不是只停留在理论指标。",
+            "implementation": "具体实现：先看输入数据，再看核心模型或装置，最后看实验验证结果。",
+            "applications": "应用途径：优先关注医疗辅助、工业系统、智能硬件、能源设备等可落地方向。",
+            "technicalTerms": [
+              "EEG：把大脑电信号当作输入数据。"
+            ],
+            "whySelected": "Open full-text paper; topic brain_computer_interface; quality signal passed; application scenario is clear."
+          }
+        },
+        "en": {
+          "title": "A Generalisable Foundation Model of Human Electrophysiology with a Shared Cortical Representation",
+          "highlight": "The study proposes a generalisable foundation model for human electrophysiology centered on a shared cortical representation.",
+          "summary": "This arXiv entry is titled “A Generalisable Foundation Model of Human Electrophysiology with a Shared Cortical Representation,” with authors affiliated with Shanghai Artificial Intelligence Laboratory, Tsinghua University, and University College London. The title frames a foundation model intended to generalize across human electrophysiology through a shared cortical representation, a direction relevant to whether electrophysiology data can yield transferable representations. The supplied record contains no abstract, methods, or results, so its generalisability and actual performance cannot be assessed.",
+          "failureAnalysis": "The supplied source includes only the title, authors, and affiliations, so claims about generalisability, shared representation, and performance cannot be verified. Evaluation would require the full paper and reproducible experiments.",
+          "paperCard": {
+            "problem": "Problem: use the paper card to identify the practical problem before judging the technique.",
+            "method": "Method: read the model, material, device, or system workflow as the proposed solution.",
+            "difference": "Difference: compare whether it is more stable, cheaper, more accurate, or easier to deploy than older methods.",
+            "innovation": "Innovation: focus on the link between the technical change and a real application goal.",
+            "implementation": "Implementation: check the input data, core model or device, and validation results.",
+            "applications": "Applications: look for realistic use in healthcare, industrial systems, smart hardware, or energy devices.",
+            "technicalTerms": [
+              "EEG：把大脑电信号当作输入数据。"
+            ],
+            "whySelected": "Open full-text paper; topic brain_computer_interface; quality signal passed; application scenario is clear."
+          }
+        }
+      }
+    },
+    {
+      "id": "ai-feed-ea5b7e3df20d4197a7943b91b9883125",
+      "category": "ai",
+      "title": "OpenAI Best Practices for Persistent Mode, Skydive and Dots",
+      "source": "Latent Space",
+      "url": "https://latent.space/p/openai-agentic-modes/",
+      "abstractUrl": null,
+      "publishedAt": "2026-12-23T15:00:00.0000000Z",
+      "scoreLabel": "Curated engineering feed",
+      "aiArticleType": "concept_explanation",
+      "evidenceAnchors": [],
+      "evidenceLabel": "No clear evidence",
+      "hasPrimaryAnchor": false,
+      "requiresRiskAnalysis": false,
+      "selectionReason": "AI source passed freshness and evidence-chain gate: No clear evidence",
+      "summary": "Latent Space 对话 OpenAI 开发者体验负责人 Vaibhav “VB” Srivastav，讨论智能体编码（agentic coding）中出现的三种新交互方式：Persistent Mode、Skydive 和 Dots。这是一篇 AI 概念解释类内容，适合希望了解编程智能体交互形态如何演进的读者建立整体框架。目前可确认的信息仅限于三种模式的存在，具体定义与适用场景需查看原文。",
+      "failureAnalysis": "关键在于：编程智能体的能力不只取决于模型本身，交互模式与开发者体验的设计同样重要；想真正用它指导实践，仍需回到原文了解三种模式的具体机制。",
+      "aiSelectionScore": 100,
+      "highlight": "OpenAI 开发者体验负责人 VB 谈智能体编码中的三种新交互模式。",
+      "summarySource": "deepseek",
+      "sourceExcerpt": "We talk to Open AI developer experience lead Vaibhav “VB” Srivastav about 3 new modes of interaction in agentic coding.",
+      "translations": {
+        "zh": {
+          "title": "OpenAI 智能体编码的三种新交互模式：持久模式、Skydive 与 Dots",
+          "highlight": "OpenAI 开发者体验负责人 VB 谈智能体编码中的三种新交互模式。",
+          "summary": "Latent Space 对话 OpenAI 开发者体验负责人 Vaibhav “VB” Srivastav，讨论智能体编码（agentic coding）中出现的三种新交互方式：Persistent Mode、Skydive 和 Dots。这是一篇 AI 概念解释类内容，适合希望了解编程智能体交互形态如何演进的读者建立整体框架。目前可确认的信息仅限于三种模式的存在，具体定义与适用场景需查看原文。",
+          "failureAnalysis": "关键在于：编程智能体的能力不只取决于模型本身，交互模式与开发者体验的设计同样重要；想真正用它指导实践，仍需回到原文了解三种模式的具体机制。"
+        },
+        "en": {
+          "highlight": "OpenAI developer experience lead VB discusses three new modes of interaction in agentic coding.",
+          "summary": "Latent Space talks with OpenAI developer experience lead Vaibhav “VB” Srivastav about three new interaction modes in agentic coding: Persistent Mode, Skydive and Dots. It is framed as an AI concept explainer, useful for readers who want a mental map of how coding-agent interaction is evolving. The available excerpt only confirms the existence of these three modes; their definitions and use cases require reading the original article.",
+          "failureAnalysis": "Key takeaway: the usefulness of coding agents depends not only on model capability but also on interaction and developer-experience design; to apply this concretely, you still need the original article's details on each mode.",
+          "title": "OpenAI's Three New Interaction Modes for Agentic Coding: Persistent Mode, Skydive and Dots"
+        }
+      }
+    }
+  ]
+}

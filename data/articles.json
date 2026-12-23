@@ -1,7 +1,7 @@
 {
-  "issueDate": "2026-12-22",
+  "issueDate": "2026-12-23",
   "updateStatus": "complete",
-  "contentFingerprint": "2e7a7c5dce8a8047eb7088b19143bca5be27776de2dc11b6b581de9cfad1c25b",
+  "contentFingerprint": "5109fe5339897e826ebba42c695e4b3a9dd630c7bad142db82daaf0de0bf61ad",
   "notes": [
     "Real news view counts are usually not public; this version uses open RSS sources and avoids paywalled links.",
     "Add comma-separated RSS URLs to NEWS_FEED_URLS in .env.local to include TLDR-style newsletters or other readable feeds.",
@@ -10,216 +10,216 @@
   ],
   "articles": [
     {
-      "id": "news-46f1a0fb682246e79cc5d3201673cdf1",
+      "id": "news-a53a41a81a8e439cbc2ad773f68b88bc",
       "category": "domestic",
-      "title": "【国际3分钟】入境游为什么这么火？政策降门槛、产业强供给、文化留人心",
+      "title": "一“码”一“单”见证金融高水平开放步伐加快",
+      "source": "中国新闻网财经",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-23/10753836.shtml",
+      "publishedAt": "2026-12-23T15:32:58.0000000+00:00",
+      "scoreLabel": "Official RSS source",
+      "selectionReason": "Domestic priority: 5",
+      "highlight": "外籍人士来华扫码支付体验改善，首家中资新能源车险落地欧洲，一“码”一“单”，金融高水平开放步伐加快。",
+      "summary": "文章提到中央经济工作会议提出，在百年变局下推进高水平对外开放、稳步推进人民币国际化。并用两个具体现象作为例子：一是外籍人士来华扫码支付体验的改善，二是首家中资新能源车险落地欧洲，用以说明金融高水平开放正在提速。值得读之处在于：文章把宏观政策提法对应到普通人能感知、企业能落地的具体场景上，便于判断开放进展的真实程度。",
+      "failureAnalysis": "关键提示：判断金融开放水平时，可优先观察能验证的具体场景，如跨境支付是否便利、金融产品是否真正落地；政策表述只是其中一方面。本文并未提及具体数据或时间表，仍需以后续官方披露为准。",
+      "summarySource": "deepseek",
+      "sourceExcerpt": "央视网消息：中央经济工作会议提出，推进百年变局下高水平对外开放，稳步推进人民币国际化。外籍人士来华扫码支付体验改善，首家中资新能源车险落地欧洲，一“码”一“单”，金融高水平开放步伐加快。",
+      "translations": {
+        "zh": {
+          "title": "一“码”一“单”见证金融高水平开放步伐加快",
+          "highlight": "外籍人士来华扫码支付体验改善，首家中资新能源车险落地欧洲，一“码”一“单”，金融高水平开放步伐加快。",
+          "summary": "文章提到中央经济工作会议提出，在百年变局下推进高水平对外开放、稳步推进人民币国际化。并用两个具体现象作为例子：一是外籍人士来华扫码支付体验的改善，二是首家中资新能源车险落地欧洲，用以说明金融高水平开放正在提速。值得读之处在于：文章把宏观政策提法对应到普通人能感知、企业能落地的具体场景上，便于判断开放进展的真实程度。",
+          "failureAnalysis": "关键提示：判断金融开放水平时，可优先观察能验证的具体场景，如跨境支付是否便利、金融产品是否真正落地；政策表述只是其中一方面。本文并未提及具体数据或时间表，仍需以后续官方披露为准。"
+        },
+        "en": {
+          "highlight": "Foreign visitors' mobile payment experience in China has improved, and the first Chinese-funded new energy vehicle insurance landed in Europe; one “code” and one “policy” show financial opening-up is accelerating.",
+          "summary": "The article notes that the Central Economic Work Conference called for advancing high-level opening-up amid century-spanning changes and steadily promoting RMB internationalization. It illustrates the trend with two concrete examples: better QR-code payment experiences for foreign visitors to China, and the first Chinese-funded new energy vehicle insurance product launching in Europe. It is worth reading because it maps broad policy language onto tangible scenarios that ordinary people and companies can actually feel and use.",
+          "failureAnalysis": "Key takeaway: to gauge financial opening-up, watch verifiable scenarios such as cross-border payment convenience and whether products truly launch, rather than policy phrasing alone. The item cites no specific figures or timetable, so official follow-up disclosures are still needed.",
+          "title": "One “Code” and One “Policy” Showcase the Accelerating Pace of High-Level Financial Opening-Up"
+        }
+      }
+    },
+    {
+      "id": "news-0f36f265988b4ae189b58a8feebab855",
+      "category": "domestic",
+      "title": "三亚加速布局黄金产业链 打造国际化高端化珠宝产业高地",
+      "source": "中国新闻网财经",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-23/10753807.shtml",
+      "publishedAt": "2026-12-23T14:14:21.0000000+00:00",
+      "scoreLabel": "Official RSS source",
+      "selectionReason": "Domestic priority: 5",
+      "highlight": "三亚市黄金产业发展研讨会23日举行，其间三亚市人民政府与中国黄金协会等分别签署战略合作协议，覆盖产业协同、项目落地、综合金融服务等领域。",
+      "summary": "三亚市黄金产业发展研讨会于12月23日举行，会上三亚市人民政府与中国黄金协会、三亚金谷园开发建设有限公司与周大生珠宝（海南）有限公司、紫金国际控股有限公司与民生银行海口分行分别签署战略合作协议，覆盖产业协同、项目落地、综合金融服务等领域。报道呈现三亚正加速布局黄金产业链，并朝着国际化、高端化珠宝产业高地方向推进，值得关注其产业链招商与金融配套的组合方式。",
+      "failureAnalysis": "这条新闻的关键信息是签约主体与覆盖领域，并未披露协议金额或项目时间表。判断其实际成效还需观察后续项目落地与金融服务的推进情况。",
+      "summarySource": "deepseek",
+      "sourceExcerpt": "中新网三亚12月23日电 (张月和)三亚市黄金产业发展研讨会23日举行。其间，三亚市人民政府与中国黄金协会、三亚金谷园开发建设有限公司与周大生珠宝(海南)有限公司、紫金国际控股有限公司与民生银行海口分行分别签署战略合作协议，覆盖产业协同、项目落地、综合金融服务等领域。",
+      "translations": {
+        "zh": {
+          "title": "三亚加速布局黄金产业链 打造国际化高端化珠宝产业高地",
+          "highlight": "三亚市黄金产业发展研讨会23日举行，其间三亚市人民政府与中国黄金协会等分别签署战略合作协议，覆盖产业协同、项目落地、综合金融服务等领域。",
+          "summary": "三亚市黄金产业发展研讨会于12月23日举行，会上三亚市人民政府与中国黄金协会、三亚金谷园开发建设有限公司与周大生珠宝（海南）有限公司、紫金国际控股有限公司与民生银行海口分行分别签署战略合作协议，覆盖产业协同、项目落地、综合金融服务等领域。报道呈现三亚正加速布局黄金产业链，并朝着国际化、高端化珠宝产业高地方向推进，值得关注其产业链招商与金融配套的组合方式。",
+          "failureAnalysis": "这条新闻的关键信息是签约主体与覆盖领域，并未披露协议金额或项目时间表。判断其实际成效还需观察后续项目落地与金融服务的推进情况。"
+        },
+        "en": {
+          "highlight": "At the Dec 23 Sanya gold industry symposium, the city government, the China Gold Association and others signed strategic cooperation agreements on industry coordination, projects and financial services.",
+          "summary": "The Sanya gold industry development symposium was held on December 23, where the Sanya municipal government signed a strategic cooperation agreement with the China Gold Association, Sanya Jingu Yuan Development and Construction Co. with Chow Tai Seng Jewelry (Hainan), and Zijin International Holdings with Minsheng Bank Haikou Branch, covering industry coordination, project implementation and integrated financial services. The report shows Sanya is accelerating its gold industry chain layout toward an international, high-end jewelry industry hub, and it is worth watching how industrial-chain investment promotion is paired with financial support.",
+          "failureAnalysis": "The key information is who signed and in which areas, with no agreement amounts or project timelines disclosed. Judging real results requires watching how the projects and financial services actually proceed.",
+          "title": "Sanya Accelerates Gold Industry Chain Layout, Aiming to Build an International, High-End Jewelry Industry Hub"
+        }
+      }
+    },
+    {
+      "id": "news-b3e0baa3ff8842f389b04df463f0a98f",
+      "category": "domestic",
+      "title": "山西新绛化工厂爆炸 目前已救出9人",
       "source": "中国新闻网社会",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-22/10753209.shtml",
-      "publishedAt": "2026-12-22T15:17:49.0000000+00:00",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-24/10753849.shtml",
+      "publishedAt": "2026-12-23T18:00:01.0000000+00:00",
       "scoreLabel": "Official RSS source",
-      "selectionReason": "Domestic priority: 5",
-      "highlight": "今年上半年入境外国人2291.4万人次，同比增长20.4%，入境游为何如此火爆？",
-      "summary": "文章以簪花汉服、茶馆闲坐等“地道”体验为例，指出今年上半年入境外国人达2291.4万人次，同比增长20.4%。文章从政策降低门槛、产业强化供给、文化留住人心三个方面，解读入境游升温的原因。它值得阅读，因为这是观察文旅服务消费与入境便利化政策效果的公开数据窗口。",
-      "failureAnalysis": "关键提示：入境游热度来自政策便利、供给能力和文化体验的叠加，判断其可持续性，需要看客流增长与体验质量、服务质量是否同步改善。",
+      "selectionReason": "Domestic priority: 4",
+      "highlight": "记者从山西省运城市新绛县相关部门了解到，德鑫化工有限公司发生爆炸，工厂当班15人，目前已救出9人。",
+      "summary": "据中国新闻网社会频道报道，山西运城市新绛县德鑫化工有限公司发生爆炸，事发时工厂当班15人，目前已救出9人，救援仍在紧张进行。报道援引当地相关部门信息，呈现了事故救援的阶段性进展。现有内容未涉及事故原因、伤亡总数或环境影响，相关情况仍需等待权威通报。",
+      "failureAnalysis": "目前可核实的信息是当班15人、已救出9人且救援持续进行；事故原因与最终伤亡等关键信息尚未披露，不宜据此推断。",
       "summarySource": "deepseek",
-      "sourceExcerpt": "簪花汉服、茶馆闲坐，老外如今来中国玩的是“地道”。今年上半年入境外国人2291.4万人次，同比增长20.4%。入境游为何如此火爆？一起破译政策、产业、文化背后的密码。",
+      "sourceExcerpt": "记者从山西省运城市新绛县相关部门了解到，德鑫化工有限公司发生爆炸，工厂当班15人，目前已救出9人。救援正在紧张进行。",
       "translations": {
         "zh": {
-          "title": "入境游为什么这么火？政策降门槛、产业强供给、文化留人心",
-          "highlight": "今年上半年入境外国人2291.4万人次，同比增长20.4%，入境游为何如此火爆？",
-          "summary": "文章以簪花汉服、茶馆闲坐等“地道”体验为例，指出今年上半年入境外国人达2291.4万人次，同比增长20.4%。文章从政策降低门槛、产业强化供给、文化留住人心三个方面，解读入境游升温的原因。它值得阅读，因为这是观察文旅服务消费与入境便利化政策效果的公开数据窗口。",
-          "failureAnalysis": "关键提示：入境游热度来自政策便利、供给能力和文化体验的叠加，判断其可持续性，需要看客流增长与体验质量、服务质量是否同步改善。"
+          "title": "山西新绛德鑫化工发生爆炸 已救出9人",
+          "highlight": "记者从山西省运城市新绛县相关部门了解到，德鑫化工有限公司发生爆炸，工厂当班15人，目前已救出9人。",
+          "summary": "据中国新闻网社会频道报道，山西运城市新绛县德鑫化工有限公司发生爆炸，事发时工厂当班15人，目前已救出9人，救援仍在紧张进行。报道援引当地相关部门信息，呈现了事故救援的阶段性进展。现有内容未涉及事故原因、伤亡总数或环境影响，相关情况仍需等待权威通报。",
+          "failureAnalysis": "目前可核实的信息是当班15人、已救出9人且救援持续进行；事故原因与最终伤亡等关键信息尚未披露，不宜据此推断。"
         },
         "en": {
-          "highlight": "In the first half of this year, 22.914 million foreign visitors entered China, up 20.4% year on year — why is inbound tourism so hot?",
-          "summary": "Using examples such as flower headdresses, hanfu and leisurely teahouse visits, the article notes that 22.914 million foreign visitors entered China in the first half of this year, up 20.4% year on year. It explains the boom through three factors: policies that lower entry barriers, stronger industry supply and culture that keeps visitors engaged. It is worth reading as a public-data window into cultural tourism consumption and the effects of entry-facilitation policies.",
-          "failureAnalysis": "Key takeaway: the inbound tourism boom results from easier policies, supply capacity and cultural experiences combined; judging its sustainability requires watching whether visitor growth is matched by better experience and service quality.",
-          "title": "Why is inbound tourism so hot? Lower policy barriers, stronger supply, culture that keeps visitors"
+          "highlight": "Authorities in Xinjiang County, Yuncheng, Shanxi, said an explosion occurred at Dexin Chemical Co.; 15 workers were on duty and 9 have been rescued.",
+          "summary": "China News Service's society channel reports that an explosion occurred at Dexin Chemical Co. in Xinjiang County, Yuncheng, Shanxi, with 15 workers on duty and 9 rescued so far as rescue efforts continue. The report cites local authorities and provides a snapshot of the ongoing emergency response. It does not cover the cause, total casualties, or environmental impact, which await authoritative updates.",
+          "failureAnalysis": "The verifiable facts are that 15 workers were on duty and 9 have been rescued while rescue continues; the cause and final casualties have not been disclosed, so speculation is unwarranted.",
+          "title": "Explosion at Dexin Chemical in Xinjiang, Shanxi; 9 Rescued"
         }
       }
     },
     {
-      "id": "news-3e2f7a31096044baa75702a13894495c",
-      "category": "domestic",
-      "title": "王毅同欧盟外交与安全政策高级代表卡拉斯通电话",
-      "source": "中国新闻网国内",
-      "url": "https://www.chinanews.com.cn/gn/2026/12-22/10753194.shtml",
-      "publishedAt": "2026-12-22T14:21:52.0000000+00:00",
-      "scoreLabel": "Official RSS source",
-      "selectionReason": "Domestic priority: 5",
-      "highlight": "中共中央政治局委员、外交部长王毅22日应约同欧盟外交与安全政策高级代表卡拉斯通电话。",
-      "summary": "据中新社北京12月22日电，王毅应约与欧盟外交与安全政策高级代表卡拉斯通电话。目前公开内容仅为通话事实本身，未披露议题、成果或后续安排。该条由中国新闻网国内频道、官方 RSS 源发布，可作为观察中欧高层外交沟通是否活跃的公开信号，但不宜据此推断具体政策走向。",
-      "failureAnalysis": "可核对的信息只有“应约通话”这一事实；报道未提供议题与成果，解读时应把已确认事实与推测分开。",
-      "summarySource": "deepseek",
-      "sourceExcerpt": "中新社北京12月22日电 中共中央政治局委员、外交部长王毅22日应约同欧盟外交与安全政策高级代表卡拉斯通电话。",
-      "translations": {
-        "zh": {
-          "title": "王毅同欧盟外交与安全政策高级代表卡拉斯通电话",
-          "highlight": "中共中央政治局委员、外交部长王毅22日应约同欧盟外交与安全政策高级代表卡拉斯通电话。",
-          "summary": "据中新社北京12月22日电，王毅应约与欧盟外交与安全政策高级代表卡拉斯通电话。目前公开内容仅为通话事实本身，未披露议题、成果或后续安排。该条由中国新闻网国内频道、官方 RSS 源发布，可作为观察中欧高层外交沟通是否活跃的公开信号，但不宜据此推断具体政策走向。",
-          "failureAnalysis": "可核对的信息只有“应约通话”这一事实；报道未提供议题与成果，解读时应把已确认事实与推测分开。"
-        },
-        "en": {
-          "highlight": "Wang Yi, member of the Political Bureau of the CPC Central Committee and Foreign Minister, took a phone call on December 22 from EU High Representative for Foreign Affairs and Security Policy Kallas.",
-          "summary": "China News Service reported from Beijing on December 22 that Wang Yi took a phone call from EU High Representative Kallas. The public content confirms only that the call took place, without disclosing the agenda, outcomes or follow-up arrangements. Released through China News Service's domestic channel and an official RSS source, it serves as a public signal of China-EU high-level diplomatic contact rather than evidence of specific policy direction.",
-          "failureAnalysis": "The only verifiable fact is that the call was taken at the EU side's request; since the agenda and outcomes are not disclosed, confirmed facts should be kept separate from speculation.",
-          "title": "Wang Yi Speaks by Phone with EU High Representative for Foreign Affairs and Security Policy Kallas"
-        }
-      }
-    },
-    {
-      "id": "news-d1d97f4555a34f399fc3d270e8e936eb",
-      "category": "domestic",
-      "title": "宁夏立法将草种纳入统一管理 筑牢生态与畜牧安全根基",
-      "source": "中国新闻网国内",
-      "url": "https://www.chinanews.com.cn/gn/2026/12-22/10753182.shtml",
-      "publishedAt": "2026-12-22T14:06:13.0000000+00:00",
-      "scoreLabel": "Official RSS source",
-      "selectionReason": "Domestic priority: 5",
-      "highlight": "条例首次把草种与农作物、林木种子置于同等管理地位，宁夏成为全国第三个实现草种一体化法治管理的省区。",
-      "summary": "《宁夏回族自治区种子条例》经自治区人大常委会会议表决通过，将于2027年1月1日起施行，首次将草种与农作物、林木种子放在同等管理地位。宁夏因此成为全国第三个实现草种一体化法治管理的省区，为乡土草种质资源保护和草种业创新发展提供刚性法律依据。对关注农业与生态治理的人而言，这提供了一个用地方立法补齐细分领域制度空白的观察样本。",
-      "failureAnalysis": "可以把关键结论理解为：把长期处于管理边缘的草种纳入统一规则，是一种成本较低但影响长期的制度安排。实际成效取决于2027年施行后，配套标准和种质资源保护措施能否同步落地。",
-      "summarySource": "deepseek",
-      "sourceExcerpt": "中新网银川12月22日电(记者 于晶)12月22日，记者从宁夏官方获悉，《宁夏回族自治区种子条例》经自治区人大常委会会议表决通过，将于2027年1月1日起施行。条例首次把草种与农作物、林木种子置于同等管理地位，宁夏由此成为全国第三个实现草种一体化法治管理的省区，为乡土草种质资源保护、草种业创新发展提供刚性法律依据。",
-      "translations": {
-        "zh": {
-          "title": "宁夏立法将草种纳入统一管理 筑牢生态与畜牧安全根基",
-          "highlight": "条例首次把草种与农作物、林木种子置于同等管理地位，宁夏成为全国第三个实现草种一体化法治管理的省区。",
-          "summary": "《宁夏回族自治区种子条例》经自治区人大常委会会议表决通过，将于2027年1月1日起施行，首次将草种与农作物、林木种子放在同等管理地位。宁夏因此成为全国第三个实现草种一体化法治管理的省区，为乡土草种质资源保护和草种业创新发展提供刚性法律依据。对关注农业与生态治理的人而言，这提供了一个用地方立法补齐细分领域制度空白的观察样本。",
-          "failureAnalysis": "可以把关键结论理解为：把长期处于管理边缘的草种纳入统一规则，是一种成本较低但影响长期的制度安排。实际成效取决于2027年施行后，配套标准和种质资源保护措施能否同步落地。"
-        },
-        "en": {
-          "highlight": "For the first time, the regulation places grass seeds on an equal management footing with crop and forest tree seeds, making Ningxia the third province-level region in China to achieve integrated legal management of grass seeds.",
-          "summary": "The Seed Regulation of the Ningxia Hui Autonomous Region was approved by the regional people's congress standing committee and will take effect on January 1, 2027, placing grass seeds on the same management footing as crop and forest tree seeds for the first time. Ningxia thereby becomes China's third provincial-level region with integrated legal management of grass seeds, giving a binding legal basis for conserving native grass germplasm resources and for innovation in the grass seed industry. For readers tracking agriculture and ecological governance, it is a useful case of local legislation filling a regulatory gap in a specialized field.",
-          "failureAnalysis": "The key takeaway is that bringing a long-marginalized category such as grass seeds under unified rules is a relatively low-cost institutional move with long-term effects. Real results will depend on whether supporting standards and germplasm conservation measures arrive alongside implementation in 2027.",
-          "title": "Ningxia Legislation Brings Grass Seeds Under Unified Management to Shore Up Ecological and Livestock Security"
-        }
-      }
-    },
-    {
-      "id": "news-f93b1b2aa50e4ab291b535b115e841e3",
+      "id": "news-bdd8394ea48046c29e06f20be2f9a179",
       "category": "international",
-      "title": "As famine looms, the people of the world's youngest nation are losing hope",
-      "source": "NPR World",
-      "url": "https://www.npr.org/2026/12/22/g-s1-159952/famine-healthcare-south-sudan",
-      "publishedAt": "2026-12-22T14:43:21.0000000+00:00",
+      "title": "Outcry as Mexican vampire author charged with inciting real-life murder",
+      "source": "The Guardian World",
+      "url": "https://www.theguardian.com/world/2026/dec/23/vampire-horror-author-charged-inciting-murder-sergio-jesus-rodriguez-mexico",
+      "publishedAt": "2026-12-23T12:38:02.0000000+00:00",
       "scoreLabel": "Official RSS source",
       "selectionReason": "International class: politics",
-      "highlight": "面对干旱、冲突和援助削减，南苏丹人民需要食物与医疗，但这些基本生存要素正变得越来越难以获得。",
-      "summary": "南苏丹正同时承受干旱、冲突和援助削减的压力，民众急需食物与医疗服务。文章呈现了这些基本生存条件正变得难以获得，适合用来理解多重危机叠加下的人道局势。",
-      "failureAnalysis": "核心提示：当干旱、冲突与援助缩减同时发生时，最基本的生活保障会迅速崩塌；观察此类新闻，应关注援助渠道的变化，而不只看单一事件。",
+      "highlight": "墨西哥检察官逮捕并起诉一名恐怖小说作家，指称他十多年前出版的吸血鬼小说促使一名年轻人去年杀害了一名女性。",
+      "summary": "墨西哥哈利斯科州检方在瓜达拉哈拉逮捕了59岁的恐怖小说作家塞尔吉奥-赫苏斯·罗德里格斯，并以墨西哥法律中的“美化和煽动犯罪”（apología del delito）罪名正式起诉他，理由是他在十多年前出版的一部吸血鬼小说据称影响了一名年轻男子去年杀害一名女性。墨西哥总统对这次逮捕提出质疑，事件引发关于虚构作品能否为真实犯罪承担法律责任的激烈争论。",
+      "failureAnalysis": "核心看点在于：把一部十多年前的虚构小说与真实凶案建立因果链，在证据与言论自由层面都极具争议，连总统也公开质疑逮捕的正当性。",
       "summarySource": "deepseek",
-      "sourceExcerpt": "Facing drought, conflict and aid cuts, the people of South Sudan need food. It is becoming impossible to find these essential elements of life.",
+      "sourceExcerpt": "President questions arrest of Sergio-Jesús Rodríguez over allegations one of his books inspired a reader to kill Mexican prosecutors have arrested and charged a horror author after alleging that a vampire novel he published more than a decade ago inspired a young man to murder a woman last year. Authorities in the western state of Jalisco arrested 59-year-old Sergio-Jesús Rodríguez last Friday in the city of Guadalajara. On Monday, prosecutors formally charged him with “glorifying or inciting a crime”, known in Mexican law as apología del delito .",
       "translations": {
         "zh": {
-          "title": "饥荒逼近，世界最年轻国家的民众正在失去希望",
-          "highlight": "面对干旱、冲突和援助削减，南苏丹人民需要食物与医疗，但这些基本生存要素正变得越来越难以获得。",
-          "summary": "南苏丹正同时承受干旱、冲突和援助削减的压力，民众急需食物与医疗服务。文章呈现了这些基本生存条件正变得难以获得，适合用来理解多重危机叠加下的人道局势。",
-          "failureAnalysis": "核心提示：当干旱、冲突与援助缩减同时发生时，最基本的生活保障会迅速崩塌；观察此类新闻，应关注援助渠道的变化，而不只看单一事件。"
+          "title": "墨西哥吸血鬼小说作者因涉嫌煽动真实谋杀被起诉，引发舆论哗然",
+          "highlight": "墨西哥检察官逮捕并起诉一名恐怖小说作家，指称他十多年前出版的吸血鬼小说促使一名年轻人去年杀害了一名女性。",
+          "summary": "墨西哥哈利斯科州检方在瓜达拉哈拉逮捕了59岁的恐怖小说作家塞尔吉奥-赫苏斯·罗德里格斯，并以墨西哥法律中的“美化和煽动犯罪”（apología del delito）罪名正式起诉他，理由是他在十多年前出版的一部吸血鬼小说据称影响了一名年轻男子去年杀害一名女性。墨西哥总统对这次逮捕提出质疑，事件引发关于虚构作品能否为真实犯罪承担法律责任的激烈争论。",
+          "failureAnalysis": "核心看点在于：把一部十多年前的虚构小说与真实凶案建立因果链，在证据与言论自由层面都极具争议，连总统也公开质疑逮捕的正当性。"
         },
         "en": {
-          "highlight": "Facing drought, conflict and aid cuts, the people of South Sudan need food and healthcare, and these essentials of life are becoming impossible to find.",
-          "summary": "South Sudan is being squeezed at once by drought, conflict and cuts to aid, leaving people in urgent need of food and healthcare. The piece conveys that these basic conditions of survival are becoming impossible to obtain, and it is worth reading to understand a humanitarian situation shaped by overlapping crises.",
-          "failureAnalysis": "Key takeaway: when drought, conflict and shrinking aid coincide, the most basic guarantees of life collapse quickly; when reading such news, watch changes in aid channels rather than a single event.",
-          "title": "As Famine Looms, the People of the World's Youngest Nation Are Losing Hope"
+          "highlight": "Mexican prosecutors have arrested and charged a horror author, alleging that a vampire novel he published more than a decade ago inspired a young man to murder a woman last year.",
+          "summary": "Authorities in Mexico's Jalisco state arrested 59-year-old Sergio-Jesús Rodríguez in Guadalajara and formally charged him with 'glorifying or inciting a crime' (apología del delito), alleging that a vampire novel he published over a decade ago led a young man to kill a woman last year. Mexico's president has questioned the arrest, and the case has triggered an outcry over whether fiction can be held legally responsible for real violence.",
+          "failureAnalysis": "The key point is that linking a decade-old work of fiction causally to a real killing is legally and free-speech-wise highly contestable — the president himself has questioned the arrest.",
+          "title": "Outcry as Mexican vampire novelist is charged over an alleged real-life murder"
         }
       }
     },
     {
-      "id": "news-54a3ed79e64b4cd8af486b6903663995",
+      "id": "news-a13e1622073b49b591651304f3f2cc1c",
       "category": "international",
-      "title": "Britain may veto Argentina joining trade deal over ‘economic warfare’ against Falklands",
-      "source": "The Guardian World",
-      "url": "https://www.theguardian.com/uk-news/2026/dec/22/britain-may-veto-argentina-joining-trade-deal-over-economic-warfare-against-falklands",
-      "publishedAt": "2026-12-22T15:00:06.0000000+00:00",
+      "title": "Australia says criminal groups, not state actors, are behind a wave of cyberattacks",
+      "source": "NPR World",
+      "url": "https://www.npr.org/2026/12/22/g-s1-160806/australia-says-criminal-groups-not-state-actors-are-behind-a-wave-of-cyberattacks",
+      "publishedAt": "2026-12-22T13:10:33.0000000+00:00",
       "scoreLabel": "Official RSS source",
       "selectionReason": "International class: finance",
-      "highlight": "英国准备阻止阿根廷加入可能价值数十亿美元的太平洋贸易协定，以回应针对福克兰群岛的“经济战”。",
-      "summary": "英国已是《全面与进步跨太平洋伙伴关系协定》成员，正考虑对阿根廷的加入申请动用否决权，以迫使总统米莱收回近期针对福克兰群岛经济的威胁。这篇报道揭示了贸易协定准入如何被当作外交施压工具，值得关注。",
-      "failureAnalysis": "关键要点：既有成员国的否决权能把双边争端直接转化为对方的入会成本，贸易准入本身就是一种外交杠杆。",
+      "highlight": "澳大利亚认为，这波网络攻击由犯罪团伙而非国家行为体发起，黑客追求经济收益，而非大范围破坏。",
+      "summary": "澳大利亚官方将近期一波网络攻击归因于以牟利为目的的犯罪团伙，并排除了国家行为体主导的猜测。报道强调，这些黑客的目标是经济收益，而非造成大范围社会瘫痪。对管理者来说，这提供了一个归因与威胁定性的样本：攻击者的动机决定该重点防范什么。",
+      "failureAnalysis": "关键判断是，攻击者是逐利团伙而非国家行为体，因此防御重点应放在资金链路、勒索变现和身份被盗用后的流转拦截上，而非地缘政治对抗。",
       "summarySource": "deepseek",
-      "sourceExcerpt": "Exclusive: UK is already member of Pacific partnership and wants Milei’s government to stop threats against islands’ economy and people Britain is poised to block Argentina’s bid to join a Pacific trade deal potentially worth billions to its economy in response to the “economic warfare” being waged on the Falkland Islands. The use of a British veto over Argentina’s application is being considered by ministers as they seek to force president Javier Milei to back down on recent threats.",
+      "sourceExcerpt": "Officials believe the hackers seek financial gain, not widespread disruption.",
       "translations": {
         "zh": {
-          "title": "英国或以“经济战”为由否决阿根廷加入太平洋贸易协定",
-          "highlight": "英国准备阻止阿根廷加入可能价值数十亿美元的太平洋贸易协定，以回应针对福克兰群岛的“经济战”。",
-          "summary": "英国已是《全面与进步跨太平洋伙伴关系协定》成员，正考虑对阿根廷的加入申请动用否决权，以迫使总统米莱收回近期针对福克兰群岛经济的威胁。这篇报道揭示了贸易协定准入如何被当作外交施压工具，值得关注。",
-          "failureAnalysis": "关键要点：既有成员国的否决权能把双边争端直接转化为对方的入会成本，贸易准入本身就是一种外交杠杆。"
+          "title": "澳大利亚称连环网络攻击由犯罪团伙而非国家行为体发起",
+          "highlight": "澳大利亚认为，这波网络攻击由犯罪团伙而非国家行为体发起，黑客追求经济收益，而非大范围破坏。",
+          "summary": "澳大利亚官方将近期一波网络攻击归因于以牟利为目的的犯罪团伙，并排除了国家行为体主导的猜测。报道强调，这些黑客的目标是经济收益，而非造成大范围社会瘫痪。对管理者来说，这提供了一个归因与威胁定性的样本：攻击者的动机决定该重点防范什么。",
+          "failureAnalysis": "关键判断是，攻击者是逐利团伙而非国家行为体，因此防御重点应放在资金链路、勒索变现和身份被盗用后的流转拦截上，而非地缘政治对抗。"
         },
         "en": {
-          "highlight": "Britain is poised to block Argentina's bid to join a Pacific trade deal potentially worth billions to its economy, in response to the \"economic warfare\" being waged on the Falkland Islands.",
-          "summary": "Britain, already a member of the Pacific trade partnership, is considering using its veto over Argentina's application to force President Javier Milei to back down on recent threats against the islands' economy. The article is worth reading because it shows how trade-access negotiations can serve as a tool of diplomatic pressure.",
-          "failureAnalysis": "Key takeaway: an existing member's veto power can turn a bilateral dispute directly into a cost for the applicant, making trade accession itself a lever of diplomacy.",
-          "title": "Britain may veto Argentina's Pacific trade deal bid over 'economic warfare' against the Falklands"
+          "highlight": "Officials believe the hackers seek financial gain, not widespread disruption.",
+          "summary": "Australian officials attribute a recent wave of cyberattacks to financially motivated criminal groups rather than state actors. The reporting stresses that the hackers are after money, not broad disruption. For managers, it is a useful example of threat attribution: the attacker's motive should shape what you defend first.",
+          "failureAnalysis": "The key takeaway is that the attackers are profit-driven criminals, not state actors, so defenses should focus on the money trail, ransomware monetization, and blocking the reuse of stolen credentials rather than on geopolitical confrontation.",
+          "title": "Australia says criminal groups, not state actors, are behind a wave of cyberattacks"
         }
       }
     },
     {
-      "id": "life-829a5d25ea484244abf1d92c5cca7f70",
+      "id": "life-18403d78d5f34b32a0c471497250b406",
       "category": "international",
-      "title": "Here's How to Tell That LastPass Security Email Is Actually a Scam",
-      "source": "Lifehacker",
-      "url": "https://lifehacker.com/tech/is-this-lastpass-email-a-scam?utm_medium=RSS",
-      "publishedAt": "2026-12-22T14:30:00.0000000+00:00",
+      "title": "从习惯养成的视角，重新设计 2027 年的「年度计划」",
+      "source": "少数派 sspai",
+      "url": "https://sspai.com/post/120381",
+      "publishedAt": "2026-12-23T09:31:30.0000000+00:00",
       "scoreLabel": "Life-skills RSS source",
       "selectionReason": "Life-skills match score: 3",
-      "highlight": "LastPass 很可能并不是在警告你，你的账户存在安全问题。",
-      "summary": "Lifehacker 这篇国际资讯聚焦如何辨别冒充 LastPass 的安全邮件，核心前提是：LastPass 很可能并没有就账户安全问题向你发出警告。读者可借此提高对钓鱼邮件的警觉，避免误信所谓的安全通知。",
-      "failureAnalysis": "关键提醒是：收到自称 LastPass 的安全邮件时，先核实来源，不要仅凭邮件内容就点击链接或提交信息。",
+      "highlight": "从习惯养成的视角，重新设计 2027 年的「年度计划」：目标就是用来实现的，计划就是用来完成的。",
+      "summary": "少数派这篇面向生活技能的文章，主张换一个角度——习惯养成——来重新设计 2027 年的年度计划。它把年度计划当成一份确实要去完成的清单，而不只是写在纸上的愿望。适合那些每年都制定计划、却总难以坚持的人，在制定 2027 年计划前参考。",
+      "failureAnalysis": "关键提醒：年度计划写得好不好，并不取决于决心大小，而取决于它能否变成可以持续的习惯；以“完成”为标准做计划，比堆叠宏大目标更实在。",
       "summarySource": "deepseek",
-      "sourceExcerpt": "\"LastPass\" likely isn't warning you about a security issue with your account.",
+      "sourceExcerpt": "目标就是用来实现的。计划就是用来完成的。 查看全文",
       "translations": {
         "zh": {
-          "title": "如何识别LastPass安全邮件是否真的是诈骗",
-          "highlight": "LastPass 很可能并不是在警告你，你的账户存在安全问题。",
-          "summary": "Lifehacker 这篇国际资讯聚焦如何辨别冒充 LastPass 的安全邮件，核心前提是：LastPass 很可能并没有就账户安全问题向你发出警告。读者可借此提高对钓鱼邮件的警觉，避免误信所谓的安全通知。",
-          "failureAnalysis": "关键提醒是：收到自称 LastPass 的安全邮件时，先核实来源，不要仅凭邮件内容就点击链接或提交信息。"
+          "title": "从习惯养成的视角，重新设计 2027 年的「年度计划」",
+          "highlight": "从习惯养成的视角，重新设计 2027 年的「年度计划」：目标就是用来实现的，计划就是用来完成的。",
+          "summary": "少数派这篇面向生活技能的文章，主张换一个角度——习惯养成——来重新设计 2027 年的年度计划。它把年度计划当成一份确实要去完成的清单，而不只是写在纸上的愿望。适合那些每年都制定计划、却总难以坚持的人，在制定 2027 年计划前参考。",
+          "failureAnalysis": "关键提醒：年度计划写得好不好，并不取决于决心大小，而取决于它能否变成可以持续的习惯；以“完成”为标准做计划，比堆叠宏大目标更实在。"
         },
         "en": {
-          "highlight": "LastPass likely isn't warning you about a security issue with your account.",
-          "summary": "This Lifehacker article explains how to tell whether a security email claiming to be from LastPass is actually a scam. Its core premise is that LastPass likely is not warning you about a security issue with your account, so readers should be cautious about such notices.",
-          "failureAnalysis": "The key takeaway is to verify the source of any email claiming to be a LastPass security notice before clicking links or providing information.",
-          "title": "How to Tell If That LastPass Security Email Is Actually a Scam"
+          "highlight": "Redesigning the 2027 annual plan from the perspective of habit formation: goals are meant to be achieved, and plans are meant to be completed.",
+          "summary": "This sspai life-skills piece argues for rebuilding the 2027 annual plan around habit formation rather than around wishes. It treats the yearly plan as a list of things actually meant to be completed. It is worth reading before drafting next year's plan, especially for people who set plans every year but struggle to follow through.",
+          "failureAnalysis": "The key takeaway is to judge a yearly plan by whether it becomes a sustainable habit, rather than by how ambitious the goals look; a plan built to be completed beats a pile of grand targets.",
+          "title": "Redesigning the 2027 Annual Plan from the Perspective of Habit Formation"
         }
       }
     },
     {
-      "id": "life-a041d4f30a98415286e6c0304c416f8b",
+      "id": "life-45ebce0d8b0b4eeda780dfd3b8946aa6",
       "category": "international",
-      "title": "There is a transformative power in learning how to pause",
-      "source": "Psyche",
-      "url": "https://psyche.co/ideas/there-is-a-transformative-power-in-learning-how-to-pause",
-      "publishedAt": "2026-12-22T11:00:00.0000000+00:00",
+      "title": "The Art of Aimlessness: A Japanese Archery Master on How to Let Go of Yourself in Order to Lay Hold of Your Goal",
+      "source": "The Marginalian",
+      "url": "https://www.themarginalian.org/2026/12/22/zen-archery/",
+      "publishedAt": "2026-12-22T18:29:20.0000000+00:00",
       "scoreLabel": "Life-skills RSS source",
-      "selectionReason": "Life-skills match score: 3",
-      "highlight": "作为治疗师，我见证过在冲动与行动之间留出一刻，如何改变我们彼此相处的方式。",
-      "summary": "这是一篇来自 Psyche 的观点文章，作者玛雅·佩雷茨曼以治疗师的视角，讲述在冲动与行动之间留出一个停顿，如何改变人与人之间的相处方式。文章强调暂停是可以学习的技巧，而非天生的性格特质。对于需要在压力下做判断的读者，这是一份成本极低、却能影响沟通质量的实用提醒。",
-      "failureAnalysis": "关键点在于：反应与回应之间那段可被训练的间隙，决定了关系质量；学会暂停，是一种可练习的能力，而非天赋。",
+      "selectionReason": "Life-skills match score: 2",
+      "highlight": "它们不是靠努力争取来的，而是当努力的拳头松开时，落入张开的手掌。",
+      "summary": "文章指出，在以成就替代宗教来消解死亡焦虑的文化中，朝梦想方向持续用力虽值得敬佩，但创造力、临在与爱这类最值得拥有的东西，恰恰是越刻意追逐越远离。它们不是“争取”来的结果，而是当努力的拳头终于松开时自然落入掌心的礼物。文章借百年前德国哲学家欧根·赫里格尔与日本弓道相关的思想展开讨论，值得一读的地方在于，它为“目标导向”近乎唯一的选择提供了一种反直觉的视角。",
+      "failureAnalysis": "关键启示：对某些最值得拥有的东西，减少功利性的用力、保持开放与专注，可能比紧盯目标更有效——但这并不意味着放弃自律与练习，而是不要把“用力”本身当作唯一手段。",
       "summarySource": "deepseek",
-      "sourceExcerpt": "As a therapist, I’ve seen how taking a moment between impulse and action can change how we relate to each other - by Maya Peretzman Read on Psyche",
+      "sourceExcerpt": "It is an admirable thing, exerting a disciplined effort along the vector of your dreams and desires. A rewarded thing, in a culture that has replaced religion with achievement as its chief distraction from mortality. But some of the things most worth having — creativity, presence, love — slip further and further away the more purposefully you reach for them.",
       "translations": {
         "zh": {
-          "title": "学会暂停，具有改变关系的力量",
-          "highlight": "作为治疗师，我见证过在冲动与行动之间留出一刻，如何改变我们彼此相处的方式。",
-          "summary": "这是一篇来自 Psyche 的观点文章，作者玛雅·佩雷茨曼以治疗师的视角，讲述在冲动与行动之间留出一个停顿，如何改变人与人之间的相处方式。文章强调暂停是可以学习的技巧，而非天生的性格特质。对于需要在压力下做判断的读者，这是一份成本极低、却能影响沟通质量的实用提醒。",
-          "failureAnalysis": "关键点在于：反应与回应之间那段可被训练的间隙，决定了关系质量；学会暂停，是一种可练习的能力，而非天赋。"
+          "title": "无为的艺术：日本弓道大师谈如何放下自我以抵达目标",
+          "highlight": "它们不是靠努力争取来的，而是当努力的拳头松开时，落入张开的手掌。",
+          "summary": "文章指出，在以成就替代宗教来消解死亡焦虑的文化中，朝梦想方向持续用力虽值得敬佩，但创造力、临在与爱这类最值得拥有的东西，恰恰是越刻意追逐越远离。它们不是“争取”来的结果，而是当努力的拳头终于松开时自然落入掌心的礼物。文章借百年前德国哲学家欧根·赫里格尔与日本弓道相关的思想展开讨论，值得一读的地方在于，它为“目标导向”近乎唯一的选择提供了一种反直觉的视角。",
+          "failureAnalysis": "关键启示：对某些最值得拥有的东西，减少功利性的用力、保持开放与专注，可能比紧盯目标更有效——但这并不意味着放弃自律与练习，而是不要把“用力”本身当作唯一手段。"
         },
         "en": {
-          "highlight": "As a therapist, I've seen how taking a moment between impulse and action can change how we relate to each other.",
-          "summary": "Writing for Psyche, therapist Maya Peretzman describes how inserting a pause between impulse and action can reshape the way people relate to one another. She frames pausing as a learnable skill rather than an innate trait. It is a low-cost, practical reminder for anyone making judgments under pressure.",
-          "failureAnalysis": "The key takeaway: the gap between reaction and response is trainable, and it shapes the quality of relationships. Pausing is a skill to practice, not a talent you either have or lack.",
-          "title": "There Is a Transformative Power in Learning How to Pause"
+          "highlight": "They are not things achieved by striving, not things achieved at all, but things that fall into the open palm once the fist of effort is finally released.",
+          "summary": "The article argues that in a culture that has replaced religion with achievement as its chief distraction from mortality, disciplined striving toward dreams is admirable, yet the things most worth having — creativity, presence, love — slip further away the more purposefully you reach for them. They are not achieved by effort at all, but fall into the open palm once the fist of effort is released. It draws on the century-old thought of German philosopher Eugen Herrigel in connection with Japanese archery, and is worth reading as a counterintuitive counterweight to purely goal-driven thinking.",
+          "failureAnalysis": "Key takeaway: for certain things most worth having, less instrumental effort and more open attention may work better than fixating on the goal — not a case for abandoning discipline and practice, but for not treating effort itself as the only means.",
+          "title": "The Art of Aimlessness: A Japanese Archery Master on Letting Go of Yourself to Reach Your Goal"
         }
       }
     },
     {
-      "id": "paper-2612.35103",
+      "id": "paper-2612.34320",
       "category": "paper",
-      "title": "Robust Cross Subject EEG Decoding via Distributional Variance Modeling",
+      "title": "A generalisable foundation model of human electrophysiology with a shared cortical representation",
       "source": "arXiv",
-      "url": "https://arxiv.org/pdf/2612.35103v1.pdf",
-      "abstractUrl": "https://arxiv.org/abs/2612.35103",
-      "publishedAt": "2026-12-21T16:08:23.0000000Z",
+      "url": "https://arxiv.org/pdf/2612.34320v1.pdf",
+      "abstractUrl": "https://arxiv.org/abs/2612.34320",
+      "publishedAt": "2026-12-21T08:49:46.0000000Z",
       "scoreLabel": "Quality 28/100 + topic fit 30/30",
       "recommendationScore": 83,
       "selectionReason": "Open full-text paper; topic brain_computer_interface; quality signal passed; application scenario is clear.",
@@ -234,22 +234,21 @@
         "implementation": "具体实现：先看输入数据，再看核心模型或装置，最后看实验验证结果。",
         "applications": "应用途径：优先关注医疗辅助、工业系统、智能硬件、能源设备等可落地方向。",
         "technicalTerms": [
-          "EEG：把大脑电信号当作输入数据。",
-          "CNN：擅长从信号或图像里提取局部特征的神经网络。"
+          "EEG：把大脑电信号当作输入数据。"
         ],
         "whySelected": "Open full-text paper; topic brain_computer_interface; quality signal passed; application scenario is clear."
       },
-      "highlight": "跨被试脑电解码面临不同被试间信号模式显著差异的挑战，该研究通过分布方差建模提升鲁棒性。",
-      "summary": "该论文题为《基于分布方差建模的跨被试鲁棒脑电解码》，来自arXiv。摘要指出，脑机接口中的深度学习有望准确解读脑信号，而不同被试间信号模式的显著差异是进一步提升解码性能的重大挑战。由于提供的源文本被截断，分布方差建模的具体方法与结果尚无法从现有材料确认。",
-      "failureAnalysis": "现有材料仅含被截断的摘要，未给出模型细节、实验设置或跨被试结果，因而无法评估其鲁棒性主张的证据强度。",
+      "highlight": "该研究提出一个可泛化的人类电生理基础模型，并以共享的皮层表征为核心。",
+      "summary": "该条目来自 arXiv，题名为《带共享皮层表征的可泛化人类电生理基础模型》，作者单位包括上海人工智能实验室、清华大学和伦敦大学学院。题名显示其目标是构建面向人类电生理的通用基础模型，并以共享皮层表征为核心，这一方向关系到电生理数据能否形成可迁移的表征。所给材料没有摘要、方法或结果，因而无法判断其泛化能力与实际表现。",
+      "failureAnalysis": "所给材料仅含题名、作者与单位，缺少摘要、方法、数据和结果，无法核实其“通用性”和共享皮层表征的证据。对这类模型的评价需等待完整论文与可复现实验。",
       "summarySource": "deepseek",
-      "sourceExcerpt": "Robust Cross Subject EEG Decoding via Distributional Variance Modeling Tiehang Duan1,*, Al Zadid Sultan Bin Habib2, Donald A. Adjeroh2, Cui Tao3, Dongxiao Zhu4 Abstract Latest progresses in brain computer interfaces (BCI) high- lights the potential of deep learning for accurate interpreta- tion of brain signals. The current challenges for further im- provement of decoding performance involve: 1) substantial variability in signal patterns across different subjects which significantlyimpactsthemodel’sperformanceonsignalsfrom unseen subjects; 2) unidentified sources of noise and corrup- tionsposechallengetowardstherobustnessandgeneralization ability of the model; 3) the scale of brain signal datasets is usuallylimitedowingtodatagatheringandlabelingexpenses, makingitnecessarytomitigateoverfittingduringthetraining process.",
+      "sourceExcerpt": "A generalisable foundation model of human electrophysiology with a shared cortical representation Qinfan Xiao 1,2, Zheqi Yuan 2, Jimin Zhuang 1,2, Zhonghao Zhai 2, Chao Zhang 1, Wen Wu 1, Yifu Cao 5, Ming Ding 5, Xing Xie 1, Bowen Zhou1,2, Yuanning Li 4, Andrew Thwaites 3, Chao Zhang 1,2,3* 1Shanghai Artificial Intelligence Laboratory, China. 2Department of Electronic Engineering, Tsinghua University, China. 3Department of Human Communication Sciences, University College London, UK.",
       "translations": {
         "zh": {
-          "title": "基于分布方差建模的跨被试鲁棒脑电解码",
-          "highlight": "跨被试脑电解码面临不同被试间信号模式显著差异的挑战，该研究通过分布方差建模提升鲁棒性。",
-          "summary": "该论文题为《基于分布方差建模的跨被试鲁棒脑电解码》，来自arXiv。摘要指出，脑机接口中的深度学习有望准确解读脑信号，而不同被试间信号模式的显著差异是进一步提升解码性能的重大挑战。由于提供的源文本被截断，分布方差建模的具体方法与结果尚无法从现有材料确认。",
-          "failureAnalysis": "现有材料仅含被截断的摘要，未给出模型细节、实验设置或跨被试结果，因而无法评估其鲁棒性主张的证据强度。",
+          "title": "带共享皮层表征的可泛化人类电生理基础模型",
+          "highlight": "该研究提出一个可泛化的人类电生理基础模型，并以共享的皮层表征为核心。",
+          "summary": "该条目来自 arXiv，题名为《带共享皮层表征的可泛化人类电生理基础模型》，作者单位包括上海人工智能实验室、清华大学和伦敦大学学院。题名显示其目标是构建面向人类电生理的通用基础模型，并以共享皮层表征为核心，这一方向关系到电生理数据能否形成可迁移的表征。所给材料没有摘要、方法或结果，因而无法判断其泛化能力与实际表现。",
+          "failureAnalysis": "所给材料仅含题名、作者与单位，缺少摘要、方法、数据和结果，无法核实其“通用性”和共享皮层表征的证据。对这类模型的评价需等待完整论文与可复现实验。",
           "paperCard": {
             "problem": "解决的问题：这篇论文试图把 brain_computer_interface 方向的研究推进到更可用的场景。",
             "method": "解决方式：基于完整可读内容，概括它用什么模型、材料或系统流程解决问题。",
@@ -258,17 +257,16 @@
             "implementation": "具体实现：先看输入数据，再看核心模型或装置，最后看实验验证结果。",
             "applications": "应用途径：优先关注医疗辅助、工业系统、智能硬件、能源设备等可落地方向。",
             "technicalTerms": [
-              "EEG：把大脑电信号当作输入数据。",
-              "CNN：擅长从信号或图像里提取局部特征的神经网络。"
+              "EEG：把大脑电信号当作输入数据。"
             ],
             "whySelected": "Open full-text paper; topic brain_computer_interface; quality signal passed; application scenario is clear."
           }
         },
         "en": {
-          "title": "Robust Cross-Subject EEG Decoding via Distributional Variance Modeling",
-          "highlight": "Cross-subject EEG decoding faces substantial variability in signal patterns across subjects, and this work uses distributional variance modeling to improve robustness.",
-          "summary": "The paper is titled “Robust Cross-Subject EEG Decoding via Distributional Variance Modeling” and is from arXiv. The abstract notes that deep learning offers potential for accurate interpretation of brain signals in brain-computer interfaces, while substantial cross-subject variability in signal patterns is a major challenge to further decoding improvement. Because the supplied source text is truncated, the specific method and results of distributional variance modeling cannot be confirmed from the available material.",
-          "failureAnalysis": "The available material contains only a truncated abstract and provides no model details, experimental setup, or cross-subject results, so the evidence for its robustness claim cannot be assessed.",
+          "title": "A Generalisable Foundation Model of Human Electrophysiology with a Shared Cortical Representation",
+          "highlight": "The study proposes a generalisable foundation model for human electrophysiology centered on a shared cortical representation.",
+          "summary": "This arXiv entry is titled “A Generalisable Foundation Model of Human Electrophysiology with a Shared Cortical Representation,” with authors affiliated with Shanghai Artificial Intelligence Laboratory, Tsinghua University, and University College London. The title frames a foundation model intended to generalize across human electrophysiology through a shared cortical representation, a direction relevant to whether electrophysiology data can yield transferable representations. The supplied record contains no abstract, methods, or results, so its generalisability and actual performance cannot be assessed.",
+          "failureAnalysis": "The supplied source includes only the title, authors, and affiliations, so claims about generalisability, shared representation, and performance cannot be verified. Evaluation would require the full paper and reproducible experiments.",
           "paperCard": {
             "problem": "Problem: use the paper card to identify the practical problem before judging the technique.",
             "method": "Method: read the model, material, device, or system workflow as the proposed solution.",
@@ -277,8 +275,7 @@
             "implementation": "Implementation: check the input data, core model or device, and validation results.",
             "applications": "Applications: look for realistic use in healthcare, industrial systems, smart hardware, or energy devices.",
             "technicalTerms": [
-              "EEG：把大脑电信号当作输入数据。",
-              "CNN：擅长从信号或图像里提取局部特征的神经网络。"
+              "EEG：把大脑电信号当作输入数据。"
             ],
             "whySelected": "Open full-text paper; topic brain_computer_interface; quality signal passed; application scenario is clear."
           }
@@ -286,47 +283,38 @@
       }
     },
     {
-      "id": "ai-github-1429553852",
+      "id": "ai-feed-ea5b7e3df20d4197a7943b91b9883125",
       "category": "ai",
-      "title": "t8y2/motty",
-      "source": "GitHub Search",
-      "url": "https://github.com/t8y2/motty",
+      "title": "OpenAI Best Practices for Persistent Mode, Skydive and Dots",
+      "source": "Latent Space",
+      "url": "https://latent.space/p/openai-agentic-modes/",
       "abstractUrl": null,
-      "publishedAt": "2026-10-22T09:56:24.0000000Z",
-      "scoreLabel": "GitHub 5254 stars",
-      "aiArticleType": "application_innovation",
-      "evidenceAnchors": [
-        {
-          "label": "GitHub",
-          "kind": "primary"
-        },
-        {
-          "label": "Community signal",
-          "kind": "secondary"
-        }
-      ],
-      "evidenceLabel": "GitHub + Community signal",
-      "hasPrimaryAnchor": true,
-      "requiresRiskAnalysis": true,
-      "selectionReason": "AI source passed freshness and evidence-chain gate: GitHub + Community signal",
-      "summary": "该项目把多种远程连接能力、AI 助手和 MCP 集中到一个 Go 原生桌面窗口，并强调不依赖 webview。GitHub 上 5254 星和近期公开活动说明它具备一定关注度，值得观察其能否把高频远程运维入口与 AI 能力稳定整合成产品。",
-      "failureAnalysis": "把 SSH、端口转发、VNC/RDP 与可调用工具的 AI 助手、MCP 放在同一入口，会扩大凭证、会话数据和攻击面；若权限隔离、审计或默认安全策略不足，企业用户很难采购或放行。原生 Go 桌面应用需要自行承担跨平台 UI、更新分发和长期维护成本，而 5254 星只能证明关注度，不能证明用户愿意为 AI 助手付费。若 AI/MCP 只是附加卖点、不能稳定减少远程运维操作步骤，产品容易被现有远程连接工具替代。",
-      "aiSelectionScore": 5254,
-      "highlight": "SSH、SFTP、端口转发、VNC/RDP 与 AI 助手、MCP 同处一个原生窗口，是基于 Viva、无 webview 的 Go 桌面应用。",
+      "publishedAt": "2026-12-23T15:00:00.0000000Z",
+      "scoreLabel": "Curated engineering feed",
+      "aiArticleType": "concept_explanation",
+      "evidenceAnchors": [],
+      "evidenceLabel": "No clear evidence",
+      "hasPrimaryAnchor": false,
+      "requiresRiskAnalysis": false,
+      "selectionReason": "AI source passed freshness and evidence-chain gate: No clear evidence",
+      "summary": "Latent Space 对话 OpenAI 开发者体验负责人 Vaibhav “VB” Srivastav，讨论智能体编码（agentic coding）中出现的三种新交互方式：Persistent Mode、Skydive 和 Dots。这是一篇 AI 概念解释类内容，适合希望了解编程智能体交互形态如何演进的读者建立整体框架。目前可确认的信息仅限于三种模式的存在，具体定义与适用场景需查看原文。",
+      "failureAnalysis": "关键在于：编程智能体的能力不只取决于模型本身，交互模式与开发者体验的设计同样重要；想真正用它指导实践，仍需回到原文了解三种模式的具体机制。",
+      "aiSelectionScore": 100,
+      "highlight": "OpenAI 开发者体验负责人 VB 谈智能体编码中的三种新交互模式。",
       "summarySource": "deepseek",
-      "sourceExcerpt": "GitHub repository with 5254 stars and recent public activity. Description: SSH, SFTP, port forwarding, VNC/RDP and an AI assistant、MCP in one native window — a Go desktop app built on Viva, with no webview.",
+      "sourceExcerpt": "We talk to Open AI developer experience lead Vaibhav “VB” Srivastav about 3 new modes of interaction in agentic coding.",
       "translations": {
         "zh": {
-          "title": "Motty：集成 SSH、远程桌面与 AI 助手的原生 Go 窗口",
-          "highlight": "SSH、SFTP、端口转发、VNC/RDP 与 AI 助手、MCP 同处一个原生窗口，是基于 Viva、无 webview 的 Go 桌面应用。",
-          "summary": "该项目把多种远程连接能力、AI 助手和 MCP 集中到一个 Go 原生桌面窗口，并强调不依赖 webview。GitHub 上 5254 星和近期公开活动说明它具备一定关注度，值得观察其能否把高频远程运维入口与 AI 能力稳定整合成产品。",
-          "failureAnalysis": "把 SSH、端口转发、VNC/RDP 与可调用工具的 AI 助手、MCP 放在同一入口，会扩大凭证、会话数据和攻击面；若权限隔离、审计或默认安全策略不足，企业用户很难采购或放行。原生 Go 桌面应用需要自行承担跨平台 UI、更新分发和长期维护成本，而 5254 星只能证明关注度，不能证明用户愿意为 AI 助手付费。若 AI/MCP 只是附加卖点、不能稳定减少远程运维操作步骤，产品容易被现有远程连接工具替代。"
+          "title": "OpenAI 智能体编码的三种新交互模式：持久模式、Skydive 与 Dots",
+          "highlight": "OpenAI 开发者体验负责人 VB 谈智能体编码中的三种新交互模式。",
+          "summary": "Latent Space 对话 OpenAI 开发者体验负责人 Vaibhav “VB” Srivastav，讨论智能体编码（agentic coding）中出现的三种新交互方式：Persistent Mode、Skydive 和 Dots。这是一篇 AI 概念解释类内容，适合希望了解编程智能体交互形态如何演进的读者建立整体框架。目前可确认的信息仅限于三种模式的存在，具体定义与适用场景需查看原文。",
+          "failureAnalysis": "关键在于：编程智能体的能力不只取决于模型本身，交互模式与开发者体验的设计同样重要；想真正用它指导实践，仍需回到原文了解三种模式的具体机制。"
         },
         "en": {
-          "highlight": "SSH, SFTP, port forwarding, VNC/RDP, an AI assistant and MCP share one native window in a Go desktop app built on Viva without a webview.",
-          "summary": "The project brings multiple remote-access tools, an AI assistant and MCP into a single native Go desktop window, explicitly avoiding a webview. Its 5,254 GitHub stars and recent public activity indicate attention; the real test is whether this combination becomes a stable product rather than a feature bundle.",
-          "failureAnalysis": "Combining SSH, port forwarding, VNC/RDP and an AI assistant with MCP expands the credential, session-data and attack surface, so weak permission isolation or auditing could block enterprise adoption. Native Go UI work, distribution and maintenance are costly, and GitHub stars do not prove willingness to pay for the AI layer.",
-          "title": "Motty: SSH, remote desktop and an AI assistant in one native Go window"
+          "highlight": "OpenAI developer experience lead VB discusses three new modes of interaction in agentic coding.",
+          "summary": "Latent Space talks with OpenAI developer experience lead Vaibhav “VB” Srivastav about three new interaction modes in agentic coding: Persistent Mode, Skydive and Dots. It is framed as an AI concept explainer, useful for readers who want a mental map of how coding-agent interaction is evolving. The available excerpt only confirms the existence of these three modes; their definitions and use cases require reading the original article.",
+          "failureAnalysis": "Key takeaway: the usefulness of coding agents depends not only on model capability but also on interaction and developer-experience design; to apply this concretely, you still need the original article's details on each mode.",
+          "title": "OpenAI's Three New Interaction Modes for Agentic Coding: Persistent Mode, Skydive and Dots"
         }
       }
     }
