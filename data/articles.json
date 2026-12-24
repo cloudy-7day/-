@@ -1,7 +1,7 @@
 {
-  "issueDate": "2026-12-23",
+  "issueDate": "2026-12-24",
   "updateStatus": "complete",
-  "contentFingerprint": "5109fe5339897e826ebba42c695e4b3a9dd630c7bad142db82daaf0de0bf61ad",
+  "contentFingerprint": "8004e99b3ed2d0d156024f312b03b0b8dd0ca12bd89aaa8a2e13972b698d97f6",
   "notes": [
     "Real news view counts are usually not public; this version uses open RSS sources and avoids paywalled links.",
     "Add comma-separated RSS URLs to NEWS_FEED_URLS in .env.local to include TLDR-style newsletters or other readable feeds.",
@@ -10,216 +10,216 @@
   ],
   "articles": [
     {
-      "id": "news-a53a41a81a8e439cbc2ad773f68b88bc",
+      "id": "news-85f8719ba8064698895f137cdedb015a",
       "category": "domestic",
-      "title": "一“码”一“单”见证金融高水平开放步伐加快",
-      "source": "中国新闻网财经",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-23/10753836.shtml",
-      "publishedAt": "2026-12-23T15:32:58.0000000+00:00",
-      "scoreLabel": "Official RSS source",
-      "selectionReason": "Domestic priority: 5",
-      "highlight": "外籍人士来华扫码支付体验改善，首家中资新能源车险落地欧洲，一“码”一“单”，金融高水平开放步伐加快。",
-      "summary": "文章提到中央经济工作会议提出，在百年变局下推进高水平对外开放、稳步推进人民币国际化。并用两个具体现象作为例子：一是外籍人士来华扫码支付体验的改善，二是首家中资新能源车险落地欧洲，用以说明金融高水平开放正在提速。值得读之处在于：文章把宏观政策提法对应到普通人能感知、企业能落地的具体场景上，便于判断开放进展的真实程度。",
-      "failureAnalysis": "关键提示：判断金融开放水平时，可优先观察能验证的具体场景，如跨境支付是否便利、金融产品是否真正落地；政策表述只是其中一方面。本文并未提及具体数据或时间表，仍需以后续官方披露为准。",
-      "summarySource": "deepseek",
-      "sourceExcerpt": "央视网消息：中央经济工作会议提出，推进百年变局下高水平对外开放，稳步推进人民币国际化。外籍人士来华扫码支付体验改善，首家中资新能源车险落地欧洲，一“码”一“单”，金融高水平开放步伐加快。",
-      "translations": {
-        "zh": {
-          "title": "一“码”一“单”见证金融高水平开放步伐加快",
-          "highlight": "外籍人士来华扫码支付体验改善，首家中资新能源车险落地欧洲，一“码”一“单”，金融高水平开放步伐加快。",
-          "summary": "文章提到中央经济工作会议提出，在百年变局下推进高水平对外开放、稳步推进人民币国际化。并用两个具体现象作为例子：一是外籍人士来华扫码支付体验的改善，二是首家中资新能源车险落地欧洲，用以说明金融高水平开放正在提速。值得读之处在于：文章把宏观政策提法对应到普通人能感知、企业能落地的具体场景上，便于判断开放进展的真实程度。",
-          "failureAnalysis": "关键提示：判断金融开放水平时，可优先观察能验证的具体场景，如跨境支付是否便利、金融产品是否真正落地；政策表述只是其中一方面。本文并未提及具体数据或时间表，仍需以后续官方披露为准。"
-        },
-        "en": {
-          "highlight": "Foreign visitors' mobile payment experience in China has improved, and the first Chinese-funded new energy vehicle insurance landed in Europe; one “code” and one “policy” show financial opening-up is accelerating.",
-          "summary": "The article notes that the Central Economic Work Conference called for advancing high-level opening-up amid century-spanning changes and steadily promoting RMB internationalization. It illustrates the trend with two concrete examples: better QR-code payment experiences for foreign visitors to China, and the first Chinese-funded new energy vehicle insurance product launching in Europe. It is worth reading because it maps broad policy language onto tangible scenarios that ordinary people and companies can actually feel and use.",
-          "failureAnalysis": "Key takeaway: to gauge financial opening-up, watch verifiable scenarios such as cross-border payment convenience and whether products truly launch, rather than policy phrasing alone. The item cites no specific figures or timetable, so official follow-up disclosures are still needed.",
-          "title": "One “Code” and One “Policy” Showcase the Accelerating Pace of High-Level Financial Opening-Up"
-        }
-      }
-    },
-    {
-      "id": "news-0f36f265988b4ae189b58a8feebab855",
-      "category": "domestic",
-      "title": "三亚加速布局黄金产业链 打造国际化高端化珠宝产业高地",
-      "source": "中国新闻网财经",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-23/10753807.shtml",
-      "publishedAt": "2026-12-23T14:14:21.0000000+00:00",
-      "scoreLabel": "Official RSS source",
-      "selectionReason": "Domestic priority: 5",
-      "highlight": "三亚市黄金产业发展研讨会23日举行，其间三亚市人民政府与中国黄金协会等分别签署战略合作协议，覆盖产业协同、项目落地、综合金融服务等领域。",
-      "summary": "三亚市黄金产业发展研讨会于12月23日举行，会上三亚市人民政府与中国黄金协会、三亚金谷园开发建设有限公司与周大生珠宝（海南）有限公司、紫金国际控股有限公司与民生银行海口分行分别签署战略合作协议，覆盖产业协同、项目落地、综合金融服务等领域。报道呈现三亚正加速布局黄金产业链，并朝着国际化、高端化珠宝产业高地方向推进，值得关注其产业链招商与金融配套的组合方式。",
-      "failureAnalysis": "这条新闻的关键信息是签约主体与覆盖领域，并未披露协议金额或项目时间表。判断其实际成效还需观察后续项目落地与金融服务的推进情况。",
-      "summarySource": "deepseek",
-      "sourceExcerpt": "中新网三亚12月23日电 (张月和)三亚市黄金产业发展研讨会23日举行。其间，三亚市人民政府与中国黄金协会、三亚金谷园开发建设有限公司与周大生珠宝(海南)有限公司、紫金国际控股有限公司与民生银行海口分行分别签署战略合作协议，覆盖产业协同、项目落地、综合金融服务等领域。",
-      "translations": {
-        "zh": {
-          "title": "三亚加速布局黄金产业链 打造国际化高端化珠宝产业高地",
-          "highlight": "三亚市黄金产业发展研讨会23日举行，其间三亚市人民政府与中国黄金协会等分别签署战略合作协议，覆盖产业协同、项目落地、综合金融服务等领域。",
-          "summary": "三亚市黄金产业发展研讨会于12月23日举行，会上三亚市人民政府与中国黄金协会、三亚金谷园开发建设有限公司与周大生珠宝（海南）有限公司、紫金国际控股有限公司与民生银行海口分行分别签署战略合作协议，覆盖产业协同、项目落地、综合金融服务等领域。报道呈现三亚正加速布局黄金产业链，并朝着国际化、高端化珠宝产业高地方向推进，值得关注其产业链招商与金融配套的组合方式。",
-          "failureAnalysis": "这条新闻的关键信息是签约主体与覆盖领域，并未披露协议金额或项目时间表。判断其实际成效还需观察后续项目落地与金融服务的推进情况。"
-        },
-        "en": {
-          "highlight": "At the Dec 23 Sanya gold industry symposium, the city government, the China Gold Association and others signed strategic cooperation agreements on industry coordination, projects and financial services.",
-          "summary": "The Sanya gold industry development symposium was held on December 23, where the Sanya municipal government signed a strategic cooperation agreement with the China Gold Association, Sanya Jingu Yuan Development and Construction Co. with Chow Tai Seng Jewelry (Hainan), and Zijin International Holdings with Minsheng Bank Haikou Branch, covering industry coordination, project implementation and integrated financial services. The report shows Sanya is accelerating its gold industry chain layout toward an international, high-end jewelry industry hub, and it is worth watching how industrial-chain investment promotion is paired with financial support.",
-          "failureAnalysis": "The key information is who signed and in which areas, with no agreement amounts or project timelines disclosed. Judging real results requires watching how the projects and financial services actually proceed.",
-          "title": "Sanya Accelerates Gold Industry Chain Layout, Aiming to Build an International, High-End Jewelry Industry Hub"
-        }
-      }
-    },
-    {
-      "id": "news-b3e0baa3ff8842f389b04df463f0a98f",
-      "category": "domestic",
-      "title": "山西新绛化工厂爆炸 目前已救出9人",
+      "title": "四川应急管理“十五五”期间将着眼“防”字做文章",
       "source": "中国新闻网社会",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-24/10753849.shtml",
-      "publishedAt": "2026-12-23T18:00:01.0000000+00:00",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-24/10754396.shtml",
+      "publishedAt": "2026-12-24T14:21:58.0000000+00:00",
       "scoreLabel": "Official RSS source",
-      "selectionReason": "Domestic priority: 4",
-      "highlight": "记者从山西省运城市新绛县相关部门了解到，德鑫化工有限公司发生爆炸，工厂当班15人，目前已救出9人。",
-      "summary": "据中国新闻网社会频道报道，山西运城市新绛县德鑫化工有限公司发生爆炸，事发时工厂当班15人，目前已救出9人，救援仍在紧张进行。报道援引当地相关部门信息，呈现了事故救援的阶段性进展。现有内容未涉及事故原因、伤亡总数或环境影响，相关情况仍需等待权威通报。",
-      "failureAnalysis": "目前可核实的信息是当班15人、已救出9人且救援持续进行；事故原因与最终伤亡等关键信息尚未披露，不宜据此推断。",
+      "selectionReason": "Domestic priority: 5",
+      "highlight": "四川将着眼“防”字做文章，推动应急管理从“治已病”向“治未病”转变，把重大风险隐患当成事故来对待。",
+      "summary": "12月24日，四川省政府新闻办举行新闻发布会，解读《四川省应急管理“十五五”规划》。四川省应急管理厅厅长刘襄渝提出“安全不是成本，是保命的本钱”，明确“十五五”期间四川应急管理将重心前移，从“治已病”转向“治未病”。这条消息值得关注，因为它给出了地方应急治理由事后处置转向事前预防的公开政策信号，也提供了判断成效的明确标准：把重大风险隐患当成事故来对待。",
+      "failureAnalysis": "关键看点在于，公共安全治理资源正从事后处置转向事前预防；但“防”的成效难以量化，需要靠隐患排查与整改的闭环数据来验证，否则“治未病”容易停留在表述层面。",
       "summarySource": "deepseek",
-      "sourceExcerpt": "记者从山西省运城市新绛县相关部门了解到，德鑫化工有限公司发生爆炸，工厂当班15人，目前已救出9人。救援正在紧张进行。",
+      "sourceExcerpt": "中新网成都12月24日电 (王利文)“安全不是成本，是保命的本钱。”12月24日，四川省人民政府新闻办公室在四川新闻发布厅举行“万千气象看四川·起步奋进‘十五五’”系列主题新闻发布会，解读《四川省应急管理“十五五”规划》(下称《规划》)。四川省应急管理厅厅长刘襄渝表示，“十五五”期间，四川将着眼“防”字做文章，推动应急管理从“治已病”向“治未病”转变，把重大风险隐患当成事故来对待，让群众在灾害面前多一分安心、少一分损失。",
       "translations": {
         "zh": {
-          "title": "山西新绛德鑫化工发生爆炸 已救出9人",
-          "highlight": "记者从山西省运城市新绛县相关部门了解到，德鑫化工有限公司发生爆炸，工厂当班15人，目前已救出9人。",
-          "summary": "据中国新闻网社会频道报道，山西运城市新绛县德鑫化工有限公司发生爆炸，事发时工厂当班15人，目前已救出9人，救援仍在紧张进行。报道援引当地相关部门信息，呈现了事故救援的阶段性进展。现有内容未涉及事故原因、伤亡总数或环境影响，相关情况仍需等待权威通报。",
-          "failureAnalysis": "目前可核实的信息是当班15人、已救出9人且救援持续进行；事故原因与最终伤亡等关键信息尚未披露，不宜据此推断。"
+          "title": "四川应急管理“十五五”规划：着眼“防”字，从“治已病”转向“治未病”",
+          "highlight": "四川将着眼“防”字做文章，推动应急管理从“治已病”向“治未病”转变，把重大风险隐患当成事故来对待。",
+          "summary": "12月24日，四川省政府新闻办举行新闻发布会，解读《四川省应急管理“十五五”规划》。四川省应急管理厅厅长刘襄渝提出“安全不是成本，是保命的本钱”，明确“十五五”期间四川应急管理将重心前移，从“治已病”转向“治未病”。这条消息值得关注，因为它给出了地方应急治理由事后处置转向事前预防的公开政策信号，也提供了判断成效的明确标准：把重大风险隐患当成事故来对待。",
+          "failureAnalysis": "关键看点在于，公共安全治理资源正从事后处置转向事前预防；但“防”的成效难以量化，需要靠隐患排查与整改的闭环数据来验证，否则“治未病”容易停留在表述层面。"
         },
         "en": {
-          "highlight": "Authorities in Xinjiang County, Yuncheng, Shanxi, said an explosion occurred at Dexin Chemical Co.; 15 workers were on duty and 9 have been rescued.",
-          "summary": "China News Service's society channel reports that an explosion occurred at Dexin Chemical Co. in Xinjiang County, Yuncheng, Shanxi, with 15 workers on duty and 9 rescued so far as rescue efforts continue. The report cites local authorities and provides a snapshot of the ongoing emergency response. It does not cover the cause, total casualties, or environmental impact, which await authoritative updates.",
-          "failureAnalysis": "The verifiable facts are that 15 workers were on duty and 9 have been rescued while rescue continues; the cause and final casualties have not been disclosed, so speculation is unwarranted.",
-          "title": "Explosion at Dexin Chemical in Xinjiang, Shanxi; 9 Rescued"
+          "highlight": "Sichuan will focus on prevention, shifting emergency management from \"treating existing illness\" to \"preventing illness,\" and treating major risks as accidents.",
+          "summary": "On December 24, Sichuan's government information office held a press conference to explain the province's 15th Five-Year Plan for Emergency Management. Liu Xiangyu, head of the provincial emergency management department, said \"safety is not a cost, it is the capital for staying alive,\" and pledged to move the focus from post-incident response to pre-incident prevention. It is worth reading because it is a public signal of local emergency governance moving upstream, and it sets a concrete standard: treating major hidden risks as if they were accidents.",
+          "failureAnalysis": "The key point is that public-safety resources are shifting from response to prevention, but prevention is hard to quantify, so progress depends on closed-loop hazard identification and rectification data; otherwise the shift may remain rhetorical.",
+          "title": "Sichuan's 15th Five-Year Plan for Emergency Management Focuses on Prevention, Shifting from \"Treating Illness\" to \"Preventing It\""
         }
       }
     },
     {
-      "id": "news-bdd8394ea48046c29e06f20be2f9a179",
+      "id": "news-9a16a3463f5c496eba2812bfed1e0b92",
+      "category": "domestic",
+      "title": "“广货”优化升级 瞄准美好生活对接市场需求",
+      "source": "中国新闻网财经",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-24/10754413.shtml",
+      "publishedAt": "2026-12-24T14:19:58.0000000+00:00",
+      "scoreLabel": "Official RSS source",
+      "selectionReason": "Domestic priority: 5",
+      "highlight": "凡是能够实现和满足人民对美好生活向往的产品和服务永远有市场，“广货”将立足这一目标生产创造出更多产品。",
+      "summary": "据中国新闻网财经报道，广东省副省长王胜在省政府新闻发布会上提出，能够满足人民对美好生活向往的产品和服务永远有市场，“广货”将围绕这一目标生产创造更多产品。该表态把“广货”优化升级的方向与消费需求、生活品质直接挂钩，是观察广东制造业与消费品供给走向的一个官方信号，值得关注后续配套政策与企业动作。",
+      "failureAnalysis": "关键看点是需求导向的官方定调；但已知信息仅止于发布会表态，具体品类、扶持措施与量化目标尚未披露，需以正式文件和企业实际响应为准。",
+      "summarySource": "deepseek",
+      "sourceExcerpt": "中新社广州12月24日电 (记者 程景伟)广东省副省长王胜24日在省政府举行的新闻发布会上称，凡是能够实现和满足人民对美好生活向往的产品和服务永远有市场，“广货”将立足这一目标生产创造出更多产品。",
+      "translations": {
+        "zh": {
+          "title": "“广货”优化升级：瞄准美好生活、对接市场需求",
+          "highlight": "凡是能够实现和满足人民对美好生活向往的产品和服务永远有市场，“广货”将立足这一目标生产创造出更多产品。",
+          "summary": "据中国新闻网财经报道，广东省副省长王胜在省政府新闻发布会上提出，能够满足人民对美好生活向往的产品和服务永远有市场，“广货”将围绕这一目标生产创造更多产品。该表态把“广货”优化升级的方向与消费需求、生活品质直接挂钩，是观察广东制造业与消费品供给走向的一个官方信号，值得关注后续配套政策与企业动作。",
+          "failureAnalysis": "关键看点是需求导向的官方定调；但已知信息仅止于发布会表态，具体品类、扶持措施与量化目标尚未披露，需以正式文件和企业实际响应为准。"
+        },
+        "en": {
+          "highlight": "Products and services that can fulfill people's aspiration for a better life will always have a market, and \"Guangdong goods\" will be produced with that goal in mind.",
+          "summary": "According to China News Service's finance channel, Guangdong Vice Governor Wang Sheng said at a provincial government press conference that products and services meeting people's aspiration for a better life will always find a market, and that \"Guangdong goods\" will be made to serve that goal. The remark ties the upgrading of Guangdong-made goods directly to consumer demand and quality of life, making it an official signal worth tracking for follow-up policies and corporate response.",
+          "failureAnalysis": "The key point is an official demand-driven framing; however, the available material covers only the press-conference statement, with no product categories, support measures or numeric targets disclosed, so formal documents and actual corporate action remain to be seen.",
+          "title": "\"Guangdong Goods\" Upgrade: Aiming at a Better Life and Matching Market Demand"
+        }
+      }
+    },
+    {
+      "id": "news-02a7e1c289b448b2b2d589a21dae2369",
+      "category": "domestic",
+      "title": "四川教育发展“十五五”规划：从“有学上”迈向“上好学”",
+      "source": "中国新闻网国内",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-24/10754421.shtml",
+      "publishedAt": "2026-12-24T14:19:13.0000000+00:00",
+      "scoreLabel": "Official RSS source",
+      "selectionReason": "Domestic priority: 5",
+      "highlight": "顺应群众从“有学上”向“上好学”的期盼，四川未来五年要让好学校越来越多、好教育更多更公平地服务群众。",
+      "summary": "四川省政府新闻办12月24日在成都举行新闻发布会解读《四川省教育发展“十五五”规划》，回应群众从“有学上”向“上好学”的期盼。省教育厅有关负责人将《规划》概括为锚定一个目标、突出五个聚焦、着力五个方向，并提出未来五年让好学校越来越多、好教育更多更公平地服务群众。作为官方教育规划信号，值得关注其后续具体指标与落地举措。",
+      "failureAnalysis": "这不是AI应用项目，关键看点是四川教育政策从“有学上”转向“上好学”的质量与公平并重，而非强作失败分析。后续应关注《规划》中“五个聚焦”“五个方向”的具体指标、投入和年度落地安排，避免只看口号判断成效。",
+      "summarySource": "deepseek",
+      "sourceExcerpt": "中新网成都12月24日电 (王利文)顺应群众从“有学上”向“上好学”的期盼，四川未来五年要让好学校越来越多、好教育更多更公平地服务群众。四川省人民政府新闻办公室24日在成都举行“万千气象看四川·起步奋进‘十五五’”系列主题新闻发布会，解读《四川省教育发展“十五五”规划》(下称《规划》)。四川省委教育工委副书记、省教育厅一级巡视员张澜涛从三个方面概括《规划》：锚定一个目标、突出五个聚焦、着力五个方向。",
+      "translations": {
+        "zh": {
+          "title": "四川教育“十五五”规划：从“有学上”迈向“上好学”",
+          "highlight": "顺应群众从“有学上”向“上好学”的期盼，四川未来五年要让好学校越来越多、好教育更多更公平地服务群众。",
+          "summary": "四川省政府新闻办12月24日在成都举行新闻发布会解读《四川省教育发展“十五五”规划》，回应群众从“有学上”向“上好学”的期盼。省教育厅有关负责人将《规划》概括为锚定一个目标、突出五个聚焦、着力五个方向，并提出未来五年让好学校越来越多、好教育更多更公平地服务群众。作为官方教育规划信号，值得关注其后续具体指标与落地举措。",
+          "failureAnalysis": "这不是AI应用项目，关键看点是四川教育政策从“有学上”转向“上好学”的质量与公平并重，而非强作失败分析。后续应关注《规划》中“五个聚焦”“五个方向”的具体指标、投入和年度落地安排，避免只看口号判断成效。"
+        },
+        "en": {
+          "highlight": "Sichuan will make more good schools and more equitable quality education serve the people in the next five years, meeting demand from 'school access' to 'good schools.'",
+          "summary": "On December 24, Sichuan's government information office held a Chengdu press conference to explain the provincial education development 15th Five-Year Plan. An education official summarized the plan as anchoring one goal, highlighting five focus areas, and working on five directions, aiming to provide more good schools and fairer quality education. It is worth watching for concrete targets and implementation details.",
+          "failureAnalysis": "This is not an AI project, so there is no forced failure verdict; the key signal is a policy shift from school access toward quality and fairness. Follow-up should focus on specific targets, funding, and annual implementation arrangements under the plan's 'five focus areas' and 'five directions.'",
+          "title": "Sichuan's 15th Five-Year Plan for Education: Moving from 'school access' to 'good schools'"
+        }
+      }
+    },
+    {
+      "id": "news-9311ac6c8be8436e8da1747d4638a496",
       "category": "international",
-      "title": "Outcry as Mexican vampire author charged with inciting real-life murder",
-      "source": "The Guardian World",
-      "url": "https://www.theguardian.com/world/2026/dec/23/vampire-horror-author-charged-inciting-murder-sergio-jesus-rodriguez-mexico",
-      "publishedAt": "2026-12-23T12:38:02.0000000+00:00",
+      "title": "Nobel Peace Prize laureate discusses Christmas in Ukraine amid ongoing war",
+      "source": "NPR World",
+      "url": "https://www.npr.org/2026/12/24/nx-s1-6089999/nobel-peace-prize-laureate-discusses-christmas-in-ukraine-amid-ongoing-war",
+      "publishedAt": "2026-12-24T09:46:00.0000000+00:00",
       "scoreLabel": "Official RSS source",
       "selectionReason": "International class: politics",
-      "highlight": "墨西哥检察官逮捕并起诉一名恐怖小说作家，指称他十多年前出版的吸血鬼小说促使一名年轻人去年杀害了一名女性。",
-      "summary": "墨西哥哈利斯科州检方在瓜达拉哈拉逮捕了59岁的恐怖小说作家塞尔吉奥-赫苏斯·罗德里格斯，并以墨西哥法律中的“美化和煽动犯罪”（apología del delito）罪名正式起诉他，理由是他在十多年前出版的一部吸血鬼小说据称影响了一名年轻男子去年杀害一名女性。墨西哥总统对这次逮捕提出质疑，事件引发关于虚构作品能否为真实犯罪承担法律责任的激烈争论。",
-      "failureAnalysis": "核心看点在于：把一部十多年前的虚构小说与真实凶案建立因果链，在证据与言论自由层面都极具争议，连总统也公开质疑逮捕的正当性。",
+      "highlight": "诺贝尔和平奖得主奥莱克桑德拉·马特维丘克谈乌克兰人在俄罗斯全面入侵下如何度过又一个圣诞节。",
+      "summary": "NPR《世界》节目主持人莱拉·法德尔与诺贝尔和平奖得主奥莱克桑德拉·马特维丘克对话，讨论乌克兰人在俄罗斯全面入侵持续之际如何迎接又一个圣诞节。文章以个人视角呈现战争中的节日生活，可作为观察冲突长期化、民众韧性与人道处境的切入点，值得一读。",
+      "failureAnalysis": "关键看点：在战争长期化背景下，节日报道的价值在于把宏观战事还原为普通人的日常处境，提醒读者关注冲突的持续民生代价。",
       "summarySource": "deepseek",
-      "sourceExcerpt": "President questions arrest of Sergio-Jesús Rodríguez over allegations one of his books inspired a reader to kill Mexican prosecutors have arrested and charged a horror author after alleging that a vampire novel he published more than a decade ago inspired a young man to murder a woman last year. Authorities in the western state of Jalisco arrested 59-year-old Sergio-Jesús Rodríguez last Friday in the city of Guadalajara. On Monday, prosecutors formally charged him with “glorifying or inciting a crime”, known in Mexican law as apología del delito .",
+      "sourceExcerpt": "NPR's Leila Fadel speaks with Nobel Peace Prize laureate Oleksandra Matviichuk about how Ukrainians are marking another Christmas under Russia's full-scale invasion.",
       "translations": {
         "zh": {
-          "title": "墨西哥吸血鬼小说作者因涉嫌煽动真实谋杀被起诉，引发舆论哗然",
-          "highlight": "墨西哥检察官逮捕并起诉一名恐怖小说作家，指称他十多年前出版的吸血鬼小说促使一名年轻人去年杀害了一名女性。",
-          "summary": "墨西哥哈利斯科州检方在瓜达拉哈拉逮捕了59岁的恐怖小说作家塞尔吉奥-赫苏斯·罗德里格斯，并以墨西哥法律中的“美化和煽动犯罪”（apología del delito）罪名正式起诉他，理由是他在十多年前出版的一部吸血鬼小说据称影响了一名年轻男子去年杀害一名女性。墨西哥总统对这次逮捕提出质疑，事件引发关于虚构作品能否为真实犯罪承担法律责任的激烈争论。",
-          "failureAnalysis": "核心看点在于：把一部十多年前的虚构小说与真实凶案建立因果链，在证据与言论自由层面都极具争议，连总统也公开质疑逮捕的正当性。"
+          "title": "诺贝尔和平奖得主谈战争阴影下的乌克兰圣诞节",
+          "highlight": "诺贝尔和平奖得主奥莱克桑德拉·马特维丘克谈乌克兰人在俄罗斯全面入侵下如何度过又一个圣诞节。",
+          "summary": "NPR《世界》节目主持人莱拉·法德尔与诺贝尔和平奖得主奥莱克桑德拉·马特维丘克对话，讨论乌克兰人在俄罗斯全面入侵持续之际如何迎接又一个圣诞节。文章以个人视角呈现战争中的节日生活，可作为观察冲突长期化、民众韧性与人道处境的切入点，值得一读。",
+          "failureAnalysis": "关键看点：在战争长期化背景下，节日报道的价值在于把宏观战事还原为普通人的日常处境，提醒读者关注冲突的持续民生代价。"
         },
         "en": {
-          "highlight": "Mexican prosecutors have arrested and charged a horror author, alleging that a vampire novel he published more than a decade ago inspired a young man to murder a woman last year.",
-          "summary": "Authorities in Mexico's Jalisco state arrested 59-year-old Sergio-Jesús Rodríguez in Guadalajara and formally charged him with 'glorifying or inciting a crime' (apología del delito), alleging that a vampire novel he published over a decade ago led a young man to kill a woman last year. Mexico's president has questioned the arrest, and the case has triggered an outcry over whether fiction can be held legally responsible for real violence.",
-          "failureAnalysis": "The key point is that linking a decade-old work of fiction causally to a real killing is legally and free-speech-wise highly contestable — the president himself has questioned the arrest.",
-          "title": "Outcry as Mexican vampire novelist is charged over an alleged real-life murder"
+          "highlight": "Nobel Peace Prize laureate Oleksandra Matviichuk discusses how Ukrainians are marking another Christmas under Russia's full-scale invasion.",
+          "summary": "NPR's Leila Fadel speaks with Nobel Peace Prize laureate Oleksandra Matviichuk about how Ukrainians are marking another Christmas amid Russia's ongoing full-scale invasion. The piece offers a personal lens on wartime holiday life, making it a useful entry point for understanding the protracted conflict and human resilience.",
+          "failureAnalysis": "Key takeaway: reporting on holidays during a protracted war restores macro-level conflict to ordinary daily life, keeping attention on the sustained humanitarian costs.",
+          "title": "Nobel Peace Prize laureate discusses Christmas in Ukraine under war"
         }
       }
     },
     {
-      "id": "news-a13e1622073b49b591651304f3f2cc1c",
+      "id": "news-e97636a288a844588b246ae5027ac2be",
       "category": "international",
-      "title": "Australia says criminal groups, not state actors, are behind a wave of cyberattacks",
-      "source": "NPR World",
-      "url": "https://www.npr.org/2026/12/22/g-s1-160806/australia-says-criminal-groups-not-state-actors-are-behind-a-wave-of-cyberattacks",
-      "publishedAt": "2026-12-22T13:10:33.0000000+00:00",
+      "title": "Tobacco giant Imperial Brands set to leave UK stock market in £30bn takeover",
+      "source": "BBC Business",
+      "url": "https://www.bbc.co.uk/news/articles/crpddvjpyx50o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-24T15:28:06.0000000+00:00",
       "scoreLabel": "Official RSS source",
       "selectionReason": "International class: finance",
-      "highlight": "澳大利亚认为，这波网络攻击由犯罪团伙而非国家行为体发起，黑客追求经济收益，而非大范围破坏。",
-      "summary": "澳大利亚官方将近期一波网络攻击归因于以牟利为目的的犯罪团伙，并排除了国家行为体主导的猜测。报道强调，这些黑客的目标是经济收益，而非造成大范围社会瘫痪。对管理者来说，这提供了一个归因与威胁定性的样本：攻击者的动机决定该重点防范什么。",
-      "failureAnalysis": "关键判断是，攻击者是逐利团伙而非国家行为体，因此防御重点应放在资金链路、勒索变现和身份被盗用后的流转拦截上，而非地缘政治对抗。",
+      "highlight": "旗下拥有大卫杜夫香烟和Blu电子烟的帝国品牌，将成为最新一家离开富时100指数的英国大公司。",
+      "summary": "报道指出，帝国品牌（Imperial Brands）在一项规模达300亿英镑的收购交易中准备退出英国股票市场。该公司旗下拥有大卫杜夫（Davidoff）香烟和Blu Vapes电子烟，若交易完成，它将成为最新一家离开富时100指数的英国大公司。这条消息值得关注，因为它提供了一个观察英国大型上市公司被收购退市趋势的窗口。",
+      "failureAnalysis": "关键要点：大型英国上市公司被收购并退市，可以作为观察英国股市吸引力与并购环境的信号。",
       "summarySource": "deepseek",
-      "sourceExcerpt": "Officials believe the hackers seek financial gain, not widespread disruption.",
+      "sourceExcerpt": "Imperial Brands, which owns Davidoff cigarettes and Blu Vapes, would be the latest big UK company to leave the FTSE 100.",
       "translations": {
         "zh": {
-          "title": "澳大利亚称连环网络攻击由犯罪团伙而非国家行为体发起",
-          "highlight": "澳大利亚认为，这波网络攻击由犯罪团伙而非国家行为体发起，黑客追求经济收益，而非大范围破坏。",
-          "summary": "澳大利亚官方将近期一波网络攻击归因于以牟利为目的的犯罪团伙，并排除了国家行为体主导的猜测。报道强调，这些黑客的目标是经济收益，而非造成大范围社会瘫痪。对管理者来说，这提供了一个归因与威胁定性的样本：攻击者的动机决定该重点防范什么。",
-          "failureAnalysis": "关键判断是，攻击者是逐利团伙而非国家行为体，因此防御重点应放在资金链路、勒索变现和身份被盗用后的流转拦截上，而非地缘政治对抗。"
+          "title": "烟草巨头帝国品牌拟以300亿英镑被收购，退出英国股市",
+          "highlight": "旗下拥有大卫杜夫香烟和Blu电子烟的帝国品牌，将成为最新一家离开富时100指数的英国大公司。",
+          "summary": "报道指出，帝国品牌（Imperial Brands）在一项规模达300亿英镑的收购交易中准备退出英国股票市场。该公司旗下拥有大卫杜夫（Davidoff）香烟和Blu Vapes电子烟，若交易完成，它将成为最新一家离开富时100指数的英国大公司。这条消息值得关注，因为它提供了一个观察英国大型上市公司被收购退市趋势的窗口。",
+          "failureAnalysis": "关键要点：大型英国上市公司被收购并退市，可以作为观察英国股市吸引力与并购环境的信号。"
         },
         "en": {
-          "highlight": "Officials believe the hackers seek financial gain, not widespread disruption.",
-          "summary": "Australian officials attribute a recent wave of cyberattacks to financially motivated criminal groups rather than state actors. The reporting stresses that the hackers are after money, not broad disruption. For managers, it is a useful example of threat attribution: the attacker's motive should shape what you defend first.",
-          "failureAnalysis": "The key takeaway is that the attackers are profit-driven criminals, not state actors, so defenses should focus on the money trail, ransomware monetization, and blocking the reuse of stolen credentials rather than on geopolitical confrontation.",
-          "title": "Australia says criminal groups, not state actors, are behind a wave of cyberattacks"
+          "highlight": "Imperial Brands, which owns Davidoff cigarettes and Blu Vapes, would be the latest big UK company to leave the FTSE 100.",
+          "summary": "The report says Imperial Brands is set to leave the UK stock market as part of a £30bn takeover deal. The company, which owns Davidoff cigarettes and Blu Vapes, would become the latest major UK firm to exit the FTSE 100. It is worth reading as a signal of the trend of large listed UK companies being taken private.",
+          "failureAnalysis": "Key takeaway: a major UK listed company being acquired and delisted serves as a signal of the UK market's attractiveness and the M&A environment.",
+          "title": "Tobacco giant Imperial Brands set to exit UK stock market in £30bn takeover"
         }
       }
     },
     {
-      "id": "life-18403d78d5f34b32a0c471497250b406",
+      "id": "life-bd3b2adb90ab40058ad853790eb29475",
       "category": "international",
-      "title": "从习惯养成的视角，重新设计 2027 年的「年度计划」",
-      "source": "少数派 sspai",
-      "url": "https://sspai.com/post/120381",
-      "publishedAt": "2026-12-23T09:31:30.0000000+00:00",
+      "title": "Sleep Maxxing: What Works, What's Hype and What's Risky",
+      "source": "Lifehack.org",
+      "url": "https://www.lifehack.org/991580/sleep-maxxing",
+      "publishedAt": "2026-12-24T00:00:00.0000000+00:00",
       "scoreLabel": "Life-skills RSS source",
       "selectionReason": "Life-skills match score: 3",
-      "highlight": "从习惯养成的视角，重新设计 2027 年的「年度计划」：目标就是用来实现的，计划就是用来完成的。",
-      "summary": "少数派这篇面向生活技能的文章，主张换一个角度——习惯养成——来重新设计 2027 年的年度计划。它把年度计划当成一份确实要去完成的清单，而不只是写在纸上的愿望。适合那些每年都制定计划、却总难以坚持的人，在制定 2027 年计划前参考。",
-      "failureAnalysis": "关键提醒：年度计划写得好不好，并不取决于决心大小，而取决于它能否变成可以持续的习惯；以“完成”为标准做计划，比堆叠宏大目标更实在。",
+      "highlight": "把各种睡眠技巧一次性叠加起来的“睡眠最大化”，需要分清哪些值得花时间、哪些证据薄弱、哪些存在风险。",
+      "summary": "文章讨论“睡眠最大化”这一风潮，即同时叠加所有睡眠建议，并区分其中哪些真正值得做、哪些证据不足、哪些可能有害。文章还给出适合忙碌人群的两周执行计划。对想改善睡眠又不想被网红方法牵着走的人来说，这是一份实用的筛选清单。",
+      "failureAnalysis": "关键提醒：睡眠技巧不该无差别叠加，先看证据强度与风险，再用小步试验验证对自己是否有效。",
       "summarySource": "deepseek",
-      "sourceExcerpt": "目标就是用来实现的。计划就是用来完成的。 查看全文",
+      "sourceExcerpt": "Sleep maxxing stacks every sleep tip at once. See which ones are worth your time, which have thin proof, which are risky, and a two-week plan for busy",
       "translations": {
         "zh": {
-          "title": "从习惯养成的视角，重新设计 2027 年的「年度计划」",
-          "highlight": "从习惯养成的视角，重新设计 2027 年的「年度计划」：目标就是用来实现的，计划就是用来完成的。",
-          "summary": "少数派这篇面向生活技能的文章，主张换一个角度——习惯养成——来重新设计 2027 年的年度计划。它把年度计划当成一份确实要去完成的清单，而不只是写在纸上的愿望。适合那些每年都制定计划、却总难以坚持的人，在制定 2027 年计划前参考。",
-          "failureAnalysis": "关键提醒：年度计划写得好不好，并不取决于决心大小，而取决于它能否变成可以持续的习惯；以“完成”为标准做计划，比堆叠宏大目标更实在。"
+          "title": "睡眠最大化：哪些有效、哪些是炒作、哪些有风险",
+          "highlight": "把各种睡眠技巧一次性叠加起来的“睡眠最大化”，需要分清哪些值得花时间、哪些证据薄弱、哪些存在风险。",
+          "summary": "文章讨论“睡眠最大化”这一风潮，即同时叠加所有睡眠建议，并区分其中哪些真正值得做、哪些证据不足、哪些可能有害。文章还给出适合忙碌人群的两周执行计划。对想改善睡眠又不想被网红方法牵着走的人来说，这是一份实用的筛选清单。",
+          "failureAnalysis": "关键提醒：睡眠技巧不该无差别叠加，先看证据强度与风险，再用小步试验验证对自己是否有效。"
         },
         "en": {
-          "highlight": "Redesigning the 2027 annual plan from the perspective of habit formation: goals are meant to be achieved, and plans are meant to be completed.",
-          "summary": "This sspai life-skills piece argues for rebuilding the 2027 annual plan around habit formation rather than around wishes. It treats the yearly plan as a list of things actually meant to be completed. It is worth reading before drafting next year's plan, especially for people who set plans every year but struggle to follow through.",
-          "failureAnalysis": "The key takeaway is to judge a yearly plan by whether it becomes a sustainable habit, rather than by how ambitious the goals look; a plan built to be completed beats a pile of grand targets.",
-          "title": "Redesigning the 2027 Annual Plan from the Perspective of Habit Formation"
+          "highlight": "Sleep maxxing stacks every sleep tip at once, so you need to sort out which ones are worth your time, which have thin proof and which are risky.",
+          "summary": "The article looks at sleep maxxing, the practice of stacking every sleep tip at once, and separates what is genuinely worth doing from what has thin evidence or carries risk. It also offers a two-week plan for busy people. It is worth reading as a practical filter for anyone who wants better sleep without chasing internet fads.",
+          "failureAnalysis": "Key takeaway: don't stack sleep hacks indiscriminately; weigh the evidence and the risk first, then test small changes to see what actually works for you.",
+          "title": "Sleep Maxxing: What Works, What's Hype and What's Risky"
         }
       }
     },
     {
-      "id": "life-45ebce0d8b0b4eeda780dfd3b8946aa6",
+      "id": "life-cbf96371254941928553d7917f2ee2c1",
       "category": "international",
-      "title": "The Art of Aimlessness: A Japanese Archery Master on How to Let Go of Yourself in Order to Lay Hold of Your Goal",
-      "source": "The Marginalian",
-      "url": "https://www.themarginalian.org/2026/12/22/zen-archery/",
-      "publishedAt": "2026-12-22T18:29:20.0000000+00:00",
+      "title": "Still attached",
+      "source": "Psyche",
+      "url": "https://psyche.co/turning-points/id-long-mistaken-intensity-for-love-then-ronz-walked-in",
+      "publishedAt": "2026-12-21T11:00:00.0000000+00:00",
       "scoreLabel": "Life-skills RSS source",
-      "selectionReason": "Life-skills match score: 2",
-      "highlight": "它们不是靠努力争取来的，而是当努力的拳头松开时，落入张开的手掌。",
-      "summary": "文章指出，在以成就替代宗教来消解死亡焦虑的文化中，朝梦想方向持续用力虽值得敬佩，但创造力、临在与爱这类最值得拥有的东西，恰恰是越刻意追逐越远离。它们不是“争取”来的结果，而是当努力的拳头终于松开时自然落入掌心的礼物。文章借百年前德国哲学家欧根·赫里格尔与日本弓道相关的思想展开讨论，值得一读的地方在于，它为“目标导向”近乎唯一的选择提供了一种反直觉的视角。",
-      "failureAnalysis": "关键启示：对某些最值得拥有的东西，减少功利性的用力、保持开放与专注，可能比紧盯目标更有效——但这并不意味着放弃自律与练习，而是不要把“用力”本身当作唯一手段。",
+      "selectionReason": "Life-skills match score: 1",
+      "highlight": "我很久以来都把情绪的起伏错当成亲密，已故的丈夫罗恩兹让我看到一种更安全的相爱方式。",
+      "summary": "这是 Psyche 网站「转折点」栏目中的一篇第一人称自述，作者 Deborah Sarvis 回顾自己年轻时把关系的剧烈波动误读为深层连接。她讲述了已故丈夫罗恩兹如何用更稳定、更安全的方式去爱她，从而改变了她对亲密关系的理解。值得一读的地方在于，它提醒读者：强烈并不等于亲密，安全感才是判断一段关系质量的关键。",
+      "failureAnalysis": "关键启示：关系的强度不等于关系的质量，把激烈起伏当作情感深度的信号是一种常见误判，稳定的可预期性才是亲密关系更可靠的指标。",
       "summarySource": "deepseek",
-      "sourceExcerpt": "It is an admirable thing, exerting a disciplined effort along the vector of your dreams and desires. A rewarded thing, in a culture that has replaced religion with achievement as its chief distraction from mortality. But some of the things most worth having — creativity, presence, love — slip further and further away the more purposefully you reach for them.",
+      "sourceExcerpt": "I’d long mistaken volatility for connection. My late husband Ronz showed me a safer way to love - by Deborah Sarvis Read on Psyche",
       "translations": {
         "zh": {
-          "title": "无为的艺术：日本弓道大师谈如何放下自我以抵达目标",
-          "highlight": "它们不是靠努力争取来的，而是当努力的拳头松开时，落入张开的手掌。",
-          "summary": "文章指出，在以成就替代宗教来消解死亡焦虑的文化中，朝梦想方向持续用力虽值得敬佩，但创造力、临在与爱这类最值得拥有的东西，恰恰是越刻意追逐越远离。它们不是“争取”来的结果，而是当努力的拳头终于松开时自然落入掌心的礼物。文章借百年前德国哲学家欧根·赫里格尔与日本弓道相关的思想展开讨论，值得一读的地方在于，它为“目标导向”近乎唯一的选择提供了一种反直觉的视角。",
-          "failureAnalysis": "关键启示：对某些最值得拥有的东西，减少功利性的用力、保持开放与专注，可能比紧盯目标更有效——但这并不意味着放弃自律与练习，而是不要把“用力”本身当作唯一手段。"
+          "title": "依然相连：我曾把情绪起伏错当成爱，直到罗恩兹走进我的生活",
+          "highlight": "我很久以来都把情绪的起伏错当成亲密，已故的丈夫罗恩兹让我看到一种更安全的相爱方式。",
+          "summary": "这是 Psyche 网站「转折点」栏目中的一篇第一人称自述，作者 Deborah Sarvis 回顾自己年轻时把关系的剧烈波动误读为深层连接。她讲述了已故丈夫罗恩兹如何用更稳定、更安全的方式去爱她，从而改变了她对亲密关系的理解。值得一读的地方在于，它提醒读者：强烈并不等于亲密，安全感才是判断一段关系质量的关键。",
+          "failureAnalysis": "关键启示：关系的强度不等于关系的质量，把激烈起伏当作情感深度的信号是一种常见误判，稳定的可预期性才是亲密关系更可靠的指标。"
         },
         "en": {
-          "highlight": "They are not things achieved by striving, not things achieved at all, but things that fall into the open palm once the fist of effort is finally released.",
-          "summary": "The article argues that in a culture that has replaced religion with achievement as its chief distraction from mortality, disciplined striving toward dreams is admirable, yet the things most worth having — creativity, presence, love — slip further away the more purposefully you reach for them. They are not achieved by effort at all, but fall into the open palm once the fist of effort is released. It draws on the century-old thought of German philosopher Eugen Herrigel in connection with Japanese archery, and is worth reading as a counterintuitive counterweight to purely goal-driven thinking.",
-          "failureAnalysis": "Key takeaway: for certain things most worth having, less instrumental effort and more open attention may work better than fixating on the goal — not a case for abandoning discipline and practice, but for not treating effort itself as the only means.",
-          "title": "The Art of Aimlessness: A Japanese Archery Master on Letting Go of Yourself to Reach Your Goal"
+          "highlight": "I'd long mistaken volatility for connection. My late husband Ronz showed me a safer way to love.",
+          "summary": "In Psyche's Turning Points series, Deborah Sarvis reflects in first person on how she used to read dramatic swings in a relationship as deep connection. She describes how her late husband Ronz loved her in a steadier, safer way, reshaping her understanding of intimacy. It is worth reading because it reminds us that intensity is not the same as closeness, and that safety is the better test of a relationship.",
+          "failureAnalysis": "Key takeaway: the intensity of a relationship is not the same as its quality; mistaking volatility for emotional depth is a common misjudgment, and steadiness and predictability are more reliable signals of intimacy.",
+          "title": "Still Attached: I Mistook Volatility for Love, Then Ronz Walked In"
         }
       }
     },
     {
-      "id": "paper-2612.34320",
+      "id": "paper-2612.37829",
       "category": "paper",
-      "title": "A generalisable foundation model of human electrophysiology with a shared cortical representation",
+      "title": "Adapting Pretrained ASR Models for Brain-to-Text Decoding",
       "source": "arXiv",
-      "url": "https://arxiv.org/pdf/2612.34320v1.pdf",
-      "abstractUrl": "https://arxiv.org/abs/2612.34320",
-      "publishedAt": "2026-12-21T08:49:46.0000000Z",
+      "url": "https://arxiv.org/pdf/2612.37829v1.pdf",
+      "abstractUrl": "https://arxiv.org/abs/2612.37829",
+      "publishedAt": "2026-12-22T19:11:05.0000000Z",
       "scoreLabel": "Quality 28/100 + topic fit 30/30",
       "recommendationScore": 83,
       "selectionReason": "Open full-text paper; topic brain_computer_interface; quality signal passed; application scenario is clear.",
@@ -234,21 +234,21 @@
         "implementation": "具体实现：先看输入数据，再看核心模型或装置，最后看实验验证结果。",
         "applications": "应用途径：优先关注医疗辅助、工业系统、智能硬件、能源设备等可落地方向。",
         "technicalTerms": [
-          "EEG：把大脑电信号当作输入数据。"
+          "关键技术词：保留原论文术语，并用白话解释其作用。"
         ],
         "whySelected": "Open full-text paper; topic brain_computer_interface; quality signal passed; application scenario is clear."
       },
-      "highlight": "该研究提出一个可泛化的人类电生理基础模型，并以共享的皮层表征为核心。",
-      "summary": "该条目来自 arXiv，题名为《带共享皮层表征的可泛化人类电生理基础模型》，作者单位包括上海人工智能实验室、清华大学和伦敦大学学院。题名显示其目标是构建面向人类电生理的通用基础模型，并以共享皮层表征为核心，这一方向关系到电生理数据能否形成可迁移的表征。所给材料没有摘要、方法或结果，因而无法判断其泛化能力与实际表现。",
-      "failureAnalysis": "所给材料仅含题名、作者与单位，缺少摘要、方法、数据和结果，无法核实其“通用性”和共享皮层表征的证据。对这类模型的评价需等待完整论文与可复现实验。",
+      "highlight": "该研究聚焦将预训练语音识别模型适配到脑信号文本解码，面向皮层内脑机接口的转录应用。",
+      "summary": "该条目是来自 arXiv 的论文，作者隶属密歇根大学神经外科等机构。论文主题是将预训练自动语音识别模型适配到脑信号文本解码，面向皮层内脑机接口转录。其意义在于探索现有语音模型在脑机接口文本解码中的可迁移性。",
+      "failureAnalysis": "所给来源仅有标题、作者机构和被截断的摘要开头，缺少方法、数据与结果。因而无法据此评估该适配方案的效果、泛化能力或临床风险。",
       "summarySource": "deepseek",
-      "sourceExcerpt": "A generalisable foundation model of human electrophysiology with a shared cortical representation Qinfan Xiao 1,2, Zheqi Yuan 2, Jimin Zhuang 1,2, Zhonghao Zhai 2, Chao Zhang 1, Wen Wu 1, Yifu Cao 5, Ming Ding 5, Xing Xie 1, Bowen Zhou1,2, Yuanning Li 4, Andrew Thwaites 3, Chao Zhang 1,2,3* 1Shanghai Artificial Intelligence Laboratory, China. 2Department of Electronic Engineering, Tsinghua University, China. 3Department of Human Communication Sciences, University College London, UK.",
+      "sourceExcerpt": "Adapting Pretrained ASR Models for Brain-to-Text Decoding Joseph T. Costello1, Prateeksunder C. Willsey1-4,* 1Departments of Neurosurgery, University of Michigan, Ann Arbor, MI, USA 2Departments of Biomedical Engineering, University of Michigan, Ann Arbor, MI, USA 3Biointerfaces Institute, University of Michigan, Ann Arbor, MI, USA 4Michigan Neuroscience Institute, University of Michigan, Ann Arbor, MI, USA *e-mail: mwillsey@umich.edu Abstract Intracortical brain-computer interfaces that transcribe text from neural activity were first introduced by cascading a phoneme decoder with a language model converting phonemes to words.",
       "translations": {
         "zh": {
-          "title": "带共享皮层表征的可泛化人类电生理基础模型",
-          "highlight": "该研究提出一个可泛化的人类电生理基础模型，并以共享的皮层表征为核心。",
-          "summary": "该条目来自 arXiv，题名为《带共享皮层表征的可泛化人类电生理基础模型》，作者单位包括上海人工智能实验室、清华大学和伦敦大学学院。题名显示其目标是构建面向人类电生理的通用基础模型，并以共享皮层表征为核心，这一方向关系到电生理数据能否形成可迁移的表征。所给材料没有摘要、方法或结果，因而无法判断其泛化能力与实际表现。",
-          "failureAnalysis": "所给材料仅含题名、作者与单位，缺少摘要、方法、数据和结果，无法核实其“通用性”和共享皮层表征的证据。对这类模型的评价需等待完整论文与可复现实验。",
+          "title": "面向脑文本解码的预训练语音识别模型适配",
+          "highlight": "该研究聚焦将预训练语音识别模型适配到脑信号文本解码，面向皮层内脑机接口的转录应用。",
+          "summary": "该条目是来自 arXiv 的论文，作者隶属密歇根大学神经外科等机构。论文主题是将预训练自动语音识别模型适配到脑信号文本解码，面向皮层内脑机接口转录。其意义在于探索现有语音模型在脑机接口文本解码中的可迁移性。",
+          "failureAnalysis": "所给来源仅有标题、作者机构和被截断的摘要开头，缺少方法、数据与结果。因而无法据此评估该适配方案的效果、泛化能力或临床风险。",
           "paperCard": {
             "problem": "解决的问题：这篇论文试图把 brain_computer_interface 方向的研究推进到更可用的场景。",
             "method": "解决方式：基于完整可读内容，概括它用什么模型、材料或系统流程解决问题。",
@@ -257,16 +257,16 @@
             "implementation": "具体实现：先看输入数据，再看核心模型或装置，最后看实验验证结果。",
             "applications": "应用途径：优先关注医疗辅助、工业系统、智能硬件、能源设备等可落地方向。",
             "technicalTerms": [
-              "EEG：把大脑电信号当作输入数据。"
+              "关键技术词：保留原论文术语，并用白话解释其作用。"
             ],
             "whySelected": "Open full-text paper; topic brain_computer_interface; quality signal passed; application scenario is clear."
           }
         },
         "en": {
-          "title": "A Generalisable Foundation Model of Human Electrophysiology with a Shared Cortical Representation",
-          "highlight": "The study proposes a generalisable foundation model for human electrophysiology centered on a shared cortical representation.",
-          "summary": "This arXiv entry is titled “A Generalisable Foundation Model of Human Electrophysiology with a Shared Cortical Representation,” with authors affiliated with Shanghai Artificial Intelligence Laboratory, Tsinghua University, and University College London. The title frames a foundation model intended to generalize across human electrophysiology through a shared cortical representation, a direction relevant to whether electrophysiology data can yield transferable representations. The supplied record contains no abstract, methods, or results, so its generalisability and actual performance cannot be assessed.",
-          "failureAnalysis": "The supplied source includes only the title, authors, and affiliations, so claims about generalisability, shared representation, and performance cannot be verified. Evaluation would require the full paper and reproducible experiments.",
+          "title": "Adapting Pretrained ASR Models for Brain-to-Text Decoding",
+          "highlight": "The study focuses on adapting pretrained speech recognition models to brain-to-text decoding for intracortical brain-computer interface transcription.",
+          "summary": "This arXiv paper is by authors affiliated with the University of Michigan, including Neurosurgery. Its topic is adapting pretrained automatic speech recognition models to brain-to-text decoding for intracortical brain-computer interface transcription. Its significance lies in exploring whether existing speech models can be transferred to brain-computer interface text decoding.",
+          "failureAnalysis": "The supplied source contains only the title, authors, affiliations, and an incomplete abstract fragment; it provides no methods, data, or results. Therefore, the adaptation performance, generalization, and clinical risks cannot be assessed from this text.",
           "paperCard": {
             "problem": "Problem: use the paper card to identify the practical problem before judging the technique.",
             "method": "Method: read the model, material, device, or system workflow as the proposed solution.",
@@ -275,7 +275,7 @@
             "implementation": "Implementation: check the input data, core model or device, and validation results.",
             "applications": "Applications: look for realistic use in healthcare, industrial systems, smart hardware, or energy devices.",
             "technicalTerms": [
-              "EEG：把大脑电信号当作输入数据。"
+              "关键技术词：保留原论文术语，并用白话解释其作用。"
             ],
             "whySelected": "Open full-text paper; topic brain_computer_interface; quality signal passed; application scenario is clear."
           }
@@ -283,38 +283,47 @@
       }
     },
     {
-      "id": "ai-feed-ea5b7e3df20d4197a7943b91b9883125",
+      "id": "ai-github-1435475558",
       "category": "ai",
-      "title": "OpenAI Best Practices for Persistent Mode, Skydive and Dots",
-      "source": "Latent Space",
-      "url": "https://latent.space/p/openai-agentic-modes/",
+      "title": "modelflare-ai/AnyModelBot",
+      "source": "GitHub Search",
+      "url": "https://github.com/modelflare-ai/AnyModelBot",
       "abstractUrl": null,
-      "publishedAt": "2026-12-23T15:00:00.0000000Z",
-      "scoreLabel": "Curated engineering feed",
-      "aiArticleType": "concept_explanation",
-      "evidenceAnchors": [],
-      "evidenceLabel": "No clear evidence",
-      "hasPrimaryAnchor": false,
-      "requiresRiskAnalysis": false,
-      "selectionReason": "AI source passed freshness and evidence-chain gate: No clear evidence",
-      "summary": "Latent Space 对话 OpenAI 开发者体验负责人 Vaibhav “VB” Srivastav，讨论智能体编码（agentic coding）中出现的三种新交互方式：Persistent Mode、Skydive 和 Dots。这是一篇 AI 概念解释类内容，适合希望了解编程智能体交互形态如何演进的读者建立整体框架。目前可确认的信息仅限于三种模式的存在，具体定义与适用场景需查看原文。",
-      "failureAnalysis": "关键在于：编程智能体的能力不只取决于模型本身，交互模式与开发者体验的设计同样重要；想真正用它指导实践，仍需回到原文了解三种模式的具体机制。",
-      "aiSelectionScore": 100,
-      "highlight": "OpenAI 开发者体验负责人 VB 谈智能体编码中的三种新交互模式。",
+      "publishedAt": "2026-10-27T08:51:18.0000000Z",
+      "scoreLabel": "GitHub 5405 stars",
+      "aiArticleType": "application_innovation",
+      "evidenceAnchors": [
+        {
+          "label": "GitHub",
+          "kind": "primary"
+        },
+        {
+          "label": "Community signal",
+          "kind": "secondary"
+        }
+      ],
+      "evidenceLabel": "GitHub + Community signal",
+      "hasPrimaryAnchor": true,
+      "requiresRiskAnalysis": true,
+      "selectionReason": "AI source passed freshness and evidence-chain gate: GitHub + Community signal",
+      "summary": "该 GitHub 仓库获得 5405 stars 且有近期公开活动，简介称它是桌面 AI 代理，可作为 Grok Bot、OpenAI dots、Claude Duet 的替代，并提供桌面、微信、飞书机器人。项目通过 Modelflare 大模型 API 中转站实现多模型聚合与中转站用量查询，同时支持直连不经中转站。值得非技术读者关注的是，它把多模型接入与聊天入口结合起来，体现了 AI 助手的部署路径和渠道选择问题。",
+      "failureAnalysis": "项目依赖第三方模型 API 与中转站，模型价格、限流和稳定性会直接影响成本与体验，聚合多模型本身也容易被低价和同质化竞争稀释。桌面端与微信、飞书机器人涉及平台规则、接口权限和审核，分发与长期维护存在不确定性。企业用户还会关注数据安全、密钥管理和合规，直连与中转站两种模式都需要清晰的信任机制；若缺少明确付费场景，热度未必能转化为持续收入。",
+      "aiSelectionScore": 5405,
+      "highlight": "本地 AI 助手覆盖桌面、微信、飞书机器人，聚合多模型 API，可查中转站用量，也支持直连不经中转站。",
       "summarySource": "deepseek",
-      "sourceExcerpt": "We talk to Open AI developer experience lead Vaibhav “VB” Srivastav about 3 new modes of interaction in agentic coding.",
+      "sourceExcerpt": "GitHub repository with 5405 stars and recent public activity. Description: 🤖 Desktop AI agent • Alternative to Grok Bot, OpenAI dots & Claude Duet. 本地 AI 助手（桌面、微信、飞书机器人）。Modelflare 大模型 API 中转站 · 多模型聚合，可查中转站用量。直连不经中转站。",
       "translations": {
         "zh": {
-          "title": "OpenAI 智能体编码的三种新交互模式：持久模式、Skydive 与 Dots",
-          "highlight": "OpenAI 开发者体验负责人 VB 谈智能体编码中的三种新交互模式。",
-          "summary": "Latent Space 对话 OpenAI 开发者体验负责人 Vaibhav “VB” Srivastav，讨论智能体编码（agentic coding）中出现的三种新交互方式：Persistent Mode、Skydive 和 Dots。这是一篇 AI 概念解释类内容，适合希望了解编程智能体交互形态如何演进的读者建立整体框架。目前可确认的信息仅限于三种模式的存在，具体定义与适用场景需查看原文。",
-          "failureAnalysis": "关键在于：编程智能体的能力不只取决于模型本身，交互模式与开发者体验的设计同样重要；想真正用它指导实践，仍需回到原文了解三种模式的具体机制。"
+          "title": "AnyModelBot：支持桌面、微信与飞书的本地 AI 助手机器人",
+          "highlight": "本地 AI 助手覆盖桌面、微信、飞书机器人，聚合多模型 API，可查中转站用量，也支持直连不经中转站。",
+          "summary": "该 GitHub 仓库获得 5405 stars 且有近期公开活动，简介称它是桌面 AI 代理，可作为 Grok Bot、OpenAI dots、Claude Duet 的替代，并提供桌面、微信、飞书机器人。项目通过 Modelflare 大模型 API 中转站实现多模型聚合与中转站用量查询，同时支持直连不经中转站。值得非技术读者关注的是，它把多模型接入与聊天入口结合起来，体现了 AI 助手的部署路径和渠道选择问题。",
+          "failureAnalysis": "项目依赖第三方模型 API 与中转站，模型价格、限流和稳定性会直接影响成本与体验，聚合多模型本身也容易被低价和同质化竞争稀释。桌面端与微信、飞书机器人涉及平台规则、接口权限和审核，分发与长期维护存在不确定性。企业用户还会关注数据安全、密钥管理和合规，直连与中转站两种模式都需要清晰的信任机制；若缺少明确付费场景，热度未必能转化为持续收入。"
         },
         "en": {
-          "highlight": "OpenAI developer experience lead VB discusses three new modes of interaction in agentic coding.",
-          "summary": "Latent Space talks with OpenAI developer experience lead Vaibhav “VB” Srivastav about three new interaction modes in agentic coding: Persistent Mode, Skydive and Dots. It is framed as an AI concept explainer, useful for readers who want a mental map of how coding-agent interaction is evolving. The available excerpt only confirms the existence of these three modes; their definitions and use cases require reading the original article.",
-          "failureAnalysis": "Key takeaway: the usefulness of coding agents depends not only on model capability but also on interaction and developer-experience design; to apply this concretely, you still need the original article's details on each mode.",
-          "title": "OpenAI's Three New Interaction Modes for Agentic Coding: Persistent Mode, Skydive and Dots"
+          "highlight": "Local AI assistant for desktop, WeChat and Feishu bots, with multi-model aggregation via a Modelflare API relay or direct connections without a relay.",
+          "summary": "This GitHub repository has 5,405 stars and recent public activity; its description presents a desktop AI agent as an alternative to Grok Bot, OpenAI dots and Claude Duet, with desktop, WeChat and Feishu bot support. It offers multi-model aggregation through the Modelflare API relay, relay usage lookup and direct connections that bypass the relay. It is worth reading as a signal of how multi-model access and chat entry points are being packaged for local AI assistants.",
+          "failureAnalysis": "The project depends on third-party model APIs and relay services, so pricing, rate limits and reliability directly shape cost and user experience, while multi-model aggregation is prone to price competition and weak differentiation. Desktop and WeChat/Feishu distribution adds platform rules, API permissions and compliance burdens, so sustained adoption depends on clear trust mechanisms and a paying use case.",
+          "title": "AnyModelBot: Local AI assistant bots for desktop, WeChat and Feishu"
         }
       }
     }

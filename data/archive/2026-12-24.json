@@ -1,0 +1,331 @@
+{
+  "issueDate": "2026-12-24",
+  "updateStatus": "complete",
+  "contentFingerprint": "8004e99b3ed2d0d156024f312b03b0b8dd0ca12bd89aaa8a2e13972b698d97f6",
+  "notes": [
+    "Real news view counts are usually not public; this version uses open RSS sources and avoids paywalled links.",
+    "Add comma-separated RSS URLs to NEWS_FEED_URLS in .env.local to include TLDR-style newsletters or other readable feeds.",
+    "AI items must pass freshness and evidence-chain gates; application items need at least two anchors with one primary anchor.",
+    "First-read summaries and AI application risk analysis use DeepSeek only, not GPT; traceable source extracts are used when DeepSeek is unavailable."
+  ],
+  "articles": [
+    {
+      "id": "news-85f8719ba8064698895f137cdedb015a",
+      "category": "domestic",
+      "title": "四川应急管理“十五五”期间将着眼“防”字做文章",
+      "source": "中国新闻网社会",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-24/10754396.shtml",
+      "publishedAt": "2026-12-24T14:21:58.0000000+00:00",
+      "scoreLabel": "Official RSS source",
+      "selectionReason": "Domestic priority: 5",
+      "highlight": "四川将着眼“防”字做文章，推动应急管理从“治已病”向“治未病”转变，把重大风险隐患当成事故来对待。",
+      "summary": "12月24日，四川省政府新闻办举行新闻发布会，解读《四川省应急管理“十五五”规划》。四川省应急管理厅厅长刘襄渝提出“安全不是成本，是保命的本钱”，明确“十五五”期间四川应急管理将重心前移，从“治已病”转向“治未病”。这条消息值得关注，因为它给出了地方应急治理由事后处置转向事前预防的公开政策信号，也提供了判断成效的明确标准：把重大风险隐患当成事故来对待。",
+      "failureAnalysis": "关键看点在于，公共安全治理资源正从事后处置转向事前预防；但“防”的成效难以量化，需要靠隐患排查与整改的闭环数据来验证，否则“治未病”容易停留在表述层面。",
+      "summarySource": "deepseek",
+      "sourceExcerpt": "中新网成都12月24日电 (王利文)“安全不是成本，是保命的本钱。”12月24日，四川省人民政府新闻办公室在四川新闻发布厅举行“万千气象看四川·起步奋进‘十五五’”系列主题新闻发布会，解读《四川省应急管理“十五五”规划》(下称《规划》)。四川省应急管理厅厅长刘襄渝表示，“十五五”期间，四川将着眼“防”字做文章，推动应急管理从“治已病”向“治未病”转变，把重大风险隐患当成事故来对待，让群众在灾害面前多一分安心、少一分损失。",
+      "translations": {
+        "zh": {
+          "title": "四川应急管理“十五五”规划：着眼“防”字，从“治已病”转向“治未病”",
+          "highlight": "四川将着眼“防”字做文章，推动应急管理从“治已病”向“治未病”转变，把重大风险隐患当成事故来对待。",
+          "summary": "12月24日，四川省政府新闻办举行新闻发布会，解读《四川省应急管理“十五五”规划》。四川省应急管理厅厅长刘襄渝提出“安全不是成本，是保命的本钱”，明确“十五五”期间四川应急管理将重心前移，从“治已病”转向“治未病”。这条消息值得关注，因为它给出了地方应急治理由事后处置转向事前预防的公开政策信号，也提供了判断成效的明确标准：把重大风险隐患当成事故来对待。",
+          "failureAnalysis": "关键看点在于，公共安全治理资源正从事后处置转向事前预防；但“防”的成效难以量化，需要靠隐患排查与整改的闭环数据来验证，否则“治未病”容易停留在表述层面。"
+        },
+        "en": {
+          "highlight": "Sichuan will focus on prevention, shifting emergency management from \"treating existing illness\" to \"preventing illness,\" and treating major risks as accidents.",
+          "summary": "On December 24, Sichuan's government information office held a press conference to explain the province's 15th Five-Year Plan for Emergency Management. Liu Xiangyu, head of the provincial emergency management department, said \"safety is not a cost, it is the capital for staying alive,\" and pledged to move the focus from post-incident response to pre-incident prevention. It is worth reading because it is a public signal of local emergency governance moving upstream, and it sets a concrete standard: treating major hidden risks as if they were accidents.",
+          "failureAnalysis": "The key point is that public-safety resources are shifting from response to prevention, but prevention is hard to quantify, so progress depends on closed-loop hazard identification and rectification data; otherwise the shift may remain rhetorical.",
+          "title": "Sichuan's 15th Five-Year Plan for Emergency Management Focuses on Prevention, Shifting from \"Treating Illness\" to \"Preventing It\""
+        }
+      }
+    },
+    {
+      "id": "news-9a16a3463f5c496eba2812bfed1e0b92",
+      "category": "domestic",
+      "title": "“广货”优化升级 瞄准美好生活对接市场需求",
+      "source": "中国新闻网财经",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-24/10754413.shtml",
+      "publishedAt": "2026-12-24T14:19:58.0000000+00:00",
+      "scoreLabel": "Official RSS source",
+      "selectionReason": "Domestic priority: 5",
+      "highlight": "凡是能够实现和满足人民对美好生活向往的产品和服务永远有市场，“广货”将立足这一目标生产创造出更多产品。",
+      "summary": "据中国新闻网财经报道，广东省副省长王胜在省政府新闻发布会上提出，能够满足人民对美好生活向往的产品和服务永远有市场，“广货”将围绕这一目标生产创造更多产品。该表态把“广货”优化升级的方向与消费需求、生活品质直接挂钩，是观察广东制造业与消费品供给走向的一个官方信号，值得关注后续配套政策与企业动作。",
+      "failureAnalysis": "关键看点是需求导向的官方定调；但已知信息仅止于发布会表态，具体品类、扶持措施与量化目标尚未披露，需以正式文件和企业实际响应为准。",
+      "summarySource": "deepseek",
+      "sourceExcerpt": "中新社广州12月24日电 (记者 程景伟)广东省副省长王胜24日在省政府举行的新闻发布会上称，凡是能够实现和满足人民对美好生活向往的产品和服务永远有市场，“广货”将立足这一目标生产创造出更多产品。",
+      "translations": {
+        "zh": {
+          "title": "“广货”优化升级：瞄准美好生活、对接市场需求",
+          "highlight": "凡是能够实现和满足人民对美好生活向往的产品和服务永远有市场，“广货”将立足这一目标生产创造出更多产品。",
+          "summary": "据中国新闻网财经报道，广东省副省长王胜在省政府新闻发布会上提出，能够满足人民对美好生活向往的产品和服务永远有市场，“广货”将围绕这一目标生产创造更多产品。该表态把“广货”优化升级的方向与消费需求、生活品质直接挂钩，是观察广东制造业与消费品供给走向的一个官方信号，值得关注后续配套政策与企业动作。",
+          "failureAnalysis": "关键看点是需求导向的官方定调；但已知信息仅止于发布会表态，具体品类、扶持措施与量化目标尚未披露，需以正式文件和企业实际响应为准。"
+        },
+        "en": {
+          "highlight": "Products and services that can fulfill people's aspiration for a better life will always have a market, and \"Guangdong goods\" will be produced with that goal in mind.",
+          "summary": "According to China News Service's finance channel, Guangdong Vice Governor Wang Sheng said at a provincial government press conference that products and services meeting people's aspiration for a better life will always find a market, and that \"Guangdong goods\" will be made to serve that goal. The remark ties the upgrading of Guangdong-made goods directly to consumer demand and quality of life, making it an official signal worth tracking for follow-up policies and corporate response.",
+          "failureAnalysis": "The key point is an official demand-driven framing; however, the available material covers only the press-conference statement, with no product categories, support measures or numeric targets disclosed, so formal documents and actual corporate action remain to be seen.",
+          "title": "\"Guangdong Goods\" Upgrade: Aiming at a Better Life and Matching Market Demand"
+        }
+      }
+    },
+    {
+      "id": "news-02a7e1c289b448b2b2d589a21dae2369",
+      "category": "domestic",
+      "title": "四川教育发展“十五五”规划：从“有学上”迈向“上好学”",
+      "source": "中国新闻网国内",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-24/10754421.shtml",
+      "publishedAt": "2026-12-24T14:19:13.0000000+00:00",
+      "scoreLabel": "Official RSS source",
+      "selectionReason": "Domestic priority: 5",
+      "highlight": "顺应群众从“有学上”向“上好学”的期盼，四川未来五年要让好学校越来越多、好教育更多更公平地服务群众。",
+      "summary": "四川省政府新闻办12月24日在成都举行新闻发布会解读《四川省教育发展“十五五”规划》，回应群众从“有学上”向“上好学”的期盼。省教育厅有关负责人将《规划》概括为锚定一个目标、突出五个聚焦、着力五个方向，并提出未来五年让好学校越来越多、好教育更多更公平地服务群众。作为官方教育规划信号，值得关注其后续具体指标与落地举措。",
+      "failureAnalysis": "这不是AI应用项目，关键看点是四川教育政策从“有学上”转向“上好学”的质量与公平并重，而非强作失败分析。后续应关注《规划》中“五个聚焦”“五个方向”的具体指标、投入和年度落地安排，避免只看口号判断成效。",
+      "summarySource": "deepseek",
+      "sourceExcerpt": "中新网成都12月24日电 (王利文)顺应群众从“有学上”向“上好学”的期盼，四川未来五年要让好学校越来越多、好教育更多更公平地服务群众。四川省人民政府新闻办公室24日在成都举行“万千气象看四川·起步奋进‘十五五’”系列主题新闻发布会，解读《四川省教育发展“十五五”规划》(下称《规划》)。四川省委教育工委副书记、省教育厅一级巡视员张澜涛从三个方面概括《规划》：锚定一个目标、突出五个聚焦、着力五个方向。",
+      "translations": {
+        "zh": {
+          "title": "四川教育“十五五”规划：从“有学上”迈向“上好学”",
+          "highlight": "顺应群众从“有学上”向“上好学”的期盼，四川未来五年要让好学校越来越多、好教育更多更公平地服务群众。",
+          "summary": "四川省政府新闻办12月24日在成都举行新闻发布会解读《四川省教育发展“十五五”规划》，回应群众从“有学上”向“上好学”的期盼。省教育厅有关负责人将《规划》概括为锚定一个目标、突出五个聚焦、着力五个方向，并提出未来五年让好学校越来越多、好教育更多更公平地服务群众。作为官方教育规划信号，值得关注其后续具体指标与落地举措。",
+          "failureAnalysis": "这不是AI应用项目，关键看点是四川教育政策从“有学上”转向“上好学”的质量与公平并重，而非强作失败分析。后续应关注《规划》中“五个聚焦”“五个方向”的具体指标、投入和年度落地安排，避免只看口号判断成效。"
+        },
+        "en": {
+          "highlight": "Sichuan will make more good schools and more equitable quality education serve the people in the next five years, meeting demand from 'school access' to 'good schools.'",
+          "summary": "On December 24, Sichuan's government information office held a Chengdu press conference to explain the provincial education development 15th Five-Year Plan. An education official summarized the plan as anchoring one goal, highlighting five focus areas, and working on five directions, aiming to provide more good schools and fairer quality education. It is worth watching for concrete targets and implementation details.",
+          "failureAnalysis": "This is not an AI project, so there is no forced failure verdict; the key signal is a policy shift from school access toward quality and fairness. Follow-up should focus on specific targets, funding, and annual implementation arrangements under the plan's 'five focus areas' and 'five directions.'",
+          "title": "Sichuan's 15th Five-Year Plan for Education: Moving from 'school access' to 'good schools'"
+        }
+      }
+    },
+    {
+      "id": "news-9311ac6c8be8436e8da1747d4638a496",
+      "category": "international",
+      "title": "Nobel Peace Prize laureate discusses Christmas in Ukraine amid ongoing war",
+      "source": "NPR World",
+      "url": "https://www.npr.org/2026/12/24/nx-s1-6089999/nobel-peace-prize-laureate-discusses-christmas-in-ukraine-amid-ongoing-war",
+      "publishedAt": "2026-12-24T09:46:00.0000000+00:00",
+      "scoreLabel": "Official RSS source",
+      "selectionReason": "International class: politics",
+      "highlight": "诺贝尔和平奖得主奥莱克桑德拉·马特维丘克谈乌克兰人在俄罗斯全面入侵下如何度过又一个圣诞节。",
+      "summary": "NPR《世界》节目主持人莱拉·法德尔与诺贝尔和平奖得主奥莱克桑德拉·马特维丘克对话，讨论乌克兰人在俄罗斯全面入侵持续之际如何迎接又一个圣诞节。文章以个人视角呈现战争中的节日生活，可作为观察冲突长期化、民众韧性与人道处境的切入点，值得一读。",
+      "failureAnalysis": "关键看点：在战争长期化背景下，节日报道的价值在于把宏观战事还原为普通人的日常处境，提醒读者关注冲突的持续民生代价。",
+      "summarySource": "deepseek",
+      "sourceExcerpt": "NPR's Leila Fadel speaks with Nobel Peace Prize laureate Oleksandra Matviichuk about how Ukrainians are marking another Christmas under Russia's full-scale invasion.",
+      "translations": {
+        "zh": {
+          "title": "诺贝尔和平奖得主谈战争阴影下的乌克兰圣诞节",
+          "highlight": "诺贝尔和平奖得主奥莱克桑德拉·马特维丘克谈乌克兰人在俄罗斯全面入侵下如何度过又一个圣诞节。",
+          "summary": "NPR《世界》节目主持人莱拉·法德尔与诺贝尔和平奖得主奥莱克桑德拉·马特维丘克对话，讨论乌克兰人在俄罗斯全面入侵持续之际如何迎接又一个圣诞节。文章以个人视角呈现战争中的节日生活，可作为观察冲突长期化、民众韧性与人道处境的切入点，值得一读。",
+          "failureAnalysis": "关键看点：在战争长期化背景下，节日报道的价值在于把宏观战事还原为普通人的日常处境，提醒读者关注冲突的持续民生代价。"
+        },
+        "en": {
+          "highlight": "Nobel Peace Prize laureate Oleksandra Matviichuk discusses how Ukrainians are marking another Christmas under Russia's full-scale invasion.",
+          "summary": "NPR's Leila Fadel speaks with Nobel Peace Prize laureate Oleksandra Matviichuk about how Ukrainians are marking another Christmas amid Russia's ongoing full-scale invasion. The piece offers a personal lens on wartime holiday life, making it a useful entry point for understanding the protracted conflict and human resilience.",
+          "failureAnalysis": "Key takeaway: reporting on holidays during a protracted war restores macro-level conflict to ordinary daily life, keeping attention on the sustained humanitarian costs.",
+          "title": "Nobel Peace Prize laureate discusses Christmas in Ukraine under war"
+        }
+      }
+    },
+    {
+      "id": "news-e97636a288a844588b246ae5027ac2be",
+      "category": "international",
+      "title": "Tobacco giant Imperial Brands set to leave UK stock market in £30bn takeover",
+      "source": "BBC Business",
+      "url": "https://www.bbc.co.uk/news/articles/crpddvjpyx50o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-24T15:28:06.0000000+00:00",
+      "scoreLabel": "Official RSS source",
+      "selectionReason": "International class: finance",
+      "highlight": "旗下拥有大卫杜夫香烟和Blu电子烟的帝国品牌，将成为最新一家离开富时100指数的英国大公司。",
+      "summary": "报道指出，帝国品牌（Imperial Brands）在一项规模达300亿英镑的收购交易中准备退出英国股票市场。该公司旗下拥有大卫杜夫（Davidoff）香烟和Blu Vapes电子烟，若交易完成，它将成为最新一家离开富时100指数的英国大公司。这条消息值得关注，因为它提供了一个观察英国大型上市公司被收购退市趋势的窗口。",
+      "failureAnalysis": "关键要点：大型英国上市公司被收购并退市，可以作为观察英国股市吸引力与并购环境的信号。",
+      "summarySource": "deepseek",
+      "sourceExcerpt": "Imperial Brands, which owns Davidoff cigarettes and Blu Vapes, would be the latest big UK company to leave the FTSE 100.",
+      "translations": {
+        "zh": {
+          "title": "烟草巨头帝国品牌拟以300亿英镑被收购，退出英国股市",
+          "highlight": "旗下拥有大卫杜夫香烟和Blu电子烟的帝国品牌，将成为最新一家离开富时100指数的英国大公司。",
+          "summary": "报道指出，帝国品牌（Imperial Brands）在一项规模达300亿英镑的收购交易中准备退出英国股票市场。该公司旗下拥有大卫杜夫（Davidoff）香烟和Blu Vapes电子烟，若交易完成，它将成为最新一家离开富时100指数的英国大公司。这条消息值得关注，因为它提供了一个观察英国大型上市公司被收购退市趋势的窗口。",
+          "failureAnalysis": "关键要点：大型英国上市公司被收购并退市，可以作为观察英国股市吸引力与并购环境的信号。"
+        },
+        "en": {
+          "highlight": "Imperial Brands, which owns Davidoff cigarettes and Blu Vapes, would be the latest big UK company to leave the FTSE 100.",
+          "summary": "The report says Imperial Brands is set to leave the UK stock market as part of a £30bn takeover deal. The company, which owns Davidoff cigarettes and Blu Vapes, would become the latest major UK firm to exit the FTSE 100. It is worth reading as a signal of the trend of large listed UK companies being taken private.",
+          "failureAnalysis": "Key takeaway: a major UK listed company being acquired and delisted serves as a signal of the UK market's attractiveness and the M&A environment.",
+          "title": "Tobacco giant Imperial Brands set to exit UK stock market in £30bn takeover"
+        }
+      }
+    },
+    {
+      "id": "life-bd3b2adb90ab40058ad853790eb29475",
+      "category": "international",
+      "title": "Sleep Maxxing: What Works, What's Hype and What's Risky",
+      "source": "Lifehack.org",
+      "url": "https://www.lifehack.org/991580/sleep-maxxing",
+      "publishedAt": "2026-12-24T00:00:00.0000000+00:00",
+      "scoreLabel": "Life-skills RSS source",
+      "selectionReason": "Life-skills match score: 3",
+      "highlight": "把各种睡眠技巧一次性叠加起来的“睡眠最大化”，需要分清哪些值得花时间、哪些证据薄弱、哪些存在风险。",
+      "summary": "文章讨论“睡眠最大化”这一风潮，即同时叠加所有睡眠建议，并区分其中哪些真正值得做、哪些证据不足、哪些可能有害。文章还给出适合忙碌人群的两周执行计划。对想改善睡眠又不想被网红方法牵着走的人来说，这是一份实用的筛选清单。",
+      "failureAnalysis": "关键提醒：睡眠技巧不该无差别叠加，先看证据强度与风险，再用小步试验验证对自己是否有效。",
+      "summarySource": "deepseek",
+      "sourceExcerpt": "Sleep maxxing stacks every sleep tip at once. See which ones are worth your time, which have thin proof, which are risky, and a two-week plan for busy",
+      "translations": {
+        "zh": {
+          "title": "睡眠最大化：哪些有效、哪些是炒作、哪些有风险",
+          "highlight": "把各种睡眠技巧一次性叠加起来的“睡眠最大化”，需要分清哪些值得花时间、哪些证据薄弱、哪些存在风险。",
+          "summary": "文章讨论“睡眠最大化”这一风潮，即同时叠加所有睡眠建议，并区分其中哪些真正值得做、哪些证据不足、哪些可能有害。文章还给出适合忙碌人群的两周执行计划。对想改善睡眠又不想被网红方法牵着走的人来说，这是一份实用的筛选清单。",
+          "failureAnalysis": "关键提醒：睡眠技巧不该无差别叠加，先看证据强度与风险，再用小步试验验证对自己是否有效。"
+        },
+        "en": {
+          "highlight": "Sleep maxxing stacks every sleep tip at once, so you need to sort out which ones are worth your time, which have thin proof and which are risky.",
+          "summary": "The article looks at sleep maxxing, the practice of stacking every sleep tip at once, and separates what is genuinely worth doing from what has thin evidence or carries risk. It also offers a two-week plan for busy people. It is worth reading as a practical filter for anyone who wants better sleep without chasing internet fads.",
+          "failureAnalysis": "Key takeaway: don't stack sleep hacks indiscriminately; weigh the evidence and the risk first, then test small changes to see what actually works for you.",
+          "title": "Sleep Maxxing: What Works, What's Hype and What's Risky"
+        }
+      }
+    },
+    {
+      "id": "life-cbf96371254941928553d7917f2ee2c1",
+      "category": "international",
+      "title": "Still attached",
+      "source": "Psyche",
+      "url": "https://psyche.co/turning-points/id-long-mistaken-intensity-for-love-then-ronz-walked-in",
+      "publishedAt": "2026-12-21T11:00:00.0000000+00:00",
+      "scoreLabel": "Life-skills RSS source",
+      "selectionReason": "Life-skills match score: 1",
+      "highlight": "我很久以来都把情绪的起伏错当成亲密，已故的丈夫罗恩兹让我看到一种更安全的相爱方式。",
+      "summary": "这是 Psyche 网站「转折点」栏目中的一篇第一人称自述，作者 Deborah Sarvis 回顾自己年轻时把关系的剧烈波动误读为深层连接。她讲述了已故丈夫罗恩兹如何用更稳定、更安全的方式去爱她，从而改变了她对亲密关系的理解。值得一读的地方在于，它提醒读者：强烈并不等于亲密，安全感才是判断一段关系质量的关键。",
+      "failureAnalysis": "关键启示：关系的强度不等于关系的质量，把激烈起伏当作情感深度的信号是一种常见误判，稳定的可预期性才是亲密关系更可靠的指标。",
+      "summarySource": "deepseek",
+      "sourceExcerpt": "I’d long mistaken volatility for connection. My late husband Ronz showed me a safer way to love - by Deborah Sarvis Read on Psyche",
+      "translations": {
+        "zh": {
+          "title": "依然相连：我曾把情绪起伏错当成爱，直到罗恩兹走进我的生活",
+          "highlight": "我很久以来都把情绪的起伏错当成亲密，已故的丈夫罗恩兹让我看到一种更安全的相爱方式。",
+          "summary": "这是 Psyche 网站「转折点」栏目中的一篇第一人称自述，作者 Deborah Sarvis 回顾自己年轻时把关系的剧烈波动误读为深层连接。她讲述了已故丈夫罗恩兹如何用更稳定、更安全的方式去爱她，从而改变了她对亲密关系的理解。值得一读的地方在于，它提醒读者：强烈并不等于亲密，安全感才是判断一段关系质量的关键。",
+          "failureAnalysis": "关键启示：关系的强度不等于关系的质量，把激烈起伏当作情感深度的信号是一种常见误判，稳定的可预期性才是亲密关系更可靠的指标。"
+        },
+        "en": {
+          "highlight": "I'd long mistaken volatility for connection. My late husband Ronz showed me a safer way to love.",
+          "summary": "In Psyche's Turning Points series, Deborah Sarvis reflects in first person on how she used to read dramatic swings in a relationship as deep connection. She describes how her late husband Ronz loved her in a steadier, safer way, reshaping her understanding of intimacy. It is worth reading because it reminds us that intensity is not the same as closeness, and that safety is the better test of a relationship.",
+          "failureAnalysis": "Key takeaway: the intensity of a relationship is not the same as its quality; mistaking volatility for emotional depth is a common misjudgment, and steadiness and predictability are more reliable signals of intimacy.",
+          "title": "Still Attached: I Mistook Volatility for Love, Then Ronz Walked In"
+        }
+      }
+    },
+    {
+      "id": "paper-2612.37829",
+      "category": "paper",
+      "title": "Adapting Pretrained ASR Models for Brain-to-Text Decoding",
+      "source": "arXiv",
+      "url": "https://arxiv.org/pdf/2612.37829v1.pdf",
+      "abstractUrl": "https://arxiv.org/abs/2612.37829",
+      "publishedAt": "2026-12-22T19:11:05.0000000Z",
+      "scoreLabel": "Quality 28/100 + topic fit 30/30",
+      "recommendationScore": 83,
+      "selectionReason": "Open full-text paper; topic brain_computer_interface; quality signal passed; application scenario is clear.",
+      "paperTopic": "brain_computer_interface",
+      "qualityScore": 28,
+      "readabilityStatus": "open",
+      "paperCard": {
+        "problem": "解决的问题：这篇论文试图把 brain_computer_interface 方向的研究推进到更可用的场景。",
+        "method": "解决方式：基于完整可读内容，概括它用什么模型、材料或系统流程解决问题。",
+        "difference": "不同之处：重点看它是否比旧方法更稳定、更便宜、更准确或更容易部署。",
+        "innovation": "创新点：把技术改进和真实应用目标连接起来，而不是只停留在理论指标。",
+        "implementation": "具体实现：先看输入数据，再看核心模型或装置，最后看实验验证结果。",
+        "applications": "应用途径：优先关注医疗辅助、工业系统、智能硬件、能源设备等可落地方向。",
+        "technicalTerms": [
+          "关键技术词：保留原论文术语，并用白话解释其作用。"
+        ],
+        "whySelected": "Open full-text paper; topic brain_computer_interface; quality signal passed; application scenario is clear."
+      },
+      "highlight": "该研究聚焦将预训练语音识别模型适配到脑信号文本解码，面向皮层内脑机接口的转录应用。",
+      "summary": "该条目是来自 arXiv 的论文，作者隶属密歇根大学神经外科等机构。论文主题是将预训练自动语音识别模型适配到脑信号文本解码，面向皮层内脑机接口转录。其意义在于探索现有语音模型在脑机接口文本解码中的可迁移性。",
+      "failureAnalysis": "所给来源仅有标题、作者机构和被截断的摘要开头，缺少方法、数据与结果。因而无法据此评估该适配方案的效果、泛化能力或临床风险。",
+      "summarySource": "deepseek",
+      "sourceExcerpt": "Adapting Pretrained ASR Models for Brain-to-Text Decoding Joseph T. Costello1, Prateeksunder C. Willsey1-4,* 1Departments of Neurosurgery, University of Michigan, Ann Arbor, MI, USA 2Departments of Biomedical Engineering, University of Michigan, Ann Arbor, MI, USA 3Biointerfaces Institute, University of Michigan, Ann Arbor, MI, USA 4Michigan Neuroscience Institute, University of Michigan, Ann Arbor, MI, USA *e-mail: mwillsey@umich.edu Abstract Intracortical brain-computer interfaces that transcribe text from neural activity were first introduced by cascading a phoneme decoder with a language model converting phonemes to words.",
+      "translations": {
+        "zh": {
+          "title": "面向脑文本解码的预训练语音识别模型适配",
+          "highlight": "该研究聚焦将预训练语音识别模型适配到脑信号文本解码，面向皮层内脑机接口的转录应用。",
+          "summary": "该条目是来自 arXiv 的论文，作者隶属密歇根大学神经外科等机构。论文主题是将预训练自动语音识别模型适配到脑信号文本解码，面向皮层内脑机接口转录。其意义在于探索现有语音模型在脑机接口文本解码中的可迁移性。",
+          "failureAnalysis": "所给来源仅有标题、作者机构和被截断的摘要开头，缺少方法、数据与结果。因而无法据此评估该适配方案的效果、泛化能力或临床风险。",
+          "paperCard": {
+            "problem": "解决的问题：这篇论文试图把 brain_computer_interface 方向的研究推进到更可用的场景。",
+            "method": "解决方式：基于完整可读内容，概括它用什么模型、材料或系统流程解决问题。",
+            "difference": "不同之处：重点看它是否比旧方法更稳定、更便宜、更准确或更容易部署。",
+            "innovation": "创新点：把技术改进和真实应用目标连接起来，而不是只停留在理论指标。",
+            "implementation": "具体实现：先看输入数据，再看核心模型或装置，最后看实验验证结果。",
+            "applications": "应用途径：优先关注医疗辅助、工业系统、智能硬件、能源设备等可落地方向。",
+            "technicalTerms": [
+              "关键技术词：保留原论文术语，并用白话解释其作用。"
+            ],
+            "whySelected": "Open full-text paper; topic brain_computer_interface; quality signal passed; application scenario is clear."
+          }
+        },
+        "en": {
+          "title": "Adapting Pretrained ASR Models for Brain-to-Text Decoding",
+          "highlight": "The study focuses on adapting pretrained speech recognition models to brain-to-text decoding for intracortical brain-computer interface transcription.",
+          "summary": "This arXiv paper is by authors affiliated with the University of Michigan, including Neurosurgery. Its topic is adapting pretrained automatic speech recognition models to brain-to-text decoding for intracortical brain-computer interface transcription. Its significance lies in exploring whether existing speech models can be transferred to brain-computer interface text decoding.",
+          "failureAnalysis": "The supplied source contains only the title, authors, affiliations, and an incomplete abstract fragment; it provides no methods, data, or results. Therefore, the adaptation performance, generalization, and clinical risks cannot be assessed from this text.",
+          "paperCard": {
+            "problem": "Problem: use the paper card to identify the practical problem before judging the technique.",
+            "method": "Method: read the model, material, device, or system workflow as the proposed solution.",
+            "difference": "Difference: compare whether it is more stable, cheaper, more accurate, or easier to deploy than older methods.",
+            "innovation": "Innovation: focus on the link between the technical change and a real application goal.",
+            "implementation": "Implementation: check the input data, core model or device, and validation results.",
+            "applications": "Applications: look for realistic use in healthcare, industrial systems, smart hardware, or energy devices.",
+            "technicalTerms": [
+              "关键技术词：保留原论文术语，并用白话解释其作用。"
+            ],
+            "whySelected": "Open full-text paper; topic brain_computer_interface; quality signal passed; application scenario is clear."
+          }
+        }
+      }
+    },
+    {
+      "id": "ai-github-1435475558",
+      "category": "ai",
+      "title": "modelflare-ai/AnyModelBot",
+      "source": "GitHub Search",
+      "url": "https://github.com/modelflare-ai/AnyModelBot",
+      "abstractUrl": null,
+      "publishedAt": "2026-10-27T08:51:18.0000000Z",
+      "scoreLabel": "GitHub 5405 stars",
+      "aiArticleType": "application_innovation",
+      "evidenceAnchors": [
+        {
+          "label": "GitHub",
+          "kind": "primary"
+        },
+        {
+          "label": "Community signal",
+          "kind": "secondary"
+        }
+      ],
+      "evidenceLabel": "GitHub + Community signal",
+      "hasPrimaryAnchor": true,
+      "requiresRiskAnalysis": true,
+      "selectionReason": "AI source passed freshness and evidence-chain gate: GitHub + Community signal",
+      "summary": "该 GitHub 仓库获得 5405 stars 且有近期公开活动，简介称它是桌面 AI 代理，可作为 Grok Bot、OpenAI dots、Claude Duet 的替代，并提供桌面、微信、飞书机器人。项目通过 Modelflare 大模型 API 中转站实现多模型聚合与中转站用量查询，同时支持直连不经中转站。值得非技术读者关注的是，它把多模型接入与聊天入口结合起来，体现了 AI 助手的部署路径和渠道选择问题。",
+      "failureAnalysis": "项目依赖第三方模型 API 与中转站，模型价格、限流和稳定性会直接影响成本与体验，聚合多模型本身也容易被低价和同质化竞争稀释。桌面端与微信、飞书机器人涉及平台规则、接口权限和审核，分发与长期维护存在不确定性。企业用户还会关注数据安全、密钥管理和合规，直连与中转站两种模式都需要清晰的信任机制；若缺少明确付费场景，热度未必能转化为持续收入。",
+      "aiSelectionScore": 5405,
+      "highlight": "本地 AI 助手覆盖桌面、微信、飞书机器人，聚合多模型 API，可查中转站用量，也支持直连不经中转站。",
+      "summarySource": "deepseek",
+      "sourceExcerpt": "GitHub repository with 5405 stars and recent public activity. Description: 🤖 Desktop AI agent • Alternative to Grok Bot, OpenAI dots & Claude Duet. 本地 AI 助手（桌面、微信、飞书机器人）。Modelflare 大模型 API 中转站 · 多模型聚合，可查中转站用量。直连不经中转站。",
+      "translations": {
+        "zh": {
+          "title": "AnyModelBot：支持桌面、微信与飞书的本地 AI 助手机器人",
+          "highlight": "本地 AI 助手覆盖桌面、微信、飞书机器人，聚合多模型 API，可查中转站用量，也支持直连不经中转站。",
+          "summary": "该 GitHub 仓库获得 5405 stars 且有近期公开活动，简介称它是桌面 AI 代理，可作为 Grok Bot、OpenAI dots、Claude Duet 的替代，并提供桌面、微信、飞书机器人。项目通过 Modelflare 大模型 API 中转站实现多模型聚合与中转站用量查询，同时支持直连不经中转站。值得非技术读者关注的是，它把多模型接入与聊天入口结合起来，体现了 AI 助手的部署路径和渠道选择问题。",
+          "failureAnalysis": "项目依赖第三方模型 API 与中转站，模型价格、限流和稳定性会直接影响成本与体验，聚合多模型本身也容易被低价和同质化竞争稀释。桌面端与微信、飞书机器人涉及平台规则、接口权限和审核，分发与长期维护存在不确定性。企业用户还会关注数据安全、密钥管理和合规，直连与中转站两种模式都需要清晰的信任机制；若缺少明确付费场景，热度未必能转化为持续收入。"
+        },
+        "en": {
+          "highlight": "Local AI assistant for desktop, WeChat and Feishu bots, with multi-model aggregation via a Modelflare API relay or direct connections without a relay.",
+          "summary": "This GitHub repository has 5,405 stars and recent public activity; its description presents a desktop AI agent as an alternative to Grok Bot, OpenAI dots and Claude Duet, with desktop, WeChat and Feishu bot support. It offers multi-model aggregation through the Modelflare API relay, relay usage lookup and direct connections that bypass the relay. It is worth reading as a signal of how multi-model access and chat entry points are being packaged for local AI assistants.",
+          "failureAnalysis": "The project depends on third-party model APIs and relay services, so pricing, rate limits and reliability directly shape cost and user experience, while multi-model aggregation is prone to price competition and weak differentiation. Desktop and WeChat/Feishu distribution adds platform rules, API permissions and compliance burdens, so sustained adoption depends on clear trust mechanisms and a paying use case.",
+          "title": "AnyModelBot: Local AI assistant bots for desktop, WeChat and Feishu"
+        }
+      }
+    }
+  ]
+}
