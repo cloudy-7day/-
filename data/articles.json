@@ -1,7 +1,7 @@
 {
-  "issueDate": "2026-12-24",
+  "issueDate": "2026-12-25",
   "updateStatus": "complete",
-  "contentFingerprint": "8004e99b3ed2d0d156024f312b03b0b8dd0ca12bd89aaa8a2e13972b698d97f6",
+  "contentFingerprint": "44e88b1d2a505f1240b4e9f9ac3d25b8d9b94b5b726b9e78df6b3cdfd2583601",
   "notes": [
     "Real news view counts are usually not public; this version uses open RSS sources and avoids paywalled links.",
     "Add comma-separated RSS URLs to NEWS_FEED_URLS in .env.local to include TLDR-style newsletters or other readable feeds.",
@@ -10,216 +10,216 @@
   ],
   "articles": [
     {
-      "id": "news-85f8719ba8064698895f137cdedb015a",
+      "id": "news-c1ab27c8c2344645989949e492e9869d",
       "category": "domestic",
-      "title": "四川应急管理“十五五”期间将着眼“防”字做文章",
-      "source": "中国新闻网社会",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-24/10754396.shtml",
-      "publishedAt": "2026-12-24T14:21:58.0000000+00:00",
-      "scoreLabel": "Official RSS source",
-      "selectionReason": "Domestic priority: 5",
-      "highlight": "四川将着眼“防”字做文章，推动应急管理从“治已病”向“治未病”转变，把重大风险隐患当成事故来对待。",
-      "summary": "12月24日，四川省政府新闻办举行新闻发布会，解读《四川省应急管理“十五五”规划》。四川省应急管理厅厅长刘襄渝提出“安全不是成本，是保命的本钱”，明确“十五五”期间四川应急管理将重心前移，从“治已病”转向“治未病”。这条消息值得关注，因为它给出了地方应急治理由事后处置转向事前预防的公开政策信号，也提供了判断成效的明确标准：把重大风险隐患当成事故来对待。",
-      "failureAnalysis": "关键看点在于，公共安全治理资源正从事后处置转向事前预防；但“防”的成效难以量化，需要靠隐患排查与整改的闭环数据来验证，否则“治未病”容易停留在表述层面。",
-      "summarySource": "deepseek",
-      "sourceExcerpt": "中新网成都12月24日电 (王利文)“安全不是成本，是保命的本钱。”12月24日，四川省人民政府新闻办公室在四川新闻发布厅举行“万千气象看四川·起步奋进‘十五五’”系列主题新闻发布会，解读《四川省应急管理“十五五”规划》(下称《规划》)。四川省应急管理厅厅长刘襄渝表示，“十五五”期间，四川将着眼“防”字做文章，推动应急管理从“治已病”向“治未病”转变，把重大风险隐患当成事故来对待，让群众在灾害面前多一分安心、少一分损失。",
-      "translations": {
-        "zh": {
-          "title": "四川应急管理“十五五”规划：着眼“防”字，从“治已病”转向“治未病”",
-          "highlight": "四川将着眼“防”字做文章，推动应急管理从“治已病”向“治未病”转变，把重大风险隐患当成事故来对待。",
-          "summary": "12月24日，四川省政府新闻办举行新闻发布会，解读《四川省应急管理“十五五”规划》。四川省应急管理厅厅长刘襄渝提出“安全不是成本，是保命的本钱”，明确“十五五”期间四川应急管理将重心前移，从“治已病”转向“治未病”。这条消息值得关注，因为它给出了地方应急治理由事后处置转向事前预防的公开政策信号，也提供了判断成效的明确标准：把重大风险隐患当成事故来对待。",
-          "failureAnalysis": "关键看点在于，公共安全治理资源正从事后处置转向事前预防；但“防”的成效难以量化，需要靠隐患排查与整改的闭环数据来验证，否则“治未病”容易停留在表述层面。"
-        },
-        "en": {
-          "highlight": "Sichuan will focus on prevention, shifting emergency management from \"treating existing illness\" to \"preventing illness,\" and treating major risks as accidents.",
-          "summary": "On December 24, Sichuan's government information office held a press conference to explain the province's 15th Five-Year Plan for Emergency Management. Liu Xiangyu, head of the provincial emergency management department, said \"safety is not a cost, it is the capital for staying alive,\" and pledged to move the focus from post-incident response to pre-incident prevention. It is worth reading because it is a public signal of local emergency governance moving upstream, and it sets a concrete standard: treating major hidden risks as if they were accidents.",
-          "failureAnalysis": "The key point is that public-safety resources are shifting from response to prevention, but prevention is hard to quantify, so progress depends on closed-loop hazard identification and rectification data; otherwise the shift may remain rhetorical.",
-          "title": "Sichuan's 15th Five-Year Plan for Emergency Management Focuses on Prevention, Shifting from \"Treating Illness\" to \"Preventing It\""
-        }
-      }
-    },
-    {
-      "id": "news-9a16a3463f5c496eba2812bfed1e0b92",
-      "category": "domestic",
-      "title": "“广货”优化升级 瞄准美好生活对接市场需求",
+      "title": "财经老王丨明年，国家的钱要怎么花？",
       "source": "中国新闻网财经",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-24/10754413.shtml",
-      "publishedAt": "2026-12-24T14:19:58.0000000+00:00",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-25/10755102.shtml",
+      "publishedAt": "2026-12-25T15:28:31.0000000+00:00",
       "scoreLabel": "Official RSS source",
       "selectionReason": "Domestic priority: 5",
-      "highlight": "凡是能够实现和满足人民对美好生活向往的产品和服务永远有市场，“广货”将立足这一目标生产创造出更多产品。",
-      "summary": "据中国新闻网财经报道，广东省副省长王胜在省政府新闻发布会上提出，能够满足人民对美好生活向往的产品和服务永远有市场，“广货”将围绕这一目标生产创造更多产品。该表态把“广货”优化升级的方向与消费需求、生活品质直接挂钩，是观察广东制造业与消费品供给走向的一个官方信号，值得关注后续配套政策与企业动作。",
-      "failureAnalysis": "关键看点是需求导向的官方定调；但已知信息仅止于发布会表态，具体品类、扶持措施与量化目标尚未披露，需以正式文件和企业实际响应为准。",
+      "highlight": "全国财政工作会议今天闭幕，2027年，我国将实施更加积极有效的财政政策。",
+      "summary": "文章报道全国财政工作会议闭幕，明确2027年我国将实施更加积极有效的财政政策。作者指出，明年国家的钱怎么花，一头连着大家挣钱的机会，一头连着家庭的生活开支。值得关注的原因是，财政支出的力度与方向会同时影响就业与收入机会以及家庭的生活成本。",
+      "failureAnalysis": "关键看点在于“更加积极有效”既指向支出力度也指向资金投向，而具体受益领域仍需等待后续政策细则披露。",
       "summarySource": "deepseek",
-      "sourceExcerpt": "中新社广州12月24日电 (记者 程景伟)广东省副省长王胜24日在省政府举行的新闻发布会上称，凡是能够实现和满足人民对美好生活向往的产品和服务永远有市场，“广货”将立足这一目标生产创造出更多产品。",
+      "sourceExcerpt": "全国财政工作会议今天闭幕，2027年，我国将实施更加积极有效的财政政策。老王在会上注意到，明年国家的钱怎么花，一头连着大家挣钱的机会，一头连着家庭的生活开支。",
       "translations": {
         "zh": {
-          "title": "“广货”优化升级：瞄准美好生活、对接市场需求",
-          "highlight": "凡是能够实现和满足人民对美好生活向往的产品和服务永远有市场，“广货”将立足这一目标生产创造出更多产品。",
-          "summary": "据中国新闻网财经报道，广东省副省长王胜在省政府新闻发布会上提出，能够满足人民对美好生活向往的产品和服务永远有市场，“广货”将围绕这一目标生产创造更多产品。该表态把“广货”优化升级的方向与消费需求、生活品质直接挂钩，是观察广东制造业与消费品供给走向的一个官方信号，值得关注后续配套政策与企业动作。",
-          "failureAnalysis": "关键看点是需求导向的官方定调；但已知信息仅止于发布会表态，具体品类、扶持措施与量化目标尚未披露，需以正式文件和企业实际响应为准。"
+          "title": "明年国家的钱要怎么花？2027年我国实施更加积极有效的财政政策",
+          "highlight": "全国财政工作会议今天闭幕，2027年，我国将实施更加积极有效的财政政策。",
+          "summary": "文章报道全国财政工作会议闭幕，明确2027年我国将实施更加积极有效的财政政策。作者指出，明年国家的钱怎么花，一头连着大家挣钱的机会，一头连着家庭的生活开支。值得关注的原因是，财政支出的力度与方向会同时影响就业与收入机会以及家庭的生活成本。",
+          "failureAnalysis": "关键看点在于“更加积极有效”既指向支出力度也指向资金投向，而具体受益领域仍需等待后续政策细则披露。"
         },
         "en": {
-          "highlight": "Products and services that can fulfill people's aspiration for a better life will always have a market, and \"Guangdong goods\" will be produced with that goal in mind.",
-          "summary": "According to China News Service's finance channel, Guangdong Vice Governor Wang Sheng said at a provincial government press conference that products and services meeting people's aspiration for a better life will always find a market, and that \"Guangdong goods\" will be made to serve that goal. The remark ties the upgrading of Guangdong-made goods directly to consumer demand and quality of life, making it an official signal worth tracking for follow-up policies and corporate response.",
-          "failureAnalysis": "The key point is an official demand-driven framing; however, the available material covers only the press-conference statement, with no product categories, support measures or numeric targets disclosed, so formal documents and actual corporate action remain to be seen.",
-          "title": "\"Guangdong Goods\" Upgrade: Aiming at a Better Life and Matching Market Demand"
+          "highlight": "The national fiscal work conference closed today; in 2027, China will implement a more proactive and effective fiscal policy.",
+          "summary": "The article reports the close of the national fiscal work conference, which set out that China will pursue a more proactive and effective fiscal policy in 2027. It notes that how the state spends its money next year is tied both to people's earning opportunities and to household living costs. It is worth reading because the scale and direction of fiscal spending shape both job and income prospects and family expenses.",
+          "failureAnalysis": "The key point is that \"more proactive and effective\" refers to both the scale of spending and where the money goes, with the specific beneficiary areas awaiting later policy details.",
+          "title": "How Will the Government Spend Its Money Next Year?"
         }
       }
     },
     {
-      "id": "news-02a7e1c289b448b2b2d589a21dae2369",
+      "id": "news-887eecd468f84f24859fbb2d5475c487",
       "category": "domestic",
-      "title": "四川教育发展“十五五”规划：从“有学上”迈向“上好学”",
+      "title": "台青知世派｜台商二代：大陆是台胞安心发展的沃土",
       "source": "中国新闻网国内",
-      "url": "https://www.chinanews.com.cn/gn/2026/12-24/10754421.shtml",
-      "publishedAt": "2026-12-24T14:19:13.0000000+00:00",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-25/10755099.shtml",
+      "publishedAt": "2026-12-25T14:58:17.0000000+00:00",
       "scoreLabel": "Official RSS source",
       "selectionReason": "Domestic priority: 5",
-      "highlight": "顺应群众从“有学上”向“上好学”的期盼，四川未来五年要让好学校越来越多、好教育更多更公平地服务群众。",
-      "summary": "四川省政府新闻办12月24日在成都举行新闻发布会解读《四川省教育发展“十五五”规划》，回应群众从“有学上”向“上好学”的期盼。省教育厅有关负责人将《规划》概括为锚定一个目标、突出五个聚焦、着力五个方向，并提出未来五年让好学校越来越多、好教育更多更公平地服务群众。作为官方教育规划信号，值得关注其后续具体指标与落地举措。",
-      "failureAnalysis": "这不是AI应用项目，关键看点是四川教育政策从“有学上”转向“上好学”的质量与公平并重，而非强作失败分析。后续应关注《规划》中“五个聚焦”“五个方向”的具体指标、投入和年度落地安排，避免只看口号判断成效。",
+      "highlight": "在国台办系列惠台政策加持与大陆各省市全方位落地推进下，两岸经济文化交流持续走深走实。",
+      "summary": "环球网推出“台青知世派·赣鄱起新声”系列报道，聚焦扎根大陆发展的台湾青年群体，记录他们融入大陆社会、深耕各行各业的故事。报道背景是国台办惠台政策与各省市推进落地，为台湾青年来大陆发展搭建舞台、提供保障。目前可见内容以编者按为主，受访台商二代的具体经历还需看后续正文。",
+      "failureAnalysis": "这条信息的可核查重点是政策背景与报道框架，而非具体数据或个案细节。阅读时宜区分编者按中的宣示性表述与后续正文中可验证的个人经历。",
       "summarySource": "deepseek",
-      "sourceExcerpt": "中新网成都12月24日电 (王利文)顺应群众从“有学上”向“上好学”的期盼，四川未来五年要让好学校越来越多、好教育更多更公平地服务群众。四川省人民政府新闻办公室24日在成都举行“万千气象看四川·起步奋进‘十五五’”系列主题新闻发布会，解读《四川省教育发展“十五五”规划》(下称《规划》)。四川省委教育工委副书记、省教育厅一级巡视员张澜涛从三个方面概括《规划》：锚定一个目标、突出五个聚焦、着力五个方向。",
+      "sourceExcerpt": "编者按：深化两岸融合发展、促进两岸青年交流互鉴，是落实新时代对台工作大政方针、夯实两岸同胞血脉亲情与民意根基的重要举措。近年来，在国台办系列惠台政策加持与大陆各省市全方位落地推进下，两岸经济文化交流持续走深走实，为广大台湾青年跨越海峡、登陆发展、逐梦前行搭建了广阔舞台、提供了坚实保障。为生动展现两岸青年深度交融、携手奋进的时代风貌，环球网特推出“台青知世派·赣鄱起新声”系列报道。聚焦扎根大陆发展的台湾青年群体，透过青春视角观察两岸融合发展新气象，记录其融入大陆社会、深耕各行各业、追梦拼搏的鲜活故事，诠释两岸同胞同根同源、同心同行的深厚情谊，书写两岸青年相知相融、携手共进的动人篇章。",
       "translations": {
         "zh": {
-          "title": "四川教育“十五五”规划：从“有学上”迈向“上好学”",
-          "highlight": "顺应群众从“有学上”向“上好学”的期盼，四川未来五年要让好学校越来越多、好教育更多更公平地服务群众。",
-          "summary": "四川省政府新闻办12月24日在成都举行新闻发布会解读《四川省教育发展“十五五”规划》，回应群众从“有学上”向“上好学”的期盼。省教育厅有关负责人将《规划》概括为锚定一个目标、突出五个聚焦、着力五个方向，并提出未来五年让好学校越来越多、好教育更多更公平地服务群众。作为官方教育规划信号，值得关注其后续具体指标与落地举措。",
-          "failureAnalysis": "这不是AI应用项目，关键看点是四川教育政策从“有学上”转向“上好学”的质量与公平并重，而非强作失败分析。后续应关注《规划》中“五个聚焦”“五个方向”的具体指标、投入和年度落地安排，避免只看口号判断成效。"
+          "title": "台青知世派｜台商二代：大陆是台胞安心发展的沃土",
+          "highlight": "在国台办系列惠台政策加持与大陆各省市全方位落地推进下，两岸经济文化交流持续走深走实。",
+          "summary": "环球网推出“台青知世派·赣鄱起新声”系列报道，聚焦扎根大陆发展的台湾青年群体，记录他们融入大陆社会、深耕各行各业的故事。报道背景是国台办惠台政策与各省市推进落地，为台湾青年来大陆发展搭建舞台、提供保障。目前可见内容以编者按为主，受访台商二代的具体经历还需看后续正文。",
+          "failureAnalysis": "这条信息的可核查重点是政策背景与报道框架，而非具体数据或个案细节。阅读时宜区分编者按中的宣示性表述与后续正文中可验证的个人经历。"
         },
         "en": {
-          "highlight": "Sichuan will make more good schools and more equitable quality education serve the people in the next five years, meeting demand from 'school access' to 'good schools.'",
-          "summary": "On December 24, Sichuan's government information office held a Chengdu press conference to explain the provincial education development 15th Five-Year Plan. An education official summarized the plan as anchoring one goal, highlighting five focus areas, and working on five directions, aiming to provide more good schools and fairer quality education. It is worth watching for concrete targets and implementation details.",
-          "failureAnalysis": "This is not an AI project, so there is no forced failure verdict; the key signal is a policy shift from school access toward quality and fairness. Follow-up should focus on specific targets, funding, and annual implementation arrangements under the plan's 'five focus areas' and 'five directions.'",
-          "title": "Sichuan's 15th Five-Year Plan for Education: Moving from 'school access' to 'good schools'"
+          "highlight": "With a series of Taiwan-benefiting policies from the Taiwan Affairs Office and full implementation across mainland provinces and cities, cross-strait economic and cultural exchanges have continued to deepen.",
+          "summary": "Huanqiu.com has launched the series 'Taiwan Youth Voices: New Voices Rising in Jiangxi,' focusing on Taiwan young people who have settled on the mainland and documenting how they integrate into mainland society and build careers across industries. The framing is policy support: Taiwan-benefiting measures from the Taiwan Affairs Office and their local implementation are described as creating a stage and safeguards for young Taiwanese to come and develop. The available text is mainly an editor's note, so the specific experiences of the second-generation businessperson require the full article.",
+          "failureAnalysis": "The verifiable focus here is the policy backdrop and reporting framework rather than concrete data or individual case details. Readers should separate the editor's declarative framing from the personal, checkable experiences that would appear in the full text.",
+          "title": "Taiwan Youth Voices | Second-generation Taiwanese businessperson: the mainland is fertile ground for Taiwan compatriots to develop with peace of mind"
         }
       }
     },
     {
-      "id": "news-9311ac6c8be8436e8da1747d4638a496",
+      "id": "news-cb902163aef24dd1b8d3a4ed4d25d131",
+      "category": "domestic",
+      "title": "“经”彩新图景丨“持续筑牢”：一图读懂乡村振兴的坚实底气！",
+      "source": "中国新闻网财经",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-25/10755088.shtml",
+      "publishedAt": "2026-12-25T14:40:20.0000000+00:00",
+      "scoreLabel": "Official RSS source",
+      "selectionReason": "Domestic priority: 5",
+      "highlight": "中央农村工作会议提出“持续筑牢农业农村发展基础，扎实推进乡村全面振兴”。",
+      "summary": "该文以图解形式解读中央农村工作会议精神，强调乡村振兴要以“持续筑牢”农业农村发展基础为前提。文章把“基础牢不牢”拆解为四个可核查的观察面：粮食能否稳产、农民能否增收、乡村生活能否改善、基层治理能否有效。其价值在于把宏观政策表述转化为可对照的具体维度，便于公众理解与后续跟踪。",
+      "failureAnalysis": "关键看点是把“基础牢不牢”落到粮食稳产、农民增收、生活改善、治理有效四项可验证指标上——对政策类内容而言，明确的衡量维度比口号更能体现真实进展。",
+      "summarySource": "deepseek",
+      "sourceExcerpt": "中央农村工作会议提出“持续筑牢农业农村发展基础，扎实推进乡村全面振兴”。基础牢不牢，既要看粮食能否稳产，也要看农民能否增收、乡村生活能否改善、基层治理能否有效。一图读懂，带你从中央农村工作会议看乡村全面振兴的持续推进！",
+      "translations": {
+        "zh": {
+          "title": "一图读懂中央农村工作会议：持续筑牢农业农村发展基础，扎实推进乡村全面振兴",
+          "highlight": "中央农村工作会议提出“持续筑牢农业农村发展基础，扎实推进乡村全面振兴”。",
+          "summary": "该文以图解形式解读中央农村工作会议精神，强调乡村振兴要以“持续筑牢”农业农村发展基础为前提。文章把“基础牢不牢”拆解为四个可核查的观察面：粮食能否稳产、农民能否增收、乡村生活能否改善、基层治理能否有效。其价值在于把宏观政策表述转化为可对照的具体维度，便于公众理解与后续跟踪。",
+          "failureAnalysis": "关键看点是把“基础牢不牢”落到粮食稳产、农民增收、生活改善、治理有效四项可验证指标上——对政策类内容而言，明确的衡量维度比口号更能体现真实进展。"
+        },
+        "en": {
+          "highlight": "The Central Rural Work Conference proposed \"continuously consolidating the foundation for agricultural and rural development and steadily advancing comprehensive rural revitalization.\"",
+          "summary": "This article uses an infographic to explain the spirit of the Central Rural Work Conference, stressing that rural revitalization must rest on continuously consolidating the foundation of agricultural and rural development. It breaks \"is the foundation solid?\" into four verifiable dimensions: whether grain output stays stable, whether farmers' incomes rise, whether rural life improves, and whether grassroots governance is effective. Its value lies in turning macro policy language into concrete dimensions the public can check and track.",
+          "failureAnalysis": "The key takeaway is that \"a solid foundation\" is defined by four checkable dimensions—stable grain output, farmer income growth, better rural life, and effective governance; for policy content, explicit measurement dimensions reveal real progress better than slogans.",
+          "title": "Central Rural Work Conference in One Graphic: Consolidating the Foundation for Rural Revitalization"
+        }
+      }
+    },
+    {
+      "id": "news-d2dda52e958d4d21a2a252a7aab29499",
       "category": "international",
-      "title": "Nobel Peace Prize laureate discusses Christmas in Ukraine amid ongoing war",
+      "title": "Trump says he will sign a bill curbing China's access to advanced U.S. computing chips",
       "source": "NPR World",
-      "url": "https://www.npr.org/2026/12/24/nx-s1-6089999/nobel-peace-prize-laureate-discusses-christmas-in-ukraine-amid-ongoing-war",
-      "publishedAt": "2026-12-24T09:46:00.0000000+00:00",
+      "url": "https://www.npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips",
+      "publishedAt": "2026-12-25T10:56:42.0000000+00:00",
       "scoreLabel": "Official RSS source",
       "selectionReason": "International class: politics",
-      "highlight": "诺贝尔和平奖得主奥莱克桑德拉·马特维丘克谈乌克兰人在俄罗斯全面入侵下如何度过又一个圣诞节。",
-      "summary": "NPR《世界》节目主持人莱拉·法德尔与诺贝尔和平奖得主奥莱克桑德拉·马特维丘克对话，讨论乌克兰人在俄罗斯全面入侵持续之际如何迎接又一个圣诞节。文章以个人视角呈现战争中的节日生活，可作为观察冲突长期化、民众韧性与人道处境的切入点，值得一读。",
-      "failureAnalysis": "关键看点：在战争长期化背景下，节日报道的价值在于把宏观战事还原为普通人的日常处境，提醒读者关注冲突的持续民生代价。",
+      "highlight": "特朗普表示将签署法案限制中国获取美国先进计算芯片，同时保留总统裁量权决定哪些芯片可售。",
+      "summary": "美国全国公共广播电台报道，特朗普表示他将签署一项限制中国获取美国先进计算芯片的法案，并会依据法案授权行使总统裁量权，决定哪些芯片可以出售。报道呈现的是政策表态与执行空间并存：限制方向明确，但具体芯片范围仍取决于总统决定。对关注中美科技与芯片政策的人，这条消息值得跟踪后续细则。",
+      "failureAnalysis": "关键看点在于法案限制与总统裁量权之间的平衡：政策信号明确，但实际执行范围可能随总统决定变化，需关注后续细则和具体芯片清单。",
       "summarySource": "deepseek",
-      "sourceExcerpt": "NPR's Leila Fadel speaks with Nobel Peace Prize laureate Oleksandra Matviichuk about how Ukrainians are marking another Christmas under Russia's full-scale invasion.",
+      "sourceExcerpt": "President Trump said that he will sign legislation that would restrict China's access to computing chips but will also use presidential discretion as allowed by the bill to decide which chips to sell.",
       "translations": {
         "zh": {
-          "title": "诺贝尔和平奖得主谈战争阴影下的乌克兰圣诞节",
-          "highlight": "诺贝尔和平奖得主奥莱克桑德拉·马特维丘克谈乌克兰人在俄罗斯全面入侵下如何度过又一个圣诞节。",
-          "summary": "NPR《世界》节目主持人莱拉·法德尔与诺贝尔和平奖得主奥莱克桑德拉·马特维丘克对话，讨论乌克兰人在俄罗斯全面入侵持续之际如何迎接又一个圣诞节。文章以个人视角呈现战争中的节日生活，可作为观察冲突长期化、民众韧性与人道处境的切入点，值得一读。",
-          "failureAnalysis": "关键看点：在战争长期化背景下，节日报道的价值在于把宏观战事还原为普通人的日常处境，提醒读者关注冲突的持续民生代价。"
+          "title": "特朗普称将签署法案限制中国获取美国先进计算芯片",
+          "highlight": "特朗普表示将签署法案限制中国获取美国先进计算芯片，同时保留总统裁量权决定哪些芯片可售。",
+          "summary": "美国全国公共广播电台报道，特朗普表示他将签署一项限制中国获取美国先进计算芯片的法案，并会依据法案授权行使总统裁量权，决定哪些芯片可以出售。报道呈现的是政策表态与执行空间并存：限制方向明确，但具体芯片范围仍取决于总统决定。对关注中美科技与芯片政策的人，这条消息值得跟踪后续细则。",
+          "failureAnalysis": "关键看点在于法案限制与总统裁量权之间的平衡：政策信号明确，但实际执行范围可能随总统决定变化，需关注后续细则和具体芯片清单。"
         },
         "en": {
-          "highlight": "Nobel Peace Prize laureate Oleksandra Matviichuk discusses how Ukrainians are marking another Christmas under Russia's full-scale invasion.",
-          "summary": "NPR's Leila Fadel speaks with Nobel Peace Prize laureate Oleksandra Matviichuk about how Ukrainians are marking another Christmas amid Russia's ongoing full-scale invasion. The piece offers a personal lens on wartime holiday life, making it a useful entry point for understanding the protracted conflict and human resilience.",
-          "failureAnalysis": "Key takeaway: reporting on holidays during a protracted war restores macro-level conflict to ordinary daily life, keeping attention on the sustained humanitarian costs.",
-          "title": "Nobel Peace Prize laureate discusses Christmas in Ukraine under war"
+          "highlight": "Trump said he will sign legislation restricting China's access to advanced U.S. computing chips while retaining presidential discretion over which chips can be sold.",
+          "summary": "NPR reports that President Trump said he will sign a bill curbing China's access to advanced U.S. computing chips, while using presidential discretion allowed by the bill to decide which chips can be sold. The report captures both a clear restrictive signal and the executive discretion that will shape implementation. It is worth following for anyone tracking U.S.-China technology and semiconductor policy, especially the later details and chip scope.",
+          "failureAnalysis": "The key takeaway is the balance between statutory restrictions and presidential discretion: the policy direction is clear, but the actual scope may vary with the president's decisions, so follow implementing details and specific chip lists.",
+          "title": "Trump Says He Will Sign Bill Curbing China's Access to Advanced U.S. Computing Chips"
         }
       }
     },
     {
-      "id": "news-e97636a288a844588b246ae5027ac2be",
+      "id": "news-7936beb3ff6a4afb802069bf5771631a",
       "category": "international",
-      "title": "Tobacco giant Imperial Brands set to leave UK stock market in £30bn takeover",
-      "source": "BBC Business",
-      "url": "https://www.bbc.co.uk/news/articles/crpddvjpyx50o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-24T15:28:06.0000000+00:00",
+      "title": "Russian attack kills 2 as Moscow and Kyiv trade accusations of Christmas truce violations",
+      "source": "NPR World",
+      "url": "https://www.npr.org/2026/12/24/nx-s1-6091208/russia-and-ukraine-accuse-each-other-of-violating-christmas-ceasefire",
+      "publishedAt": "2026-12-24T14:40:34.0000000+00:00",
       "scoreLabel": "Official RSS source",
       "selectionReason": "International class: finance",
-      "highlight": "旗下拥有大卫杜夫香烟和Blu电子烟的帝国品牌，将成为最新一家离开富时100指数的英国大公司。",
-      "summary": "报道指出，帝国品牌（Imperial Brands）在一项规模达300亿英镑的收购交易中准备退出英国股票市场。该公司旗下拥有大卫杜夫（Davidoff）香烟和Blu Vapes电子烟，若交易完成，它将成为最新一家离开富时100指数的英国大公司。这条消息值得关注，因为它提供了一个观察英国大型上市公司被收购退市趋势的窗口。",
-      "failureAnalysis": "关键要点：大型英国上市公司被收购并退市，可以作为观察英国股市吸引力与并购环境的信号。",
+      "highlight": "停火原定从周三持续至周五圣诞节；新年和东正教圣诞节还将各安排一次48小时停火。",
+      "summary": "美国国家公共广播电台（NPR）报道，俄乌在圣诞节期间相互指责对方违反停火，袭击造成2人死亡。报道提到，此次停火原定从周三持续至周五圣诞节，新年和东正教圣诞节还将各有一次48小时停火安排。这条国际新闻说明：停火协议虽已公布，但执行与相互指责才是判断局势走向的关键。",
+      "failureAnalysis": "关键要点：判断停火是否有效，不能只看协议何时开始和结束，还要看双方是否指控对方违约，以及人员伤亡情况。",
       "summarySource": "deepseek",
-      "sourceExcerpt": "Imperial Brands, which owns Davidoff cigarettes and Blu Vapes, would be the latest big UK company to leave the FTSE 100.",
+      "sourceExcerpt": "The ceasefire was scheduled to run from Wednesday to Friday, Christmas Day. Two more 48-hour ceasefires are planned for New Year's and Orthodox Christmas.",
       "translations": {
         "zh": {
-          "title": "烟草巨头帝国品牌拟以300亿英镑被收购，退出英国股市",
-          "highlight": "旗下拥有大卫杜夫香烟和Blu电子烟的帝国品牌，将成为最新一家离开富时100指数的英国大公司。",
-          "summary": "报道指出，帝国品牌（Imperial Brands）在一项规模达300亿英镑的收购交易中准备退出英国股票市场。该公司旗下拥有大卫杜夫（Davidoff）香烟和Blu Vapes电子烟，若交易完成，它将成为最新一家离开富时100指数的英国大公司。这条消息值得关注，因为它提供了一个观察英国大型上市公司被收购退市趋势的窗口。",
-          "failureAnalysis": "关键要点：大型英国上市公司被收购并退市，可以作为观察英国股市吸引力与并购环境的信号。"
+          "title": "俄方袭击致2人死亡，俄乌互指违反圣诞停火",
+          "highlight": "停火原定从周三持续至周五圣诞节；新年和东正教圣诞节还将各安排一次48小时停火。",
+          "summary": "美国国家公共广播电台（NPR）报道，俄乌在圣诞节期间相互指责对方违反停火，袭击造成2人死亡。报道提到，此次停火原定从周三持续至周五圣诞节，新年和东正教圣诞节还将各有一次48小时停火安排。这条国际新闻说明：停火协议虽已公布，但执行与相互指责才是判断局势走向的关键。",
+          "failureAnalysis": "关键要点：判断停火是否有效，不能只看协议何时开始和结束，还要看双方是否指控对方违约，以及人员伤亡情况。"
         },
         "en": {
-          "highlight": "Imperial Brands, which owns Davidoff cigarettes and Blu Vapes, would be the latest big UK company to leave the FTSE 100.",
-          "summary": "The report says Imperial Brands is set to leave the UK stock market as part of a £30bn takeover deal. The company, which owns Davidoff cigarettes and Blu Vapes, would become the latest major UK firm to exit the FTSE 100. It is worth reading as a signal of the trend of large listed UK companies being taken private.",
-          "failureAnalysis": "Key takeaway: a major UK listed company being acquired and delisted serves as a signal of the UK market's attractiveness and the M&A environment.",
-          "title": "Tobacco giant Imperial Brands set to exit UK stock market in £30bn takeover"
+          "highlight": "The ceasefire was scheduled to run from Wednesday to Friday, Christmas Day, with two more 48-hour ceasefires planned for New Year's and Orthodox Christmas.",
+          "summary": "NPR World reports that Russia and Ukraine accused each other of violating a Christmas ceasefire, with an attack killing two people. The truce was set to run from Wednesday through Friday, Christmas Day, and two further 48-hour ceasefires are planned for New Year's and Orthodox Christmas. It is worth reading because the gap between a declared truce and its actual implementation shows where the situation is heading.",
+          "failureAnalysis": "Key takeaway: a ceasefire's value depends less on its announced window than on whether both sides honor it and whether violence and casualties stop.",
+          "title": "Russian Attack Kills 2 as Moscow and Kyiv Trade Accusations of Christmas Truce Violations"
         }
       }
     },
     {
-      "id": "life-bd3b2adb90ab40058ad853790eb29475",
+      "id": "life-eeabdb920a554a5aaaf652460d4e4dec",
       "category": "international",
-      "title": "Sleep Maxxing: What Works, What's Hype and What's Risky",
-      "source": "Lifehack.org",
-      "url": "https://www.lifehack.org/991580/sleep-maxxing",
-      "publishedAt": "2026-12-24T00:00:00.0000000+00:00",
-      "scoreLabel": "Life-skills RSS source",
-      "selectionReason": "Life-skills match score: 3",
-      "highlight": "把各种睡眠技巧一次性叠加起来的“睡眠最大化”，需要分清哪些值得花时间、哪些证据薄弱、哪些存在风险。",
-      "summary": "文章讨论“睡眠最大化”这一风潮，即同时叠加所有睡眠建议，并区分其中哪些真正值得做、哪些证据不足、哪些可能有害。文章还给出适合忙碌人群的两周执行计划。对想改善睡眠又不想被网红方法牵着走的人来说，这是一份实用的筛选清单。",
-      "failureAnalysis": "关键提醒：睡眠技巧不该无差别叠加，先看证据强度与风险，再用小步试验验证对自己是否有效。",
-      "summarySource": "deepseek",
-      "sourceExcerpt": "Sleep maxxing stacks every sleep tip at once. See which ones are worth your time, which have thin proof, which are risky, and a two-week plan for busy",
-      "translations": {
-        "zh": {
-          "title": "睡眠最大化：哪些有效、哪些是炒作、哪些有风险",
-          "highlight": "把各种睡眠技巧一次性叠加起来的“睡眠最大化”，需要分清哪些值得花时间、哪些证据薄弱、哪些存在风险。",
-          "summary": "文章讨论“睡眠最大化”这一风潮，即同时叠加所有睡眠建议，并区分其中哪些真正值得做、哪些证据不足、哪些可能有害。文章还给出适合忙碌人群的两周执行计划。对想改善睡眠又不想被网红方法牵着走的人来说，这是一份实用的筛选清单。",
-          "failureAnalysis": "关键提醒：睡眠技巧不该无差别叠加，先看证据强度与风险，再用小步试验验证对自己是否有效。"
-        },
-        "en": {
-          "highlight": "Sleep maxxing stacks every sleep tip at once, so you need to sort out which ones are worth your time, which have thin proof and which are risky.",
-          "summary": "The article looks at sleep maxxing, the practice of stacking every sleep tip at once, and separates what is genuinely worth doing from what has thin evidence or carries risk. It also offers a two-week plan for busy people. It is worth reading as a practical filter for anyone who wants better sleep without chasing internet fads.",
-          "failureAnalysis": "Key takeaway: don't stack sleep hacks indiscriminately; weigh the evidence and the risk first, then test small changes to see what actually works for you.",
-          "title": "Sleep Maxxing: What Works, What's Hype and What's Risky"
-        }
-      }
-    },
-    {
-      "id": "life-cbf96371254941928553d7917f2ee2c1",
-      "category": "international",
-      "title": "Still attached",
-      "source": "Psyche",
-      "url": "https://psyche.co/turning-points/id-long-mistaken-intensity-for-love-then-ronz-walked-in",
-      "publishedAt": "2026-12-21T11:00:00.0000000+00:00",
+      "title": "The Weather Keeper: An Illustrated Ode to Hearing the Call of Your Calling",
+      "source": "The Marginalian",
+      "url": "https://www.themarginalian.org/2026/12/19/the-weather-keeper/",
+      "publishedAt": "2026-12-20T02:24:23.0000000+00:00",
       "scoreLabel": "Life-skills RSS source",
       "selectionReason": "Life-skills match score: 1",
-      "highlight": "我很久以来都把情绪的起伏错当成亲密，已故的丈夫罗恩兹让我看到一种更安全的相爱方式。",
-      "summary": "这是 Psyche 网站「转折点」栏目中的一篇第一人称自述，作者 Deborah Sarvis 回顾自己年轻时把关系的剧烈波动误读为深层连接。她讲述了已故丈夫罗恩兹如何用更稳定、更安全的方式去爱她，从而改变了她对亲密关系的理解。值得一读的地方在于，它提醒读者：强烈并不等于亲密，安全感才是判断一段关系质量的关键。",
-      "failureAnalysis": "关键启示：关系的强度不等于关系的质量，把激烈起伏当作情感深度的信号是一种常见误判，稳定的可预期性才是亲密关系更可靠的指标。",
+      "highlight": "人生最难的事不是得到你想要的，而是知道自己想要什么——知道自己想用有限的时间过怎样的一生。",
+      "summary": "The Marginalian 的这篇图文文章赞美那些以热情和严谨投入工作的人，无论他们的工作是木工还是宇宙学；文章还引用了诺贝尔奖得主、生物化学家 Gerty Cori 的观点：对自己工作的热爱与投入，是幸福的基础。这篇文章关心的是如何在有限的人生里辨认并回应属于自己的“天职召唤”，因此值得一读。",
+      "failureAnalysis": "关键启发：与获得想要的东西相比，更稀缺的能力是知道自己想要什么，并把有限的时间投向真正值得的工作。",
       "summarySource": "deepseek",
-      "sourceExcerpt": "I’d long mistaken volatility for connection. My late husband Ronz showed me a safer way to love - by Deborah Sarvis Read on Psyche",
+      "sourceExcerpt": "“The love for and dedication to one’s work seems to me the basis for happiness,” the Nobel-winning biochemist Gerty Cori reflected in her short and splendid meditation on the good life. Pulsating beneath this elemental truth is the disquieting reminder that the hardest thing in life isn’t getting what you want but knowing what you want — knowing what kind of life you would like to make of your finite store of hours. This is why it is so wonderful, so strangely assuring, to encounter people who do what they do with passionate rigor, whether it is carpentry or cosmology… read article",
       "translations": {
         "zh": {
-          "title": "依然相连：我曾把情绪起伏错当成爱，直到罗恩兹走进我的生活",
-          "highlight": "我很久以来都把情绪的起伏错当成亲密，已故的丈夫罗恩兹让我看到一种更安全的相爱方式。",
-          "summary": "这是 Psyche 网站「转折点」栏目中的一篇第一人称自述，作者 Deborah Sarvis 回顾自己年轻时把关系的剧烈波动误读为深层连接。她讲述了已故丈夫罗恩兹如何用更稳定、更安全的方式去爱她，从而改变了她对亲密关系的理解。值得一读的地方在于，它提醒读者：强烈并不等于亲密，安全感才是判断一段关系质量的关键。",
-          "failureAnalysis": "关键启示：关系的强度不等于关系的质量，把激烈起伏当作情感深度的信号是一种常见误判，稳定的可预期性才是亲密关系更可靠的指标。"
+          "title": "守天气的人：聆听天职召唤的图解颂歌",
+          "highlight": "人生最难的事不是得到你想要的，而是知道自己想要什么——知道自己想用有限的时间过怎样的一生。",
+          "summary": "The Marginalian 的这篇图文文章赞美那些以热情和严谨投入工作的人，无论他们的工作是木工还是宇宙学；文章还引用了诺贝尔奖得主、生物化学家 Gerty Cori 的观点：对自己工作的热爱与投入，是幸福的基础。这篇文章关心的是如何在有限的人生里辨认并回应属于自己的“天职召唤”，因此值得一读。",
+          "failureAnalysis": "关键启发：与获得想要的东西相比，更稀缺的能力是知道自己想要什么，并把有限的时间投向真正值得的工作。"
         },
         "en": {
-          "highlight": "I'd long mistaken volatility for connection. My late husband Ronz showed me a safer way to love.",
-          "summary": "In Psyche's Turning Points series, Deborah Sarvis reflects in first person on how she used to read dramatic swings in a relationship as deep connection. She describes how her late husband Ronz loved her in a steadier, safer way, reshaping her understanding of intimacy. It is worth reading because it reminds us that intensity is not the same as closeness, and that safety is the better test of a relationship.",
-          "failureAnalysis": "Key takeaway: the intensity of a relationship is not the same as its quality; mistaking volatility for emotional depth is a common misjudgment, and steadiness and predictability are more reliable signals of intimacy.",
-          "title": "Still Attached: I Mistook Volatility for Love, Then Ronz Walked In"
+          "highlight": "The hardest thing in life isn't getting what you want but knowing what you want — knowing what kind of life you would make of your finite store of hours.",
+          "summary": "This illustrated Marginalian piece celebrates people who do their work with passionate rigor, whether carpentry or cosmology, quoting Nobel-winning biochemist Gerty Cori that love for and dedication to one's work is the basis for happiness. It is worth reading as a reflection on how to recognize and answer your calling within a finite life.",
+          "failureAnalysis": "Key takeaway: rarer than getting what you want is knowing what you want and spending your limited hours on work that deserves them.",
+          "title": "The Weather Keeper: An Illustrated Ode to Hearing the Call of Your Calling"
         }
       }
     },
     {
-      "id": "paper-2612.37829",
+      "id": "life-94129f1a8c044f5b86345cd32f7f4c84",
+      "category": "international",
+      "title": "Gatorville",
+      "source": "Aeon",
+      "url": "https://aeon.co/videos/on-an-alligator-sanctuary-two-siblings-feel-the-pangs-of-growing-up",
+      "publishedAt": "2026-12-24T11:01:00.0000000+00:00",
+      "scoreLabel": "Life-skills RSS source",
+      "selectionReason": "Life-skills match score: 0",
+      "highlight": "随着莉莉步入青春期，她与弟弟博迪思索彼此变化的关系，以及科罗拉多高荒漠之外的人生。",
+      "summary": "这是 Aeon 的一段视频，讲述莉莉进入青春期后，与弟弟博迪重新审视彼此的关系，并思考科罗拉多高荒漠之外的生活。它把青春期的变化、手足情谊与对未来的想象放在同一画面中，适合对成长与家庭关系感兴趣的读者。",
+      "failureAnalysis": "成长的转折常发生在亲密关系重新调整之时；作品以保护区为背景，提示我们关注青少年与手足之间的细微变化。",
+      "summarySource": "deepseek",
+      "sourceExcerpt": "As Lily enters her teens, she and her little brother Bodhi ponder their shifting bond and life beyond Colorado’s high desert - by Aeon Video Watch on Aeon",
+      "translations": {
+        "zh": {
+          "title": "Gatorville：鳄鱼保护区中两姐弟的成长",
+          "highlight": "随着莉莉步入青春期，她与弟弟博迪思索彼此变化的关系，以及科罗拉多高荒漠之外的人生。",
+          "summary": "这是 Aeon 的一段视频，讲述莉莉进入青春期后，与弟弟博迪重新审视彼此的关系，并思考科罗拉多高荒漠之外的生活。它把青春期的变化、手足情谊与对未来的想象放在同一画面中，适合对成长与家庭关系感兴趣的读者。",
+          "failureAnalysis": "成长的转折常发生在亲密关系重新调整之时；作品以保护区为背景，提示我们关注青少年与手足之间的细微变化。"
+        },
+        "en": {
+          "highlight": "As Lily enters her teens, she and her little brother Bodhi ponder their shifting bond and life beyond Colorado’s high desert.",
+          "summary": "This Aeon video follows Lily and her younger brother Bodhi as they consider their changing relationship and life beyond Colorado’s high desert. It is worth watching for its intimate look at adolescence, sibling bonds, and the pull of a wider world.",
+          "failureAnalysis": "The key takeaway is that growing up often means renegotiating close relationships; the sanctuary setting makes those subtle shifts visible.",
+          "title": "Gatorville: Growing Up in an Alligator Sanctuary"
+        }
+      }
+    },
+    {
+      "id": "paper-2612.40432",
       "category": "paper",
-      "title": "Adapting Pretrained ASR Models for Brain-to-Text Decoding",
+      "title": "High-density EEG during imagined and executed vocalization and writing of Chinese strokes and English letters",
       "source": "arXiv",
-      "url": "https://arxiv.org/pdf/2612.37829v1.pdf",
-      "abstractUrl": "https://arxiv.org/abs/2612.37829",
-      "publishedAt": "2026-12-22T19:11:05.0000000Z",
+      "url": "https://arxiv.org/pdf/2612.40432v1.pdf",
+      "abstractUrl": "https://arxiv.org/abs/2612.40432",
+      "publishedAt": "2026-12-24T06:48:15.0000000Z",
       "scoreLabel": "Quality 28/100 + topic fit 30/30",
       "recommendationScore": 83,
       "selectionReason": "Open full-text paper; topic brain_computer_interface; quality signal passed; application scenario is clear.",
@@ -234,21 +234,21 @@
         "implementation": "具体实现：先看输入数据，再看核心模型或装置，最后看实验验证结果。",
         "applications": "应用途径：优先关注医疗辅助、工业系统、智能硬件、能源设备等可落地方向。",
         "technicalTerms": [
-          "关键技术词：保留原论文术语，并用白话解释其作用。"
+          "EEG：把大脑电信号当作输入数据。"
         ],
         "whySelected": "Open full-text paper; topic brain_computer_interface; quality signal passed; application scenario is clear."
       },
-      "highlight": "该研究聚焦将预训练语音识别模型适配到脑信号文本解码，面向皮层内脑机接口的转录应用。",
-      "summary": "该条目是来自 arXiv 的论文，作者隶属密歇根大学神经外科等机构。论文主题是将预训练自动语音识别模型适配到脑信号文本解码，面向皮层内脑机接口转录。其意义在于探索现有语音模型在脑机接口文本解码中的可迁移性。",
-      "failureAnalysis": "所给来源仅有标题、作者机构和被截断的摘要开头，缺少方法、数据与结果。因而无法据此评估该适配方案的效果、泛化能力或临床风险。",
+      "highlight": "该研究记录受试者在想象与执行中文笔画、英文字母的发声及书写过程中的高密度脑电信号。",
+      "summary": "论文题为《想象与执行中文笔画和英文字母发声及书写时的高密度脑电》，来源为arXiv，作者单位包括深圳大学、西华大学和西北工业大学。题名显示其关注想象与执行发声及书写中文笔画、英文字母时的高密度EEG。所给材料仅含题名与作者单位信息，尚无法判断方法、结果与结论，其潜在意义需完整论文核实。",
+      "failureAnalysis": "当前材料仅提供题名、作者和单位，缺少样本、实验设计、分析方法和结果，无法评估该研究的证据强度或结论。",
       "summarySource": "deepseek",
-      "sourceExcerpt": "Adapting Pretrained ASR Models for Brain-to-Text Decoding Joseph T. Costello1, Prateeksunder C. Willsey1-4,* 1Departments of Neurosurgery, University of Michigan, Ann Arbor, MI, USA 2Departments of Biomedical Engineering, University of Michigan, Ann Arbor, MI, USA 3Biointerfaces Institute, University of Michigan, Ann Arbor, MI, USA 4Michigan Neuroscience Institute, University of Michigan, Ann Arbor, MI, USA *e-mail: mwillsey@umich.edu Abstract Intracortical brain-computer interfaces that transcribe text from neural activity were first introduced by cascading a phoneme decoder with a language model converting phonemes to words.",
+      "sourceExcerpt": "High-density EEG during imagined and executed vocalization and writing of Chinese strokes and English letters Huang Jinfeng1,5, Kangqiao Liu2,4, Li Zhongjie3, and Jin Yongdong1,∗ 1Guangdong Key Laboratory of Biomedical Measurements and Ultrasound Imaging, School of Biomedical Engineering, Shenzhen University Medical School, Shenzhen University, 518060, P.R. China 2School of Science, Xihua University, Chengdu, 610039, China 3School of Automation, Northwestern Polytechnical University, No.1 Dongxiang Road, Chang’an District, Xi’an, 710129, Shaanxi, China 4Key Laboratory of High Performance Scientific Computation, Xihua University, Chengdu, 610039, China 5BCI Research Institute, NeuralEcho Technology Co., Ltd., Beijing, China ∗Correspondence should be addressed to Jin Yongdong (ydjin@szu.edu.cn). Abstract Non-invasive communication brain-computer interfaces require EEG datasets that link inter- nally generated communication with overt symbolic actions.",
       "translations": {
         "zh": {
-          "title": "面向脑文本解码的预训练语音识别模型适配",
-          "highlight": "该研究聚焦将预训练语音识别模型适配到脑信号文本解码，面向皮层内脑机接口的转录应用。",
-          "summary": "该条目是来自 arXiv 的论文，作者隶属密歇根大学神经外科等机构。论文主题是将预训练自动语音识别模型适配到脑信号文本解码，面向皮层内脑机接口转录。其意义在于探索现有语音模型在脑机接口文本解码中的可迁移性。",
-          "failureAnalysis": "所给来源仅有标题、作者机构和被截断的摘要开头，缺少方法、数据与结果。因而无法据此评估该适配方案的效果、泛化能力或临床风险。",
+          "title": "想象与执行中文笔画和英文字母发声及书写时的高密度脑电",
+          "highlight": "该研究记录受试者在想象与执行中文笔画、英文字母的发声及书写过程中的高密度脑电信号。",
+          "summary": "论文题为《想象与执行中文笔画和英文字母发声及书写时的高密度脑电》，来源为arXiv，作者单位包括深圳大学、西华大学和西北工业大学。题名显示其关注想象与执行发声及书写中文笔画、英文字母时的高密度EEG。所给材料仅含题名与作者单位信息，尚无法判断方法、结果与结论，其潜在意义需完整论文核实。",
+          "failureAnalysis": "当前材料仅提供题名、作者和单位，缺少样本、实验设计、分析方法和结果，无法评估该研究的证据强度或结论。",
           "paperCard": {
             "problem": "解决的问题：这篇论文试图把 brain_computer_interface 方向的研究推进到更可用的场景。",
             "method": "解决方式：基于完整可读内容，概括它用什么模型、材料或系统流程解决问题。",
@@ -257,16 +257,16 @@
             "implementation": "具体实现：先看输入数据，再看核心模型或装置，最后看实验验证结果。",
             "applications": "应用途径：优先关注医疗辅助、工业系统、智能硬件、能源设备等可落地方向。",
             "technicalTerms": [
-              "关键技术词：保留原论文术语，并用白话解释其作用。"
+              "EEG：把大脑电信号当作输入数据。"
             ],
             "whySelected": "Open full-text paper; topic brain_computer_interface; quality signal passed; application scenario is clear."
           }
         },
         "en": {
-          "title": "Adapting Pretrained ASR Models for Brain-to-Text Decoding",
-          "highlight": "The study focuses on adapting pretrained speech recognition models to brain-to-text decoding for intracortical brain-computer interface transcription.",
-          "summary": "This arXiv paper is by authors affiliated with the University of Michigan, including Neurosurgery. Its topic is adapting pretrained automatic speech recognition models to brain-to-text decoding for intracortical brain-computer interface transcription. Its significance lies in exploring whether existing speech models can be transferred to brain-computer interface text decoding.",
-          "failureAnalysis": "The supplied source contains only the title, authors, affiliations, and an incomplete abstract fragment; it provides no methods, data, or results. Therefore, the adaptation performance, generalization, and clinical risks cannot be assessed from this text.",
+          "title": "High-density EEG during imagined and executed vocalization and writing of Chinese strokes and English letters",
+          "highlight": "The study records high-density EEG while participants imagine and execute vocalization and writing of Chinese strokes and English letters.",
+          "summary": "The paper is titled “High-density EEG during imagined and executed vocalization and writing of Chinese strokes and English letters” and is listed as an arXiv item, with authors affiliated with Shenzhen University, Xihua University, and Northwestern Polytechnical University. The title indicates a focus on high-density EEG during imagined and executed vocalization and writing of Chinese strokes and English letters. The supplied material includes only the title, authors, and affiliations, so methods, results, and conclusions cannot be assessed.",
+          "failureAnalysis": "The available excerpt contains only the title, authors, and affiliations; it lacks sample details, experimental design, analysis methods, and results, so the strength of the evidence and any conclusions cannot be evaluated.",
           "paperCard": {
             "problem": "Problem: use the paper card to identify the practical problem before judging the technique.",
             "method": "Method: read the model, material, device, or system workflow as the proposed solution.",
@@ -275,7 +275,7 @@
             "implementation": "Implementation: check the input data, core model or device, and validation results.",
             "applications": "Applications: look for realistic use in healthcare, industrial systems, smart hardware, or energy devices.",
             "technicalTerms": [
-              "关键技术词：保留原论文术语，并用白话解释其作用。"
+              "EEG：把大脑电信号当作输入数据。"
             ],
             "whySelected": "Open full-text paper; topic brain_computer_interface; quality signal passed; application scenario is clear."
           }
@@ -283,47 +283,38 @@
       }
     },
     {
-      "id": "ai-github-1435475558",
+      "id": "ai-feed-331238d033bf4bd2a136c6b961a3b250",
       "category": "ai",
-      "title": "modelflare-ai/AnyModelBot",
-      "source": "GitHub Search",
-      "url": "https://github.com/modelflare-ai/AnyModelBot",
+      "title": "Pelican brass band Christmas carols",
+      "source": "Simon Willison",
+      "url": "https://simonwillison.net/2026/Dec/25/pelican-brass-band/",
       "abstractUrl": null,
-      "publishedAt": "2026-10-27T08:51:18.0000000Z",
-      "scoreLabel": "GitHub 5405 stars",
-      "aiArticleType": "application_innovation",
-      "evidenceAnchors": [
-        {
-          "label": "GitHub",
-          "kind": "primary"
-        },
-        {
-          "label": "Community signal",
-          "kind": "secondary"
-        }
-      ],
-      "evidenceLabel": "GitHub + Community signal",
-      "hasPrimaryAnchor": true,
-      "requiresRiskAnalysis": true,
-      "selectionReason": "AI source passed freshness and evidence-chain gate: GitHub + Community signal",
-      "summary": "该 GitHub 仓库获得 5405 stars 且有近期公开活动，简介称它是桌面 AI 代理，可作为 Grok Bot、OpenAI dots、Claude Duet 的替代，并提供桌面、微信、飞书机器人。项目通过 Modelflare 大模型 API 中转站实现多模型聚合与中转站用量查询，同时支持直连不经中转站。值得非技术读者关注的是，它把多模型接入与聊天入口结合起来，体现了 AI 助手的部署路径和渠道选择问题。",
-      "failureAnalysis": "项目依赖第三方模型 API 与中转站，模型价格、限流和稳定性会直接影响成本与体验，聚合多模型本身也容易被低价和同质化竞争稀释。桌面端与微信、飞书机器人涉及平台规则、接口权限和审核，分发与长期维护存在不确定性。企业用户还会关注数据安全、密钥管理和合规，直连与中转站两种模式都需要清晰的信任机制；若缺少明确付费场景，热度未必能转化为持续收入。",
-      "aiSelectionScore": 5405,
-      "highlight": "本地 AI 助手覆盖桌面、微信、飞书机器人，聚合多模型 API，可查中转站用量，也支持直连不经中转站。",
+      "publishedAt": "2026-12-25T15:45:33.0000000Z",
+      "scoreLabel": "Curated engineering feed",
+      "aiArticleType": "concept_explanation",
+      "evidenceAnchors": [],
+      "evidenceLabel": "No clear evidence",
+      "hasPrimaryAnchor": false,
+      "requiresRiskAnalysis": false,
+      "selectionReason": "AI source passed freshness and evidence-chain gate: No clear evidence",
+      "summary": "Simon Willison 在圣诞节用 Claude（Opus 5.6）生成了一段动画场景：一支鹈鹕铜管乐队为台下舔着棒棒糖的港海豹观众演奏经典圣诞颂歌。场景后排的礼盒里还藏着一只“天后”鹈鹕彩蛋。这值得一看，是因为它直观展示了当前模型能把一句提示变成有角色、有观众、有细节彩蛋的完整节日场景。",
+      "failureAnalysis": "看点在于提示词即成品：观看这类生成物时，是留意场景里的细节和彩蛋设计，而不是只看画面是否好看。",
+      "aiSelectionScore": 100,
+      "highlight": "圣诞节我让 Claude（Opus 5.6）生成了一幅动画场景：鹈鹕铜管乐队为舔着棒棒糖的港海豹观众演奏圣诞颂歌。",
       "summarySource": "deepseek",
-      "sourceExcerpt": "GitHub repository with 5405 stars and recent public activity. Description: 🤖 Desktop AI agent • Alternative to Grok Bot, OpenAI dots & Claude Duet. 本地 AI 助手（桌面、微信、飞书机器人）。Modelflare 大模型 API 中转站 · 多模型聚合，可查中转站用量。直连不经中转站。",
+      "sourceExcerpt": "For Christmas Day, I had Claude (Opus 5.6) create this animated scene of a pelican brass band performing classic Christmas carols to an audience of lollipopping harbor seals. Don't miss the diva pelican hidden in the gift box at the back of the scene!",
       "translations": {
         "zh": {
-          "title": "AnyModelBot：支持桌面、微信与飞书的本地 AI 助手机器人",
-          "highlight": "本地 AI 助手覆盖桌面、微信、飞书机器人，聚合多模型 API，可查中转站用量，也支持直连不经中转站。",
-          "summary": "该 GitHub 仓库获得 5405 stars 且有近期公开活动，简介称它是桌面 AI 代理，可作为 Grok Bot、OpenAI dots、Claude Duet 的替代，并提供桌面、微信、飞书机器人。项目通过 Modelflare 大模型 API 中转站实现多模型聚合与中转站用量查询，同时支持直连不经中转站。值得非技术读者关注的是，它把多模型接入与聊天入口结合起来，体现了 AI 助手的部署路径和渠道选择问题。",
-          "failureAnalysis": "项目依赖第三方模型 API 与中转站，模型价格、限流和稳定性会直接影响成本与体验，聚合多模型本身也容易被低价和同质化竞争稀释。桌面端与微信、飞书机器人涉及平台规则、接口权限和审核，分发与长期维护存在不确定性。企业用户还会关注数据安全、密钥管理和合规，直连与中转站两种模式都需要清晰的信任机制；若缺少明确付费场景，热度未必能转化为持续收入。"
+          "title": "鹈鹕铜管乐队的圣诞颂歌动画",
+          "highlight": "圣诞节我让 Claude（Opus 5.6）生成了一幅动画场景：鹈鹕铜管乐队为舔着棒棒糖的港海豹观众演奏圣诞颂歌。",
+          "summary": "Simon Willison 在圣诞节用 Claude（Opus 5.6）生成了一段动画场景：一支鹈鹕铜管乐队为台下舔着棒棒糖的港海豹观众演奏经典圣诞颂歌。场景后排的礼盒里还藏着一只“天后”鹈鹕彩蛋。这值得一看，是因为它直观展示了当前模型能把一句提示变成有角色、有观众、有细节彩蛋的完整节日场景。",
+          "failureAnalysis": "看点在于提示词即成品：观看这类生成物时，是留意场景里的细节和彩蛋设计，而不是只看画面是否好看。"
         },
         "en": {
-          "highlight": "Local AI assistant for desktop, WeChat and Feishu bots, with multi-model aggregation via a Modelflare API relay or direct connections without a relay.",
-          "summary": "This GitHub repository has 5,405 stars and recent public activity; its description presents a desktop AI agent as an alternative to Grok Bot, OpenAI dots and Claude Duet, with desktop, WeChat and Feishu bot support. It offers multi-model aggregation through the Modelflare API relay, relay usage lookup and direct connections that bypass the relay. It is worth reading as a signal of how multi-model access and chat entry points are being packaged for local AI assistants.",
-          "failureAnalysis": "The project depends on third-party model APIs and relay services, so pricing, rate limits and reliability directly shape cost and user experience, while multi-model aggregation is prone to price competition and weak differentiation. Desktop and WeChat/Feishu distribution adds platform rules, API permissions and compliance burdens, so sustained adoption depends on clear trust mechanisms and a paying use case.",
-          "title": "AnyModelBot: Local AI assistant bots for desktop, WeChat and Feishu"
+          "highlight": "For Christmas Day, I had Claude (Opus 5.6) create this animated scene of a pelican brass band performing classic Christmas carols to an audience of lollipopping harbor seals.",
+          "summary": "Simon Willison used Claude (Opus 5.6) on Christmas Day to generate an animated scene of a pelican brass band playing classic Christmas carols to harbor seals sucking lollipops. A diva pelican is hidden in the gift box at the back of the scene. It is worth a look because it shows how a single prompt can now produce a complete festive scene with characters, an audience, and deliberate easter eggs.",
+          "failureAnalysis": "The takeaway is prompt-to-scene creation: with outputs like this, judge the craft of the details and easter eggs, not just the surface polish.",
+          "title": "Pelican Brass Band Christmas Carols"
         }
       }
     }
