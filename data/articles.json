@@ -1,7 +1,7 @@
 {
-  "issueDate": "2026-12-26",
+  "issueDate": "2026-12-27",
   "updateStatus": "complete",
-  "contentFingerprint": "6319f8f972a1284157223d27d1d9fec979a789834c628574d53c204caf7da51a",
+  "contentFingerprint": "d04835c1928bcb6de343a4880524826c885efa77e84c7ce23218fde439ca538b",
   "notes": [
     "Real news view counts are usually not public; this version uses open RSS sources and avoids paywalled links.",
     "Add comma-separated RSS URLs to NEWS_FEED_URLS in .env.local to include TLDR-style newsletters or other readable feeds.",
@@ -10,216 +10,216 @@
   ],
   "articles": [
     {
-      "id": "news-8b6153bcb5854877bbb0743433ba0089",
+      "id": "news-13b97806647f44c19c3c25e7a8ddbe5a",
       "category": "domestic",
-      "title": "支持好地配好房 明年房地产市场有哪些新趋势？最新解读",
+      "title": "我国建立新药首发价格形成机制 让创新药更快惠及百姓",
       "source": "中国新闻网财经",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-26/10755401.shtml",
-      "publishedAt": "2026-12-26T13:10:57.0000000+00:00",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-27/10755694.shtml",
+      "publishedAt": "2026-12-27T13:00:21.0000000+00:00",
       "scoreLabel": "Official RSS source",
       "selectionReason": "Domestic priority: 5",
-      "highlight": "2027年将落实土地供应与房地产库存挂钩机制，“一项目一策”推动库存处置，支持城市出让“好地块”、企业建设“好房子”。",
-      "summary": "住房城乡建设部表示，2027年将落实土地供应与房地产库存挂钩机制，按“一项目一策”处置库存，并支持城市出让“好地块”、企业建设“好房子”。同时，将完善住房需求支持政策，支持城市因城施策，畅通新房与二手房交易链条，并规范发展住房租赁市场，培育市场化、专业化住房租赁企业。该消息值得关注，因为它明确了明年房地产政策的总体方向。",
-      "failureAnalysis": "关键看点是土地供应与库存去化直接绑定，“好地块配好房子”意味着新增供地更依赖真实需求；“一项目一策”的落地细则与执行力度值得持续跟踪。",
+      "highlight": "国家医保局近日发布通知，建立新药首发价格形成机制，在价格政策、挂网服务上向高质量创新药品倾斜。",
+      "summary": "央视网消息（新闻联播）报道，国家医保局近日发布通知，建立新药首发价格形成机制，并在价格政策和挂网服务上向高质量创新药品倾斜。这关系到创新药从上市到进入医院和医保环节的定价与准入规则，因此值得关注。",
+      "failureAnalysis": "这条消息是政策发布，并非项目失败复盘；关键看点是“高质量创新”如何被认定，以及价格与挂网倾斜如何转化为企业研发回报和患者可及性。具体适用范围、操作细则和落地节奏仍需后续文件明确。",
       "summarySource": "deepseek",
-      "sourceExcerpt": "住房城乡建设部昨天表示，2027年将落实土地供应与房地产库存挂钩机制，“一项目一策”推动库存处置，支持城市出让“好地块”，企业建设“好房子”；完善住房需求支持政策，支持城市因城施策，畅通新房和二手房交易链条；规范发展住房租赁市场，培育市场化、专业化住房租赁企业。",
+      "sourceExcerpt": "央视网消息(新闻联播)：国家医保局近日发布通知，建立新药首发价格形成机制，在价格政策、挂网服务上向高质量创新药品倾斜。",
       "translations": {
         "zh": {
-          "title": "住建部部署2027年房地产新举措：支持好地配好房",
-          "highlight": "2027年将落实土地供应与房地产库存挂钩机制，“一项目一策”推动库存处置，支持城市出让“好地块”、企业建设“好房子”。",
-          "summary": "住房城乡建设部表示，2027年将落实土地供应与房地产库存挂钩机制，按“一项目一策”处置库存，并支持城市出让“好地块”、企业建设“好房子”。同时，将完善住房需求支持政策，支持城市因城施策，畅通新房与二手房交易链条，并规范发展住房租赁市场，培育市场化、专业化住房租赁企业。该消息值得关注，因为它明确了明年房地产政策的总体方向。",
-          "failureAnalysis": "关键看点是土地供应与库存去化直接绑定，“好地块配好房子”意味着新增供地更依赖真实需求；“一项目一策”的落地细则与执行力度值得持续跟踪。"
+          "title": "国家医保局建立新药首发价格形成机制 创新药获价格与挂网倾斜",
+          "highlight": "国家医保局近日发布通知，建立新药首发价格形成机制，在价格政策、挂网服务上向高质量创新药品倾斜。",
+          "summary": "央视网消息（新闻联播）报道，国家医保局近日发布通知，建立新药首发价格形成机制，并在价格政策和挂网服务上向高质量创新药品倾斜。这关系到创新药从上市到进入医院和医保环节的定价与准入规则，因此值得关注。",
+          "failureAnalysis": "这条消息是政策发布，并非项目失败复盘；关键看点是“高质量创新”如何被认定，以及价格与挂网倾斜如何转化为企业研发回报和患者可及性。具体适用范围、操作细则和落地节奏仍需后续文件明确。"
         },
         "en": {
-          "highlight": "In 2027, China will link land supply to property inventory, clear stock project by project, and support cities in offering 'good land plots' for 'good homes.'",
-          "summary": "The Ministry of Housing and Urban-Rural Development said 2027 will bring a mechanism tying land supply to property inventory, project-specific handling of unsold stock, and support for cities offering 'good land plots' and firms building 'good homes.' It also pledged better demand-side support, city-specific policies, smoother links between new and second-hand home transactions, and regulated development of a market-based, professional rental sector. It is worth reading as a clear signal of next year's property policy direction.",
-          "failureAnalysis": "The key constraint is that new land supply will be tied directly to inventory destocking and real demand, so the practical test is how detailed and strictly the project-by-project rules are implemented.",
-          "title": "China's housing ministry sets 2027 property measures, backing 'good land for good homes'"
+          "highlight": "The National Healthcare Security Administration recently issued a notice establishing a first-launch pricing mechanism for new drugs, tilting pricing policies and listing services toward high-quality innovative drugs.",
+          "summary": "CCTV's Xinwen Lianbo reports that China's National Healthcare Security Administration has issued a notice establishing a first-launch pricing mechanism for new drugs, with pricing policies and hospital listing services tilted toward high-quality innovative drugs. The move matters because it shapes how innovative drugs are priced and admitted into hospitals and insurance channels after approval.",
+          "failureAnalysis": "This is a policy announcement, not a project failure post-mortem; the key questions are how 'high-quality innovation' will be defined and whether the pricing and listing tilt actually translates into R&D returns and patient access. Specific scope, operational rules and implementation timing still await follow-up documents.",
+          "title": "China's Medical Insurance Administration Establishes First-Launch Pricing Mechanism for New Drugs, Tilted Toward Innovative Drugs"
         }
       }
     },
     {
-      "id": "news-f2eb921baa2b4e30a10601dac9c96da4",
+      "id": "news-cf59b66044c64b5eb6d7d6f3c00695e6",
       "category": "domestic",
-      "title": "停航巡查、护航设施农业……各地全力应对寒潮 “多点发力”保安全保民生",
-      "source": "中国新闻网社会",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-26/10755397.shtml",
-      "publishedAt": "2026-12-26T13:01:18.0000000+00:00",
-      "scoreLabel": "Official RSS source",
-      "selectionReason": "Domestic priority: 5",
-      "highlight": "12月27日早晨，最低气温0℃线将南压至云南东部、贵州南部至华南北部一带。",
-      "summary": "央视网消息显示，12月26日至27日寒潮天气继续向东、向南铺展，中央气象台26日早晨继续发布寒潮蓝色预警。预计26日当前至27日08时，我国东部部分地区气温将下降6—8℃，福建东部、广东东北部等地部分地区降温8—10℃，局地可达12℃以上；同时继续发布大风蓝色预警。标题显示，各地正通过停航巡查、护航设施农业等方式应对寒潮；对读者而言，关键是确认降温幅度、0℃线位置和海域风力等可核实信息。",
-      "failureAnalysis": "关键提示：应以中央气象台预警的时段、区域和降温幅度为准来安排生产与出行；标题中的地方应对举措属于概述，具体措施需查阅原文或地方发布。",
-      "summarySource": "deepseek",
-      "sourceExcerpt": "央视网消息：12月26日和27日两天寒潮天气继续向东向南铺展。中央气象台26日晨继续发布寒潮蓝色预警：预计，当前至27日08时，我国东部部分地区气温将下降6—8℃，福建东部、广东东北部等地部分地区降温8—10℃，局地降温可达12℃以上。12月27日早晨，最低气温0℃线将南压至云南东部、贵州南部至华南北部一带。受寒潮影响，中东部地区及东部、南部海域风力较大，中央气象台继续发布大风蓝色预警。",
-      "translations": {
-        "zh": {
-          "title": "寒潮继续东移南下：中央气象台发布寒潮和大风蓝色预警",
-          "highlight": "12月27日早晨，最低气温0℃线将南压至云南东部、贵州南部至华南北部一带。",
-          "summary": "央视网消息显示，12月26日至27日寒潮天气继续向东、向南铺展，中央气象台26日早晨继续发布寒潮蓝色预警。预计26日当前至27日08时，我国东部部分地区气温将下降6—8℃，福建东部、广东东北部等地部分地区降温8—10℃，局地可达12℃以上；同时继续发布大风蓝色预警。标题显示，各地正通过停航巡查、护航设施农业等方式应对寒潮；对读者而言，关键是确认降温幅度、0℃线位置和海域风力等可核实信息。",
-          "failureAnalysis": "关键提示：应以中央气象台预警的时段、区域和降温幅度为准来安排生产与出行；标题中的地方应对举措属于概述，具体措施需查阅原文或地方发布。"
-        },
-        "en": {
-          "highlight": "On the morning of December 27, the 0℃ line will shift south to eastern Yunnan, southern Guizhou and northern South China.",
-          "summary": "CCTV reported that the cold wave will continue spreading eastward and southward on December 26-27, and the Central Meteorological Observatory maintained a blue cold-wave alert on the morning of the 26th. Eastern China will see temperatures fall 6-8℃, with drops of 8-10℃ in places such as eastern Fujian and northeastern Guangdong and locally more than 12℃, alongside a continued blue alert for strong winds. The headline indicates localities are responding with measures such as navigation suspensions, patrols and protection for facility agriculture; for readers, the key is to verify the timing, areas and temperature drops stated in the alerts.",
-          "failureAnalysis": "Practical point: rely on the alert's stated period, areas and temperature-drop ranges when planning travel or production; the headline's local response measures are a summary and should be checked against the original text or local releases.",
-          "title": "Cold wave pushes further east and south: Central Meteorological Observatory issues blue alerts for cold wave and strong winds"
-        }
-      }
-    },
-    {
-      "id": "news-db47291873474e4ea0e821de3618d7b8",
-      "category": "domestic",
-      "title": "马秀兰当选银川市人民政府市长",
+      "title": "修好“心学”强党性、注重增强战略思维……习近平总书记这样要求",
       "source": "中国新闻网国内",
-      "url": "https://www.chinanews.com.cn/gn/2026/12-26/10755383.shtml",
-      "publishedAt": "2026-12-26T12:55:34.0000000+00:00",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-27/10755668.shtml",
+      "publishedAt": "2026-12-27T12:39:06.0000000+00:00",
       "scoreLabel": "Official RSS source",
       "selectionReason": "Domestic priority: 5",
-      "highlight": "宁夏银川市第十七届人民代表大会第一次会议12月26日选举马秀兰为银川市人民政府市长。",
-      "summary": "中新网报道，宁夏银川市第十七届人民代表大会第一次会议于12月26日选举马秀兰为银川市人民政府市长。该消息来自官方渠道，属于可核实的人事选举结果，适合作为了解银川市政府主要领导变动的权威依据。",
-      "failureAnalysis": "这条信息的核心价值在于明确、可核实的人事结果：由市人民代表大会会议选举产生市长。报道只确认选举事实，未涉及施政计划或政策细节，解读时应避免超出原文范围。",
+      "highlight": "中共中央政治局召开民主生活会强调，持之以恒推进全面从严治党，以实际行动迎接党的二十一大胜利召开。",
+      "summary": "12月24日至25日，中共中央政治局召开民主生活会，中共中央总书记习近平主持会议并发表重要讲话，强调持之以恒推进全面从严治党，以实际行动迎接党的二十一大胜利召开。这篇报道属于官方权威发布，可核查的公开信息主要是会议时间、层级、主持人和核心提法，对判断下一阶段党建与治理表述的基调有参考价值。",
+      "failureAnalysis": "关键在于把这类会议报道当作政策口径的权威信号来读，关注提法与时间节点的变化，而不是寻找技术或量化细节；文中未给出具体政策文件或可核算指标。",
       "summarySource": "deepseek",
-      "sourceExcerpt": "中新网银川12月26日电 (记者 李佩珊)宁夏银川市第十七届人民代表大会第一次会议12月26日选举马秀兰为银川市人民政府市长。",
+      "sourceExcerpt": "12月24日至25日，中共中央政治局召开民主生活会强调，持之以恒推进全面从严治党，以实际行动迎接党的二十一大胜利召开。中共中央总书记习近平主持会议并发表重要讲话。",
       "translations": {
         "zh": {
-          "title": "马秀兰当选银川市人民政府市长",
-          "highlight": "宁夏银川市第十七届人民代表大会第一次会议12月26日选举马秀兰为银川市人民政府市长。",
-          "summary": "中新网报道，宁夏银川市第十七届人民代表大会第一次会议于12月26日选举马秀兰为银川市人民政府市长。该消息来自官方渠道，属于可核实的人事选举结果，适合作为了解银川市政府主要领导变动的权威依据。",
-          "failureAnalysis": "这条信息的核心价值在于明确、可核实的人事结果：由市人民代表大会会议选举产生市长。报道只确认选举事实，未涉及施政计划或政策细节，解读时应避免超出原文范围。"
+          "title": "中共中央政治局召开民主生活会 习近平主持会议并发表重要讲话",
+          "highlight": "中共中央政治局召开民主生活会强调，持之以恒推进全面从严治党，以实际行动迎接党的二十一大胜利召开。",
+          "summary": "12月24日至25日，中共中央政治局召开民主生活会，中共中央总书记习近平主持会议并发表重要讲话，强调持之以恒推进全面从严治党，以实际行动迎接党的二十一大胜利召开。这篇报道属于官方权威发布，可核查的公开信息主要是会议时间、层级、主持人和核心提法，对判断下一阶段党建与治理表述的基调有参考价值。",
+          "failureAnalysis": "关键在于把这类会议报道当作政策口径的权威信号来读，关注提法与时间节点的变化，而不是寻找技术或量化细节；文中未给出具体政策文件或可核算指标。"
         },
         "en": {
-          "highlight": "On December 26, the first session of the 17th Yinchuan Municipal People's Congress elected Ma Xiulan as mayor of the Yinchuan Municipal People's Government.",
-          "summary": "China News Service reports that on December 26 the first session of the 17th Yinchuan Municipal People's Congress elected Ma Xiulan as mayor of Yinchuan Municipal People's Government. The item comes from an official channel and records a verifiable personnel election outcome, making it a reliable reference for tracking leadership changes in Yinchuan.",
-          "failureAnalysis": "The value of this item is a clear, verifiable personnel outcome: the mayor was elected by the municipal people's congress session. The report confirms only the election itself and offers no policy plans or governing details, so interpretation should not go beyond the source.",
-          "title": "Ma Xiulan Elected Mayor of Yinchuan Municipal People's Government"
+          "highlight": "The Politburo of the CPC Central Committee held a democratic life meeting on Dec 24-25, stressing sustained efforts to advance full and rigorous Party self-governance.",
+          "summary": "On December 24-25, the Politburo of the CPC Central Committee convened a democratic life meeting chaired by Xi Jinping, who delivered an important speech stressing sustained full and rigorous Party self-governance and practical achievements ahead of the 21st Party Congress. As an official release, the verifiable public information is mainly the timing, level, chair, and core formulations, which are useful for reading the tone of the next phase of Party-building messaging.",
+          "failureAnalysis": "The key is to read such meeting reports as authoritative signals of policy wording and timing rather than as technical detail; the text offers no specific policy documents or measurable indicators.",
+          "title": "Politburo Holds Democratic Life Meeting; Xi Jinping Presides and Delivers Key Speech"
         }
       }
     },
     {
-      "id": "news-90c55968d8f545d29260ac08d01c5766",
+      "id": "news-bf8af84309ee4376924a894989075ef6",
+      "category": "domestic",
+      "title": "江西省委原常委任珠峰接受审查调查",
+      "source": "中国新闻网国内",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-27/10755664.shtml",
+      "publishedAt": "2026-12-27T12:03:05.0000000+00:00",
+      "scoreLabel": "Official RSS source",
+      "selectionReason": "Domestic priority: 5",
+      "highlight": "江西省委原常委任珠峰涉嫌严重违纪违法，目前正接受中央纪委国家监委纪律审查和监察调查。",
+      "summary": "中新网12月27日援引中央纪委国家监委网站消息，通报江西省委原常委任珠峰涉嫌严重违纪违法，正接受纪律审查和监察调查。该条目属于官方渠道发布的简讯，信息量集中在被通报人的身份、所涉性质和受理机关三点，未披露具体案情细节。其可核对之处在于发布主体明确为中央纪委国家监委网站，而非媒体自行报道。",
+      "failureAnalysis": "对非技术读者而言，这类通报可用信息仅限于官方确认的三项事实：人物、性质、办案机关；其余细节未披露，不宜据此推断。判断此类信息是否可靠，应看是否为中央纪委国家监委等权威渠道首发。",
+      "summarySource": "deepseek",
+      "sourceExcerpt": "中新网12月27日电 据中央纪委国家监委网站消息，江西省委原常委任珠峰涉嫌严重违纪违法，目前正接受中央纪委国家监委纪律审查和监察调查。",
+      "translations": {
+        "zh": {
+          "title": "江西省委原常委任珠峰接受审查调查",
+          "highlight": "江西省委原常委任珠峰涉嫌严重违纪违法，目前正接受中央纪委国家监委纪律审查和监察调查。",
+          "summary": "中新网12月27日援引中央纪委国家监委网站消息，通报江西省委原常委任珠峰涉嫌严重违纪违法，正接受纪律审查和监察调查。该条目属于官方渠道发布的简讯，信息量集中在被通报人的身份、所涉性质和受理机关三点，未披露具体案情细节。其可核对之处在于发布主体明确为中央纪委国家监委网站，而非媒体自行报道。",
+          "failureAnalysis": "对非技术读者而言，这类通报可用信息仅限于官方确认的三项事实：人物、性质、办案机关；其余细节未披露，不宜据此推断。判断此类信息是否可靠，应看是否为中央纪委国家监委等权威渠道首发。"
+        },
+        "en": {
+          "highlight": "Ren Zhufeng, former member of the Jiangxi Provincial Party Standing Committee, is suspected of serious violations of discipline and law and is under disciplinary review and supervisory investigation.",
+          "summary": "On December 27, China News Service cited the website of the Central Commission for Discipline Inspection and the National Supervisory Commission to report that Ren Zhufeng, former member of the Jiangxi Provincial Party Standing Committee, is suspected of serious violations of discipline and law and is under disciplinary review and supervisory investigation. The item is a short official notice that gives only three facts: the person, the nature of the allegation, and the investigating body, and it gives no case details. Its value lies in the source: the release came directly from the anti-corruption authorities, not from independent media reporting.",
+          "failureAnalysis": "For a non-specialist reader, the only usable content in such a notice is the three officially confirmed facts: the person, the nature of the allegation, and the investigating body. The notice gives no other details, so the allegations' substance cannot be inferred; reliability should be checked against whether the anti-corruption agency was the original publisher.",
+          "title": "Former Jiangxi Provincial Standing Committee Member Ren Zhufeng Under Investigation"
+        }
+      }
+    },
+    {
+      "id": "news-62970c3db2fd4a2fb05cc22f5e5edaf7",
       "category": "international",
-      "title": "Miami’s Cuban exiles pin hopes on Marco Rubio as speculation grows over 2028 run",
-      "source": "The Guardian World",
-      "url": "https://www.theguardian.com/us-news/2026/dec/26/miami-cuban-exiles-marco-rubio",
-      "publishedAt": "2026-12-26T11:00:21.0000000+00:00",
+      "title": "The number of confirmed Ebola cases in Congo tops 14,000, government says",
+      "source": "NPR World",
+      "url": "https://www.npr.org/2026/12/27/g-s1-161236/number-of-confirmed-ebola-cases-in-congo-tops-14000-government-says",
+      "publishedAt": "2026-12-27T19:07:38.0000000+00:00",
       "scoreLabel": "Official RSS source",
       "selectionReason": "International class: politics",
-      "highlight": "支持者希望这位国务卿能帮助推翻古巴政府，但干预行动会给他角逐总统的抱负带来风险。",
-      "summary": "文章从迈阿密凡尔赛餐厅外的抗议切入：示威者这次把矛头指向华盛顿，抗议特朗普政府对古巴公民的移民限制。古巴流亡者把希望寄托在国务卿马可·卢比奥身上，期待他推动古巴政权更迭，而外界正猜测他可能参加2028年总统选举。值得读之处在于，它呈现了同一群体在反共立场与移民政策之间的张力，以及干预主义对其全国政治前途的潜在代价。",
-      "failureAnalysis": "关键看点：强硬外交姿态能凝聚流亡者选票，但一旦涉及军事或深度干预，就会与总统竞选所需的叙事发生冲突。",
+      "highlight": "刚果卫生部周日表示，自5月宣布疫情以来，已记录14001例确诊病例，其中7066人死亡。",
+      "summary": "文章称，刚果卫生部周日通报，自5月宣布疫情以来累计记录14001例病例，其中7066例死亡。这提供了一个疫情规模的官方数字，适合关注国际公共卫生动态的读者快速了解最新态势。",
+      "failureAnalysis": "关键信息是疫情规模已由官方数字明确：累计14001例病例、7066例死亡。阅读时应关注官方通报和后续更新，避免把单次通报当作最终结论。",
       "summarySource": "deepseek",
-      "sourceExcerpt": "Supporters hope secretary of state can help topple Cuban government but intervention would present risks for presidential ambitions Outside Versailles, the Miami restaurant where Cuban exiles have long gathered to denounce Havana’s communist government, an unusual protest unfolded. Demonstrators directed their grievances not at Havana, but at Washington, protesting against the Trump administration’s immigration restrictions on Cuban nationals.",
+      "sourceExcerpt": "On Sunday, Congo's Health Ministry said 14,001 cases have been recorded since the outbreak was declared in May, including 7,066 deaths.",
       "translations": {
         "zh": {
-          "title": "迈阿密古巴流亡者寄望卢比奥，2028年参选传闻升温",
-          "highlight": "支持者希望这位国务卿能帮助推翻古巴政府，但干预行动会给他角逐总统的抱负带来风险。",
-          "summary": "文章从迈阿密凡尔赛餐厅外的抗议切入：示威者这次把矛头指向华盛顿，抗议特朗普政府对古巴公民的移民限制。古巴流亡者把希望寄托在国务卿马可·卢比奥身上，期待他推动古巴政权更迭，而外界正猜测他可能参加2028年总统选举。值得读之处在于，它呈现了同一群体在反共立场与移民政策之间的张力，以及干预主义对其全国政治前途的潜在代价。",
-          "failureAnalysis": "关键看点：强硬外交姿态能凝聚流亡者选票，但一旦涉及军事或深度干预，就会与总统竞选所需的叙事发生冲突。"
+          "title": "刚果政府称确诊埃博拉病例超过1.4万例",
+          "highlight": "刚果卫生部周日表示，自5月宣布疫情以来，已记录14001例确诊病例，其中7066人死亡。",
+          "summary": "文章称，刚果卫生部周日通报，自5月宣布疫情以来累计记录14001例病例，其中7066例死亡。这提供了一个疫情规模的官方数字，适合关注国际公共卫生动态的读者快速了解最新态势。",
+          "failureAnalysis": "关键信息是疫情规模已由官方数字明确：累计14001例病例、7066例死亡。阅读时应关注官方通报和后续更新，避免把单次通报当作最终结论。"
         },
         "en": {
-          "highlight": "Supporters hope the secretary of state can help topple Cuba's government, but intervention would carry risks for his presidential ambitions.",
-          "summary": "The article opens at a protest outside Versailles, the Miami restaurant where Cuban exiles have long denounced Havana — this time demonstrators aimed their grievances at Washington over the Trump administration's immigration restrictions on Cuban nationals. Exiles are pinning their hopes on Secretary of State Marco Rubio to help topple Cuba's communist government, amid speculation about a 2028 presidential run. It is worth reading for the tension between the community's anti-communist stance and immigration policy, and for the political cost that intervention could impose on a national campaign.",
-          "failureAnalysis": "Key takeaway: hawkish foreign policy can rally exile voters, but any deeper intervention would collide with the demands of a presidential campaign.",
-          "title": "Miami's Cuban Exiles Pin Hopes on Rubio as 2028 Speculation Grows"
+          "highlight": "On Sunday, Congo's Health Ministry said 14,001 cases have been recorded since the outbreak was declared in May, including 7,066 deaths.",
+          "summary": "The article reports that Congo's Health Ministry said on Sunday that 14,001 cases have been recorded since the outbreak was declared in May, including 7,066 deaths. It is worth reading for a quick, official snapshot of the outbreak's scale.",
+          "failureAnalysis": "The key takeaway is that the official figures put the outbreak at 14,001 cases and 7,066 deaths. Readers should track official updates rather than treating a single report as the final picture.",
+          "title": "Congo government says confirmed Ebola cases top 14,000"
         }
       }
     },
     {
-      "id": "news-8510fb03f16444359d71989e5c44a7a0",
+      "id": "news-3bdbc8fe997e4c55bede355403bc30bf",
       "category": "international",
-      "title": "Economic hardship bites as Nigeria’s president ‘T-Pain’ seeks re-election",
+      "title": "China hopes boosting childcare will address looming demographic crisis",
       "source": "The Guardian World",
-      "url": "https://www.theguardian.com/world/2026/dec/26/nigera-election-economic-hardship-bola-tinubu",
-      "publishedAt": "2026-12-26T12:00:22.0000000+00:00",
+      "url": "https://www.theguardian.com/world/2026/dec/26/china-targets-childcare-to-arrest-population-decline",
+      "publishedAt": "2026-12-26T10:00:18.0000000+00:00",
       "scoreLabel": "Official RSS source",
       "selectionReason": "International class: finance",
-      "highlight": "生活成本上涨、治安恶化与频繁停电，是选民在博拉·蒂努布执政下积攒的不满。",
-      "summary": "文章以一名在检查站拦车搭便车的警察为切入点，描写尼日利亚圣诞节前的民生窘境：油价高企、工资拖欠，连执勤所用的手电筒都要借用私人车辆的电力充电。报道指出，这个非洲第三大经济体正遭遇生活成本危机，治安恶化与停电问题叠加，成为选民对蒂努布政府的主要不满，而总统正谋求连任。",
-      "failureAnalysis": "核心看点：民生指标（物价、薪资、电力、治安）是选举政治中最直接的民意温度计，观察一个国家的治理压力，先看普通公职人员的日常处境，往往比看官方数据更早发现问题。",
+      "highlight": "出生率减半至历史低点，令北京的政治与经济雄心面临风险",
+      "summary": "《卫报》报道中国出生率降至历史低点，政府希望托育服务能鼓励生育。文章以深圳一家由顶尖妇产医院运营的托育中心为例，说明这类支持机构仍相当少见。值得读在于它把人口下降与北京的政治和经济目标联系起来。",
+      "failureAnalysis": "关键看点是政策意图与落地规模之间的差距：托育被寄望提振生育，但报道显示此类机构仍不普遍。",
       "summarySource": "deepseek",
-      "sourceExcerpt": "Cost of living, deteriorating security and power cuts among voters’ frustrations under Bola Tinubu’s administration On a recent Tuesday morning, Sgt Sunday flagged down a private car on the border of the Nigerian states of Rivers and Bayelsa. The police officer was seeking a free ride from the security checkpoint to a nearby market to charge several rechargeable torches he and his colleagues use for duty. It was only three days to Christmas and Sunday, who asked that only his first name be used, was worried about providing for his family amid a cost of living crisis in Africa’s third largest economy.",
+      "sourceExcerpt": "Birthrate halves to a record low, putting Beijing’s political and economic ambitions at risk On a rainy morning in the southern Chinese city of Shenzhen, 20 or so toddlers shriek delightedly as their minders lead them around a play area to a tinkling nursery rhyme, while a medic in a white coat looks on. The bright, airy daycare centre is operated by one of the city’s top maternity hospitals. It is a showcase of the type of support China’s government hopes will persuade would-be parents to boost a plummeting birthrate, though such institutions are still fairly rare.",
       "translations": {
         "zh": {
-          "title": "尼日利亚总统“T-Pain”寻求连任，经济困境激化民怨",
-          "highlight": "生活成本上涨、治安恶化与频繁停电，是选民在博拉·蒂努布执政下积攒的不满。",
-          "summary": "文章以一名在检查站拦车搭便车的警察为切入点，描写尼日利亚圣诞节前的民生窘境：油价高企、工资拖欠，连执勤所用的手电筒都要借用私人车辆的电力充电。报道指出，这个非洲第三大经济体正遭遇生活成本危机，治安恶化与停电问题叠加，成为选民对蒂努布政府的主要不满，而总统正谋求连任。",
-          "failureAnalysis": "核心看点：民生指标（物价、薪资、电力、治安）是选举政治中最直接的民意温度计，观察一个国家的治理压力，先看普通公职人员的日常处境，往往比看官方数据更早发现问题。"
+          "title": "中国寄望托育服务缓解人口危机",
+          "highlight": "出生率减半至历史低点，令北京的政治与经济雄心面临风险",
+          "summary": "《卫报》报道中国出生率降至历史低点，政府希望托育服务能鼓励生育。文章以深圳一家由顶尖妇产医院运营的托育中心为例，说明这类支持机构仍相当少见。值得读在于它把人口下降与北京的政治和经济目标联系起来。",
+          "failureAnalysis": "关键看点是政策意图与落地规模之间的差距：托育被寄望提振生育，但报道显示此类机构仍不普遍。"
         },
         "en": {
-          "highlight": "Cost of living, deteriorating security and power cuts are among voters' frustrations under Bola Tinubu's administration.",
-          "summary": "The article opens on a police sergeant hitchhiking a lift from a checkpoint to charge the rechargeable torches he and his colleagues use on duty, capturing the hardship in Nigeria just days before Christmas: soaring fuel prices and unpaid salaries. It notes that Africa's third-largest economy is in a cost-of-living crisis, with worsening security and power cuts fuelling voters' discontent with President Bola Tinubu as he seeks re-election.",
-          "failureAnalysis": "Key takeaway: everyday conditions such as prices, pay, electricity and security are the most direct gauge of public sentiment, and the daily reality of ordinary public servants can reveal governing pressure earlier than official statistics.",
-          "title": "Nigeria's 'T-Pain' president seeks re-election as economic hardship bites"
+          "highlight": "Birthrate halves to a record low, putting Beijing’s political and economic ambitions at risk.",
+          "summary": "The Guardian reports that China’s birthrate has fallen to a record low, and the government hopes childcare services will encourage people to have children. It uses a Shenzhen daycare center run by a top maternity hospital as an example, while noting such facilities remain fairly rare. It is worth reading because it links population decline to Beijing’s political and economic goals.",
+          "failureAnalysis": "The key takeaway is the gap between policy intent and scale: childcare is expected to lift fertility, but the report shows such institutions are still uncommon.",
+          "title": "China Bets on Childcare to Confront Demographic Crisis"
         }
       }
     },
     {
-      "id": "life-01484884e46e4e2d89c36fc855826aa7",
+      "id": "life-6c2a62ec0b884a64ae206c775921b8cd",
       "category": "international",
-      "title": "What is a non-foolish risk?",
-      "source": "Aeon",
-      "url": "https://aeon.co/essays/to-flourish-you-need-the-right-theory-of-risk",
-      "publishedAt": "2026-12-24T11:00:00.0000000+00:00",
+      "title": "How to Hear the Voice of Intuition: Music, the Harmonics of Wholeness, and the Key to the Prison of Reason",
+      "source": "The Marginalian",
+      "url": "https://www.themarginalian.org/2026/12/26/alice-parker-music/",
+      "publishedAt": "2026-12-26T18:06:51.0000000+00:00",
       "scoreLabel": "Life-skills RSS source",
-      "selectionReason": "Life-skills match score: 0",
-      "highlight": "每个人都在权衡风险，无论是微不足道的还是改变人生的——这里有一种截然不同、更好的理解风险的方式",
-      "summary": "这是 Aeon 的一篇思想随笔，作者 Duncan Pritchard 试图重新解释“风险”到底是什么。文章开篇指出，人们日常都在权衡从琐碎到足以改变人生的各种风险，并提出一种他认为更好、更根本的理解方式。值得一读，因为它讨论的是每个人都会用到、却很少审视的思维工具。",
-      "failureAnalysis": "可带走的要点是：先弄清自己如何定义风险，再谈如何权衡风险；框架若错了，再精细的算计也会把决策带偏。",
+      "selectionReason": "Life-skills match score: 1",
+      "highlight": "音乐把我们自己的秘密知识唱回给我们——那些不靠头脑、而靠生命本身知晓的东西。",
+      "summary": "The Marginalian 的这篇文章以音乐为线索，指出音乐比语言更古老、比数学更原始；人类在向星际发送信息、试图向未知文明说明“我们是谁”时，选择发送的正是音乐。文章认为，音乐之所以能承载这种无法言说、超出理性范围的认知，是因为它会拨动我们的神经生理，把身体所蕴含、又超越头脑的智慧引导出来。它值得阅读，是因为它为“直觉”这种难以言说的能力提供了一种非神秘化的理解路径。",
+      "failureAnalysis": "关键启示：除了理性分析，还存在一种通过身体与感受获得的认知通道；如果团队只用逻辑推演做判断，就会系统性地丢失这部分信息。可用于提醒决策者：重要的判断既需要论证，也需要给直觉留出位置。",
       "summarySource": "deepseek",
-      "sourceExcerpt": "Everybody weighs up risks, whether trivial or life-changing. Here’s a radically better way to understand what risk is - by Duncan Pritchard Read on Aeon",
+      "sourceExcerpt": "We are singing stardust. Before we spoke, before we summed, we sang — older than language, more primal than mathematics, it is music we sent into interstellar space when we reached for contact, trying to articulate to an alien civilization who and what we are. Music sings our own secret knowledge back to ourselves, those things we know not with the mind but with the being, things beyond explanation, beyond understanding, beyond the reach of reason.",
       "translations": {
         "zh": {
-          "title": "什么是“非愚蠢的风险”？",
-          "highlight": "每个人都在权衡风险，无论是微不足道的还是改变人生的——这里有一种截然不同、更好的理解风险的方式",
-          "summary": "这是 Aeon 的一篇思想随笔，作者 Duncan Pritchard 试图重新解释“风险”到底是什么。文章开篇指出，人们日常都在权衡从琐碎到足以改变人生的各种风险，并提出一种他认为更好、更根本的理解方式。值得一读，因为它讨论的是每个人都会用到、却很少审视的思维工具。",
-          "failureAnalysis": "可带走的要点是：先弄清自己如何定义风险，再谈如何权衡风险；框架若错了，再精细的算计也会把决策带偏。"
+          "title": "如何听见直觉的声音：音乐、整体性的谐波与理性牢笼的钥匙",
+          "highlight": "音乐把我们自己的秘密知识唱回给我们——那些不靠头脑、而靠生命本身知晓的东西。",
+          "summary": "The Marginalian 的这篇文章以音乐为线索，指出音乐比语言更古老、比数学更原始；人类在向星际发送信息、试图向未知文明说明“我们是谁”时，选择发送的正是音乐。文章认为，音乐之所以能承载这种无法言说、超出理性范围的认知，是因为它会拨动我们的神经生理，把身体所蕴含、又超越头脑的智慧引导出来。它值得阅读，是因为它为“直觉”这种难以言说的能力提供了一种非神秘化的理解路径。",
+          "failureAnalysis": "关键启示：除了理性分析，还存在一种通过身体与感受获得的认知通道；如果团队只用逻辑推演做判断，就会系统性地丢失这部分信息。可用于提醒决策者：重要的判断既需要论证，也需要给直觉留出位置。"
         },
         "en": {
-          "highlight": "Everybody weighs up risks, whether trivial or life-changing. Here's a radically better way to understand what risk is.",
-          "summary": "This Aeon essay by Duncan Pritchard reconsiders what risk actually is. It opens by noting that everyone weighs risks ranging from the trivial to the life-changing, and offers what it calls a radically better way to understand them. It is worth reading because risk is a thinking tool everyone uses but rarely examines.",
-          "failureAnalysis": "The takeaway: examine how you define risk before you debate how to weigh it, since a flawed frame will distort even careful calculation.",
-          "title": "What Is a Non-Foolish Risk?"
+          "highlight": "Music sings our own secret knowledge back to ourselves — things we know not with the mind but with the being.",
+          "summary": "This Marginalian piece uses music as its thread: music is older than language and more primal than mathematics, and it is music that humans sent into interstellar space when trying to tell an alien civilization who and what we are. It argues that music can carry this knowledge beyond explanation and beyond reason because it strums our neurophysiology, channeling the wisdom of the body electric, which contains but transcends the mind. It is worth reading because it offers a demystified way to understand intuition.",
+          "failureAnalysis": "Key takeaway: reasoning is not the only channel of knowing — there is embodied, felt knowledge that purely logical analysis systematically discards. Useful for reminding decision-makers to leave room for intuition alongside argument.",
+          "title": "How to Hear the Voice of Intuition: Music, the Harmonics of Wholeness, and the Key to the Prison of Reason"
         }
       }
     },
     {
-      "id": "life-b36ccb9d298349f4995a63d81d412533",
+      "id": "life-c781bb65b96b4962afb76354f35f39c8",
       "category": "international",
-      "title": "What does it take to see the world with a skater’s eye?",
+      "title": "Understanding seasonal affective disorder",
       "source": "Psyche",
-      "url": "https://psyche.co/ideas/what-does-it-take-to-see-the-world-with-a-skaters-eye",
-      "publishedAt": "2026-12-24T11:00:00.0000000+00:00",
+      "url": "https://psyche.co/videos/the-elusive-causes-of-seasonal-depression-and-how-to-treat-it",
+      "publishedAt": "2026-12-23T11:01:00.0000000+00:00",
       "scoreLabel": "Life-skills RSS source",
       "selectionReason": "Life-skills match score: 0",
-      "highlight": "滑板者看待广场与扶手的方式，揭示了感知如何被身体、环境与风险所塑造。",
-      "summary": "这篇 Psyche 文章由 Andrei A Buckareff 与 Brian Glenney 撰写，讨论滑板者如何把广场、扶手等城市空间看成可滑行的机会。它值得一读，因为它把身体经验、环境与风险联系起来，说明感知并非被动接收，而是由行动能力塑造。",
-      "failureAnalysis": "关键启发是：感知不是纯客观输入，身体能力、环境线索与风险评估会共同决定我们看见什么。理解这一点有助于设计、沟通与判断。",
+      "highlight": "随着白昼变短，约百分之一的人会陷入抑郁，心理学家解释科学家目前所知。",
+      "summary": "随着白昼变短，约百分之一的人会陷入抑郁。一位心理学家在 TED-Ed 视频中解释科学家目前所知。这有助于非专业读者快速了解季节性抑郁的基本规模与当前科学认识。",
+      "failureAnalysis": "关键要点是，季节性抑郁的成因仍未完全清楚，科学家目前所知有限，但了解其影响规模有助于识别与应对。",
       "summarySource": "deepseek",
-      "sourceExcerpt": "The way skateboarders see plazas and handrails reveals how perception is shaped by the body, its environment – and risk - by Andrei A Buckareff & Brian Glenney Read on Psyche",
+      "sourceExcerpt": "As the days shorten, about one per cent of people fall into depression. A psychologist explains what scientists know so far - Video by TED-Ed Watch on Psyche",
       "translations": {
         "zh": {
-          "title": "用滑板者的眼睛看世界，需要什么？",
-          "highlight": "滑板者看待广场与扶手的方式，揭示了感知如何被身体、环境与风险所塑造。",
-          "summary": "这篇 Psyche 文章由 Andrei A Buckareff 与 Brian Glenney 撰写，讨论滑板者如何把广场、扶手等城市空间看成可滑行的机会。它值得一读，因为它把身体经验、环境与风险联系起来，说明感知并非被动接收，而是由行动能力塑造。",
-          "failureAnalysis": "关键启发是：感知不是纯客观输入，身体能力、环境线索与风险评估会共同决定我们看见什么。理解这一点有助于设计、沟通与判断。"
+          "title": "理解季节性情感障碍",
+          "highlight": "随着白昼变短，约百分之一的人会陷入抑郁，心理学家解释科学家目前所知。",
+          "summary": "随着白昼变短，约百分之一的人会陷入抑郁。一位心理学家在 TED-Ed 视频中解释科学家目前所知。这有助于非专业读者快速了解季节性抑郁的基本规模与当前科学认识。",
+          "failureAnalysis": "关键要点是，季节性抑郁的成因仍未完全清楚，科学家目前所知有限，但了解其影响规模有助于识别与应对。"
         },
         "en": {
-          "highlight": "The way skateboarders see plazas and handrails reveals how perception is shaped by the body, its environment – and risk.",
-          "summary": "This Psyche article by Andrei A Buckareff and Brian Glenney examines how skateboarders perceive urban spaces such as plazas and handrails as opportunities to skate. It is worth reading because it connects bodily experience, environment and risk, showing that perception is shaped by what a body can do rather than merely received.",
-          "failureAnalysis": "The key takeaway is that perception is not neutral input: bodily capacity, environmental cues and risk assessment jointly determine what we see. Understanding this can improve design, communication and judgment.",
-          "title": "What Does It Take to See the World with a Skater’s Eye?"
+          "highlight": "As the days shorten, about one per cent of people fall into depression; a psychologist explains what scientists know so far.",
+          "summary": "As days get shorter, roughly one per cent of people fall into depression. A psychologist explains in a TED-Ed video what scientists currently know. It is worth reading for a concise, accessible overview of seasonal depression and its scale.",
+          "failureAnalysis": "The key takeaway is that seasonal depression affects a small but notable share of people as daylight decreases, and current scientific understanding remains limited.",
+          "title": "Understanding seasonal affective disorder"
         }
       }
     },
     {
-      "id": "paper-2612.33768v2",
+      "id": "paper-2612.32939",
       "category": "paper",
-      "title": "Session Identity Dominates Retrieval Neighbourhoods in Retrieval-Augmented Personalisation for Cross-Session EEG Workload Detection",
+      "title": "Subject Identity as a Shortcut: Rethinking Self-Supervised Pretraining for EEG Foundation Models",
       "source": "arXiv",
-      "url": "https://arxiv.org/pdf/2612.33768v2.pdf",
-      "abstractUrl": "https://arxiv.org/abs/2612.33768",
-      "publishedAt": "2026-12-21T00:16:39.0000000Z",
+      "url": "https://arxiv.org/pdf/2612.32939v1.pdf",
+      "abstractUrl": "https://arxiv.org/abs/2612.32939",
+      "publishedAt": "2026-12-20T06:41:00.0000000Z",
       "scoreLabel": "Quality 28/100 + topic fit 30/30",
       "recommendationScore": 83,
       "selectionReason": "Open full-text paper; topic brain_computer_interface; quality signal passed; application scenario is clear.",
@@ -238,17 +238,17 @@
         ],
         "whySelected": "Open full-text paper; topic brain_computer_interface; quality signal passed; application scenario is clear."
       },
-      "highlight": "跨会话脑电负荷检测中，检索增强个性化固定模型参数，并借用用户最相似历史脑电片段的标签来调整每次预测。",
-      "summary": "该研究关注被动脑机接口的常见问题：在某一会话中校准的分类器数日后复用时，准确率往往下降。其做法是保持模型冻结，从用户过去的脑电片段中检索最相似者并借助其标签修正当前预测。标题提示检索邻域被会话身份主导，这对个性化检索能否真正跨天泛化构成关键约束。",
-      "failureAnalysis": "所给材料仅为摘要片段，未提供数据集、样本量或定量结果，无法核实检索邻域是否确由会话身份主导。会话身份与个体差异可能相互混杂，跨会话泛化的实际效果仍需完整实验支撑。",
+      "highlight": "受试者身份被视为自监督预训练中的捷径，脑电基础模型的预训练策略因此需要重新审视。",
+      "summary": "该研究聚焦脑电基础模型的自监督预训练，标题将受试者身份作为潜在捷径提出，提示相关预训练策略可能需要重新评估。其意义在于把受试者身份这一因素置于脑电基础模型预训练讨论的中心。所给来源仅含标题、作者与单位信息，摘要正文在开头处截断，具体方法与结果无法确认。",
+      "failureAnalysis": "现有材料仅有标题和截断的摘要开头，缺少实验设计、数据集与结果细节，因此只能确认其问题意识，不能验证受试者身份是否确实构成捷径或评估其影响。",
       "summarySource": "deepseek",
-      "sourceExcerpt": "1 Session Identity Dominates Retrieval Neighbourhoods in Retrieval-Augmented Personalisation for Cross-Session EEG Workload Detection Chandan Das, Johnny Kwok-Wai Wong, and Sai Ho Ling Abstract—Passive brain–computer interfaces for mental work- load often lose accuracy when a classifier calibrated in one session is reused days later. Retrieval-augmented personalisation keeps the model frozen and uses labels from a user’s most similar past electroencephalographic epochs to adjust each prediction. This requires neighbours to share the query’s workload level and reli- able stored labels.",
+      "sourceExcerpt": "SUBJECTIDENTITY AS ASHORTCUT: RETHINKING SELF-SUPERVISEDPRETRAINING FOREEG FOUNDA- TIONMODELS Ziyuan Zhang1, Xu Zhang1, Yang Zheng1, Kaitai Guo1, Minghao Dong2, and Jimin Liang1∗ 1School of Electronic Engineering, Xidian University, Xi’an 710071, Shaanxi, P. China 2School of Life Science and Technology, Xidian University, Xi’an 710126, Shaanxi, P. China {ziyuan zhang, xuzhang0618}@stu.xidian.edu.cn; {zhengy, ktguo, dminghao}@xidian.edu.cn; jimleung@mail.xidian.edu.cn ABSTRACT Electroencephalography foundation models (EEG-FMs) promise to learn transfer- able neural representations from unlabeled corpora, yet whether self-supervised pretraining achieves this remains unclear.",
       "translations": {
         "zh": {
-          "title": "会话身份主导跨会话脑电负荷检测的检索邻近",
-          "highlight": "跨会话脑电负荷检测中，检索增强个性化固定模型参数，并借用用户最相似历史脑电片段的标签来调整每次预测。",
-          "summary": "该研究关注被动脑机接口的常见问题：在某一会话中校准的分类器数日后复用时，准确率往往下降。其做法是保持模型冻结，从用户过去的脑电片段中检索最相似者并借助其标签修正当前预测。标题提示检索邻域被会话身份主导，这对个性化检索能否真正跨天泛化构成关键约束。",
-          "failureAnalysis": "所给材料仅为摘要片段，未提供数据集、样本量或定量结果，无法核实检索邻域是否确由会话身份主导。会话身份与个体差异可能相互混杂，跨会话泛化的实际效果仍需完整实验支撑。",
+          "title": "受试者身份捷径：重新审视脑电基础模型的自监督预训练",
+          "highlight": "受试者身份被视为自监督预训练中的捷径，脑电基础模型的预训练策略因此需要重新审视。",
+          "summary": "该研究聚焦脑电基础模型的自监督预训练，标题将受试者身份作为潜在捷径提出，提示相关预训练策略可能需要重新评估。其意义在于把受试者身份这一因素置于脑电基础模型预训练讨论的中心。所给来源仅含标题、作者与单位信息，摘要正文在开头处截断，具体方法与结果无法确认。",
+          "failureAnalysis": "现有材料仅有标题和截断的摘要开头，缺少实验设计、数据集与结果细节，因此只能确认其问题意识，不能验证受试者身份是否确实构成捷径或评估其影响。",
           "paperCard": {
             "problem": "解决的问题：这篇论文试图把 brain_computer_interface 方向的研究推进到更可用的场景。",
             "method": "解决方式：基于完整可读内容，概括它用什么模型、材料或系统流程解决问题。",
@@ -263,10 +263,10 @@
           }
         },
         "en": {
-          "title": "Session Identity Dominates Retrieval Neighbourhoods in Retrieval-Augmented Personalisation for Cross-Session EEG Workload Detection",
-          "highlight": "Retrieval-augmented personalisation freezes the model and adjusts each prediction using labels from the user's most similar past EEG epochs.",
-          "summary": "The work addresses a common failure in passive brain–computer interfaces: classifiers calibrated in one session often lose accuracy when reused days later. Its approach keeps the model frozen and uses labels from the user's most similar past electroencephalographic epochs to adjust each prediction. The title indicates that retrieval neighbourhoods are dominated by session identity, a key constraint on whether such personalisation generalises across days.",
-          "failureAnalysis": "The supplied text is only an abstract fragment, with no dataset, sample size, or quantitative results, so the claim that session identity dominates retrieval neighbourhoods cannot be verified. Session identity may also be confounded with individual differences, leaving cross-session generalisation in need of full experimental support.",
+          "title": "Subject Identity as a Shortcut: Rethinking Self-Supervised Pretraining for EEG Foundation Models",
+          "highlight": "Subject identity is treated as a potential shortcut in self-supervised pretraining, prompting a reassessment of pretraining strategies for EEG foundation models.",
+          "summary": "The work focuses on self-supervised pretraining for EEG foundation models and frames subject identity as a potential shortcut, suggesting that pretraining strategies may need reevaluation. Its significance lies in centering subject identity in discussions of EEG foundation-model pretraining. The supplied source contains only the title, author and affiliation information, with the abstract truncated at its opening, so the specific methods and results cannot be confirmed.",
+          "failureAnalysis": "The available material contains only the title and a truncated abstract opening, without experimental design, datasets or results, so the concern raised by the title cannot be verified or its impact assessed from the supplied text.",
           "paperCard": {
             "problem": "Problem: use the paper card to identify the practical problem before judging the technique.",
             "method": "Method: read the model, material, device, or system workflow as the proposed solution.",
@@ -283,14 +283,14 @@
       }
     },
     {
-      "id": "ai-github-1490952445",
+      "id": "ai-github-1432967563",
       "category": "ai",
-      "title": "future-agi/omega",
+      "title": "ccch1mneyyy/dsh-Go",
       "source": "GitHub Search",
-      "url": "https://github.com/future-agi/omega",
+      "url": "https://github.com/ccch1mneyyy/dsh-Go",
       "abstractUrl": null,
-      "publishedAt": "2026-12-10T07:24:56.0000000Z",
-      "scoreLabel": "GitHub 6276 stars",
+      "publishedAt": "2026-10-25T08:09:52.0000000Z",
+      "scoreLabel": "GitHub 81664 stars",
       "aiArticleType": "application_innovation",
       "evidenceAnchors": [
         {
@@ -306,24 +306,24 @@
       "hasPrimaryAnchor": true,
       "requiresRiskAnalysis": true,
       "selectionReason": "AI source passed freshness and evidence-chain gate: GitHub + Community signal",
-      "summary": "这是 future-agi/omega 的GitHub仓库，定位为新一代开源框架，目标是支撑长时间运行、能够自我改进的自主AI智能体以及多智能体团队协作，项目采用Apache-2.0许可，已获约6276颗星并保持近期公开活跃。对非技术管理者而言，它代表“让智能体持续干活并自我迭代”这一方向的工程化尝试，值得关注但要区分热度与实际可用性。",
-      "failureAnalysis": "需求尚不清晰：“长时运行、自我改进”听起来吸引人，但企业买单的通常是具体流程的稳定自动化，而不是能力本身。工程与成本约束突出：长时运行会累积错误并放大，评估与回滚困难，token与算力开销可能远超收益。赛道拥挤：同类多智能体框架众多，框架层容易被上游模型厂商或云平台内化。Apache-2.0开源意味着难以直接变现，6276颗星只证明开发者关注度，并不证明生产环境已验证。",
-      "aiSelectionScore": 6276,
-      "highlight": "面向长时运行、可自我改进的自主AI智能体及智能体团队的新一代开源框架，采用Apache-2.0协议。",
+      "summary": "这是 GitHub 上的开源项目 dsh-Go，宣称可将 DeepSeek Harness、Claude Code、Codex、Antigravity 等多款 Agent 塞进手机，在手机本地运行，同时支持远程操控个人电脑。仓库显示 8 万余 star 并有近期公开活动，热度信号很强，因此值得关注它是否真的解决了“移动端使用编码 Agent”的便携需求。不过目前可见信息主要是项目自述，实际体验、稳定性与安全设计仍需验证。",
+      "failureAnalysis": "最大的风险是工程与成本约束：手机算力和电量难以长期承载编码 Agent 的推理与交互，实际运行可能高度依赖云端 API，成本与网络稳定性都不可控。其次是需求与分发问题：手机写代码属于小众场景，而项目同时依赖多个第三方 Agent 与闭源接口，随时可能因接口变动或服务条款限制而失效。第三是安全风险：让手机遥控本机意味着凭据、代码仓库和远程访问链路都暴露在外，一旦鉴权或传输设计不严就会变成数据泄露入口。此外，8 万多 star 与单人/小团队维护的体量存在明显反差，需警惕刷量或热度虚高，而真正的留存取决于是否有人长期使用与贡献。",
+      "aiSelectionScore": 81664,
+      "highlight": "把 DeepSeek Harness、Claude Code、Codex 等 Agent 装进口袋：手机本机运行，也能遥控你的电脑。",
       "summarySource": "deepseek",
-      "sourceExcerpt": "GitHub repository with 6276 stars and recent public activity. Description: Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)",
+      "sourceExcerpt": "GitHub repository with 81664 stars and recent public activity. Description: dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
       "translations": {
         "zh": {
-          "title": "Omega：面向长时运行与自我改进的开源自主智能体框架",
-          "highlight": "面向长时运行、可自我改进的自主AI智能体及智能体团队的新一代开源框架，采用Apache-2.0协议。",
-          "summary": "这是 future-agi/omega 的GitHub仓库，定位为新一代开源框架，目标是支撑长时间运行、能够自我改进的自主AI智能体以及多智能体团队协作，项目采用Apache-2.0许可，已获约6276颗星并保持近期公开活跃。对非技术管理者而言，它代表“让智能体持续干活并自我迭代”这一方向的工程化尝试，值得关注但要区分热度与实际可用性。",
-          "failureAnalysis": "需求尚不清晰：“长时运行、自我改进”听起来吸引人，但企业买单的通常是具体流程的稳定自动化，而不是能力本身。工程与成本约束突出：长时运行会累积错误并放大，评估与回滚困难，token与算力开销可能远超收益。赛道拥挤：同类多智能体框架众多，框架层容易被上游模型厂商或云平台内化。Apache-2.0开源意味着难以直接变现，6276颗星只证明开发者关注度，并不证明生产环境已验证。"
+          "title": "dsh-Go：把多种编码 Agent 装进口袋，手机运行还能遥控电脑",
+          "highlight": "把 DeepSeek Harness、Claude Code、Codex 等 Agent 装进口袋：手机本机运行，也能遥控你的电脑。",
+          "summary": "这是 GitHub 上的开源项目 dsh-Go，宣称可将 DeepSeek Harness、Claude Code、Codex、Antigravity 等多款 Agent 塞进手机，在手机本地运行，同时支持远程操控个人电脑。仓库显示 8 万余 star 并有近期公开活动，热度信号很强，因此值得关注它是否真的解决了“移动端使用编码 Agent”的便携需求。不过目前可见信息主要是项目自述，实际体验、稳定性与安全设计仍需验证。",
+          "failureAnalysis": "最大的风险是工程与成本约束：手机算力和电量难以长期承载编码 Agent 的推理与交互，实际运行可能高度依赖云端 API，成本与网络稳定性都不可控。其次是需求与分发问题：手机写代码属于小众场景，而项目同时依赖多个第三方 Agent 与闭源接口，随时可能因接口变动或服务条款限制而失效。第三是安全风险：让手机遥控本机意味着凭据、代码仓库和远程访问链路都暴露在外，一旦鉴权或传输设计不严就会变成数据泄露入口。此外，8 万多 star 与单人/小团队维护的体量存在明显反差，需警惕刷量或热度虚高，而真正的留存取决于是否有人长期使用与贡献。"
         },
         "en": {
-          "highlight": "A next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams, released under Apache-2.0.",
-          "summary": "This is the future-agi/omega GitHub repository: an open-source framework aimed at long-running, self-improving autonomous AI agents and multi-agent teams, licensed under Apache-2.0, with about 6,276 stars and recent public activity. For a non-technical leader, it represents an engineering attempt at agents that keep working and iterating on their own, worth watching while separating popularity from proven usability.",
-          "failureAnalysis": "The demand is fuzzy—buyers pay for reliable automation of specific workflows, not autonomy as a feature—and long-running agents compound errors while inflating compute cost and complicating evaluation and rollback. The framework layer is crowded and easily absorbed by model vendors or cloud platforms, and Apache-2.0 licensing limits direct monetization; stars show developer attention, not production validation.",
-          "title": "Omega: An Open-Source Framework for Long-Running, Self-Improving Autonomous Agents"
+          "highlight": "dsh-go puts DeepSeek Harness, Claude Code, Codex, Antigravity and other agents in your pocket: run them on the phone and remotely control your computer.",
+          "summary": "dsh-Go is a GitHub project claiming to bundle multiple coding agents — DeepSeek Harness, Claude Code, Codex and Antigravity — into a phone experience that runs locally on device while also letting you remotely drive your computer. With roughly 81,664 stars and recent public activity, its popularity signal is strong, so it is worth watching whether it genuinely solves the portable coding-agent use case. So far only the project's own description is visible, leaving real-world usability and security unverified.",
+          "failureAnalysis": "Phone compute and battery limits make sustained agent workloads hard, while reliance on multiple third-party agents and closed APIs creates cost, stability and terms-of-service risk. Letting a phone remotely control a computer also exposes credentials, code repositories and remote-access paths, and the 81k-star count against a small maintainer footprint raises questions about inflated hype versus durable retention.",
+          "title": "dsh-Go: Pocket-Sized Coding Agents That Run on Your Phone and Remote-Control Your PC"
         }
       }
     }

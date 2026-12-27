@@ -1,0 +1,331 @@
+{
+  "issueDate": "2026-12-27",
+  "updateStatus": "complete",
+  "contentFingerprint": "d04835c1928bcb6de343a4880524826c885efa77e84c7ce23218fde439ca538b",
+  "notes": [
+    "Real news view counts are usually not public; this version uses open RSS sources and avoids paywalled links.",
+    "Add comma-separated RSS URLs to NEWS_FEED_URLS in .env.local to include TLDR-style newsletters or other readable feeds.",
+    "AI items must pass freshness and evidence-chain gates; application items need at least two anchors with one primary anchor.",
+    "First-read summaries and AI application risk analysis use DeepSeek only, not GPT; traceable source extracts are used when DeepSeek is unavailable."
+  ],
+  "articles": [
+    {
+      "id": "news-13b97806647f44c19c3c25e7a8ddbe5a",
+      "category": "domestic",
+      "title": "我国建立新药首发价格形成机制 让创新药更快惠及百姓",
+      "source": "中国新闻网财经",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-27/10755694.shtml",
+      "publishedAt": "2026-12-27T13:00:21.0000000+00:00",
+      "scoreLabel": "Official RSS source",
+      "selectionReason": "Domestic priority: 5",
+      "highlight": "国家医保局近日发布通知，建立新药首发价格形成机制，在价格政策、挂网服务上向高质量创新药品倾斜。",
+      "summary": "央视网消息（新闻联播）报道，国家医保局近日发布通知，建立新药首发价格形成机制，并在价格政策和挂网服务上向高质量创新药品倾斜。这关系到创新药从上市到进入医院和医保环节的定价与准入规则，因此值得关注。",
+      "failureAnalysis": "这条消息是政策发布，并非项目失败复盘；关键看点是“高质量创新”如何被认定，以及价格与挂网倾斜如何转化为企业研发回报和患者可及性。具体适用范围、操作细则和落地节奏仍需后续文件明确。",
+      "summarySource": "deepseek",
+      "sourceExcerpt": "央视网消息(新闻联播)：国家医保局近日发布通知，建立新药首发价格形成机制，在价格政策、挂网服务上向高质量创新药品倾斜。",
+      "translations": {
+        "zh": {
+          "title": "国家医保局建立新药首发价格形成机制 创新药获价格与挂网倾斜",
+          "highlight": "国家医保局近日发布通知，建立新药首发价格形成机制，在价格政策、挂网服务上向高质量创新药品倾斜。",
+          "summary": "央视网消息（新闻联播）报道，国家医保局近日发布通知，建立新药首发价格形成机制，并在价格政策和挂网服务上向高质量创新药品倾斜。这关系到创新药从上市到进入医院和医保环节的定价与准入规则，因此值得关注。",
+          "failureAnalysis": "这条消息是政策发布，并非项目失败复盘；关键看点是“高质量创新”如何被认定，以及价格与挂网倾斜如何转化为企业研发回报和患者可及性。具体适用范围、操作细则和落地节奏仍需后续文件明确。"
+        },
+        "en": {
+          "highlight": "The National Healthcare Security Administration recently issued a notice establishing a first-launch pricing mechanism for new drugs, tilting pricing policies and listing services toward high-quality innovative drugs.",
+          "summary": "CCTV's Xinwen Lianbo reports that China's National Healthcare Security Administration has issued a notice establishing a first-launch pricing mechanism for new drugs, with pricing policies and hospital listing services tilted toward high-quality innovative drugs. The move matters because it shapes how innovative drugs are priced and admitted into hospitals and insurance channels after approval.",
+          "failureAnalysis": "This is a policy announcement, not a project failure post-mortem; the key questions are how 'high-quality innovation' will be defined and whether the pricing and listing tilt actually translates into R&D returns and patient access. Specific scope, operational rules and implementation timing still await follow-up documents.",
+          "title": "China's Medical Insurance Administration Establishes First-Launch Pricing Mechanism for New Drugs, Tilted Toward Innovative Drugs"
+        }
+      }
+    },
+    {
+      "id": "news-cf59b66044c64b5eb6d7d6f3c00695e6",
+      "category": "domestic",
+      "title": "修好“心学”强党性、注重增强战略思维……习近平总书记这样要求",
+      "source": "中国新闻网国内",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-27/10755668.shtml",
+      "publishedAt": "2026-12-27T12:39:06.0000000+00:00",
+      "scoreLabel": "Official RSS source",
+      "selectionReason": "Domestic priority: 5",
+      "highlight": "中共中央政治局召开民主生活会强调，持之以恒推进全面从严治党，以实际行动迎接党的二十一大胜利召开。",
+      "summary": "12月24日至25日，中共中央政治局召开民主生活会，中共中央总书记习近平主持会议并发表重要讲话，强调持之以恒推进全面从严治党，以实际行动迎接党的二十一大胜利召开。这篇报道属于官方权威发布，可核查的公开信息主要是会议时间、层级、主持人和核心提法，对判断下一阶段党建与治理表述的基调有参考价值。",
+      "failureAnalysis": "关键在于把这类会议报道当作政策口径的权威信号来读，关注提法与时间节点的变化，而不是寻找技术或量化细节；文中未给出具体政策文件或可核算指标。",
+      "summarySource": "deepseek",
+      "sourceExcerpt": "12月24日至25日，中共中央政治局召开民主生活会强调，持之以恒推进全面从严治党，以实际行动迎接党的二十一大胜利召开。中共中央总书记习近平主持会议并发表重要讲话。",
+      "translations": {
+        "zh": {
+          "title": "中共中央政治局召开民主生活会 习近平主持会议并发表重要讲话",
+          "highlight": "中共中央政治局召开民主生活会强调，持之以恒推进全面从严治党，以实际行动迎接党的二十一大胜利召开。",
+          "summary": "12月24日至25日，中共中央政治局召开民主生活会，中共中央总书记习近平主持会议并发表重要讲话，强调持之以恒推进全面从严治党，以实际行动迎接党的二十一大胜利召开。这篇报道属于官方权威发布，可核查的公开信息主要是会议时间、层级、主持人和核心提法，对判断下一阶段党建与治理表述的基调有参考价值。",
+          "failureAnalysis": "关键在于把这类会议报道当作政策口径的权威信号来读，关注提法与时间节点的变化，而不是寻找技术或量化细节；文中未给出具体政策文件或可核算指标。"
+        },
+        "en": {
+          "highlight": "The Politburo of the CPC Central Committee held a democratic life meeting on Dec 24-25, stressing sustained efforts to advance full and rigorous Party self-governance.",
+          "summary": "On December 24-25, the Politburo of the CPC Central Committee convened a democratic life meeting chaired by Xi Jinping, who delivered an important speech stressing sustained full and rigorous Party self-governance and practical achievements ahead of the 21st Party Congress. As an official release, the verifiable public information is mainly the timing, level, chair, and core formulations, which are useful for reading the tone of the next phase of Party-building messaging.",
+          "failureAnalysis": "The key is to read such meeting reports as authoritative signals of policy wording and timing rather than as technical detail; the text offers no specific policy documents or measurable indicators.",
+          "title": "Politburo Holds Democratic Life Meeting; Xi Jinping Presides and Delivers Key Speech"
+        }
+      }
+    },
+    {
+      "id": "news-bf8af84309ee4376924a894989075ef6",
+      "category": "domestic",
+      "title": "江西省委原常委任珠峰接受审查调查",
+      "source": "中国新闻网国内",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-27/10755664.shtml",
+      "publishedAt": "2026-12-27T12:03:05.0000000+00:00",
+      "scoreLabel": "Official RSS source",
+      "selectionReason": "Domestic priority: 5",
+      "highlight": "江西省委原常委任珠峰涉嫌严重违纪违法，目前正接受中央纪委国家监委纪律审查和监察调查。",
+      "summary": "中新网12月27日援引中央纪委国家监委网站消息，通报江西省委原常委任珠峰涉嫌严重违纪违法，正接受纪律审查和监察调查。该条目属于官方渠道发布的简讯，信息量集中在被通报人的身份、所涉性质和受理机关三点，未披露具体案情细节。其可核对之处在于发布主体明确为中央纪委国家监委网站，而非媒体自行报道。",
+      "failureAnalysis": "对非技术读者而言，这类通报可用信息仅限于官方确认的三项事实：人物、性质、办案机关；其余细节未披露，不宜据此推断。判断此类信息是否可靠，应看是否为中央纪委国家监委等权威渠道首发。",
+      "summarySource": "deepseek",
+      "sourceExcerpt": "中新网12月27日电 据中央纪委国家监委网站消息，江西省委原常委任珠峰涉嫌严重违纪违法，目前正接受中央纪委国家监委纪律审查和监察调查。",
+      "translations": {
+        "zh": {
+          "title": "江西省委原常委任珠峰接受审查调查",
+          "highlight": "江西省委原常委任珠峰涉嫌严重违纪违法，目前正接受中央纪委国家监委纪律审查和监察调查。",
+          "summary": "中新网12月27日援引中央纪委国家监委网站消息，通报江西省委原常委任珠峰涉嫌严重违纪违法，正接受纪律审查和监察调查。该条目属于官方渠道发布的简讯，信息量集中在被通报人的身份、所涉性质和受理机关三点，未披露具体案情细节。其可核对之处在于发布主体明确为中央纪委国家监委网站，而非媒体自行报道。",
+          "failureAnalysis": "对非技术读者而言，这类通报可用信息仅限于官方确认的三项事实：人物、性质、办案机关；其余细节未披露，不宜据此推断。判断此类信息是否可靠，应看是否为中央纪委国家监委等权威渠道首发。"
+        },
+        "en": {
+          "highlight": "Ren Zhufeng, former member of the Jiangxi Provincial Party Standing Committee, is suspected of serious violations of discipline and law and is under disciplinary review and supervisory investigation.",
+          "summary": "On December 27, China News Service cited the website of the Central Commission for Discipline Inspection and the National Supervisory Commission to report that Ren Zhufeng, former member of the Jiangxi Provincial Party Standing Committee, is suspected of serious violations of discipline and law and is under disciplinary review and supervisory investigation. The item is a short official notice that gives only three facts: the person, the nature of the allegation, and the investigating body, and it gives no case details. Its value lies in the source: the release came directly from the anti-corruption authorities, not from independent media reporting.",
+          "failureAnalysis": "For a non-specialist reader, the only usable content in such a notice is the three officially confirmed facts: the person, the nature of the allegation, and the investigating body. The notice gives no other details, so the allegations' substance cannot be inferred; reliability should be checked against whether the anti-corruption agency was the original publisher.",
+          "title": "Former Jiangxi Provincial Standing Committee Member Ren Zhufeng Under Investigation"
+        }
+      }
+    },
+    {
+      "id": "news-62970c3db2fd4a2fb05cc22f5e5edaf7",
+      "category": "international",
+      "title": "The number of confirmed Ebola cases in Congo tops 14,000, government says",
+      "source": "NPR World",
+      "url": "https://www.npr.org/2026/12/27/g-s1-161236/number-of-confirmed-ebola-cases-in-congo-tops-14000-government-says",
+      "publishedAt": "2026-12-27T19:07:38.0000000+00:00",
+      "scoreLabel": "Official RSS source",
+      "selectionReason": "International class: politics",
+      "highlight": "刚果卫生部周日表示，自5月宣布疫情以来，已记录14001例确诊病例，其中7066人死亡。",
+      "summary": "文章称，刚果卫生部周日通报，自5月宣布疫情以来累计记录14001例病例，其中7066例死亡。这提供了一个疫情规模的官方数字，适合关注国际公共卫生动态的读者快速了解最新态势。",
+      "failureAnalysis": "关键信息是疫情规模已由官方数字明确：累计14001例病例、7066例死亡。阅读时应关注官方通报和后续更新，避免把单次通报当作最终结论。",
+      "summarySource": "deepseek",
+      "sourceExcerpt": "On Sunday, Congo's Health Ministry said 14,001 cases have been recorded since the outbreak was declared in May, including 7,066 deaths.",
+      "translations": {
+        "zh": {
+          "title": "刚果政府称确诊埃博拉病例超过1.4万例",
+          "highlight": "刚果卫生部周日表示，自5月宣布疫情以来，已记录14001例确诊病例，其中7066人死亡。",
+          "summary": "文章称，刚果卫生部周日通报，自5月宣布疫情以来累计记录14001例病例，其中7066例死亡。这提供了一个疫情规模的官方数字，适合关注国际公共卫生动态的读者快速了解最新态势。",
+          "failureAnalysis": "关键信息是疫情规模已由官方数字明确：累计14001例病例、7066例死亡。阅读时应关注官方通报和后续更新，避免把单次通报当作最终结论。"
+        },
+        "en": {
+          "highlight": "On Sunday, Congo's Health Ministry said 14,001 cases have been recorded since the outbreak was declared in May, including 7,066 deaths.",
+          "summary": "The article reports that Congo's Health Ministry said on Sunday that 14,001 cases have been recorded since the outbreak was declared in May, including 7,066 deaths. It is worth reading for a quick, official snapshot of the outbreak's scale.",
+          "failureAnalysis": "The key takeaway is that the official figures put the outbreak at 14,001 cases and 7,066 deaths. Readers should track official updates rather than treating a single report as the final picture.",
+          "title": "Congo government says confirmed Ebola cases top 14,000"
+        }
+      }
+    },
+    {
+      "id": "news-3bdbc8fe997e4c55bede355403bc30bf",
+      "category": "international",
+      "title": "China hopes boosting childcare will address looming demographic crisis",
+      "source": "The Guardian World",
+      "url": "https://www.theguardian.com/world/2026/dec/26/china-targets-childcare-to-arrest-population-decline",
+      "publishedAt": "2026-12-26T10:00:18.0000000+00:00",
+      "scoreLabel": "Official RSS source",
+      "selectionReason": "International class: finance",
+      "highlight": "出生率减半至历史低点，令北京的政治与经济雄心面临风险",
+      "summary": "《卫报》报道中国出生率降至历史低点，政府希望托育服务能鼓励生育。文章以深圳一家由顶尖妇产医院运营的托育中心为例，说明这类支持机构仍相当少见。值得读在于它把人口下降与北京的政治和经济目标联系起来。",
+      "failureAnalysis": "关键看点是政策意图与落地规模之间的差距：托育被寄望提振生育，但报道显示此类机构仍不普遍。",
+      "summarySource": "deepseek",
+      "sourceExcerpt": "Birthrate halves to a record low, putting Beijing’s political and economic ambitions at risk On a rainy morning in the southern Chinese city of Shenzhen, 20 or so toddlers shriek delightedly as their minders lead them around a play area to a tinkling nursery rhyme, while a medic in a white coat looks on. The bright, airy daycare centre is operated by one of the city’s top maternity hospitals. It is a showcase of the type of support China’s government hopes will persuade would-be parents to boost a plummeting birthrate, though such institutions are still fairly rare.",
+      "translations": {
+        "zh": {
+          "title": "中国寄望托育服务缓解人口危机",
+          "highlight": "出生率减半至历史低点，令北京的政治与经济雄心面临风险",
+          "summary": "《卫报》报道中国出生率降至历史低点，政府希望托育服务能鼓励生育。文章以深圳一家由顶尖妇产医院运营的托育中心为例，说明这类支持机构仍相当少见。值得读在于它把人口下降与北京的政治和经济目标联系起来。",
+          "failureAnalysis": "关键看点是政策意图与落地规模之间的差距：托育被寄望提振生育，但报道显示此类机构仍不普遍。"
+        },
+        "en": {
+          "highlight": "Birthrate halves to a record low, putting Beijing’s political and economic ambitions at risk.",
+          "summary": "The Guardian reports that China’s birthrate has fallen to a record low, and the government hopes childcare services will encourage people to have children. It uses a Shenzhen daycare center run by a top maternity hospital as an example, while noting such facilities remain fairly rare. It is worth reading because it links population decline to Beijing’s political and economic goals.",
+          "failureAnalysis": "The key takeaway is the gap between policy intent and scale: childcare is expected to lift fertility, but the report shows such institutions are still uncommon.",
+          "title": "China Bets on Childcare to Confront Demographic Crisis"
+        }
+      }
+    },
+    {
+      "id": "life-6c2a62ec0b884a64ae206c775921b8cd",
+      "category": "international",
+      "title": "How to Hear the Voice of Intuition: Music, the Harmonics of Wholeness, and the Key to the Prison of Reason",
+      "source": "The Marginalian",
+      "url": "https://www.themarginalian.org/2026/12/26/alice-parker-music/",
+      "publishedAt": "2026-12-26T18:06:51.0000000+00:00",
+      "scoreLabel": "Life-skills RSS source",
+      "selectionReason": "Life-skills match score: 1",
+      "highlight": "音乐把我们自己的秘密知识唱回给我们——那些不靠头脑、而靠生命本身知晓的东西。",
+      "summary": "The Marginalian 的这篇文章以音乐为线索，指出音乐比语言更古老、比数学更原始；人类在向星际发送信息、试图向未知文明说明“我们是谁”时，选择发送的正是音乐。文章认为，音乐之所以能承载这种无法言说、超出理性范围的认知，是因为它会拨动我们的神经生理，把身体所蕴含、又超越头脑的智慧引导出来。它值得阅读，是因为它为“直觉”这种难以言说的能力提供了一种非神秘化的理解路径。",
+      "failureAnalysis": "关键启示：除了理性分析，还存在一种通过身体与感受获得的认知通道；如果团队只用逻辑推演做判断，就会系统性地丢失这部分信息。可用于提醒决策者：重要的判断既需要论证，也需要给直觉留出位置。",
+      "summarySource": "deepseek",
+      "sourceExcerpt": "We are singing stardust. Before we spoke, before we summed, we sang — older than language, more primal than mathematics, it is music we sent into interstellar space when we reached for contact, trying to articulate to an alien civilization who and what we are. Music sings our own secret knowledge back to ourselves, those things we know not with the mind but with the being, things beyond explanation, beyond understanding, beyond the reach of reason.",
+      "translations": {
+        "zh": {
+          "title": "如何听见直觉的声音：音乐、整体性的谐波与理性牢笼的钥匙",
+          "highlight": "音乐把我们自己的秘密知识唱回给我们——那些不靠头脑、而靠生命本身知晓的东西。",
+          "summary": "The Marginalian 的这篇文章以音乐为线索，指出音乐比语言更古老、比数学更原始；人类在向星际发送信息、试图向未知文明说明“我们是谁”时，选择发送的正是音乐。文章认为，音乐之所以能承载这种无法言说、超出理性范围的认知，是因为它会拨动我们的神经生理，把身体所蕴含、又超越头脑的智慧引导出来。它值得阅读，是因为它为“直觉”这种难以言说的能力提供了一种非神秘化的理解路径。",
+          "failureAnalysis": "关键启示：除了理性分析，还存在一种通过身体与感受获得的认知通道；如果团队只用逻辑推演做判断，就会系统性地丢失这部分信息。可用于提醒决策者：重要的判断既需要论证，也需要给直觉留出位置。"
+        },
+        "en": {
+          "highlight": "Music sings our own secret knowledge back to ourselves — things we know not with the mind but with the being.",
+          "summary": "This Marginalian piece uses music as its thread: music is older than language and more primal than mathematics, and it is music that humans sent into interstellar space when trying to tell an alien civilization who and what we are. It argues that music can carry this knowledge beyond explanation and beyond reason because it strums our neurophysiology, channeling the wisdom of the body electric, which contains but transcends the mind. It is worth reading because it offers a demystified way to understand intuition.",
+          "failureAnalysis": "Key takeaway: reasoning is not the only channel of knowing — there is embodied, felt knowledge that purely logical analysis systematically discards. Useful for reminding decision-makers to leave room for intuition alongside argument.",
+          "title": "How to Hear the Voice of Intuition: Music, the Harmonics of Wholeness, and the Key to the Prison of Reason"
+        }
+      }
+    },
+    {
+      "id": "life-c781bb65b96b4962afb76354f35f39c8",
+      "category": "international",
+      "title": "Understanding seasonal affective disorder",
+      "source": "Psyche",
+      "url": "https://psyche.co/videos/the-elusive-causes-of-seasonal-depression-and-how-to-treat-it",
+      "publishedAt": "2026-12-23T11:01:00.0000000+00:00",
+      "scoreLabel": "Life-skills RSS source",
+      "selectionReason": "Life-skills match score: 0",
+      "highlight": "随着白昼变短，约百分之一的人会陷入抑郁，心理学家解释科学家目前所知。",
+      "summary": "随着白昼变短，约百分之一的人会陷入抑郁。一位心理学家在 TED-Ed 视频中解释科学家目前所知。这有助于非专业读者快速了解季节性抑郁的基本规模与当前科学认识。",
+      "failureAnalysis": "关键要点是，季节性抑郁的成因仍未完全清楚，科学家目前所知有限，但了解其影响规模有助于识别与应对。",
+      "summarySource": "deepseek",
+      "sourceExcerpt": "As the days shorten, about one per cent of people fall into depression. A psychologist explains what scientists know so far - Video by TED-Ed Watch on Psyche",
+      "translations": {
+        "zh": {
+          "title": "理解季节性情感障碍",
+          "highlight": "随着白昼变短，约百分之一的人会陷入抑郁，心理学家解释科学家目前所知。",
+          "summary": "随着白昼变短，约百分之一的人会陷入抑郁。一位心理学家在 TED-Ed 视频中解释科学家目前所知。这有助于非专业读者快速了解季节性抑郁的基本规模与当前科学认识。",
+          "failureAnalysis": "关键要点是，季节性抑郁的成因仍未完全清楚，科学家目前所知有限，但了解其影响规模有助于识别与应对。"
+        },
+        "en": {
+          "highlight": "As the days shorten, about one per cent of people fall into depression; a psychologist explains what scientists know so far.",
+          "summary": "As days get shorter, roughly one per cent of people fall into depression. A psychologist explains in a TED-Ed video what scientists currently know. It is worth reading for a concise, accessible overview of seasonal depression and its scale.",
+          "failureAnalysis": "The key takeaway is that seasonal depression affects a small but notable share of people as daylight decreases, and current scientific understanding remains limited.",
+          "title": "Understanding seasonal affective disorder"
+        }
+      }
+    },
+    {
+      "id": "paper-2612.32939",
+      "category": "paper",
+      "title": "Subject Identity as a Shortcut: Rethinking Self-Supervised Pretraining for EEG Foundation Models",
+      "source": "arXiv",
+      "url": "https://arxiv.org/pdf/2612.32939v1.pdf",
+      "abstractUrl": "https://arxiv.org/abs/2612.32939",
+      "publishedAt": "2026-12-20T06:41:00.0000000Z",
+      "scoreLabel": "Quality 28/100 + topic fit 30/30",
+      "recommendationScore": 83,
+      "selectionReason": "Open full-text paper; topic brain_computer_interface; quality signal passed; application scenario is clear.",
+      "paperTopic": "brain_computer_interface",
+      "qualityScore": 28,
+      "readabilityStatus": "open",
+      "paperCard": {
+        "problem": "解决的问题：这篇论文试图把 brain_computer_interface 方向的研究推进到更可用的场景。",
+        "method": "解决方式：基于完整可读内容，概括它用什么模型、材料或系统流程解决问题。",
+        "difference": "不同之处：重点看它是否比旧方法更稳定、更便宜、更准确或更容易部署。",
+        "innovation": "创新点：把技术改进和真实应用目标连接起来，而不是只停留在理论指标。",
+        "implementation": "具体实现：先看输入数据，再看核心模型或装置，最后看实验验证结果。",
+        "applications": "应用途径：优先关注医疗辅助、工业系统、智能硬件、能源设备等可落地方向。",
+        "technicalTerms": [
+          "EEG：把大脑电信号当作输入数据。"
+        ],
+        "whySelected": "Open full-text paper; topic brain_computer_interface; quality signal passed; application scenario is clear."
+      },
+      "highlight": "受试者身份被视为自监督预训练中的捷径，脑电基础模型的预训练策略因此需要重新审视。",
+      "summary": "该研究聚焦脑电基础模型的自监督预训练，标题将受试者身份作为潜在捷径提出，提示相关预训练策略可能需要重新评估。其意义在于把受试者身份这一因素置于脑电基础模型预训练讨论的中心。所给来源仅含标题、作者与单位信息，摘要正文在开头处截断，具体方法与结果无法确认。",
+      "failureAnalysis": "现有材料仅有标题和截断的摘要开头，缺少实验设计、数据集与结果细节，因此只能确认其问题意识，不能验证受试者身份是否确实构成捷径或评估其影响。",
+      "summarySource": "deepseek",
+      "sourceExcerpt": "SUBJECTIDENTITY AS ASHORTCUT: RETHINKING SELF-SUPERVISEDPRETRAINING FOREEG FOUNDA- TIONMODELS Ziyuan Zhang1, Xu Zhang1, Yang Zheng1, Kaitai Guo1, Minghao Dong2, and Jimin Liang1∗ 1School of Electronic Engineering, Xidian University, Xi’an 710071, Shaanxi, P. China 2School of Life Science and Technology, Xidian University, Xi’an 710126, Shaanxi, P. China {ziyuan zhang, xuzhang0618}@stu.xidian.edu.cn; {zhengy, ktguo, dminghao}@xidian.edu.cn; jimleung@mail.xidian.edu.cn ABSTRACT Electroencephalography foundation models (EEG-FMs) promise to learn transfer- able neural representations from unlabeled corpora, yet whether self-supervised pretraining achieves this remains unclear.",
+      "translations": {
+        "zh": {
+          "title": "受试者身份捷径：重新审视脑电基础模型的自监督预训练",
+          "highlight": "受试者身份被视为自监督预训练中的捷径，脑电基础模型的预训练策略因此需要重新审视。",
+          "summary": "该研究聚焦脑电基础模型的自监督预训练，标题将受试者身份作为潜在捷径提出，提示相关预训练策略可能需要重新评估。其意义在于把受试者身份这一因素置于脑电基础模型预训练讨论的中心。所给来源仅含标题、作者与单位信息，摘要正文在开头处截断，具体方法与结果无法确认。",
+          "failureAnalysis": "现有材料仅有标题和截断的摘要开头，缺少实验设计、数据集与结果细节，因此只能确认其问题意识，不能验证受试者身份是否确实构成捷径或评估其影响。",
+          "paperCard": {
+            "problem": "解决的问题：这篇论文试图把 brain_computer_interface 方向的研究推进到更可用的场景。",
+            "method": "解决方式：基于完整可读内容，概括它用什么模型、材料或系统流程解决问题。",
+            "difference": "不同之处：重点看它是否比旧方法更稳定、更便宜、更准确或更容易部署。",
+            "innovation": "创新点：把技术改进和真实应用目标连接起来，而不是只停留在理论指标。",
+            "implementation": "具体实现：先看输入数据，再看核心模型或装置，最后看实验验证结果。",
+            "applications": "应用途径：优先关注医疗辅助、工业系统、智能硬件、能源设备等可落地方向。",
+            "technicalTerms": [
+              "EEG：把大脑电信号当作输入数据。"
+            ],
+            "whySelected": "Open full-text paper; topic brain_computer_interface; quality signal passed; application scenario is clear."
+          }
+        },
+        "en": {
+          "title": "Subject Identity as a Shortcut: Rethinking Self-Supervised Pretraining for EEG Foundation Models",
+          "highlight": "Subject identity is treated as a potential shortcut in self-supervised pretraining, prompting a reassessment of pretraining strategies for EEG foundation models.",
+          "summary": "The work focuses on self-supervised pretraining for EEG foundation models and frames subject identity as a potential shortcut, suggesting that pretraining strategies may need reevaluation. Its significance lies in centering subject identity in discussions of EEG foundation-model pretraining. The supplied source contains only the title, author and affiliation information, with the abstract truncated at its opening, so the specific methods and results cannot be confirmed.",
+          "failureAnalysis": "The available material contains only the title and a truncated abstract opening, without experimental design, datasets or results, so the concern raised by the title cannot be verified or its impact assessed from the supplied text.",
+          "paperCard": {
+            "problem": "Problem: use the paper card to identify the practical problem before judging the technique.",
+            "method": "Method: read the model, material, device, or system workflow as the proposed solution.",
+            "difference": "Difference: compare whether it is more stable, cheaper, more accurate, or easier to deploy than older methods.",
+            "innovation": "Innovation: focus on the link between the technical change and a real application goal.",
+            "implementation": "Implementation: check the input data, core model or device, and validation results.",
+            "applications": "Applications: look for realistic use in healthcare, industrial systems, smart hardware, or energy devices.",
+            "technicalTerms": [
+              "EEG：把大脑电信号当作输入数据。"
+            ],
+            "whySelected": "Open full-text paper; topic brain_computer_interface; quality signal passed; application scenario is clear."
+          }
+        }
+      }
+    },
+    {
+      "id": "ai-github-1432967563",
+      "category": "ai",
+      "title": "ccch1mneyyy/dsh-Go",
+      "source": "GitHub Search",
+      "url": "https://github.com/ccch1mneyyy/dsh-Go",
+      "abstractUrl": null,
+      "publishedAt": "2026-10-25T08:09:52.0000000Z",
+      "scoreLabel": "GitHub 81664 stars",
+      "aiArticleType": "application_innovation",
+      "evidenceAnchors": [
+        {
+          "label": "GitHub",
+          "kind": "primary"
+        },
+        {
+          "label": "Community signal",
+          "kind": "secondary"
+        }
+      ],
+      "evidenceLabel": "GitHub + Community signal",
+      "hasPrimaryAnchor": true,
+      "requiresRiskAnalysis": true,
+      "selectionReason": "AI source passed freshness and evidence-chain gate: GitHub + Community signal",
+      "summary": "这是 GitHub 上的开源项目 dsh-Go，宣称可将 DeepSeek Harness、Claude Code、Codex、Antigravity 等多款 Agent 塞进手机，在手机本地运行，同时支持远程操控个人电脑。仓库显示 8 万余 star 并有近期公开活动，热度信号很强，因此值得关注它是否真的解决了“移动端使用编码 Agent”的便携需求。不过目前可见信息主要是项目自述，实际体验、稳定性与安全设计仍需验证。",
+      "failureAnalysis": "最大的风险是工程与成本约束：手机算力和电量难以长期承载编码 Agent 的推理与交互，实际运行可能高度依赖云端 API，成本与网络稳定性都不可控。其次是需求与分发问题：手机写代码属于小众场景，而项目同时依赖多个第三方 Agent 与闭源接口，随时可能因接口变动或服务条款限制而失效。第三是安全风险：让手机遥控本机意味着凭据、代码仓库和远程访问链路都暴露在外，一旦鉴权或传输设计不严就会变成数据泄露入口。此外，8 万多 star 与单人/小团队维护的体量存在明显反差，需警惕刷量或热度虚高，而真正的留存取决于是否有人长期使用与贡献。",
+      "aiSelectionScore": 81664,
+      "highlight": "把 DeepSeek Harness、Claude Code、Codex 等 Agent 装进口袋：手机本机运行，也能遥控你的电脑。",
+      "summarySource": "deepseek",
+      "sourceExcerpt": "GitHub repository with 81664 stars and recent public activity. Description: dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
+      "translations": {
+        "zh": {
+          "title": "dsh-Go：把多种编码 Agent 装进口袋，手机运行还能遥控电脑",
+          "highlight": "把 DeepSeek Harness、Claude Code、Codex 等 Agent 装进口袋：手机本机运行，也能遥控你的电脑。",
+          "summary": "这是 GitHub 上的开源项目 dsh-Go，宣称可将 DeepSeek Harness、Claude Code、Codex、Antigravity 等多款 Agent 塞进手机，在手机本地运行，同时支持远程操控个人电脑。仓库显示 8 万余 star 并有近期公开活动，热度信号很强，因此值得关注它是否真的解决了“移动端使用编码 Agent”的便携需求。不过目前可见信息主要是项目自述，实际体验、稳定性与安全设计仍需验证。",
+          "failureAnalysis": "最大的风险是工程与成本约束：手机算力和电量难以长期承载编码 Agent 的推理与交互，实际运行可能高度依赖云端 API，成本与网络稳定性都不可控。其次是需求与分发问题：手机写代码属于小众场景，而项目同时依赖多个第三方 Agent 与闭源接口，随时可能因接口变动或服务条款限制而失效。第三是安全风险：让手机遥控本机意味着凭据、代码仓库和远程访问链路都暴露在外，一旦鉴权或传输设计不严就会变成数据泄露入口。此外，8 万多 star 与单人/小团队维护的体量存在明显反差，需警惕刷量或热度虚高，而真正的留存取决于是否有人长期使用与贡献。"
+        },
+        "en": {
+          "highlight": "dsh-go puts DeepSeek Harness, Claude Code, Codex, Antigravity and other agents in your pocket: run them on the phone and remotely control your computer.",
+          "summary": "dsh-Go is a GitHub project claiming to bundle multiple coding agents — DeepSeek Harness, Claude Code, Codex and Antigravity — into a phone experience that runs locally on device while also letting you remotely drive your computer. With roughly 81,664 stars and recent public activity, its popularity signal is strong, so it is worth watching whether it genuinely solves the portable coding-agent use case. So far only the project's own description is visible, leaving real-world usability and security unverified.",
+          "failureAnalysis": "Phone compute and battery limits make sustained agent workloads hard, while reliance on multiple third-party agents and closed APIs creates cost, stability and terms-of-service risk. Letting a phone remotely control a computer also exposes credentials, code repositories and remote-access paths, and the 81k-star count against a small maintainer footprint raises questions about inflated hype versus durable retention.",
+          "title": "dsh-Go: Pocket-Sized Coding Agents That Run on Your Phone and Remote-Control Your PC"
+        }
+      }
+    }
+  ]
+}
