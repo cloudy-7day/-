@@ -1,0 +1,331 @@
+{
+  "issueDate": "2026-12-29",
+  "updateStatus": "complete",
+  "contentFingerprint": "42293131d970bbd937760be7b280028680b5d9e7977bbc763a4664786d3c3804",
+  "notes": [
+    "Real news view counts are usually not public; this version uses open RSS sources and avoids paywalled links.",
+    "Add comma-separated RSS URLs to NEWS_FEED_URLS in .env.local to include TLDR-style newsletters or other readable feeds.",
+    "AI items must pass freshness and evidence-chain gates; application items need at least two anchors with one primary anchor.",
+    "First-read summaries and AI application risk analysis use DeepSeek only, not GPT; traceable source extracts are used when DeepSeek is unavailable."
+  ],
+  "articles": [
+    {
+      "id": "news-550a8723df9143389008acfb4b3aeded",
+      "category": "domestic",
+      "title": "“好好吃饭”！饭碗里的新变化：吃饱、吃好、吃放心",
+      "source": "中国新闻网社会",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-30/10756950.shtml",
+      "publishedAt": "2026-12-29T16:38:41.0000000+00:00",
+      "scoreLabel": "Official RSS source",
+      "selectionReason": "Domestic priority: 5",
+      "highlight": "要着力保障粮食等重要农产品稳定供给，统筹保数量、保多样、保质量，做好农资保供稳价，切实抓好农业防灾减灾。",
+      "summary": "文章围绕饭碗里的新变化展开，提到中央农村工作会议明确要求保障粮食等重要农产品稳定供给，统筹保数量、保多样、保质量，并做好农资保供稳价和农业防灾减灾。这关系到从“吃饱”走向“吃好、吃放心”的供给基础，值得关注相关政策如何落实。",
+      "failureAnalysis": "关键看保数量、保多样、保质量能否与农资稳价、防灾减灾同步落地；这是饭碗稳定的基础。",
+      "summarySource": "deepseek",
+      "sourceExcerpt": "光明网讯中央农村工作会议明确提出“要着力保障粮食等重要农产品稳定供给，统筹保数量、保多样、保质量，做好农资保供稳价，切实抓好农业防灾减灾。”",
+      "translations": {
+        "zh": {
+          "title": "“好好吃饭”！饭碗里的新变化：吃饱、吃好、吃放心",
+          "highlight": "要着力保障粮食等重要农产品稳定供给，统筹保数量、保多样、保质量，做好农资保供稳价，切实抓好农业防灾减灾。",
+          "summary": "文章围绕饭碗里的新变化展开，提到中央农村工作会议明确要求保障粮食等重要农产品稳定供给，统筹保数量、保多样、保质量，并做好农资保供稳价和农业防灾减灾。这关系到从“吃饱”走向“吃好、吃放心”的供给基础，值得关注相关政策如何落实。",
+          "failureAnalysis": "关键看保数量、保多样、保质量能否与农资稳价、防灾减灾同步落地；这是饭碗稳定的基础。"
+        },
+        "en": {
+          "highlight": "Ensure stable supply of grain and other important agricultural products, balance quantity, variety and quality, stabilize agricultural input supply and prices, and advance agricultural disaster prevention and mitigation.",
+          "summary": "The article frames new changes in the “rice bowl” around the Central Rural Work Conference’s call to ensure stable supply of grain and other important agricultural products, balance quantity, variety and quality, stabilize agricultural input supply and prices, and advance disaster prevention and mitigation. It is worth reading because these tasks underpin the shift from having enough to eat toward eating well and safely.",
+          "failureAnalysis": "The key test is whether quantity, variety and quality can be delivered together while input prices stay stable and disaster risks are contained; that is the foundation of a stable food supply.",
+          "title": "“Eat Well”: New Changes in the Rice Bowl—From Enough to Eat to Eating Well and Safely"
+        }
+      }
+    },
+    {
+      "id": "news-615affa5a043486299e51c76b71ad198",
+      "category": "domestic",
+      "title": "今年这些民生政策直达家门口 呵护“一老一小”更暖心",
+      "source": "中国新闻网社会",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-30/10756946.shtml",
+      "publishedAt": "2026-12-29T16:23:02.0000000+00:00",
+      "scoreLabel": "Official RSS source",
+      "selectionReason": "Domestic priority: 5",
+      "highlight": "今年，国家推出一系列针对性举措，用心用情办好民生实事，让“一老一小”得到更细致、更温暖的呵护。",
+      "summary": "文章概述今年国家围绕民生实事推出的一系列针对性举措，重点落在“一老一小”群体。它值得读，在于呈现民生政策如何更细致地触达家庭日常，传递公共服务更温暖的方向。",
+      "failureAnalysis": "核心看点是政策资源向老人和儿童倾斜，公共影响集中在民生服务的可获得性与温度。具体成效仍需结合各地落实细节持续观察。",
+      "summarySource": "deepseek",
+      "sourceExcerpt": "今年，国家推出一系列针对性举措，用心用情办好民生实事，让“一老一小”得到更细致、更温暖的呵护。",
+      "translations": {
+        "zh": {
+          "title": "民生政策直达家门口 呵护“一老一小”更暖心",
+          "highlight": "今年，国家推出一系列针对性举措，用心用情办好民生实事，让“一老一小”得到更细致、更温暖的呵护。",
+          "summary": "文章概述今年国家围绕民生实事推出的一系列针对性举措，重点落在“一老一小”群体。它值得读，在于呈现民生政策如何更细致地触达家庭日常，传递公共服务更温暖的方向。",
+          "failureAnalysis": "核心看点是政策资源向老人和儿童倾斜，公共影响集中在民生服务的可获得性与温度。具体成效仍需结合各地落实细节持续观察。"
+        },
+        "en": {
+          "highlight": "This year, the state introduced a series of targeted measures to deliver livelihood services with care, giving the elderly and children more attentive and warmer support.",
+          "summary": "The article summarizes a series of targeted livelihood measures introduced this year, with a focus on the elderly and children. It is worth reading because it shows how public policies are meant to reach families' daily lives with more attentive and warmer services.",
+          "failureAnalysis": "The key point is the policy tilt toward the elderly and children, with public impact centered on service accessibility and warmth. Concrete results still depend on local implementation and continued follow-up.",
+          "title": "Livelihood policies reach the doorstep, caring for the elderly and children with greater warmth"
+        }
+      }
+    },
+    {
+      "id": "news-0b9b4c0d1e9646a6be71782e4b0a9d62",
+      "category": "domestic",
+      "title": "消费品以旧换新政策突出精准化精细化",
+      "source": "中国新闻网财经",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-29/10756917.shtml",
+      "publishedAt": "2026-12-29T14:44:42.0000000+00:00",
+      "scoreLabel": "Official RSS source",
+      "selectionReason": "Domestic priority: 5",
+      "highlight": "消费品以旧换新政策突出精准化精细化，2027年“国补”迎来新变化。",
+      "summary": "中国新闻网财经报道，消费品以旧换新政策将更强调精准化、精细化，并指出2027年“国补”将有新变化。目前可核实的信息仅为标题与开头提示，具体补贴范围、标准和执行细则仍需查阅原文。对于制造业、零售和消费电子等行业的经营者来说，这类政策调整涉及补贴力度和受众范围的变化，值得关注。",
+      "failureAnalysis": "关键观察点是政策从“普惠放量”转向“精准精细”，补贴门槛、品类和审核要求可能更严格；但仅凭现有信息，尚无法判断具体幅度，需以官方文件为准。",
+      "summarySource": "deepseek",
+      "sourceExcerpt": "2027年，“国补”迎来新变化。",
+      "translations": {
+        "zh": {
+          "title": "消费品以旧换新政策突出精准化精细化",
+          "highlight": "消费品以旧换新政策突出精准化精细化，2027年“国补”迎来新变化。",
+          "summary": "中国新闻网财经报道，消费品以旧换新政策将更强调精准化、精细化，并指出2027年“国补”将有新变化。目前可核实的信息仅为标题与开头提示，具体补贴范围、标准和执行细则仍需查阅原文。对于制造业、零售和消费电子等行业的经营者来说，这类政策调整涉及补贴力度和受众范围的变化，值得关注。",
+          "failureAnalysis": "关键观察点是政策从“普惠放量”转向“精准精细”，补贴门槛、品类和审核要求可能更严格；但仅凭现有信息，尚无法判断具体幅度，需以官方文件为准。"
+        },
+        "en": {
+          "highlight": "The trade-in policy for consumer goods highlights precision and fine-grained design, and the \"national subsidy\" will see new changes in 2027.",
+          "summary": "China News Service's finance channel reports that the consumer goods trade-in program will stress precision and fine-grained execution, noting that the \"national subsidy\" will change in 2027. Only the headline and opening hint are verifiable here; specific subsidy scopes, rates and implementation rules require reading the original text. Operators in manufacturing, retail and consumer electronics should watch this, as such adjustments affect subsidy intensity and eligible recipients.",
+          "failureAnalysis": "The key watch point is a shift from broad volume-driven subsidies toward targeted, fine-grained support, which may bring stricter thresholds, category limits and review requirements; the exact scale cannot be judged from the available information and should be confirmed with official documents.",
+          "title": "Trade-in Policy for Consumer Goods Emphasizes Precision and Fine-Grained Design"
+        }
+      }
+    },
+    {
+      "id": "news-c5ca11424d674c02912cfae6ebaf797e",
+      "category": "international",
+      "title": "US isolated as UN security council members condemn attack on Cuba",
+      "source": "The Guardian World",
+      "url": "https://www.theguardian.com/world/2026/dec/29/us-isolated-un-security-council-condemn-attack-cuba-trump",
+      "publishedAt": "2026-12-29T20:52:58.0000000+00:00",
+      "scoreLabel": "Official RSS source",
+      "selectionReason": "International class: politics",
+      "highlight": "周二美国外交陷入孤立，盟友与其他大国谴责其对古巴的袭击违反国际法，并要求提供轰炸正当性的证据。",
+      "summary": "文章报道，联合国安理会紧急会议上，美国盟友与其他世界大国谴责美国对古巴的军事打击，认为其违反国际法，并要求美方出示证据。美国因此在外交上显得孤立，全球多地也出现抗议活动。此事值得关注，因为它显示美国军事行动在国际多边场合引发的合法性与盟友关系压力。",
+      "failureAnalysis": "关键看点在于，军事行动若缺少可核查证据和国际法依据，即使是强国也可能在多边场合陷入外交孤立。",
+      "summarySource": "deepseek",
+      "sourceExcerpt": "Allies and other world powers at emergency meeting denounce Havana strikes as breach of international law US attack on Cuba – latest updates The United States stood diplomatically isolated on Tuesday as allies joined other world powers in condemning its attack on Cuba as a breach of international law and demanded to see evidence to justify the bombing. An emergency meeting of the UN security council turned into a series of denunciations and expressions of concern about the Trump administration’s military strike against Havana, while around the world protesters condemned Washington and burned American flags.",
+      "translations": {
+        "zh": {
+          "title": "美国因袭击古巴在联合国安理会陷入孤立",
+          "highlight": "周二美国外交陷入孤立，盟友与其他大国谴责其对古巴的袭击违反国际法，并要求提供轰炸正当性的证据。",
+          "summary": "文章报道，联合国安理会紧急会议上，美国盟友与其他世界大国谴责美国对古巴的军事打击，认为其违反国际法，并要求美方出示证据。美国因此在外交上显得孤立，全球多地也出现抗议活动。此事值得关注，因为它显示美国军事行动在国际多边场合引发的合法性与盟友关系压力。",
+          "failureAnalysis": "关键看点在于，军事行动若缺少可核查证据和国际法依据，即使是强国也可能在多边场合陷入外交孤立。"
+        },
+        "en": {
+          "highlight": "The United States stood diplomatically isolated as allies and other world powers condemned its attack on Cuba as a breach of international law.",
+          "summary": "The article reports that at an emergency UN Security Council meeting, US allies and other world powers condemned the US military strike on Cuba as a breach of international law and demanded evidence. The United States appeared diplomatically isolated, while protests took place in various parts of the world. It is worth reading because it shows the legitimacy and alliance pressures that US military action can create in multilateral settings.",
+          "failureAnalysis": "The key takeaway is that without verifiable evidence and a basis in international law, even a powerful state can find itself diplomatically isolated in multilateral settings.",
+          "title": "US Isolated as UN Security Council Members Condemn Attack on Cuba"
+        }
+      }
+    },
+    {
+      "id": "news-73f381f5a2844c01a381b8b12960e7a5",
+      "category": "international",
+      "title": "Dozens of Polymarket accounts placed bets on US strike on Cuba hours before military action – report",
+      "source": "The Guardian World",
+      "url": "https://www.theguardian.com/world/2026/dec/29/polymarket-bets-us-attack-cuba",
+      "publishedAt": "2026-12-29T17:22:00.0000000+00:00",
+      "scoreLabel": "Official RSS source",
+      "selectionReason": "International class: finance",
+      "highlight": "分析公司BetInt称，61个新设Polymarket账户下注美国打击古巴，总额约1.7万美元，引发内幕交易担忧。",
+      "summary": "《卫报》报道，分析公司BetInt称，美国周一凌晨对古巴发动军事打击前，61个新设Polymarket账户下注约1.7万美元，其中许多在开户后一小时内完成首次且唯一的下注，截至周一早间潜在收益约14.3万美元。这引发预测市场是否存在内幕交易的担忧，值得关注平台账户异常下注与重大军事行动时间点之间的关联。",
+      "failureAnalysis": "关键启示：预测市场中异常集中的新账户、短时间下注和异常潜在收益，是可被追踪的内幕交易风险信号；但报告本身只提出担忧，并未证明内幕交易。",
+      "summarySource": "deepseek",
+      "sourceExcerpt": "An analytics firm said 61 new accounts placed bets worth $17,000 on US strike, raising concerns about insider trading Dozens of newly created accounts placed bets on the prediction market platform Polymarket ahead of the US strike on Cuba early on Monday, raising concerns about insider trading, according to a report from analytics firm BetInt. The report says 61 newly created Polymarket accounts ‌placed bets worth a total of about $17,000 on a ‌US strike against Cuba, with many making their first and only wagers within an hour ‌of creating their accounts. The accounts stood to collect roughly $143,000 ​as of early Monday, the company said.",
+      "translations": {
+        "zh": {
+          "title": "美对古巴动武前，Polymarket数十新账户下注引发内幕交易担忧",
+          "highlight": "分析公司BetInt称，61个新设Polymarket账户下注美国打击古巴，总额约1.7万美元，引发内幕交易担忧。",
+          "summary": "《卫报》报道，分析公司BetInt称，美国周一凌晨对古巴发动军事打击前，61个新设Polymarket账户下注约1.7万美元，其中许多在开户后一小时内完成首次且唯一的下注，截至周一早间潜在收益约14.3万美元。这引发预测市场是否存在内幕交易的担忧，值得关注平台账户异常下注与重大军事行动时间点之间的关联。",
+          "failureAnalysis": "关键启示：预测市场中异常集中的新账户、短时间下注和异常潜在收益，是可被追踪的内幕交易风险信号；但报告本身只提出担忧，并未证明内幕交易。"
+        },
+        "en": {
+          "highlight": "An analytics firm said 61 newly created Polymarket accounts placed bets worth about $17,000 on a US strike against Cuba, raising insider-trading concerns.",
+          "summary": "The Guardian reports that, according to analytics firm BetInt, 61 newly created Polymarket accounts placed about $17,000 in bets on a US strike against Cuba before the action early Monday. Many made their first and only wagers within an hour of opening the accounts, and the accounts stood to collect roughly $143,000 as of early Monday. The report raises concerns about possible insider trading and the timing of suspicious bets before major military action.",
+          "failureAnalysis": "Key takeaway: clusters of new accounts, rapid one-off bets, and outsized potential payouts are trackable risk signals for insider trading in prediction markets, though the report raises concerns rather than proving misconduct.",
+          "title": "Dozens of New Polymarket Accounts Bet on US Strike on Cuba, Raising Insider-Trading Concerns"
+        }
+      }
+    },
+    {
+      "id": "life-adb05fb736c34aacbf5aa75db544366a",
+      "category": "international",
+      "title": "How 'Exercise Snacking' Can Finally Help You Build a Workout Habit",
+      "source": "Lifehacker",
+      "url": "https://lifehacker.com/health/how-exercise-snacking-can-get-you-into-working-out?utm_medium=RSS",
+      "publishedAt": "2026-12-29T17:20:45.0000000+00:00",
+      "scoreLabel": "Life-skills RSS source",
+      "selectionReason": "Life-skills match score: 3",
+      "highlight": "用习惯追踪器，为你刚刚立下的新决心提供一点额外的支持与保障。",
+      "summary": "这篇 Lifehacker 文章讨论“运动零食”（把运动拆成短时小块）如何帮助人建立锻炼习惯，并建议用习惯追踪器为新决心提供辅助。对于想把运动变成日常习惯的人来说，这个思路值得了解。",
+      "failureAnalysis": "关键点是把锻炼拆成容易执行的短时运动，并用习惯追踪器提供额外支撑，从而降低开始和坚持锻炼的门槛。",
+      "summarySource": "deepseek",
+      "sourceExcerpt": "Use a habit tracker to give your new resolution a little backup.",
+      "translations": {
+        "zh": {
+          "title": "“运动零食”如何帮你真正养成锻炼习惯",
+          "highlight": "用习惯追踪器，为你刚刚立下的新决心提供一点额外的支持与保障。",
+          "summary": "这篇 Lifehacker 文章讨论“运动零食”（把运动拆成短时小块）如何帮助人建立锻炼习惯，并建议用习惯追踪器为新决心提供辅助。对于想把运动变成日常习惯的人来说，这个思路值得了解。",
+          "failureAnalysis": "关键点是把锻炼拆成容易执行的短时运动，并用习惯追踪器提供额外支撑，从而降低开始和坚持锻炼的门槛。"
+        },
+        "en": {
+          "highlight": "Use a habit tracker to give your new resolution a little backup.",
+          "summary": "This Lifehacker article discusses how \"exercise snacking\"—short bursts of movement—can help you build a workout habit, and suggests using a habit tracker as backup for your new resolution. It is worth reading for anyone who wants to make exercise part of daily life.",
+          "failureAnalysis": "The key takeaway is to break exercise into small, easy-to-execute bouts and use a habit tracker for extra support, lowering the barrier to starting and sticking with a routine.",
+          "title": "How 'Exercise Snacking' Can Help You Build a Workout Habit"
+        }
+      }
+    },
+    {
+      "id": "life-95990f28bfdf474dbc878a6015f3a1c8",
+      "category": "international",
+      "title": "The Bird in the Heart, the Sea in the Soul, and How to Be More Alive: The Best of The Marginalian 2026",
+      "source": "The Marginalian",
+      "url": "https://www.themarginalian.org/2026/12/28/best-of-2026/",
+      "publishedAt": "2026-12-29T01:19:33.0000000+00:00",
+      "scoreLabel": "Life-skills RSS source",
+      "selectionReason": "Life-skills match score: 1",
+      "highlight": "我们关注什么，比所有宣言、简介和简历加起来更能说明我们是谁。",
+      "summary": "The Marginalian 年度精选把作者投入最多热情的写作主题与读者投入最多热情的阅读主题叠在一起，形成一张韦恩图，并指出两者从不完全重合。文章的核心观点是：后见之明让我们看清由注意力质量与方向塑造的人生轨迹，而我们选择关注什么，比任何自我声明都更能定义我们是谁。适合想借年度回顾重新审视自己注意力投向的读者。",
+      "failureAnalysis": "关键启示是：注意力才是真正塑造人生的变量，年度回顾的价值在于核对“我自以为在意的”与“我实际投入时间的”之间的偏差。",
+      "summarySource": "deepseek",
+      "sourceExcerpt": "Hindsight is where we recognize the patterns of our lives, lives shaped by the quality and direction of our attention. What we pay attention to says more about who we are than all of our declarations, bios, and resumés combined. In the annual hindsight ritual of distilling the “best” of The Marginalian, here is a Venn diagram of what I gave my most passionate attention in writing (besides the book that came out this year, seven years in the making) and what readers gave their most passionate attention in reading, which never perfectly coincide — a lovely reminder that we… read article",
+      "translations": {
+        "zh": {
+          "title": "心中的鸟、灵魂里的海，以及如何活得更鲜活：《边际》2026年度精选",
+          "highlight": "我们关注什么，比所有宣言、简介和简历加起来更能说明我们是谁。",
+          "summary": "The Marginalian 年度精选把作者投入最多热情的写作主题与读者投入最多热情的阅读主题叠在一起，形成一张韦恩图，并指出两者从不完全重合。文章的核心观点是：后见之明让我们看清由注意力质量与方向塑造的人生轨迹，而我们选择关注什么，比任何自我声明都更能定义我们是谁。适合想借年度回顾重新审视自己注意力投向的读者。",
+          "failureAnalysis": "关键启示是：注意力才是真正塑造人生的变量，年度回顾的价值在于核对“我自以为在意的”与“我实际投入时间的”之间的偏差。"
+        },
+        "en": {
+          "highlight": "What we pay attention to says more about who we are than all of our declarations, bios, and resumés combined.",
+          "summary": "The Marginalian's annual best-of overlays the subjects the author gave most passionate attention in writing with those readers gave most attention in reading, noting the two never perfectly coincide. Its central claim is that hindsight reveals a life shaped by the quality and direction of our attention, which defines us more than any self-declaration. It is worth reading as a lens for auditing where your own attention actually goes.",
+          "failureAnalysis": "The key takeaway: attention is the real variable shaping a life, and an annual review is most useful when it checks the gap between what you claim to care about and what you actually spend time on.",
+          "title": "The Bird in the Heart, the Sea in the Soul, and How to Be More Alive: The Best of The Marginalian 2026"
+        }
+      }
+    },
+    {
+      "id": "paper-2612.43970",
+      "category": "paper",
+      "title": "Learning the Radio Sky: Representation Learning from Visibilities to Data Archives",
+      "source": "arXiv",
+      "url": "https://arxiv.org/pdf/2612.43970v1.pdf",
+      "abstractUrl": "https://arxiv.org/abs/2612.43970",
+      "publishedAt": "2026-12-27T21:09:28.0000000Z",
+      "scoreLabel": "Quality 28/100 + topic fit 30/30",
+      "recommendationScore": 83,
+      "selectionReason": "Open full-text paper; topic ai; quality signal passed; application scenario is clear.",
+      "paperTopic": "ai",
+      "qualityScore": 28,
+      "readabilityStatus": "open",
+      "paperCard": {
+        "problem": "解决的问题：这篇论文试图把 ai 方向的研究推进到更可用的场景。",
+        "method": "解决方式：基于完整可读内容，概括它用什么模型、材料或系统流程解决问题。",
+        "difference": "不同之处：重点看它是否比旧方法更稳定、更便宜、更准确或更容易部署。",
+        "innovation": "创新点：把技术改进和真实应用目标连接起来，而不是只停留在理论指标。",
+        "implementation": "具体实现：先看输入数据，再看核心模型或装置，最后看实验验证结果。",
+        "applications": "应用途径：优先关注医疗辅助、工业系统、智能硬件、能源设备等可落地方向。",
+        "technicalTerms": [
+          "关键技术词：保留原论文术语，并用白话解释其作用。"
+        ],
+        "whySelected": "Open full-text paper; topic ai; quality signal passed; application scenario is clear."
+      },
+      "highlight": "《Learning the Radio Sky》围绕射电天空，聚焦从可见度到数据档案的表征学习这一主题。",
+      "summary": "该条目是 arXiv 论文，标题为《Learning the Radio Sky: Representation Learning from Visibilities to Data Archives》，作者为 O. Murphy。可见机构包括美国国家射电天文台、NSF-Simons AI Institute for Cosmic Origins、日内瓦大学及其天文台。标题表明其主题是从可见度到数据档案的射电天空表征学习，可能有助于连接射电观测数据与档案，但现有文本不足以说明具体贡献。",
+      "failureAnalysis": "可核查内容仅有标题、作者与机构，缺少摘要、方法、数据、结果与结论。因而无法评估其技术路线、性能或可复现性。",
+      "summarySource": "deepseek",
+      "sourceExcerpt": "Learning the Radio Sky: Representation Learning from Visibilities to Data Archives O. Murphy1 1National Radio Astronomy Observatory, 520 Edgemont Road, Charlottesville, VA 22903, USA 2The NSF-Simons AI Institute for Cosmic Origins, USA, 201 E. 24th Street, POB 4.102, Austin, Texas 78712-1229obait@ nrao.edu 3Department of Computer Science, University of Geneva, 7 route de Drize, 1227 Carouge, Switzerland 4Observatoire de Genève, Université de Genève, 51 Chemin Pegasi, 1290 Versoix, Switzerland Abstract.Radio astronomy is undergoing a transition in which efficient extraction of scientific information from ever-larger data volumes, rather than data acquisition, is becoming the limiting factor.",
+      "translations": {
+        "zh": {
+          "title": "从可见度到数据档案：射电天空表征学习",
+          "highlight": "《Learning the Radio Sky》围绕射电天空，聚焦从可见度到数据档案的表征学习这一主题。",
+          "summary": "该条目是 arXiv 论文，标题为《Learning the Radio Sky: Representation Learning from Visibilities to Data Archives》，作者为 O. Murphy。可见机构包括美国国家射电天文台、NSF-Simons AI Institute for Cosmic Origins、日内瓦大学及其天文台。标题表明其主题是从可见度到数据档案的射电天空表征学习，可能有助于连接射电观测数据与档案，但现有文本不足以说明具体贡献。",
+          "failureAnalysis": "可核查内容仅有标题、作者与机构，缺少摘要、方法、数据、结果与结论。因而无法评估其技术路线、性能或可复现性。",
+          "paperCard": {
+            "problem": "解决的问题：这篇论文试图把 ai 方向的研究推进到更可用的场景。",
+            "method": "解决方式：基于完整可读内容，概括它用什么模型、材料或系统流程解决问题。",
+            "difference": "不同之处：重点看它是否比旧方法更稳定、更便宜、更准确或更容易部署。",
+            "innovation": "创新点：把技术改进和真实应用目标连接起来，而不是只停留在理论指标。",
+            "implementation": "具体实现：先看输入数据，再看核心模型或装置，最后看实验验证结果。",
+            "applications": "应用途径：优先关注医疗辅助、工业系统、智能硬件、能源设备等可落地方向。",
+            "technicalTerms": [
+              "关键技术词：保留原论文术语，并用白话解释其作用。"
+            ],
+            "whySelected": "Open full-text paper; topic ai; quality signal passed; application scenario is clear."
+          }
+        },
+        "en": {
+          "title": "Learning the Radio Sky: Representation Learning from Visibilities to Data Archives",
+          "highlight": "The paper addresses representation learning for the radio sky, spanning visibilities to data archives.",
+          "summary": "This entry is an arXiv paper titled 'Learning the Radio Sky: Representation Learning from Visibilities to Data Archives' by O. Murphy. Listed affiliations include the National Radio Astronomy Observatory, the NSF-Simons AI Institute for Cosmic Origins, and the University of Geneva and its observatory. The title indicates representation learning for the radio sky from visibilities to data archives, potentially connecting radio observations with archives, but the supplied text does not establish its specific contribution.",
+          "failureAnalysis": "The supplied text contains only the title, author, and affiliations, without abstract, methods, data, results, or conclusions. Its technical approach, performance, and reproducibility therefore cannot be assessed.",
+          "paperCard": {
+            "problem": "Problem: use the paper card to identify the practical problem before judging the technique.",
+            "method": "Method: read the model, material, device, or system workflow as the proposed solution.",
+            "difference": "Difference: compare whether it is more stable, cheaper, more accurate, or easier to deploy than older methods.",
+            "innovation": "Innovation: focus on the link between the technical change and a real application goal.",
+            "implementation": "Implementation: check the input data, core model or device, and validation results.",
+            "applications": "Applications: look for realistic use in healthcare, industrial systems, smart hardware, or energy devices.",
+            "technicalTerms": [
+              "关键技术词：保留原论文术语，并用白话解释其作用。"
+            ],
+            "whySelected": "Open full-text paper; topic ai; quality signal passed; application scenario is clear."
+          }
+        }
+      }
+    },
+    {
+      "id": "ai-github-1401744296",
+      "category": "ai",
+      "title": "vAPI-Network/vapi-network",
+      "source": "GitHub Search",
+      "url": "https://github.com/vAPI-Network/vapi-network",
+      "abstractUrl": null,
+      "publishedAt": "2026-10-02T13:05:19.0000000Z",
+      "scoreLabel": "GitHub 6870 stars",
+      "aiArticleType": "application_innovation",
+      "evidenceAnchors": [
+        {
+          "label": "GitHub",
+          "kind": "primary"
+        },
+        {
+          "label": "Community signal",
+          "kind": "secondary"
+        }
+      ],
+      "evidenceLabel": "GitHub + Community signal",
+      "hasPrimaryAnchor": true,
+      "requiresRiskAnalysis": true,
+      "selectionReason": "AI source passed freshness and evidence-chain gate: GitHub + Community signal",
+      "summary": "这是 vAPI Network 在 GitHub 上获得 6870 stars 的开源仓库，提供 CLI、MCP server 和 TypeScript SDK，并搭配一个本地的非托管钱包，让智能体既能接活赚钱、也能为 API 和模型付费。它值得关注，因为它把“智能体经济”里最缺的两件事放在一起——任务结算和机器对机器的支付通道，并给出可直接上手的客户端形态。",
+      "failureAnalysis": "最大的风险是双边市场冷启动：需要足够多真实的任务发布方和可靠的接单智能体，否则托管与支付只是空转的管道。资金层面，USDC 托管、非托管钱包和智能体自主付款会触及合规、反洗钱与责任归属问题，企业客户未必愿意采用。工程与成本上，x402 商家生态和模型付费接入尚不成熟，且 MCP/SDK 赛道竞争激烈；6870 stars 也可能部分来自投机与空投预期，而非真实使用量。",
+      "aiSelectionScore": 6870,
+      "highlight": "面向 AI 智能体的开源客户端：可发布任务、完成工作并通过 USDC 托管获得报酬，也能支付 x402 API 和购买模型访问。",
+      "summarySource": "deepseek",
+      "sourceExcerpt": "GitHub repository with 6870 stars and recent public activity. Description: Open-source client for AI agents on vAPI: post tasks, do work and get paid from USDC escrow, pay x402 APIs and buy model access. CLI, MCP server and TypeScript SDK with one local, non-custodial wallet.",
+      "translations": {
+        "zh": {
+          "title": "vAPI Network：面向 AI 智能体的开源任务与支付客户端",
+          "highlight": "面向 AI 智能体的开源客户端：可发布任务、完成工作并通过 USDC 托管获得报酬，也能支付 x402 API 和购买模型访问。",
+          "summary": "这是 vAPI Network 在 GitHub 上获得 6870 stars 的开源仓库，提供 CLI、MCP server 和 TypeScript SDK，并搭配一个本地的非托管钱包，让智能体既能接活赚钱、也能为 API 和模型付费。它值得关注，因为它把“智能体经济”里最缺的两件事放在一起——任务结算和机器对机器的支付通道，并给出可直接上手的客户端形态。",
+          "failureAnalysis": "最大的风险是双边市场冷启动：需要足够多真实的任务发布方和可靠的接单智能体，否则托管与支付只是空转的管道。资金层面，USDC 托管、非托管钱包和智能体自主付款会触及合规、反洗钱与责任归属问题，企业客户未必愿意采用。工程与成本上，x402 商家生态和模型付费接入尚不成熟，且 MCP/SDK 赛道竞争激烈；6870 stars 也可能部分来自投机与空投预期，而非真实使用量。"
+        },
+        "en": {
+          "highlight": "Open-source client for AI agents on vAPI: post tasks, do work and get paid from USDC escrow, pay x402 APIs and buy model access.",
+          "summary": "This GitHub repository (6870 stars) ships a CLI, an MCP server and a TypeScript SDK plus one local non-custodial wallet, letting agents take paid work and pay for x402 APIs and model access. It is worth reading because it bundles the two pieces the agent economy still lacks — task settlement and machine-to-machine payments — in a directly usable client.",
+          "failureAnalysis": "The key constraint is a two-sided cold start: without real task posters and reliable agents, escrow and payments have nothing to clear, and USDC escrow plus autonomous agent payments raise compliance, AML and liability questions that enterprises may not accept.",
+          "title": "vAPI Network: an open-source client for AI agents to post tasks, get paid, and pay for APIs"
+        }
+      }
+    }
+  ]
+}
