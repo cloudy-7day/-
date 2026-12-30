@@ -1,0 +1,331 @@
+{
+  "issueDate": "2026-12-30",
+  "updateStatus": "complete",
+  "contentFingerprint": "93cc23d48e344cfcd71777afc7171b0ea2bf81991a2b1f84e95ab18001db3b5e",
+  "notes": [
+    "Real news view counts are usually not public; this version uses open RSS sources and avoids paywalled links.",
+    "Add comma-separated RSS URLs to NEWS_FEED_URLS in .env.local to include TLDR-style newsletters or other readable feeds.",
+    "AI items must pass freshness and evidence-chain gates; application items need at least two anchors with one primary anchor.",
+    "First-read summaries and AI application risk analysis use DeepSeek only, not GPT; traceable source extracts are used when DeepSeek is unavailable."
+  ],
+  "articles": [
+    {
+      "id": "news-7cdbb36202514bb481146dcffb4b1ee1",
+      "category": "domestic",
+      "title": "寒潮+大风双预警！部分地区降温将超18℃",
+      "source": "中国新闻网社会",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-31/10757632.shtml",
+      "publishedAt": "2026-12-30T23:14:50.0000000+00:00",
+      "scoreLabel": "Official RSS source",
+      "selectionReason": "Domestic priority: 5",
+      "highlight": "中央气象台12月31日6时继续发布寒潮蓝色预警和大风蓝色预警，部分地区降温将超18℃。",
+      "summary": "中央气象台在12月31日6时继续发布寒潮和大风两个蓝色预警。报道称部分地区降温幅度将超过18℃，属于可核验的官方公共气象信息，对出行、供暖和户外作业有直接影响。",
+      "failureAnalysis": "这条消息的关键在于发布机构、发布时间、预警级别和降温幅度这四个可核验要素；读天气预警时，先核对这几个要素，再安排防寒防风措施。",
+      "summarySource": "deepseek",
+      "sourceExcerpt": "中央气象台12月31日6时继续发布寒潮蓝色预警和大风蓝色预警，详情如下：",
+      "translations": {
+        "zh": {
+          "title": "寒潮与大风双蓝色预警：部分地区降温将超18℃",
+          "highlight": "中央气象台12月31日6时继续发布寒潮蓝色预警和大风蓝色预警，部分地区降温将超18℃。",
+          "summary": "中央气象台在12月31日6时继续发布寒潮和大风两个蓝色预警。报道称部分地区降温幅度将超过18℃，属于可核验的官方公共气象信息，对出行、供暖和户外作业有直接影响。",
+          "failureAnalysis": "这条消息的关键在于发布机构、发布时间、预警级别和降温幅度这四个可核验要素；读天气预警时，先核对这几个要素，再安排防寒防风措施。"
+        },
+        "en": {
+          "highlight": "At 6 a.m. on December 31, the National Meteorological Centre continued to issue blue warnings for a cold wave and strong winds, with temperatures in some areas set to fall more than 18°C.",
+          "summary": "On December 31 at 6 a.m., China's National Meteorological Centre continued to issue blue-level warnings for a cold wave and for strong winds. The report says temperatures in some areas will drop by more than 18°C, making this verifiable official weather information with a direct bearing on travel, heating and outdoor work.",
+          "failureAnalysis": "The key is to check four verifiable elements: the issuing agency, the release time, the warning level and the temperature drop; then plan cold- and wind-protection measures accordingly.",
+          "title": "Cold Wave and Strong Wind Double Blue Warning: Temperatures to Drop Over 18°C in Some Areas"
+        }
+      }
+    },
+    {
+      "id": "news-98b5b1f9629b4dad95f8067b32b40d62",
+      "category": "domestic",
+      "title": "“十五五”陕西力争省属企业资产总额达4万亿元",
+      "source": "中国新闻网财经",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-30/10757591.shtml",
+      "publishedAt": "2026-12-30T14:32:41.0000000+00:00",
+      "scoreLabel": "Official RSS source",
+      "selectionReason": "Domestic priority: 5",
+      "highlight": "陕西省人民政府新闻办公室30日举办系列主题新闻发布会，围绕省属国企“十五五”规划纲要，解读国资发展新布局。",
+      "summary": "中新网报道，陕西省政府新闻办12月30日举办“开局起步‘十五五’”系列主题新闻发布会，对省属国企“十五五”规划纲要进行解读，明确国资发展新布局。其中提出的省属企业资产总额达到4万亿元目标，是观察地方国资规模扩张节奏和省级国企改革方向的公开信号。",
+      "failureAnalysis": "关键看点在于官方规划首次明确“十五五”期间的资产规模目标；不过，公开内容只披露了总量指标，因此判断国资质量时仍需后续补充盈利、负债和资产回报等数据。",
+      "summarySource": "deepseek",
+      "sourceExcerpt": "中新网西安12月30日电 (记者 党田野)陕西省人民政府新闻办公室30日举办“开局起步‘十五五’、奋力谱写中国式现代化建设的陕西新篇章”系列主题新闻发布会，围绕擘画国企发展新蓝图、明晰“十五五”国资发展新布局，解读省属国企“十五五”规划纲要。",
+      "translations": {
+        "zh": {
+          "title": "“十五五”陕西力争省属企业资产总额达4万亿元",
+          "highlight": "陕西省人民政府新闻办公室30日举办系列主题新闻发布会，围绕省属国企“十五五”规划纲要，解读国资发展新布局。",
+          "summary": "中新网报道，陕西省政府新闻办12月30日举办“开局起步‘十五五’”系列主题新闻发布会，对省属国企“十五五”规划纲要进行解读，明确国资发展新布局。其中提出的省属企业资产总额达到4万亿元目标，是观察地方国资规模扩张节奏和省级国企改革方向的公开信号。",
+          "failureAnalysis": "关键看点在于官方规划首次明确“十五五”期间的资产规模目标；不过，公开内容只披露了总量指标，因此判断国资质量时仍需后续补充盈利、负债和资产回报等数据。"
+        },
+        "en": {
+          "highlight": "On December 30, the Information Office of the Shaanxi Provincial People's Government held a series of themed press conferences to interpret the outline of the 15th Five-Year Plan for provincial state-owned enterprises.",
+          "summary": "China News Service reports that Shaanxi held a themed press conference on December 30 to interpret the 15th Five-Year Plan outline for its provincial state-owned enterprises and set out the new layout for state-asset development. The 4 trillion yuan total-asset target is a public signal of how local state capital intends to expand and where provincial SOE reform is headed.",
+          "failureAnalysis": "The key point is that the plan sets an explicit asset-scale target for the 15th Five-Year Plan period; however, because the public material discloses only the aggregate figure, assessing the quality of state capital still requires follow-up data on profitability, leverage and returns on assets.",
+          "title": "Shaanxi aims for provincial state-owned enterprises to reach 4 trillion yuan in total assets during the 15th Five-Year Plan"
+        }
+      }
+    },
+    {
+      "id": "news-a8ac46683a794fd3be67217c1f6b344e",
+      "category": "domestic",
+      "title": "山西力争2030年电力外送通道能力达4562万千瓦",
+      "source": "中国新闻网财经",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-30/10757584.shtml",
+      "publishedAt": "2026-12-30T14:28:31.0000000+00:00",
+      "scoreLabel": "Official RSS source",
+      "selectionReason": "Domestic priority: 5",
+      "highlight": "山西将推动新特高压通道投产，力争2030年外送通道能力达到4562万千瓦。",
+      "summary": "文章称，山西电力外送通道建设目标进一步明确：在12月30日举行的政策吹风会上获悉，山西将推动新特高压通道投产，力争2030年外送通道能力达到4562万千瓦。这有助于观察山西作为电力外送基地的通道扩容方向，以及其对跨省电力输送的影响。",
+      "failureAnalysis": "关键看点是新特高压通道能否按期投产，以及2030年4562万千瓦这一目标能否落实。",
+      "summarySource": "deepseek",
+      "sourceExcerpt": "中新网太原12月30日电 (记者 范丽芳)山西电力外送通道建设目标进一步明确。记者从30日举行的政策吹风会获悉，山西将推动新特高压通道投产，力争2030年外送通道能力达到4562万千瓦。",
+      "translations": {
+        "zh": {
+          "title": "山西力争2030年电力外送通道能力达4562万千瓦",
+          "highlight": "山西将推动新特高压通道投产，力争2030年外送通道能力达到4562万千瓦。",
+          "summary": "文章称，山西电力外送通道建设目标进一步明确：在12月30日举行的政策吹风会上获悉，山西将推动新特高压通道投产，力争2030年外送通道能力达到4562万千瓦。这有助于观察山西作为电力外送基地的通道扩容方向，以及其对跨省电力输送的影响。",
+          "failureAnalysis": "关键看点是新特高压通道能否按期投产，以及2030年4562万千瓦这一目标能否落实。"
+        },
+        "en": {
+          "highlight": "Shanxi will push for new ultra-high-voltage transmission channels to begin operation, aiming to reach 45.62 million kilowatts of outward power transmission capacity by 2030.",
+          "summary": "The article says Shanxi has further clarified its power transmission channel construction goals: at a policy briefing on December 30, it was learned that Shanxi will push for new ultra-high-voltage channels to begin operation and aims to reach 45.62 million kilowatts of outward transmission capacity by 2030. This is worth reading to understand Shanxi's channel expansion direction as a power-export base and its implications for interprovincial power transmission.",
+          "failureAnalysis": "The key point to watch is whether the new ultra-high-voltage channels can begin operation on schedule and whether the 2030 target of 45.62 million kilowatts can be achieved.",
+          "title": "Shanxi Aims to Reach 45.62 Million kW in Power Transmission Capacity by 2030"
+        }
+      }
+    },
+    {
+      "id": "news-edaf83eee77e49bd9849e64b5c504f1d",
+      "category": "international",
+      "title": "Cuban dissidents and human rights groups say government is cracking down",
+      "source": "NPR World",
+      "url": "https://www.npr.org/2026/12/30/nx-s1-6096087/cuban-dissidents-and-human-rights-groups-say-government-is-cracking-down",
+      "publishedAt": "2026-12-30T23:11:23.0000000+00:00",
+      "scoreLabel": "Official RSS source",
+      "selectionReason": "International class: politics",
+      "highlight": "古巴总统称古巴不会“向帝国下跪”，特朗普则表示美国与古巴的事“还没完”，这个共产主义国家“很快将获得自由”。",
+      "summary": "NPR报道称，古巴异见人士和人权组织指责政府正在加强打压；与此同时，古巴总统与特朗普之间的言辞交锋明显升级。该报道值得关注，因为它提供了美古关系紧张与古巴国内政治压力的同步信号。",
+      "failureAnalysis": "关键看点在于：哈瓦那与华盛顿的强硬表态同时升级，意味着古巴国内的人权与政治压力可能持续；但目前的指控主要来自异见人士与人权组织一方，阅读时需要留意信息来源的单一性。",
+      "summarySource": "deepseek",
+      "sourceExcerpt": "Cuba's President says his country would not \"kneel before the empire,\" while President Trump says the U.S. is not done with with Cuba and the communist nation will \"be free soon.\"",
+      "translations": {
+        "zh": {
+          "title": "古巴异见人士与人权组织称政府正在加强打压",
+          "highlight": "古巴总统称古巴不会“向帝国下跪”，特朗普则表示美国与古巴的事“还没完”，这个共产主义国家“很快将获得自由”。",
+          "summary": "NPR报道称，古巴异见人士和人权组织指责政府正在加强打压；与此同时，古巴总统与特朗普之间的言辞交锋明显升级。该报道值得关注，因为它提供了美古关系紧张与古巴国内政治压力的同步信号。",
+          "failureAnalysis": "关键看点在于：哈瓦那与华盛顿的强硬表态同时升级，意味着古巴国内的人权与政治压力可能持续；但目前的指控主要来自异见人士与人权组织一方，阅读时需要留意信息来源的单一性。"
+        },
+        "en": {
+          "highlight": "Cuba's president says his country will not \"kneel before the empire,\" while Trump says the U.S. is not done with Cuba and the communist nation will \"be free soon.\"",
+          "summary": "NPR reports that Cuban dissidents and human rights groups accuse the government of stepping up a crackdown, while rhetoric between Havana and Washington escalates. It is worth reading for a simultaneous signal on U.S.-Cuba tensions and domestic political pressure in Cuba.",
+          "failureAnalysis": "The key takeaway is that hardening rhetoric on both sides suggests continued human rights and political pressure in Cuba; however, the allegations come mainly from dissidents and human rights groups, so readers should note the single-sided sourcing.",
+          "title": "Cuban dissidents and human rights groups say the government is cracking down"
+        }
+      }
+    },
+    {
+      "id": "news-b2b55f4549d040e487fde3f53fb4571d",
+      "category": "international",
+      "title": "Global temperatures rise again as record-breaking El Niño wreaks havoc",
+      "source": "The Guardian World",
+      "url": "https://www.theguardian.com/environment/2026/dec/30/temperatures-rise-again-el-nino-wreaks-havoc-pacific",
+      "publishedAt": "2026-12-30T19:50:05.0000000+00:00",
+      "scoreLabel": "Official RSS source",
+      "selectionReason": "International class: finance",
+      "highlight": "全球气温已回升至工业化前水平以上超过2摄氏度，最新的破纪录厄尔尼诺现象仍无消退迹象。",
+      "summary": "文章称，随着破纪录的厄尔尼诺持续不退，全球气温已重新升至工业化前水平以上2摄氏度以上。太平洋地区受创最重：东侧遭遇致命洪水与泥石流，西侧则陷入削弱经济的干旱。该报道提供了一个观察全球变暖与极端天气如何同时冲击不同区域的窗口。",
+      "failureAnalysis": "要点：全球气温突破2摄氏度的阈值已被当作当期发生的现实来报道，极端天气正以“东涝西旱”的方式同时打击太平洋两岸。对决策者而言，气候风险不再是远期议题，而是需要同时准备防洪与抗旱的复合压力。",
+      "summarySource": "deepseek",
+      "sourceExcerpt": "Deadly floods, mudslides and costly droughts devastate countries on both sides of the Pacific Global temperatures have returned to more than 2C above preindustrial levels as the latest, record-breaking El Niño shows no sign of fading. Worst hit is the Pacific region, which enters the new year buffeted by deadly floods in the east and economy-sapping droughts in the west.",
+      "translations": {
+        "zh": {
+          "title": "全球气温再度攀升，破纪录厄尔尼诺肆虐",
+          "highlight": "全球气温已回升至工业化前水平以上超过2摄氏度，最新的破纪录厄尔尼诺现象仍无消退迹象。",
+          "summary": "文章称，随着破纪录的厄尔尼诺持续不退，全球气温已重新升至工业化前水平以上2摄氏度以上。太平洋地区受创最重：东侧遭遇致命洪水与泥石流，西侧则陷入削弱经济的干旱。该报道提供了一个观察全球变暖与极端天气如何同时冲击不同区域的窗口。",
+          "failureAnalysis": "要点：全球气温突破2摄氏度的阈值已被当作当期发生的现实来报道，极端天气正以“东涝西旱”的方式同时打击太平洋两岸。对决策者而言，气候风险不再是远期议题，而是需要同时准备防洪与抗旱的复合压力。"
+        },
+        "en": {
+          "highlight": "Global temperatures have returned to more than 2C above preindustrial levels as the latest, record-breaking El Niño shows no sign of fading.",
+          "summary": "The article reports that global temperatures have climbed back to more than 2C above preindustrial levels as a record-breaking El Niño persists. The Pacific region is hardest hit, with deadly floods and mudslides in the east and economy-sapping droughts in the west. It offers a clear window into how warming and extreme weather can strike different regions at the same time.",
+          "failureAnalysis": "Key takeaway: breaching 2C is being reported as a present-day reality, with extreme weather hitting both sides of the Pacific simultaneously through floods in the east and droughts in the west. For decision-makers, climate risk is no longer a distant issue but a compound pressure requiring flood and drought preparedness at once.",
+          "title": "Global temperatures rise again as record-breaking El Niño wreaks havoc"
+        }
+      }
+    },
+    {
+      "id": "life-7fcb9d1e24c44f5c914c79d96e8fd91e",
+      "category": "international",
+      "title": "My Best Essays of 2026",
+      "source": "Scott H Young",
+      "url": "https://www.scotthyoung.com/blog/2026/12/29/my-best-essays-of-2026/",
+      "publishedAt": "2026-12-29T17:56:07.0000000+00:00",
+      "scoreLabel": "Life-skills RSS source",
+      "selectionReason": "Life-skills match score: 0",
+      "highlight": "我挑选了今年最引以为豪的几篇文章，如《压力如何影响你的能量水平》：压力在短期内让人振奋，长期却耗尽精力",
+      "summary": "这是作者为自己的年度文章做的一次精选回顾，向读者汇总他今年最满意、最值得补读的几篇随笔。文中点出的代表篇目是《压力如何影响你的能量水平》，它从压力的生物学机制入手，解释压力为何在短期内激发干劲、长期却消耗精力。整份清单适合想系统提升个人效能的读者按主题快速选读。",
+      "failureAnalysis": "年度精选清单的价值主要在于帮助筛选题材，具体方法要读原文才能掌握；如果只看标题和摘要，就只能作线索而难以应用。",
+      "summarySource": "deepseek",
+      "sourceExcerpt": "I hope you’re having a relaxing holiday season. In case you missed any, I thought I’d share some of the essays I wrote this year that I’m most proud of. How Stress Impacts Your Energy Levels.",
+      "translations": {
+        "zh": {
+          "title": "Scott H Young 精选2026年最满意的个人随笔",
+          "highlight": "我挑选了今年最引以为豪的几篇文章，如《压力如何影响你的能量水平》：压力在短期内让人振奋，长期却耗尽精力",
+          "summary": "这是作者为自己的年度文章做的一次精选回顾，向读者汇总他今年最满意、最值得补读的几篇随笔。文中点出的代表篇目是《压力如何影响你的能量水平》，它从压力的生物学机制入手，解释压力为何在短期内激发干劲、长期却消耗精力。整份清单适合想系统提升个人效能的读者按主题快速选读。",
+          "failureAnalysis": "年度精选清单的价值主要在于帮助筛选题材，具体方法要读原文才能掌握；如果只看标题和摘要，就只能作线索而难以应用。"
+        },
+        "en": {
+          "highlight": "How Stress Impacts Your Energy Levels. A detailed look at the biology of stress, why it energizes us in the short-term—but drains us in the…",
+          "summary": "Scott H Young shares a year-end roundup of the essays he is most proud of writing in 2026, inviting readers to catch any they missed. The featured example, \"How Stress Impacts Your Energy Levels,\" examines the biology of stress and why it briefly energizes us before draining us. The list is a convenient way to pick high-value reading on personal effectiveness by topic.",
+          "failureAnalysis": "A year-end list is best used as a reading guide: it helps you choose topics, but the practical methods require reading the full essays rather than the titles and blurbs.",
+          "title": "Scott H Young's Picks: His Best Essays of 2026"
+        }
+      }
+    },
+    {
+      "id": "life-3a1defca3b1548cba89c383c692dae10",
+      "category": "international",
+      "title": "Truth, Fact, and the Patterning of Reality: Virginia Woolf on How We Come to Know the World",
+      "source": "The Marginalian",
+      "url": "https://www.themarginalian.org/2026/12/28/virginia-woolf-truth/",
+      "publishedAt": "2026-12-28T16:05:17.0000000+00:00",
+      "scoreLabel": "Life-skills RSS source",
+      "selectionReason": "Life-skills match score: 0",
+      "highlight": "真理并非事实自然涌现的属性；客观现实遍布着由感知者主观体验折射出的无数主观现实。",
+      "summary": "文章借弗吉尼亚·伍尔夫探讨真理与事实的关系，指出客观现实不会自动生成真理，而是会被每个感知者的主观体验和完整生命经验所折射。值得一读，是因为它提醒我们，认识世界不能只靠堆叠事实，还要理解感知者的具身经验。",
+      "failureAnalysis": "关键提醒：事实是认识世界的基础，但真理的形成离不开感知者的主观经验与具身实践。",
+      "summarySource": "deepseek",
+      "sourceExcerpt": "The great myth is that truth is an emergent property of fact, that it bubbles up from the bottom of reality once the mind attains enough fathoms of factuality. But objective reality — all those things like gravity and light and the fossil of the Archaeopteryx that exist whether or not we believe in them — is pocked with myriad subjective realities, each lensed through the particular qualia of the perceiver, each a function not of the mind alone but of the entire organism and the whole of its lived experience, embodied and enacted by the total creature.",
+      "translations": {
+        "zh": {
+          "title": "真相、事实与现实的赋形：弗吉尼亚·伍尔夫论我们如何认识世界",
+          "highlight": "真理并非事实自然涌现的属性；客观现实遍布着由感知者主观体验折射出的无数主观现实。",
+          "summary": "文章借弗吉尼亚·伍尔夫探讨真理与事实的关系，指出客观现实不会自动生成真理，而是会被每个感知者的主观体验和完整生命经验所折射。值得一读，是因为它提醒我们，认识世界不能只靠堆叠事实，还要理解感知者的具身经验。",
+          "failureAnalysis": "关键提醒：事实是认识世界的基础，但真理的形成离不开感知者的主观经验与具身实践。"
+        },
+        "en": {
+          "highlight": "The great myth is that truth is an emergent property of fact, that it bubbles up from the bottom of reality once the mind attains enough fathoms of factuality.",
+          "summary": "Drawing on Virginia Woolf, the article examines the relationship between truth and fact, arguing that objective reality does not automatically produce truth but is refracted through each perceiver’s subjective experience and whole lived experience. It is worth reading because it reminds us that knowing the world requires more than accumulating facts: it also requires understanding embodied experience.",
+          "failureAnalysis": "The key takeaway is that facts are foundational to knowing the world, but truth formation cannot be separated from the perceiver’s subjective experience and embodied practice.",
+          "title": "Truth, Fact, and the Patterning of Reality: Virginia Woolf on How We Come to Know the World"
+        }
+      }
+    },
+    {
+      "id": "paper-2612.46809",
+      "category": "paper",
+      "title": "Emotive Room: A BCI Interactive Architectural Interface",
+      "source": "arXiv",
+      "url": "https://arxiv.org/pdf/2612.46809v1.pdf",
+      "abstractUrl": "https://arxiv.org/abs/2612.46809",
+      "publishedAt": "2026-12-29T15:37:56.0000000Z",
+      "scoreLabel": "Quality 28/100 + topic fit 30/30",
+      "recommendationScore": 83,
+      "selectionReason": "Open full-text paper; topic brain_computer_interface; quality signal passed; application scenario is clear.",
+      "paperTopic": "brain_computer_interface",
+      "qualityScore": 28,
+      "readabilityStatus": "open",
+      "paperCard": {
+        "problem": "解决的问题：这篇论文试图把 brain_computer_interface 方向的研究推进到更可用的场景。",
+        "method": "解决方式：基于完整可读内容，概括它用什么模型、材料或系统流程解决问题。",
+        "difference": "不同之处：重点看它是否比旧方法更稳定、更便宜、更准确或更容易部署。",
+        "innovation": "创新点：把技术改进和真实应用目标连接起来，而不是只停留在理论指标。",
+        "implementation": "具体实现：先看输入数据，再看核心模型或装置，最后看实验验证结果。",
+        "applications": "应用途径：优先关注医疗辅助、工业系统、智能硬件、能源设备等可落地方向。",
+        "technicalTerms": [
+          "EEG：把大脑电信号当作输入数据。"
+        ],
+        "whySelected": "Open full-text paper; topic brain_computer_interface; quality signal passed; application scenario is clear."
+      },
+      "highlight": "Emotive Room 探索将新兴交互技术用于室内表面设计，以协助建筑环境支持人的情绪与心理健康。",
+      "summary": "Emotive Room 项目由康奈尔大学研究者 Shuo Feng、Saleh Kalantari 和 Jenny Sabin 开展，聚焦脑机接口交互式建筑界面。摘要指出，建成环境特征会影响情绪与心理健康，并尝试把新兴交互技术用于室内表面设计。现有文本在目标处截断，未给出具体系统设计与结果。",
+      "failureAnalysis": "可获取文本仅为截断的摘要片段，未说明脑机接口如何采集信号、如何驱动界面以及是否有用户验证，因此无法判断其实际效果与部署可行性。",
+      "summarySource": "deepseek",
+      "sourceExcerpt": "Emotive Room 1 Images from the Emotive Room project (front part). Shuo Feng Cornell University Saleh Kalantari Cornell University Jenny Sabin Cornell University A BCI Interactive Architectural Interface ABSTRACT The features of the built environment can affect many aspects of human health and well- being, including emotional and mental health. This paper presents a novel approach to applying emerging, interactive technologies in the design of interior surfaces with the goal of assisting building users in the modulation of their emotional states.",
+      "translations": {
+        "zh": {
+          "title": "Emotive Room：脑机接口交互式建筑界面",
+          "highlight": "Emotive Room 探索将新兴交互技术用于室内表面设计，以协助建筑环境支持人的情绪与心理健康。",
+          "summary": "Emotive Room 项目由康奈尔大学研究者 Shuo Feng、Saleh Kalantari 和 Jenny Sabin 开展，聚焦脑机接口交互式建筑界面。摘要指出，建成环境特征会影响情绪与心理健康，并尝试把新兴交互技术用于室内表面设计。现有文本在目标处截断，未给出具体系统设计与结果。",
+          "failureAnalysis": "可获取文本仅为截断的摘要片段，未说明脑机接口如何采集信号、如何驱动界面以及是否有用户验证，因此无法判断其实际效果与部署可行性。",
+          "paperCard": {
+            "problem": "解决的问题：这篇论文试图把 brain_computer_interface 方向的研究推进到更可用的场景。",
+            "method": "解决方式：基于完整可读内容，概括它用什么模型、材料或系统流程解决问题。",
+            "difference": "不同之处：重点看它是否比旧方法更稳定、更便宜、更准确或更容易部署。",
+            "innovation": "创新点：把技术改进和真实应用目标连接起来，而不是只停留在理论指标。",
+            "implementation": "具体实现：先看输入数据，再看核心模型或装置，最后看实验验证结果。",
+            "applications": "应用途径：优先关注医疗辅助、工业系统、智能硬件、能源设备等可落地方向。",
+            "technicalTerms": [
+              "EEG：把大脑电信号当作输入数据。"
+            ],
+            "whySelected": "Open full-text paper; topic brain_computer_interface; quality signal passed; application scenario is clear."
+          }
+        },
+        "en": {
+          "title": "Emotive Room: A BCI Interactive Architectural Interface",
+          "highlight": "Emotive Room explores using emerging interactive technologies in interior surface design to help built environments support emotional and mental health.",
+          "summary": "Emotive Room is a project by Cornell University researchers Shuo Feng, Saleh Kalantari, and Jenny Sabin on a brain-computer interface interactive architectural interface. The abstract notes that built-environment features can affect emotional and mental health and proposes applying emerging interactive technologies to interior surfaces. The supplied text is truncated at the stated goal, so it provides no details on the system design or results.",
+          "failureAnalysis": "The available text is only a truncated abstract fragment; it does not describe how the BCI acquires signals, how it drives the interface, or whether user testing was conducted, so actual effect and deployment feasibility cannot be assessed.",
+          "paperCard": {
+            "problem": "Problem: use the paper card to identify the practical problem before judging the technique.",
+            "method": "Method: read the model, material, device, or system workflow as the proposed solution.",
+            "difference": "Difference: compare whether it is more stable, cheaper, more accurate, or easier to deploy than older methods.",
+            "innovation": "Innovation: focus on the link between the technical change and a real application goal.",
+            "implementation": "Implementation: check the input data, core model or device, and validation results.",
+            "applications": "Applications: look for realistic use in healthcare, industrial systems, smart hardware, or energy devices.",
+            "technicalTerms": [
+              "EEG：把大脑电信号当作输入数据。"
+            ],
+            "whySelected": "Open full-text paper; topic brain_computer_interface; quality signal passed; application scenario is clear."
+          }
+        }
+      }
+    },
+    {
+      "id": "ai-github-1481116531",
+      "category": "ai",
+      "title": "wrong-nebula/sculta",
+      "source": "GitHub Search",
+      "url": "https://github.com/wrong-nebula/sculta",
+      "abstractUrl": null,
+      "publishedAt": "2026-12-02T18:09:07.0000000Z",
+      "scoreLabel": "GitHub 42500 stars",
+      "aiArticleType": "application_innovation",
+      "evidenceAnchors": [
+        {
+          "label": "GitHub",
+          "kind": "primary"
+        },
+        {
+          "label": "Community signal",
+          "kind": "secondary"
+        }
+      ],
+      "evidenceLabel": "GitHub + Community signal",
+      "hasPrimaryAnchor": true,
+      "requiresRiskAnalysis": true,
+      "selectionReason": "AI source passed freshness and evidence-chain gate: GitHub + Community signal",
+      "summary": "该项目在 GitHub 上获得 42500 星，近期仍有公开活动。它用纯 Rust 实现了一个体量只有 1.2 MB 的 3D 建模引擎，在 B-rep 建模方面定位为无头 Blender 的独立替代方案。它提供 CLI 和 MCP 服务器，让 AI 智能体可以直接调用建模能力。该方向值得关注，因为它试图解决“智能体如何稳定生成和修改真实工程几何”这一工程化缺口。",
+      "failureAnalysis": "B-rep 建模是几何内核中门槛最高的领域之一，成熟 CAD 内核往往要多年迭代，1.2 MB 的引擎能否覆盖实际零件所需的精度、布尔运算和容错能力，仍存疑。无头 Blender 免费、生态庞大且已有大量脚本与插件，客户切换动机主要依赖“更轻、更适合智能体调用”，因此需求是否真实存在还需验证。智能体生成几何的结果可靠性缺少验收标准，一旦出错，企业很难信任它。项目还要长期承担维护、文档和社区支持的工程成本，星数高并不等于付费转化。",
+      "aiSelectionScore": 42500,
+      "highlight": "一个 1.2 MB 的纯 Rust 3D 建模引擎，面向 AI 智能体；在 B-rep 建模方面，它是无头 Blender 的独立替代方案，并提供 CLI 与 MCP 服务器。",
+      "summarySource": "deepseek",
+      "sourceExcerpt": "GitHub repository with 42500 stars and recent public activity. Description: A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
+      "translations": {
+        "zh": {
+          "title": "sculta：1.2 MB 纯 Rust 3D 建模引擎，面向 AI 智能体，可作为无头 Blender 的独立替代方案",
+          "highlight": "一个 1.2 MB 的纯 Rust 3D 建模引擎，面向 AI 智能体；在 B-rep 建模方面，它是无头 Blender 的独立替代方案，并提供 CLI 与 MCP 服务器。",
+          "summary": "该项目在 GitHub 上获得 42500 星，近期仍有公开活动。它用纯 Rust 实现了一个体量只有 1.2 MB 的 3D 建模引擎，在 B-rep 建模方面定位为无头 Blender 的独立替代方案。它提供 CLI 和 MCP 服务器，让 AI 智能体可以直接调用建模能力。该方向值得关注，因为它试图解决“智能体如何稳定生成和修改真实工程几何”这一工程化缺口。",
+          "failureAnalysis": "B-rep 建模是几何内核中门槛最高的领域之一，成熟 CAD 内核往往要多年迭代，1.2 MB 的引擎能否覆盖实际零件所需的精度、布尔运算和容错能力，仍存疑。无头 Blender 免费、生态庞大且已有大量脚本与插件，客户切换动机主要依赖“更轻、更适合智能体调用”，因此需求是否真实存在还需验证。智能体生成几何的结果可靠性缺少验收标准，一旦出错，企业很难信任它。项目还要长期承担维护、文档和社区支持的工程成本，星数高并不等于付费转化。"
+        },
+        "en": {
+          "highlight": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, positioned as an independent alternative to headless Blender, offering B-rep modeling, a CLI, and an MCP server.",
+          "summary": "The repository has 42500 GitHub stars and recent public activity. It ships a 1.2 MB pure-Rust modeling engine that positions B-rep modeling as an independent alternative to headless Blender. With a CLI and an MCP server, it lets AI agents call modeling capabilities directly, addressing the practical gap of how agents can reliably generate and edit real engineering geometry.",
+          "failureAnalysis": "B-rep kernels take years to mature, so whether a 1.2 MB engine can handle real part precision and boolean robustness is unproven. Headless Blender is free and has a huge ecosystem, so switching demand hinges on being lighter and more agent-friendly, which is still unvalidated.",
+          "title": "sculta: A 1.2 MB Pure-Rust 3D Modeling Engine for AI Agents as a Standalone Headless-Blender Alternative"
+        }
+      }
+    }
+  ]
+}
