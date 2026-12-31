@@ -1,7 +1,7 @@
 {
-  "issueDate": "2026-12-30",
+  "issueDate": "2026-12-31",
   "updateStatus": "complete",
-  "contentFingerprint": "93cc23d48e344cfcd71777afc7171b0ea2bf81991a2b1f84e95ab18001db3b5e",
+  "contentFingerprint": "cf9a3945a39f14a66370bcab930e8620dcd2026594ed8409d1fe02aae1bc4350",
   "notes": [
     "Real news view counts are usually not public; this version uses open RSS sources and avoids paywalled links.",
     "Add comma-separated RSS URLs to NEWS_FEED_URLS in .env.local to include TLDR-style newsletters or other readable feeds.",
@@ -10,216 +10,216 @@
   ],
   "articles": [
     {
-      "id": "news-7cdbb36202514bb481146dcffb4b1ee1",
+      "id": "news-a9b99b5a0027435c971520709a394c81",
       "category": "domestic",
-      "title": "寒潮+大风双预警！部分地区降温将超18℃",
-      "source": "中国新闻网社会",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-31/10757632.shtml",
-      "publishedAt": "2026-12-30T23:14:50.0000000+00:00",
+      "title": "（近观中国）习近平新年贺词里的中国科技创新“长跑”",
+      "source": "中国新闻网国内",
+      "url": "https://www.chinanews.com.cn/gn/2027/01-01/10758277.shtml",
+      "publishedAt": "2026-12-31T16:01:33.0000000+00:00",
       "scoreLabel": "Official RSS source",
-      "selectionReason": "Domestic priority: 5",
-      "highlight": "中央气象台12月31日6时继续发布寒潮蓝色预警和大风蓝色预警，部分地区降温将超18℃。",
-      "summary": "中央气象台在12月31日6时继续发布寒潮和大风两个蓝色预警。报道称部分地区降温幅度将超过18℃，属于可核验的官方公共气象信息，对出行、供暖和户外作业有直接影响。",
-      "failureAnalysis": "这条消息的关键在于发布机构、发布时间、预警级别和降温幅度这四个可核验要素；读天气预警时，先核对这几个要素，再安排防寒防风措施。",
+      "selectionReason": "Domestic priority: 3",
+      "highlight": "中新社北京12月31日电 题：习近平新年贺词里的中国科技创新“长跑”",
+      "summary": "这是中国新闻网国内频道发布的中新社稿件，以“长跑”为线索，解读习近平新年贺词中关于中国科技创新的表述。稿件来自官方 RSS 源，属于官方口径的时政科技报道，可用于观察政策叙事如何为长期科技投入定调。目前可核实的信息只包括标题和电头（报道开头的发布信息），具体论述、案例与数据仍需阅读全文确认。",
+      "failureAnalysis": "目前可核实的公共影响主要在官方叙事定调：将科技创新定位为需要长期持续投入的“长跑”。对读者的实际提醒是，应继续关注后续的具体政策安排与投入数据，不要只停留在标题层面的表述。",
       "summarySource": "deepseek",
-      "sourceExcerpt": "中央气象台12月31日6时继续发布寒潮蓝色预警和大风蓝色预警，详情如下：",
+      "sourceExcerpt": "中新社北京12月31日电 题：习近平新年贺词里的中国科技创新“长跑”",
       "translations": {
         "zh": {
-          "title": "寒潮与大风双蓝色预警：部分地区降温将超18℃",
-          "highlight": "中央气象台12月31日6时继续发布寒潮蓝色预警和大风蓝色预警，部分地区降温将超18℃。",
-          "summary": "中央气象台在12月31日6时继续发布寒潮和大风两个蓝色预警。报道称部分地区降温幅度将超过18℃，属于可核验的官方公共气象信息，对出行、供暖和户外作业有直接影响。",
-          "failureAnalysis": "这条消息的关键在于发布机构、发布时间、预警级别和降温幅度这四个可核验要素；读天气预警时，先核对这几个要素，再安排防寒防风措施。"
+          "title": "习近平新年贺词中的中国科技创新“长跑”",
+          "highlight": "中新社北京12月31日电 题：习近平新年贺词里的中国科技创新“长跑”",
+          "summary": "这是中国新闻网国内频道发布的中新社稿件，以“长跑”为线索，解读习近平新年贺词中关于中国科技创新的表述。稿件来自官方 RSS 源，属于官方口径的时政科技报道，可用于观察政策叙事如何为长期科技投入定调。目前可核实的信息只包括标题和电头（报道开头的发布信息），具体论述、案例与数据仍需阅读全文确认。",
+          "failureAnalysis": "目前可核实的公共影响主要在官方叙事定调：将科技创新定位为需要长期持续投入的“长跑”。对读者的实际提醒是，应继续关注后续的具体政策安排与投入数据，不要只停留在标题层面的表述。"
         },
         "en": {
-          "highlight": "At 6 a.m. on December 31, the National Meteorological Centre continued to issue blue warnings for a cold wave and strong winds, with temperatures in some areas set to fall more than 18°C.",
-          "summary": "On December 31 at 6 a.m., China's National Meteorological Centre continued to issue blue-level warnings for a cold wave and for strong winds. The report says temperatures in some areas will drop by more than 18°C, making this verifiable official weather information with a direct bearing on travel, heating and outdoor work.",
-          "failureAnalysis": "The key is to check four verifiable elements: the issuing agency, the release time, the warning level and the temperature drop; then plan cold- and wind-protection measures accordingly.",
-          "title": "Cold Wave and Strong Wind Double Blue Warning: Temperatures to Drop Over 18°C in Some Areas"
+          "highlight": "China News Service, Beijing, Dec 31 — Xi Jinping's New Year address frames China's sci-tech innovation as a 'long run.'",
+          "summary": "This is a China News Service piece carried on China News Network's domestic channel that reads Xi Jinping's New Year address through the lens of a 'long run' in science and technology innovation. Coming from an official RSS source, it is an official-voice current-affairs and technology report useful for seeing how policy narrative sets the tone for long-term investment in science and technology. Only the headline and the dateline are verifiable here; specific arguments, cases and figures would need the full text.",
+          "failureAnalysis": "The verifiable public impact so far is a framing signal: innovation is positioned as a long-distance effort requiring sustained investment. The practical reminder is to watch the concrete policy arrangements and funding figures that follow, rather than the headline wording alone.",
+          "title": "China's Sci-Tech Innovation 'Long Run' in Xi Jinping's New Year Address"
         }
       }
     },
     {
-      "id": "news-98b5b1f9629b4dad95f8067b32b40d62",
+      "id": "news-de1711751a3d4c1083886c9a4e8cf540",
       "category": "domestic",
-      "title": "“十五五”陕西力争省属企业资产总额达4万亿元",
+      "title": "国产商用飞机C909和C919载客超5000万人次",
       "source": "中国新闻网财经",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-30/10757591.shtml",
-      "publishedAt": "2026-12-30T14:32:41.0000000+00:00",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-31/10758273.shtml",
+      "publishedAt": "2026-12-31T15:21:27.0000000+00:00",
       "scoreLabel": "Official RSS source",
-      "selectionReason": "Domestic priority: 5",
-      "highlight": "陕西省人民政府新闻办公室30日举办系列主题新闻发布会，围绕省属国企“十五五”规划纲要，解读国资发展新布局。",
-      "summary": "中新网报道，陕西省政府新闻办12月30日举办“开局起步‘十五五’”系列主题新闻发布会，对省属国企“十五五”规划纲要进行解读，明确国资发展新布局。其中提出的省属企业资产总额达到4万亿元目标，是观察地方国资规模扩张节奏和省级国企改革方向的公开信号。",
-      "failureAnalysis": "关键看点在于官方规划首次明确“十五五”期间的资产规模目标；不过，公开内容只披露了总量指标，因此判断国资质量时仍需后续补充盈利、负债和资产回报等数据。",
+      "selectionReason": "Domestic priority: 2",
+      "highlight": "2026年，我国国产商用飞机迎来多个重要里程碑。大飞机C919累计承运旅客突破千万人次，首次执飞国际商业航线。",
+      "summary": "截至2026年，C909与C919累计载客已超过5000万人次，其中C919累计承运旅客突破千万人次并首次执飞国际商业航线，C909则迎来商业运营十周年，成为国内支线航空市场主力机型。这组数据表明国产商用飞机已从交付投产阶段进入规模化载客运营阶段，正在成为越来越多普通旅客的出行选择，值得关注其对国内航线供给格局的实际影响。",
+      "failureAnalysis": "关键观察点是这5000万人次来自可核验的商业客运量，而非规划或订单数字，说明国产民机的市场验证路径正在逐步走实。后续仍需跟踪其航线覆盖密度、运营可靠性与国际市场的进一步拓展。",
       "summarySource": "deepseek",
-      "sourceExcerpt": "中新网西安12月30日电 (记者 党田野)陕西省人民政府新闻办公室30日举办“开局起步‘十五五’、奋力谱写中国式现代化建设的陕西新篇章”系列主题新闻发布会，围绕擘画国企发展新蓝图、明晰“十五五”国资发展新布局，解读省属国企“十五五”规划纲要。",
+      "sourceExcerpt": "2026年，我国国产商用飞机迎来多个重要里程碑。大飞机C919累计承运旅客突破千万人次，首次执飞国际商业航线。支线客机C909迎来商业运营十周年，已成为我国支线航空运输市场的主力机型。国产商用飞机C909和C919累计载客已超5000万人次，正在走进越来越多普通人的出行清单。",
       "translations": {
         "zh": {
-          "title": "“十五五”陕西力争省属企业资产总额达4万亿元",
-          "highlight": "陕西省人民政府新闻办公室30日举办系列主题新闻发布会，围绕省属国企“十五五”规划纲要，解读国资发展新布局。",
-          "summary": "中新网报道，陕西省政府新闻办12月30日举办“开局起步‘十五五’”系列主题新闻发布会，对省属国企“十五五”规划纲要进行解读，明确国资发展新布局。其中提出的省属企业资产总额达到4万亿元目标，是观察地方国资规模扩张节奏和省级国企改革方向的公开信号。",
-          "failureAnalysis": "关键看点在于官方规划首次明确“十五五”期间的资产规模目标；不过，公开内容只披露了总量指标，因此判断国资质量时仍需后续补充盈利、负债和资产回报等数据。"
+          "title": "国产商用飞机C909和C919累计载客超5000万人次",
+          "highlight": "2026年，我国国产商用飞机迎来多个重要里程碑。大飞机C919累计承运旅客突破千万人次，首次执飞国际商业航线。",
+          "summary": "截至2026年，C909与C919累计载客已超过5000万人次，其中C919累计承运旅客突破千万人次并首次执飞国际商业航线，C909则迎来商业运营十周年，成为国内支线航空市场主力机型。这组数据表明国产商用飞机已从交付投产阶段进入规模化载客运营阶段，正在成为越来越多普通旅客的出行选择，值得关注其对国内航线供给格局的实际影响。",
+          "failureAnalysis": "关键观察点是这5000万人次来自可核验的商业客运量，而非规划或订单数字，说明国产民机的市场验证路径正在逐步走实。后续仍需跟踪其航线覆盖密度、运营可靠性与国际市场的进一步拓展。"
         },
         "en": {
-          "highlight": "On December 30, the Information Office of the Shaanxi Provincial People's Government held a series of themed press conferences to interpret the outline of the 15th Five-Year Plan for provincial state-owned enterprises.",
-          "summary": "China News Service reports that Shaanxi held a themed press conference on December 30 to interpret the 15th Five-Year Plan outline for its provincial state-owned enterprises and set out the new layout for state-asset development. The 4 trillion yuan total-asset target is a public signal of how local state capital intends to expand and where provincial SOE reform is headed.",
-          "failureAnalysis": "The key point is that the plan sets an explicit asset-scale target for the 15th Five-Year Plan period; however, because the public material discloses only the aggregate figure, assessing the quality of state capital still requires follow-up data on profitability, leverage and returns on assets.",
-          "title": "Shaanxi aims for provincial state-owned enterprises to reach 4 trillion yuan in total assets during the 15th Five-Year Plan"
+          "highlight": "In 2026, China's domestically produced commercial aircraft reached several important milestones, with the C919 exceeding 10 million passengers carried and making its first international commercial flight.",
+          "summary": "By 2026, the C909 and C919 had carried more than 50 million passengers in total; the C919 passed 10 million cumulative passengers and performed its first international commercial route, while the C909 marked ten years of commercial operation as the mainstay of China's regional aviation market. The figures indicate that China's homegrown commercial aircraft have moved from delivery into scaled passenger service, making them worth watching for their real effect on domestic route supply.",
+          "failureAnalysis": "The key signal is that the 50 million figure reflects verified commercial passenger traffic rather than plans or order books, showing the aircraft are steadily gaining market validation. Route density, operational reliability, and further international expansion remain the metrics to track.",
+          "title": "China's C909 and C919 Commercial Aircraft Carry Over 50 Million Passengers"
         }
       }
     },
     {
-      "id": "news-a8ac46683a794fd3be67217c1f6b344e",
+      "id": "news-a4e2f7edf8e947dbb48eefb5aa3614f4",
       "category": "domestic",
-      "title": "山西力争2030年电力外送通道能力达4562万千瓦",
+      "title": "从秀场到工厂 山东机器人加速“打卡上班”",
       "source": "中国新闻网财经",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-30/10757584.shtml",
-      "publishedAt": "2026-12-30T14:28:31.0000000+00:00",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-31/10758228.shtml",
+      "publishedAt": "2026-12-31T13:56:01.0000000+00:00",
       "scoreLabel": "Official RSS source",
-      "selectionReason": "Domestic priority: 5",
-      "highlight": "山西将推动新特高压通道投产，力争2030年外送通道能力达到4562万千瓦。",
-      "summary": "文章称，山西电力外送通道建设目标进一步明确：在12月30日举行的政策吹风会上获悉，山西将推动新特高压通道投产，力争2030年外送通道能力达到4562万千瓦。这有助于观察山西作为电力外送基地的通道扩容方向，以及其对跨省电力输送的影响。",
-      "failureAnalysis": "关键看点是新特高压通道能否按期投产，以及2030年4562万千瓦这一目标能否落实。",
+      "selectionReason": "Domestic priority: 2",
+      "highlight": "2026年，山东机器人产业的关键词，从“炫技”转向“干活”，从“能演示”转向“能作业”。",
+      "summary": "文章报道山东机器人在泰山石阶、钢厂高炉、港口码头、高铁工地和电力巡检等真实场景承担作业任务，检验运动控制、环境感知与负载能力。2026年产业关键词由“炫技”转向“干活”、由“能演示”转向“能作业”，显示机器人正从展示走向实际岗位。对非技术读者而言，这是观察中国机器人产业化落地路径的一个具体窗口。",
+      "failureAnalysis": "关键看点是机器人已在真实岗位承担重复性、危险性、高强度作业，而非停留在演示；判断产业化进展应关注其能否持续稳定作业并形成可复制的岗位价值。",
       "summarySource": "deepseek",
-      "sourceExcerpt": "中新网太原12月30日电 (记者 范丽芳)山西电力外送通道建设目标进一步明确。记者从30日举行的政策吹风会获悉，山西将推动新特高压通道投产，力争2030年外送通道能力达到4562万千瓦。",
+      "sourceExcerpt": "中新网济南12月31日电 (记者 孙婷婷)在泰山不规则石阶上，足式机器人挑战陡峭台阶，模拟泰山挑山工负重转运物资，在真实山地环境中检验运动控制、环境感知和负载能力；在钢厂高炉、港口码头、高铁工地、电力巡检现场，一批机器人正承担真实岗位上的重复性、危险性、高强度作业……2026年，山东机器人产业的关键词，从“炫技”转向“干活”，从“能演示”转向“能作业”。",
       "translations": {
         "zh": {
-          "title": "山西力争2030年电力外送通道能力达4562万千瓦",
-          "highlight": "山西将推动新特高压通道投产，力争2030年外送通道能力达到4562万千瓦。",
-          "summary": "文章称，山西电力外送通道建设目标进一步明确：在12月30日举行的政策吹风会上获悉，山西将推动新特高压通道投产，力争2030年外送通道能力达到4562万千瓦。这有助于观察山西作为电力外送基地的通道扩容方向，以及其对跨省电力输送的影响。",
-          "failureAnalysis": "关键看点是新特高压通道能否按期投产，以及2030年4562万千瓦这一目标能否落实。"
+          "title": "从秀场到工厂：山东机器人加速“打卡上班”",
+          "highlight": "2026年，山东机器人产业的关键词，从“炫技”转向“干活”，从“能演示”转向“能作业”。",
+          "summary": "文章报道山东机器人在泰山石阶、钢厂高炉、港口码头、高铁工地和电力巡检等真实场景承担作业任务，检验运动控制、环境感知与负载能力。2026年产业关键词由“炫技”转向“干活”、由“能演示”转向“能作业”，显示机器人正从展示走向实际岗位。对非技术读者而言，这是观察中国机器人产业化落地路径的一个具体窗口。",
+          "failureAnalysis": "关键看点是机器人已在真实岗位承担重复性、危险性、高强度作业，而非停留在演示；判断产业化进展应关注其能否持续稳定作业并形成可复制的岗位价值。"
         },
         "en": {
-          "highlight": "Shanxi will push for new ultra-high-voltage transmission channels to begin operation, aiming to reach 45.62 million kilowatts of outward power transmission capacity by 2030.",
-          "summary": "The article says Shanxi has further clarified its power transmission channel construction goals: at a policy briefing on December 30, it was learned that Shanxi will push for new ultra-high-voltage channels to begin operation and aims to reach 45.62 million kilowatts of outward transmission capacity by 2030. This is worth reading to understand Shanxi's channel expansion direction as a power-export base and its implications for interprovincial power transmission.",
-          "failureAnalysis": "The key point to watch is whether the new ultra-high-voltage channels can begin operation on schedule and whether the 2030 target of 45.62 million kilowatts can be achieved.",
-          "title": "Shanxi Aims to Reach 45.62 Million kW in Power Transmission Capacity by 2030"
+          "highlight": "In 2026, the keyword for Shandong's robotics industry shifted from 'showing off' to 'doing work,' and from 'can demonstrate' to 'can operate.'",
+          "summary": "The article reports that Shandong robots are taking on real tasks on Mount Tai's stone steps, at steel-mill blast furnaces, port terminals, high-speed rail construction sites and power-inspection sites, testing motion control, environmental perception and load capacity. It says the 2026 industry keywords have moved from 'showing off' to 'doing work' and from 'can demonstrate' to 'can operate,' marking a shift from display to actual jobs. For non-technical readers, it offers a concrete window into how robotics industrialization is being deployed in China.",
+          "failureAnalysis": "The key takeaway is that robots are already handling repetitive, dangerous and high-intensity work in real posts, not just demonstrations; progress should be judged by sustained, reliable operation and replicable job value.",
+          "title": "From Showcase to Factory Floor: Shandong Robots Accelerate Their 'Clock-In' at Work"
         }
       }
     },
     {
-      "id": "news-edaf83eee77e49bd9849e64b5c504f1d",
+      "id": "news-81078c13280142a094e38136a6d698de",
       "category": "international",
-      "title": "Cuban dissidents and human rights groups say government is cracking down",
-      "source": "NPR World",
-      "url": "https://www.npr.org/2026/12/30/nx-s1-6096087/cuban-dissidents-and-human-rights-groups-say-government-is-cracking-down",
-      "publishedAt": "2026-12-30T23:11:23.0000000+00:00",
+      "title": "Cuba releases dissident arrested shortly after US attack on Havana base",
+      "source": "The Guardian World",
+      "url": "https://www.theguardian.com/world/2026/dec/31/cuban-authorities-release-activist-manuel-cuesta-morua",
+      "publishedAt": "2026-12-31T18:24:38.0000000+00:00",
       "scoreLabel": "Official RSS source",
       "selectionReason": "International class: politics",
-      "highlight": "古巴总统称古巴不会“向帝国下跪”，特朗普则表示美国与古巴的事“还没完”，这个共产主义国家“很快将获得自由”。",
-      "summary": "NPR报道称，古巴异见人士和人权组织指责政府正在加强打压；与此同时，古巴总统与特朗普之间的言辞交锋明显升级。该报道值得关注，因为它提供了美古关系紧张与古巴国内政治压力的同步信号。",
-      "failureAnalysis": "关键看点在于：哈瓦那与华盛顿的强硬表态同时升级，意味着古巴国内的人权与政治压力可能持续；但目前的指控主要来自异见人士与人权组织一方，阅读时需要留意信息来源的单一性。",
+      "highlight": "反对派组织古巴民主过渡委员会称，64岁的曼努埃尔·奎斯塔·莫鲁阿被罚款后获释，改为软禁在家。",
+      "summary": "古巴当局释放了知名政治活动人士曼努埃尔·奎斯塔·莫鲁阿；他本周早些时候被捕，引发外界对古巴加强镇压异议人士的担忧。反对派组织古巴民主过渡委员会表示，这名64岁的活动人士被罚款，随后在软禁状态下获释。这条消息值得关注，因为它显示当局可能以罚款和软禁代替正式关押，从而控制涉案人员并施压。",
+      "failureAnalysis": "关键判断：这里的“获释”并非自由，罚款加软禁仍是一种控制手段；阅读此类新闻时，需要区分司法结果与行政性约束。",
       "summarySource": "deepseek",
-      "sourceExcerpt": "Cuba's President says his country would not \"kneel before the empire,\" while President Trump says the U.S. is not done with with Cuba and the communist nation will \"be free soon.\"",
+      "sourceExcerpt": "Detention of Manuel Cuesta Morúa, who is now under house arrest, had raised fears of crackdown on activists Authorities in Cuba have released a prominent political activist whose arrest earlier this week sparked fears of an intensified crackdown on dissidents. Manuel Cuesta Morúa, 64, was fined and released under house arrest, the Council for a Democratic Transition in Cuba (CDTC), an opposition group, said on Thursday.",
       "translations": {
         "zh": {
-          "title": "古巴异见人士与人权组织称政府正在加强打压",
-          "highlight": "古巴总统称古巴不会“向帝国下跪”，特朗普则表示美国与古巴的事“还没完”，这个共产主义国家“很快将获得自由”。",
-          "summary": "NPR报道称，古巴异见人士和人权组织指责政府正在加强打压；与此同时，古巴总统与特朗普之间的言辞交锋明显升级。该报道值得关注，因为它提供了美古关系紧张与古巴国内政治压力的同步信号。",
-          "failureAnalysis": "关键看点在于：哈瓦那与华盛顿的强硬表态同时升级，意味着古巴国内的人权与政治压力可能持续；但目前的指控主要来自异见人士与人权组织一方，阅读时需要留意信息来源的单一性。"
+          "title": "古巴释放一名异议人士，其在美国袭击哈瓦那基地后不久被捕",
+          "highlight": "反对派组织古巴民主过渡委员会称，64岁的曼努埃尔·奎斯塔·莫鲁阿被罚款后获释，改为软禁在家。",
+          "summary": "古巴当局释放了知名政治活动人士曼努埃尔·奎斯塔·莫鲁阿；他本周早些时候被捕，引发外界对古巴加强镇压异议人士的担忧。反对派组织古巴民主过渡委员会表示，这名64岁的活动人士被罚款，随后在软禁状态下获释。这条消息值得关注，因为它显示当局可能以罚款和软禁代替正式关押，从而控制涉案人员并施压。",
+          "failureAnalysis": "关键判断：这里的“获释”并非自由，罚款加软禁仍是一种控制手段；阅读此类新闻时，需要区分司法结果与行政性约束。"
         },
         "en": {
-          "highlight": "Cuba's president says his country will not \"kneel before the empire,\" while Trump says the U.S. is not done with Cuba and the communist nation will \"be free soon.\"",
-          "summary": "NPR reports that Cuban dissidents and human rights groups accuse the government of stepping up a crackdown, while rhetoric between Havana and Washington escalates. It is worth reading for a simultaneous signal on U.S.-Cuba tensions and domestic political pressure in Cuba.",
-          "failureAnalysis": "The key takeaway is that hardening rhetoric on both sides suggests continued human rights and political pressure in Cuba; however, the allegations come mainly from dissidents and human rights groups, so readers should note the single-sided sourcing.",
-          "title": "Cuban dissidents and human rights groups say the government is cracking down"
+          "highlight": "Manuel Cuesta Morúa, 64, was fined and released under house arrest, the opposition Council for a Democratic Transition in Cuba said on Thursday.",
+          "summary": "Cuban authorities released prominent political activist Manuel Cuesta Morúa, whose arrest earlier this week had raised fears of an intensified crackdown on dissent. The opposition Council for a Democratic Transition in Cuba said the 64-year-old was fined and released under house arrest. It is worth reading because the case shows how fines and house arrest can replace formal detention as a means of control and pressure.",
+          "failureAnalysis": "Key takeaway: \"released\" here does not mean free; a fine plus house arrest remains a form of control, so readers should distinguish a judicial outcome from an administrative restriction.",
+          "title": "Cuba releases dissident arrested shortly after US attack on Havana base"
         }
       }
     },
     {
-      "id": "news-b2b55f4549d040e487fde3f53fb4571d",
+      "id": "news-7e504d5ae258479e8e2526a191dbe93a",
       "category": "international",
-      "title": "Global temperatures rise again as record-breaking El Niño wreaks havoc",
-      "source": "The Guardian World",
-      "url": "https://www.theguardian.com/environment/2026/dec/30/temperatures-rise-again-el-nino-wreaks-havoc-pacific",
-      "publishedAt": "2026-12-30T19:50:05.0000000+00:00",
+      "title": "Household energy bills forecast to fall in spring - but by just 1%",
+      "source": "BBC Business",
+      "url": "https://www.bbc.co.uk/news/articles/cr1eegddg6ewo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-31T09:21:59.0000000+00:00",
       "scoreLabel": "Official RSS source",
       "selectionReason": "International class: finance",
-      "highlight": "全球气温已回升至工业化前水平以上超过2摄氏度，最新的破纪录厄尔尼诺现象仍无消退迹象。",
-      "summary": "文章称，随着破纪录的厄尔尼诺持续不退，全球气温已重新升至工业化前水平以上2摄氏度以上。太平洋地区受创最重：东侧遭遇致命洪水与泥石流，西侧则陷入削弱经济的干旱。该报道提供了一个观察全球变暖与极端天气如何同时冲击不同区域的窗口。",
-      "failureAnalysis": "要点：全球气温突破2摄氏度的阈值已被当作当期发生的现实来报道，极端天气正以“东涝西旱”的方式同时打击太平洋两岸。对决策者而言，气候风险不再是远期议题，而是需要同时准备防洪与抗旱的复合压力。",
+      "highlight": "能源咨询机构Cornwall Insight预测，继1月大幅上涨后，家庭能源成本仍将居高不下。",
+      "summary": "BBC Business报道称，能源咨询机构Cornwall Insight预测，英国家庭能源账单将在春季下降，但降幅仅为1%。由于1月账单已大幅上涨，成本预计仍将保持在较高水平，因此这一小幅回落对家庭支出压力的缓解有限。",
+      "failureAnalysis": "关键点在于：即便账单预计下降，1月大幅上涨后的高基数仍意味着家庭能源成本居高不下，1%的降幅难以显著减轻支出压力。",
       "summarySource": "deepseek",
-      "sourceExcerpt": "Deadly floods, mudslides and costly droughts devastate countries on both sides of the Pacific Global temperatures have returned to more than 2C above preindustrial levels as the latest, record-breaking El Niño shows no sign of fading. Worst hit is the Pacific region, which enters the new year buffeted by deadly floods in the east and economy-sapping droughts in the west.",
+      "sourceExcerpt": "Costs will remain high following a sharp rise in January, energy consultancy Cornwall Insight predicts.",
       "translations": {
         "zh": {
-          "title": "全球气温再度攀升，破纪录厄尔尼诺肆虐",
-          "highlight": "全球气温已回升至工业化前水平以上超过2摄氏度，最新的破纪录厄尔尼诺现象仍无消退迹象。",
-          "summary": "文章称，随着破纪录的厄尔尼诺持续不退，全球气温已重新升至工业化前水平以上2摄氏度以上。太平洋地区受创最重：东侧遭遇致命洪水与泥石流，西侧则陷入削弱经济的干旱。该报道提供了一个观察全球变暖与极端天气如何同时冲击不同区域的窗口。",
-          "failureAnalysis": "要点：全球气温突破2摄氏度的阈值已被当作当期发生的现实来报道，极端天气正以“东涝西旱”的方式同时打击太平洋两岸。对决策者而言，气候风险不再是远期议题，而是需要同时准备防洪与抗旱的复合压力。"
+          "title": "英国家庭能源账单预计春季下降，但仅降1%",
+          "highlight": "能源咨询机构Cornwall Insight预测，继1月大幅上涨后，家庭能源成本仍将居高不下。",
+          "summary": "BBC Business报道称，能源咨询机构Cornwall Insight预测，英国家庭能源账单将在春季下降，但降幅仅为1%。由于1月账单已大幅上涨，成本预计仍将保持在较高水平，因此这一小幅回落对家庭支出压力的缓解有限。",
+          "failureAnalysis": "关键点在于：即便账单预计下降，1月大幅上涨后的高基数仍意味着家庭能源成本居高不下，1%的降幅难以显著减轻支出压力。"
         },
         "en": {
-          "highlight": "Global temperatures have returned to more than 2C above preindustrial levels as the latest, record-breaking El Niño shows no sign of fading.",
-          "summary": "The article reports that global temperatures have climbed back to more than 2C above preindustrial levels as a record-breaking El Niño persists. The Pacific region is hardest hit, with deadly floods and mudslides in the east and economy-sapping droughts in the west. It offers a clear window into how warming and extreme weather can strike different regions at the same time.",
-          "failureAnalysis": "Key takeaway: breaching 2C is being reported as a present-day reality, with extreme weather hitting both sides of the Pacific simultaneously through floods in the east and droughts in the west. For decision-makers, climate risk is no longer a distant issue but a compound pressure requiring flood and drought preparedness at once.",
-          "title": "Global temperatures rise again as record-breaking El Niño wreaks havoc"
+          "highlight": "Costs will remain high following a sharp rise in January, energy consultancy Cornwall Insight predicts.",
+          "summary": "BBC Business reports that energy consultancy Cornwall Insight predicts household energy bills will fall in spring, but by only 1%. Because bills rose sharply in January, costs are expected to remain high, so the small decline is unlikely to ease household spending pressure much.",
+          "failureAnalysis": "Key takeaway: even with a forecast spring decline, the sharp January rise means household energy costs remain high, and a 1% fall is unlikely to significantly ease spending pressure.",
+          "title": "Household energy bills forecast to fall in spring - but by just 1%"
         }
       }
     },
     {
-      "id": "life-7fcb9d1e24c44f5c914c79d96e8fd91e",
+      "id": "life-abc142091be64a899a102ad592767ed1",
       "category": "international",
-      "title": "My Best Essays of 2026",
-      "source": "Scott H Young",
-      "url": "https://www.scotthyoung.com/blog/2026/12/29/my-best-essays-of-2026/",
-      "publishedAt": "2026-12-29T17:56:07.0000000+00:00",
-      "scoreLabel": "Life-skills RSS source",
-      "selectionReason": "Life-skills match score: 0",
-      "highlight": "我挑选了今年最引以为豪的几篇文章，如《压力如何影响你的能量水平》：压力在短期内让人振奋，长期却耗尽精力",
-      "summary": "这是作者为自己的年度文章做的一次精选回顾，向读者汇总他今年最满意、最值得补读的几篇随笔。文中点出的代表篇目是《压力如何影响你的能量水平》，它从压力的生物学机制入手，解释压力为何在短期内激发干劲、长期却消耗精力。整份清单适合想系统提升个人效能的读者按主题快速选读。",
-      "failureAnalysis": "年度精选清单的价值主要在于帮助筛选题材，具体方法要读原文才能掌握；如果只看标题和摘要，就只能作线索而难以应用。",
-      "summarySource": "deepseek",
-      "sourceExcerpt": "I hope you’re having a relaxing holiday season. In case you missed any, I thought I’d share some of the essays I wrote this year that I’m most proud of. How Stress Impacts Your Energy Levels.",
-      "translations": {
-        "zh": {
-          "title": "Scott H Young 精选2026年最满意的个人随笔",
-          "highlight": "我挑选了今年最引以为豪的几篇文章，如《压力如何影响你的能量水平》：压力在短期内让人振奋，长期却耗尽精力",
-          "summary": "这是作者为自己的年度文章做的一次精选回顾，向读者汇总他今年最满意、最值得补读的几篇随笔。文中点出的代表篇目是《压力如何影响你的能量水平》，它从压力的生物学机制入手，解释压力为何在短期内激发干劲、长期却消耗精力。整份清单适合想系统提升个人效能的读者按主题快速选读。",
-          "failureAnalysis": "年度精选清单的价值主要在于帮助筛选题材，具体方法要读原文才能掌握；如果只看标题和摘要，就只能作线索而难以应用。"
-        },
-        "en": {
-          "highlight": "How Stress Impacts Your Energy Levels. A detailed look at the biology of stress, why it energizes us in the short-term—but drains us in the…",
-          "summary": "Scott H Young shares a year-end roundup of the essays he is most proud of writing in 2026, inviting readers to catch any they missed. The featured example, \"How Stress Impacts Your Energy Levels,\" examines the biology of stress and why it briefly energizes us before draining us. The list is a convenient way to pick high-value reading on personal effectiveness by topic.",
-          "failureAnalysis": "A year-end list is best used as a reading guide: it helps you choose topics, but the practical methods require reading the full essays rather than the titles and blurbs.",
-          "title": "Scott H Young's Picks: His Best Essays of 2026"
-        }
-      }
-    },
-    {
-      "id": "life-3a1defca3b1548cba89c383c692dae10",
-      "category": "international",
-      "title": "Truth, Fact, and the Patterning of Reality: Virginia Woolf on How We Come to Know the World",
+      "title": "New Year’s Eve: Astronomer and Poet Rebecca Elson’s Spare, Stunning Meditation on the Mystery of Being",
       "source": "The Marginalian",
-      "url": "https://www.themarginalian.org/2026/12/28/virginia-woolf-truth/",
-      "publishedAt": "2026-12-28T16:05:17.0000000+00:00",
+      "url": "https://www.themarginalian.org/2026/12/30/new-years-eve-rebecca-elson/",
+      "publishedAt": "2026-12-31T00:39:07.0000000+00:00",
       "scoreLabel": "Life-skills RSS source",
       "selectionReason": "Life-skills match score: 0",
-      "highlight": "真理并非事实自然涌现的属性；客观现实遍布着由感知者主观体验折射出的无数主观现实。",
-      "summary": "文章借弗吉尼亚·伍尔夫探讨真理与事实的关系，指出客观现实不会自动生成真理，而是会被每个感知者的主观体验和完整生命经验所折射。值得一读，是因为它提醒我们，认识世界不能只靠堆叠事实，还要理解感知者的具身经验。",
-      "failureAnalysis": "关键提醒：事实是认识世界的基础，但真理的形成离不开感知者的主观经验与具身实践。",
+      "highlight": "涉水走入那因光亮而沸腾的黑色湖泊，感受存在之谜的惊异。",
+      "summary": "《The Marginalian》的新年夜文章聚焦天文学家兼诗人丽贝卡·埃尔森，呈现她对存在之谜的凝练而惊艳的沉思。文章以“涉入沸腾着光亮的黑色湖泊”的意象传达惊奇感，值得在新年之际重读，以重新体会存在的奥妙。",
+      "failureAnalysis": "关键启示：新年夜不只是庆祝时刻，也可以成为重新感受存在之谜与惊奇感的契机。",
       "summarySource": "deepseek",
-      "sourceExcerpt": "The great myth is that truth is an emergent property of fact, that it bubbles up from the bottom of reality once the mind attains enough fathoms of factuality. But objective reality — all those things like gravity and light and the fossil of the Archaeopteryx that exist whether or not we believe in them — is pocked with myriad subjective realities, each lensed through the particular qualia of the perceiver, each a function not of the mind alone but of the entire organism and the whole of its lived experience, embodied and enacted by the total creature.",
+      "sourceExcerpt": "The wonder of wading into the black lake boiling with light.",
       "translations": {
         "zh": {
-          "title": "真相、事实与现实的赋形：弗吉尼亚·伍尔夫论我们如何认识世界",
-          "highlight": "真理并非事实自然涌现的属性；客观现实遍布着由感知者主观体验折射出的无数主观现实。",
-          "summary": "文章借弗吉尼亚·伍尔夫探讨真理与事实的关系，指出客观现实不会自动生成真理，而是会被每个感知者的主观体验和完整生命经验所折射。值得一读，是因为它提醒我们，认识世界不能只靠堆叠事实，还要理解感知者的具身经验。",
-          "failureAnalysis": "关键提醒：事实是认识世界的基础，但真理的形成离不开感知者的主观经验与具身实践。"
+          "title": "新年夜：天文学家兼诗人丽贝卡·埃尔森对存在之谜的凝练而惊艳的沉思",
+          "highlight": "涉水走入那因光亮而沸腾的黑色湖泊，感受存在之谜的惊异。",
+          "summary": "《The Marginalian》的新年夜文章聚焦天文学家兼诗人丽贝卡·埃尔森，呈现她对存在之谜的凝练而惊艳的沉思。文章以“涉入沸腾着光亮的黑色湖泊”的意象传达惊奇感，值得在新年之际重读，以重新体会存在的奥妙。",
+          "failureAnalysis": "关键启示：新年夜不只是庆祝时刻，也可以成为重新感受存在之谜与惊奇感的契机。"
         },
         "en": {
-          "highlight": "The great myth is that truth is an emergent property of fact, that it bubbles up from the bottom of reality once the mind attains enough fathoms of factuality.",
-          "summary": "Drawing on Virginia Woolf, the article examines the relationship between truth and fact, arguing that objective reality does not automatically produce truth but is refracted through each perceiver’s subjective experience and whole lived experience. It is worth reading because it reminds us that knowing the world requires more than accumulating facts: it also requires understanding embodied experience.",
-          "failureAnalysis": "The key takeaway is that facts are foundational to knowing the world, but truth formation cannot be separated from the perceiver’s subjective experience and embodied practice.",
-          "title": "Truth, Fact, and the Patterning of Reality: Virginia Woolf on How We Come to Know the World"
+          "highlight": "The wonder of wading into the black lake boiling with light.",
+          "summary": "The Marginalian’s New Year’s Eve piece centers on astronomer and poet Rebecca Elson and her spare, stunning meditation on the mystery of being. It is worth reading as a reminder to recover a sense of wonder at existence at the turn of the year.",
+          "failureAnalysis": "Key takeaway: New Year’s Eve can be a moment to recover wonder at the mystery of being, not only to celebrate.",
+          "title": "New Year’s Eve: Astronomer and Poet Rebecca Elson’s Spare, Stunning Meditation on the Mystery of Being"
         }
       }
     },
     {
-      "id": "paper-2612.46809",
+      "id": "life-f34d7e74c3804e9e9906006e18a6de9c",
+      "category": "international",
+      "title": "Henry Miller on the Secret to Growth, in Art and in Life",
+      "source": "The Marginalian",
+      "url": "https://www.themarginalian.org/2026/12/26/henry-miller-watercolor/",
+      "publishedAt": "2026-12-26T17:29:49.0000000+00:00",
+      "scoreLabel": "Life-skills RSS source",
+      "selectionReason": "Life-skills match score: 0",
+      "highlight": "现实始终存在，而它先于愿景；若你持续凝视，愿景便会凝结为事实或行动，无论如何都无法逃避。",
+      "summary": "文章围绕亨利·米勒关于艺术与人生成长的思考展开。其核心观点是：现实一直存在，但愿景走在现实之前；持续而稳定地注视，会让愿景结晶为事实或行动。值得读在于它把“成长”落回到耐心的观看与实际的行动，而非空泛励志。",
+      "failureAnalysis": "关键不在于选择哪条路，而在于能否持续凝视愿景，并让它最终落成事实或行动。",
+      "summarySource": "deepseek",
+      "sourceExcerpt": "\"The reality is always there, and it is preceded by vision. And if one keeps looking steadily the vision crystallizes into fact or deed. There is no escaping it.",
+      "translations": {
+        "zh": {
+          "title": "亨利·米勒谈艺术与人生的成长秘诀",
+          "highlight": "现实始终存在，而它先于愿景；若你持续凝视，愿景便会凝结为事实或行动，无论如何都无法逃避。",
+          "summary": "文章围绕亨利·米勒关于艺术与人生成长的思考展开。其核心观点是：现实一直存在，但愿景走在现实之前；持续而稳定地注视，会让愿景结晶为事实或行动。值得读在于它把“成长”落回到耐心的观看与实际的行动，而非空泛励志。",
+          "failureAnalysis": "关键不在于选择哪条路，而在于能否持续凝视愿景，并让它最终落成事实或行动。"
+        },
+        "en": {
+          "highlight": "The reality is always there, and it is preceded by vision. And if one keeps looking steadily the vision crystallizes into fact or deed.",
+          "summary": "The article reflects on Henry Miller's thinking about growth in art and life. Its core point is that reality is always present but is preceded by vision, and steady looking lets that vision crystallize into fact or deed. It is worth reading because it grounds growth in patient attention and action rather than vague inspiration.",
+          "failureAnalysis": "The key is not which route you take, but whether you can keep looking steadily until vision becomes fact or deed.",
+          "title": "Henry Miller on the Secret to Growth, in Art and in Life"
+        }
+      }
+    },
+    {
+      "id": "paper-2612.46144",
       "category": "paper",
-      "title": "Emotive Room: A BCI Interactive Architectural Interface",
+      "title": "One-Step Latent-free EEG Generation with Mean-Field Flow",
       "source": "arXiv",
-      "url": "https://arxiv.org/pdf/2612.46809v1.pdf",
-      "abstractUrl": "https://arxiv.org/abs/2612.46809",
-      "publishedAt": "2026-12-29T15:37:56.0000000Z",
+      "url": "https://arxiv.org/pdf/2612.46144v1.pdf",
+      "abstractUrl": "https://arxiv.org/abs/2612.46144",
+      "publishedAt": "2026-12-29T07:54:51.0000000Z",
       "scoreLabel": "Quality 28/100 + topic fit 30/30",
       "recommendationScore": 83,
       "selectionReason": "Open full-text paper; topic brain_computer_interface; quality signal passed; application scenario is clear.",
@@ -238,17 +238,17 @@
         ],
         "whySelected": "Open full-text paper; topic brain_computer_interface; quality signal passed; application scenario is clear."
       },
-      "highlight": "Emotive Room 探索将新兴交互技术用于室内表面设计，以协助建筑环境支持人的情绪与心理健康。",
-      "summary": "Emotive Room 项目由康奈尔大学研究者 Shuo Feng、Saleh Kalantari 和 Jenny Sabin 开展，聚焦脑机接口交互式建筑界面。摘要指出，建成环境特征会影响情绪与心理健康，并尝试把新兴交互技术用于室内表面设计。现有文本在目标处截断，未给出具体系统设计与结果。",
-      "failureAnalysis": "可获取文本仅为截断的摘要片段，未说明脑机接口如何采集信号、如何驱动界面以及是否有用户验证，因此无法判断其实际效果与部署可行性。",
+      "highlight": "脑电数据在规模与多样性上仍有限，受试者、会话和记录条件之间的波形差异难以在训练中充分体现。",
+      "summary": "该论文提出基于平均场流的一步、无潜变量脑电生成方法，旨在缓解脑电数据规模与多样性不足。作者指出，不同受试者、会话和记录条件下的波形差异在训练数据中代表性不足，而生成建模可作为应对途径。所给摘录未包含实验设置与量化结果，因而只能确认其问题动机。",
+      "failureAnalysis": "所给文本未报告生成质量、跨受试者泛化或临床验证结果，部署前需补充这些证据。若生成波形被用于扩充训练数据，受试者、会话与记录条件分布偏移可能带来偏差放大或误用风险，应进行外部验证与质量控制。",
       "summarySource": "deepseek",
-      "sourceExcerpt": "Emotive Room 1 Images from the Emotive Room project (front part). Shuo Feng Cornell University Saleh Kalantari Cornell University Jenny Sabin Cornell University A BCI Interactive Architectural Interface ABSTRACT The features of the built environment can affect many aspects of human health and well- being, including emotional and mental health. This paper presents a novel approach to applying emerging, interactive technologies in the design of interior surfaces with the goal of assisting building users in the modulation of their emotional states.",
+      "sourceExcerpt": "Published as a conference paper at ICLR 2027 ONE-STEPLATENT-FREEEEG GENERATION WITH MEAN-FIELDFLOW Yifan Wang1 Yijia Ma2 Yiwei Xu3 Zhice Tang1,4 Wen Li2 Chenyu You1∗ 1 Stony Brook University 2 UTHealth Houston 3 UCLA 4 UC Berkeley ABSTRACT EEG datasets remain limited in size and diversity, leaving substantial waveform variation across subjects, sessions, and recording conditions underrepresented in training. Generative modeling offers a way to address this limitation, but the standard approaches for image or language generation may not transfer directly to EEG. Latent compression may discard amplitude structure, phase relationships, and transient events.",
       "translations": {
         "zh": {
-          "title": "Emotive Room：脑机接口交互式建筑界面",
-          "highlight": "Emotive Room 探索将新兴交互技术用于室内表面设计，以协助建筑环境支持人的情绪与心理健康。",
-          "summary": "Emotive Room 项目由康奈尔大学研究者 Shuo Feng、Saleh Kalantari 和 Jenny Sabin 开展，聚焦脑机接口交互式建筑界面。摘要指出，建成环境特征会影响情绪与心理健康，并尝试把新兴交互技术用于室内表面设计。现有文本在目标处截断，未给出具体系统设计与结果。",
-          "failureAnalysis": "可获取文本仅为截断的摘要片段，未说明脑机接口如何采集信号、如何驱动界面以及是否有用户验证，因此无法判断其实际效果与部署可行性。",
+          "title": "基于平均场流的一步无潜变量脑电生成",
+          "highlight": "脑电数据在规模与多样性上仍有限，受试者、会话和记录条件之间的波形差异难以在训练中充分体现。",
+          "summary": "该论文提出基于平均场流的一步、无潜变量脑电生成方法，旨在缓解脑电数据规模与多样性不足。作者指出，不同受试者、会话和记录条件下的波形差异在训练数据中代表性不足，而生成建模可作为应对途径。所给摘录未包含实验设置与量化结果，因而只能确认其问题动机。",
+          "failureAnalysis": "所给文本未报告生成质量、跨受试者泛化或临床验证结果，部署前需补充这些证据。若生成波形被用于扩充训练数据，受试者、会话与记录条件分布偏移可能带来偏差放大或误用风险，应进行外部验证与质量控制。",
           "paperCard": {
             "problem": "解决的问题：这篇论文试图把 brain_computer_interface 方向的研究推进到更可用的场景。",
             "method": "解决方式：基于完整可读内容，概括它用什么模型、材料或系统流程解决问题。",
@@ -263,10 +263,10 @@
           }
         },
         "en": {
-          "title": "Emotive Room: A BCI Interactive Architectural Interface",
-          "highlight": "Emotive Room explores using emerging interactive technologies in interior surface design to help built environments support emotional and mental health.",
-          "summary": "Emotive Room is a project by Cornell University researchers Shuo Feng, Saleh Kalantari, and Jenny Sabin on a brain-computer interface interactive architectural interface. The abstract notes that built-environment features can affect emotional and mental health and proposes applying emerging interactive technologies to interior surfaces. The supplied text is truncated at the stated goal, so it provides no details on the system design or results.",
-          "failureAnalysis": "The available text is only a truncated abstract fragment; it does not describe how the BCI acquires signals, how it drives the interface, or whether user testing was conducted, so actual effect and deployment feasibility cannot be assessed.",
+          "title": "One-Step Latent-Free EEG Generation with Mean-Field Flow",
+          "highlight": "EEG datasets remain limited in size and diversity, so waveform variation across subjects, sessions, and recording conditions is underrepresented in training.",
+          "summary": "The paper presents a one-step, latent-free EEG generation method based on mean-field flow to address limited EEG data size and diversity. It notes that waveform variation across subjects, sessions, and recording conditions is underrepresented in training, making generative modeling a potential remedy. The supplied excerpt does not include experimental setup or quantitative results, so only the problem motivation is verifiable.",
+          "failureAnalysis": "The supplied text reports no generation quality, cross-subject generalization, or clinical validation results, so deployment evidence is missing. If generated waveforms are used to augment training data, distribution shifts across subjects, sessions, and recording conditions could amplify bias or enable misuse, requiring external validation and quality control.",
           "paperCard": {
             "problem": "Problem: use the paper card to identify the practical problem before judging the technique.",
             "method": "Method: read the model, material, device, or system workflow as the proposed solution.",
@@ -283,14 +283,14 @@
       }
     },
     {
-      "id": "ai-github-1481116531",
+      "id": "ai-github-1460452633",
       "category": "ai",
-      "title": "wrong-nebula/sculta",
+      "title": "pierridotite/mobile-agent-testers",
       "source": "GitHub Search",
-      "url": "https://github.com/wrong-nebula/sculta",
+      "url": "https://github.com/pierridotite/mobile-agent-testers",
       "abstractUrl": null,
-      "publishedAt": "2026-12-02T18:09:07.0000000Z",
-      "scoreLabel": "GitHub 42500 stars",
+      "publishedAt": "2026-11-16T19:11:44.0000000Z",
+      "scoreLabel": "GitHub 5970 stars",
       "aiArticleType": "application_innovation",
       "evidenceAnchors": [
         {
@@ -298,32 +298,36 @@
           "kind": "primary"
         },
         {
+          "label": "Case study",
+          "kind": "primary"
+        },
+        {
           "label": "Community signal",
           "kind": "secondary"
         }
       ],
-      "evidenceLabel": "GitHub + Community signal",
+      "evidenceLabel": "GitHub + Case study + Community signal",
       "hasPrimaryAnchor": true,
       "requiresRiskAnalysis": true,
-      "selectionReason": "AI source passed freshness and evidence-chain gate: GitHub + Community signal",
-      "summary": "该项目在 GitHub 上获得 42500 星，近期仍有公开活动。它用纯 Rust 实现了一个体量只有 1.2 MB 的 3D 建模引擎，在 B-rep 建模方面定位为无头 Blender 的独立替代方案。它提供 CLI 和 MCP 服务器，让 AI 智能体可以直接调用建模能力。该方向值得关注，因为它试图解决“智能体如何稳定生成和修改真实工程几何”这一工程化缺口。",
-      "failureAnalysis": "B-rep 建模是几何内核中门槛最高的领域之一，成熟 CAD 内核往往要多年迭代，1.2 MB 的引擎能否覆盖实际零件所需的精度、布尔运算和容错能力，仍存疑。无头 Blender 免费、生态庞大且已有大量脚本与插件，客户切换动机主要依赖“更轻、更适合智能体调用”，因此需求是否真实存在还需验证。智能体生成几何的结果可靠性缺少验收标准，一旦出错，企业很难信任它。项目还要长期承担维护、文档和社区支持的工程成本，星数高并不等于付费转化。",
-      "aiSelectionScore": 42500,
-      "highlight": "一个 1.2 MB 的纯 Rust 3D 建模引擎，面向 AI 智能体；在 B-rep 建模方面，它是无头 Blender 的独立替代方案，并提供 CLI 与 MCP 服务器。",
+      "selectionReason": "AI source passed freshness and evidence-chain gate: GitHub + Case study + Community signal",
+      "summary": "这个 GitHub 项目（约 5970 星）实现了让 AI 智能体模拟真实用户操作移动应用：20 个 Claude Code 智能体分别在 20 台手机上并行运行，通过 GitHub Actions 调度，自动产出流程中断、翻译、布局和无障碍问题报告。它值得关注的地方在于把 LLM 智能体从“生成代码”推进到“替人做端到端回归验证”，直接面向企业 QA 成本高、手工探索测试覆盖不全的痛点。",
+      "failureAnalysis": "最大风险在于成本与稳定性：20 台真实设备或云真机环境，加上 20 个智能体反复调用模型，再把运行时间放到 GitHub Actions 上，单次运行费用和耗时都很难被普通团队接受，而且智能体行为是非确定性的，容易产生大量误报并让团队不再信任它。其次是工程约束：需要稳定的设备管理、应用状态重置和用例结果判定标准；否则报告里“看起来坏了”的结论无法支撑发布决策。最后是市场与合规：这个赛道已有 Appium、Maestro、BrowserStack 等成熟方案，企业还要考虑把生产环境附近的真实设备和账号交给第三方智能体带来的安全与数据风险，5970 星更多说明关注度高，并不等于有人愿意付钱。",
+      "aiSelectionScore": 5970,
+      "highlight": "20 个 Claude Code 智能体分别在 20 台 iOS 和 Android 手机上并行操作，然后报告流程中断、翻译、布局和无障碍方面的缺陷",
       "summarySource": "deepseek",
-      "sourceExcerpt": "GitHub repository with 42500 stars and recent public activity. Description: A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
+      "sourceExcerpt": "GitHub repository with 5970 stars and recent public activity. Description: AI testers that use your mobile app like real users. 20 Claude Code agents on 20 iOS and Android phones, in parallel, on GitHub Actions.",
       "translations": {
         "zh": {
-          "title": "sculta：1.2 MB 纯 Rust 3D 建模引擎，面向 AI 智能体，可作为无头 Blender 的独立替代方案",
-          "highlight": "一个 1.2 MB 的纯 Rust 3D 建模引擎，面向 AI 智能体；在 B-rep 建模方面，它是无头 Blender 的独立替代方案，并提供 CLI 与 MCP 服务器。",
-          "summary": "该项目在 GitHub 上获得 42500 星，近期仍有公开活动。它用纯 Rust 实现了一个体量只有 1.2 MB 的 3D 建模引擎，在 B-rep 建模方面定位为无头 Blender 的独立替代方案。它提供 CLI 和 MCP 服务器，让 AI 智能体可以直接调用建模能力。该方向值得关注，因为它试图解决“智能体如何稳定生成和修改真实工程几何”这一工程化缺口。",
-          "failureAnalysis": "B-rep 建模是几何内核中门槛最高的领域之一，成熟 CAD 内核往往要多年迭代，1.2 MB 的引擎能否覆盖实际零件所需的精度、布尔运算和容错能力，仍存疑。无头 Blender 免费、生态庞大且已有大量脚本与插件，客户切换动机主要依赖“更轻、更适合智能体调用”，因此需求是否真实存在还需验证。智能体生成几何的结果可靠性缺少验收标准，一旦出错，企业很难信任它。项目还要长期承担维护、文档和社区支持的工程成本，星数高并不等于付费转化。"
+          "title": "用 20 个 Claude Code 智能体在 20 台手机上并行测试移动应用",
+          "highlight": "20 个 Claude Code 智能体分别在 20 台 iOS 和 Android 手机上并行操作，然后报告流程中断、翻译、布局和无障碍方面的缺陷",
+          "summary": "这个 GitHub 项目（约 5970 星）实现了让 AI 智能体模拟真实用户操作移动应用：20 个 Claude Code 智能体分别在 20 台手机上并行运行，通过 GitHub Actions 调度，自动产出流程中断、翻译、布局和无障碍问题报告。它值得关注的地方在于把 LLM 智能体从“生成代码”推进到“替人做端到端回归验证”，直接面向企业 QA 成本高、手工探索测试覆盖不全的痛点。",
+          "failureAnalysis": "最大风险在于成本与稳定性：20 台真实设备或云真机环境，加上 20 个智能体反复调用模型，再把运行时间放到 GitHub Actions 上，单次运行费用和耗时都很难被普通团队接受，而且智能体行为是非确定性的，容易产生大量误报并让团队不再信任它。其次是工程约束：需要稳定的设备管理、应用状态重置和用例结果判定标准；否则报告里“看起来坏了”的结论无法支撑发布决策。最后是市场与合规：这个赛道已有 Appium、Maestro、BrowserStack 等成熟方案，企业还要考虑把生产环境附近的真实设备和账号交给第三方智能体带来的安全与数据风险，5970 星更多说明关注度高，并不等于有人愿意付钱。"
         },
         "en": {
-          "highlight": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, positioned as an independent alternative to headless Blender, offering B-rep modeling, a CLI, and an MCP server.",
-          "summary": "The repository has 42500 GitHub stars and recent public activity. It ships a 1.2 MB pure-Rust modeling engine that positions B-rep modeling as an independent alternative to headless Blender. With a CLI and an MCP server, it lets AI agents call modeling capabilities directly, addressing the practical gap of how agents can reliably generate and edit real engineering geometry.",
-          "failureAnalysis": "B-rep kernels take years to mature, so whether a 1.2 MB engine can handle real part precision and boolean robustness is unproven. Headless Blender is free and has a huge ecosystem, so switching demand hinges on being lighter and more agent-friendly, which is still unvalidated.",
-          "title": "sculta: A 1.2 MB Pure-Rust 3D Modeling Engine for AI Agents as a Standalone Headless-Blender Alternative"
+          "highlight": "20 Claude Code agents run in parallel on 20 iOS and Android phones, reporting broken flows, translation, layout and accessibility bugs.",
+          "summary": "This GitHub repository (about 5,970 stars) lets AI agents use a mobile app like real users: 20 Claude Code agents drive 20 iOS and Android devices in parallel via GitHub Actions and report broken flows, translation, layout and accessibility defects. It is worth reading because it moves LLM agents from writing code to doing end-to-end exploratory QA, targeting a real pain point in manual regression testing cost and coverage.",
+          "failureAnalysis": "The core risks are cost and trust: real or cloud device farms plus repeated model calls make runs expensive and slow, and non-deterministic agents produce false positives that erode team confidence. It also competes with established tooling (Appium, Maestro, BrowserStack) and raises security questions about handing real devices and accounts to autonomous agents.",
+          "title": "20 Claude Code agents test mobile apps in parallel on 20 phones"
         }
       }
     }

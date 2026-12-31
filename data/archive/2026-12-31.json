@@ -1,0 +1,335 @@
+{
+  "issueDate": "2026-12-31",
+  "updateStatus": "complete",
+  "contentFingerprint": "cf9a3945a39f14a66370bcab930e8620dcd2026594ed8409d1fe02aae1bc4350",
+  "notes": [
+    "Real news view counts are usually not public; this version uses open RSS sources and avoids paywalled links.",
+    "Add comma-separated RSS URLs to NEWS_FEED_URLS in .env.local to include TLDR-style newsletters or other readable feeds.",
+    "AI items must pass freshness and evidence-chain gates; application items need at least two anchors with one primary anchor.",
+    "First-read summaries and AI application risk analysis use DeepSeek only, not GPT; traceable source extracts are used when DeepSeek is unavailable."
+  ],
+  "articles": [
+    {
+      "id": "news-a9b99b5a0027435c971520709a394c81",
+      "category": "domestic",
+      "title": "（近观中国）习近平新年贺词里的中国科技创新“长跑”",
+      "source": "中国新闻网国内",
+      "url": "https://www.chinanews.com.cn/gn/2027/01-01/10758277.shtml",
+      "publishedAt": "2026-12-31T16:01:33.0000000+00:00",
+      "scoreLabel": "Official RSS source",
+      "selectionReason": "Domestic priority: 3",
+      "highlight": "中新社北京12月31日电 题：习近平新年贺词里的中国科技创新“长跑”",
+      "summary": "这是中国新闻网国内频道发布的中新社稿件，以“长跑”为线索，解读习近平新年贺词中关于中国科技创新的表述。稿件来自官方 RSS 源，属于官方口径的时政科技报道，可用于观察政策叙事如何为长期科技投入定调。目前可核实的信息只包括标题和电头（报道开头的发布信息），具体论述、案例与数据仍需阅读全文确认。",
+      "failureAnalysis": "目前可核实的公共影响主要在官方叙事定调：将科技创新定位为需要长期持续投入的“长跑”。对读者的实际提醒是，应继续关注后续的具体政策安排与投入数据，不要只停留在标题层面的表述。",
+      "summarySource": "deepseek",
+      "sourceExcerpt": "中新社北京12月31日电 题：习近平新年贺词里的中国科技创新“长跑”",
+      "translations": {
+        "zh": {
+          "title": "习近平新年贺词中的中国科技创新“长跑”",
+          "highlight": "中新社北京12月31日电 题：习近平新年贺词里的中国科技创新“长跑”",
+          "summary": "这是中国新闻网国内频道发布的中新社稿件，以“长跑”为线索，解读习近平新年贺词中关于中国科技创新的表述。稿件来自官方 RSS 源，属于官方口径的时政科技报道，可用于观察政策叙事如何为长期科技投入定调。目前可核实的信息只包括标题和电头（报道开头的发布信息），具体论述、案例与数据仍需阅读全文确认。",
+          "failureAnalysis": "目前可核实的公共影响主要在官方叙事定调：将科技创新定位为需要长期持续投入的“长跑”。对读者的实际提醒是，应继续关注后续的具体政策安排与投入数据，不要只停留在标题层面的表述。"
+        },
+        "en": {
+          "highlight": "China News Service, Beijing, Dec 31 — Xi Jinping's New Year address frames China's sci-tech innovation as a 'long run.'",
+          "summary": "This is a China News Service piece carried on China News Network's domestic channel that reads Xi Jinping's New Year address through the lens of a 'long run' in science and technology innovation. Coming from an official RSS source, it is an official-voice current-affairs and technology report useful for seeing how policy narrative sets the tone for long-term investment in science and technology. Only the headline and the dateline are verifiable here; specific arguments, cases and figures would need the full text.",
+          "failureAnalysis": "The verifiable public impact so far is a framing signal: innovation is positioned as a long-distance effort requiring sustained investment. The practical reminder is to watch the concrete policy arrangements and funding figures that follow, rather than the headline wording alone.",
+          "title": "China's Sci-Tech Innovation 'Long Run' in Xi Jinping's New Year Address"
+        }
+      }
+    },
+    {
+      "id": "news-de1711751a3d4c1083886c9a4e8cf540",
+      "category": "domestic",
+      "title": "国产商用飞机C909和C919载客超5000万人次",
+      "source": "中国新闻网财经",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-31/10758273.shtml",
+      "publishedAt": "2026-12-31T15:21:27.0000000+00:00",
+      "scoreLabel": "Official RSS source",
+      "selectionReason": "Domestic priority: 2",
+      "highlight": "2026年，我国国产商用飞机迎来多个重要里程碑。大飞机C919累计承运旅客突破千万人次，首次执飞国际商业航线。",
+      "summary": "截至2026年，C909与C919累计载客已超过5000万人次，其中C919累计承运旅客突破千万人次并首次执飞国际商业航线，C909则迎来商业运营十周年，成为国内支线航空市场主力机型。这组数据表明国产商用飞机已从交付投产阶段进入规模化载客运营阶段，正在成为越来越多普通旅客的出行选择，值得关注其对国内航线供给格局的实际影响。",
+      "failureAnalysis": "关键观察点是这5000万人次来自可核验的商业客运量，而非规划或订单数字，说明国产民机的市场验证路径正在逐步走实。后续仍需跟踪其航线覆盖密度、运营可靠性与国际市场的进一步拓展。",
+      "summarySource": "deepseek",
+      "sourceExcerpt": "2026年，我国国产商用飞机迎来多个重要里程碑。大飞机C919累计承运旅客突破千万人次，首次执飞国际商业航线。支线客机C909迎来商业运营十周年，已成为我国支线航空运输市场的主力机型。国产商用飞机C909和C919累计载客已超5000万人次，正在走进越来越多普通人的出行清单。",
+      "translations": {
+        "zh": {
+          "title": "国产商用飞机C909和C919累计载客超5000万人次",
+          "highlight": "2026年，我国国产商用飞机迎来多个重要里程碑。大飞机C919累计承运旅客突破千万人次，首次执飞国际商业航线。",
+          "summary": "截至2026年，C909与C919累计载客已超过5000万人次，其中C919累计承运旅客突破千万人次并首次执飞国际商业航线，C909则迎来商业运营十周年，成为国内支线航空市场主力机型。这组数据表明国产商用飞机已从交付投产阶段进入规模化载客运营阶段，正在成为越来越多普通旅客的出行选择，值得关注其对国内航线供给格局的实际影响。",
+          "failureAnalysis": "关键观察点是这5000万人次来自可核验的商业客运量，而非规划或订单数字，说明国产民机的市场验证路径正在逐步走实。后续仍需跟踪其航线覆盖密度、运营可靠性与国际市场的进一步拓展。"
+        },
+        "en": {
+          "highlight": "In 2026, China's domestically produced commercial aircraft reached several important milestones, with the C919 exceeding 10 million passengers carried and making its first international commercial flight.",
+          "summary": "By 2026, the C909 and C919 had carried more than 50 million passengers in total; the C919 passed 10 million cumulative passengers and performed its first international commercial route, while the C909 marked ten years of commercial operation as the mainstay of China's regional aviation market. The figures indicate that China's homegrown commercial aircraft have moved from delivery into scaled passenger service, making them worth watching for their real effect on domestic route supply.",
+          "failureAnalysis": "The key signal is that the 50 million figure reflects verified commercial passenger traffic rather than plans or order books, showing the aircraft are steadily gaining market validation. Route density, operational reliability, and further international expansion remain the metrics to track.",
+          "title": "China's C909 and C919 Commercial Aircraft Carry Over 50 Million Passengers"
+        }
+      }
+    },
+    {
+      "id": "news-a4e2f7edf8e947dbb48eefb5aa3614f4",
+      "category": "domestic",
+      "title": "从秀场到工厂 山东机器人加速“打卡上班”",
+      "source": "中国新闻网财经",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-31/10758228.shtml",
+      "publishedAt": "2026-12-31T13:56:01.0000000+00:00",
+      "scoreLabel": "Official RSS source",
+      "selectionReason": "Domestic priority: 2",
+      "highlight": "2026年，山东机器人产业的关键词，从“炫技”转向“干活”，从“能演示”转向“能作业”。",
+      "summary": "文章报道山东机器人在泰山石阶、钢厂高炉、港口码头、高铁工地和电力巡检等真实场景承担作业任务，检验运动控制、环境感知与负载能力。2026年产业关键词由“炫技”转向“干活”、由“能演示”转向“能作业”，显示机器人正从展示走向实际岗位。对非技术读者而言，这是观察中国机器人产业化落地路径的一个具体窗口。",
+      "failureAnalysis": "关键看点是机器人已在真实岗位承担重复性、危险性、高强度作业，而非停留在演示；判断产业化进展应关注其能否持续稳定作业并形成可复制的岗位价值。",
+      "summarySource": "deepseek",
+      "sourceExcerpt": "中新网济南12月31日电 (记者 孙婷婷)在泰山不规则石阶上，足式机器人挑战陡峭台阶，模拟泰山挑山工负重转运物资，在真实山地环境中检验运动控制、环境感知和负载能力；在钢厂高炉、港口码头、高铁工地、电力巡检现场，一批机器人正承担真实岗位上的重复性、危险性、高强度作业……2026年，山东机器人产业的关键词，从“炫技”转向“干活”，从“能演示”转向“能作业”。",
+      "translations": {
+        "zh": {
+          "title": "从秀场到工厂：山东机器人加速“打卡上班”",
+          "highlight": "2026年，山东机器人产业的关键词，从“炫技”转向“干活”，从“能演示”转向“能作业”。",
+          "summary": "文章报道山东机器人在泰山石阶、钢厂高炉、港口码头、高铁工地和电力巡检等真实场景承担作业任务，检验运动控制、环境感知与负载能力。2026年产业关键词由“炫技”转向“干活”、由“能演示”转向“能作业”，显示机器人正从展示走向实际岗位。对非技术读者而言，这是观察中国机器人产业化落地路径的一个具体窗口。",
+          "failureAnalysis": "关键看点是机器人已在真实岗位承担重复性、危险性、高强度作业，而非停留在演示；判断产业化进展应关注其能否持续稳定作业并形成可复制的岗位价值。"
+        },
+        "en": {
+          "highlight": "In 2026, the keyword for Shandong's robotics industry shifted from 'showing off' to 'doing work,' and from 'can demonstrate' to 'can operate.'",
+          "summary": "The article reports that Shandong robots are taking on real tasks on Mount Tai's stone steps, at steel-mill blast furnaces, port terminals, high-speed rail construction sites and power-inspection sites, testing motion control, environmental perception and load capacity. It says the 2026 industry keywords have moved from 'showing off' to 'doing work' and from 'can demonstrate' to 'can operate,' marking a shift from display to actual jobs. For non-technical readers, it offers a concrete window into how robotics industrialization is being deployed in China.",
+          "failureAnalysis": "The key takeaway is that robots are already handling repetitive, dangerous and high-intensity work in real posts, not just demonstrations; progress should be judged by sustained, reliable operation and replicable job value.",
+          "title": "From Showcase to Factory Floor: Shandong Robots Accelerate Their 'Clock-In' at Work"
+        }
+      }
+    },
+    {
+      "id": "news-81078c13280142a094e38136a6d698de",
+      "category": "international",
+      "title": "Cuba releases dissident arrested shortly after US attack on Havana base",
+      "source": "The Guardian World",
+      "url": "https://www.theguardian.com/world/2026/dec/31/cuban-authorities-release-activist-manuel-cuesta-morua",
+      "publishedAt": "2026-12-31T18:24:38.0000000+00:00",
+      "scoreLabel": "Official RSS source",
+      "selectionReason": "International class: politics",
+      "highlight": "反对派组织古巴民主过渡委员会称，64岁的曼努埃尔·奎斯塔·莫鲁阿被罚款后获释，改为软禁在家。",
+      "summary": "古巴当局释放了知名政治活动人士曼努埃尔·奎斯塔·莫鲁阿；他本周早些时候被捕，引发外界对古巴加强镇压异议人士的担忧。反对派组织古巴民主过渡委员会表示，这名64岁的活动人士被罚款，随后在软禁状态下获释。这条消息值得关注，因为它显示当局可能以罚款和软禁代替正式关押，从而控制涉案人员并施压。",
+      "failureAnalysis": "关键判断：这里的“获释”并非自由，罚款加软禁仍是一种控制手段；阅读此类新闻时，需要区分司法结果与行政性约束。",
+      "summarySource": "deepseek",
+      "sourceExcerpt": "Detention of Manuel Cuesta Morúa, who is now under house arrest, had raised fears of crackdown on activists Authorities in Cuba have released a prominent political activist whose arrest earlier this week sparked fears of an intensified crackdown on dissidents. Manuel Cuesta Morúa, 64, was fined and released under house arrest, the Council for a Democratic Transition in Cuba (CDTC), an opposition group, said on Thursday.",
+      "translations": {
+        "zh": {
+          "title": "古巴释放一名异议人士，其在美国袭击哈瓦那基地后不久被捕",
+          "highlight": "反对派组织古巴民主过渡委员会称，64岁的曼努埃尔·奎斯塔·莫鲁阿被罚款后获释，改为软禁在家。",
+          "summary": "古巴当局释放了知名政治活动人士曼努埃尔·奎斯塔·莫鲁阿；他本周早些时候被捕，引发外界对古巴加强镇压异议人士的担忧。反对派组织古巴民主过渡委员会表示，这名64岁的活动人士被罚款，随后在软禁状态下获释。这条消息值得关注，因为它显示当局可能以罚款和软禁代替正式关押，从而控制涉案人员并施压。",
+          "failureAnalysis": "关键判断：这里的“获释”并非自由，罚款加软禁仍是一种控制手段；阅读此类新闻时，需要区分司法结果与行政性约束。"
+        },
+        "en": {
+          "highlight": "Manuel Cuesta Morúa, 64, was fined and released under house arrest, the opposition Council for a Democratic Transition in Cuba said on Thursday.",
+          "summary": "Cuban authorities released prominent political activist Manuel Cuesta Morúa, whose arrest earlier this week had raised fears of an intensified crackdown on dissent. The opposition Council for a Democratic Transition in Cuba said the 64-year-old was fined and released under house arrest. It is worth reading because the case shows how fines and house arrest can replace formal detention as a means of control and pressure.",
+          "failureAnalysis": "Key takeaway: \"released\" here does not mean free; a fine plus house arrest remains a form of control, so readers should distinguish a judicial outcome from an administrative restriction.",
+          "title": "Cuba releases dissident arrested shortly after US attack on Havana base"
+        }
+      }
+    },
+    {
+      "id": "news-7e504d5ae258479e8e2526a191dbe93a",
+      "category": "international",
+      "title": "Household energy bills forecast to fall in spring - but by just 1%",
+      "source": "BBC Business",
+      "url": "https://www.bbc.co.uk/news/articles/cr1eegddg6ewo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-31T09:21:59.0000000+00:00",
+      "scoreLabel": "Official RSS source",
+      "selectionReason": "International class: finance",
+      "highlight": "能源咨询机构Cornwall Insight预测，继1月大幅上涨后，家庭能源成本仍将居高不下。",
+      "summary": "BBC Business报道称，能源咨询机构Cornwall Insight预测，英国家庭能源账单将在春季下降，但降幅仅为1%。由于1月账单已大幅上涨，成本预计仍将保持在较高水平，因此这一小幅回落对家庭支出压力的缓解有限。",
+      "failureAnalysis": "关键点在于：即便账单预计下降，1月大幅上涨后的高基数仍意味着家庭能源成本居高不下，1%的降幅难以显著减轻支出压力。",
+      "summarySource": "deepseek",
+      "sourceExcerpt": "Costs will remain high following a sharp rise in January, energy consultancy Cornwall Insight predicts.",
+      "translations": {
+        "zh": {
+          "title": "英国家庭能源账单预计春季下降，但仅降1%",
+          "highlight": "能源咨询机构Cornwall Insight预测，继1月大幅上涨后，家庭能源成本仍将居高不下。",
+          "summary": "BBC Business报道称，能源咨询机构Cornwall Insight预测，英国家庭能源账单将在春季下降，但降幅仅为1%。由于1月账单已大幅上涨，成本预计仍将保持在较高水平，因此这一小幅回落对家庭支出压力的缓解有限。",
+          "failureAnalysis": "关键点在于：即便账单预计下降，1月大幅上涨后的高基数仍意味着家庭能源成本居高不下，1%的降幅难以显著减轻支出压力。"
+        },
+        "en": {
+          "highlight": "Costs will remain high following a sharp rise in January, energy consultancy Cornwall Insight predicts.",
+          "summary": "BBC Business reports that energy consultancy Cornwall Insight predicts household energy bills will fall in spring, but by only 1%. Because bills rose sharply in January, costs are expected to remain high, so the small decline is unlikely to ease household spending pressure much.",
+          "failureAnalysis": "Key takeaway: even with a forecast spring decline, the sharp January rise means household energy costs remain high, and a 1% fall is unlikely to significantly ease spending pressure.",
+          "title": "Household energy bills forecast to fall in spring - but by just 1%"
+        }
+      }
+    },
+    {
+      "id": "life-abc142091be64a899a102ad592767ed1",
+      "category": "international",
+      "title": "New Year’s Eve: Astronomer and Poet Rebecca Elson’s Spare, Stunning Meditation on the Mystery of Being",
+      "source": "The Marginalian",
+      "url": "https://www.themarginalian.org/2026/12/30/new-years-eve-rebecca-elson/",
+      "publishedAt": "2026-12-31T00:39:07.0000000+00:00",
+      "scoreLabel": "Life-skills RSS source",
+      "selectionReason": "Life-skills match score: 0",
+      "highlight": "涉水走入那因光亮而沸腾的黑色湖泊，感受存在之谜的惊异。",
+      "summary": "《The Marginalian》的新年夜文章聚焦天文学家兼诗人丽贝卡·埃尔森，呈现她对存在之谜的凝练而惊艳的沉思。文章以“涉入沸腾着光亮的黑色湖泊”的意象传达惊奇感，值得在新年之际重读，以重新体会存在的奥妙。",
+      "failureAnalysis": "关键启示：新年夜不只是庆祝时刻，也可以成为重新感受存在之谜与惊奇感的契机。",
+      "summarySource": "deepseek",
+      "sourceExcerpt": "The wonder of wading into the black lake boiling with light.",
+      "translations": {
+        "zh": {
+          "title": "新年夜：天文学家兼诗人丽贝卡·埃尔森对存在之谜的凝练而惊艳的沉思",
+          "highlight": "涉水走入那因光亮而沸腾的黑色湖泊，感受存在之谜的惊异。",
+          "summary": "《The Marginalian》的新年夜文章聚焦天文学家兼诗人丽贝卡·埃尔森，呈现她对存在之谜的凝练而惊艳的沉思。文章以“涉入沸腾着光亮的黑色湖泊”的意象传达惊奇感，值得在新年之际重读，以重新体会存在的奥妙。",
+          "failureAnalysis": "关键启示：新年夜不只是庆祝时刻，也可以成为重新感受存在之谜与惊奇感的契机。"
+        },
+        "en": {
+          "highlight": "The wonder of wading into the black lake boiling with light.",
+          "summary": "The Marginalian’s New Year’s Eve piece centers on astronomer and poet Rebecca Elson and her spare, stunning meditation on the mystery of being. It is worth reading as a reminder to recover a sense of wonder at existence at the turn of the year.",
+          "failureAnalysis": "Key takeaway: New Year’s Eve can be a moment to recover wonder at the mystery of being, not only to celebrate.",
+          "title": "New Year’s Eve: Astronomer and Poet Rebecca Elson’s Spare, Stunning Meditation on the Mystery of Being"
+        }
+      }
+    },
+    {
+      "id": "life-f34d7e74c3804e9e9906006e18a6de9c",
+      "category": "international",
+      "title": "Henry Miller on the Secret to Growth, in Art and in Life",
+      "source": "The Marginalian",
+      "url": "https://www.themarginalian.org/2026/12/26/henry-miller-watercolor/",
+      "publishedAt": "2026-12-26T17:29:49.0000000+00:00",
+      "scoreLabel": "Life-skills RSS source",
+      "selectionReason": "Life-skills match score: 0",
+      "highlight": "现实始终存在，而它先于愿景；若你持续凝视，愿景便会凝结为事实或行动，无论如何都无法逃避。",
+      "summary": "文章围绕亨利·米勒关于艺术与人生成长的思考展开。其核心观点是：现实一直存在，但愿景走在现实之前；持续而稳定地注视，会让愿景结晶为事实或行动。值得读在于它把“成长”落回到耐心的观看与实际的行动，而非空泛励志。",
+      "failureAnalysis": "关键不在于选择哪条路，而在于能否持续凝视愿景，并让它最终落成事实或行动。",
+      "summarySource": "deepseek",
+      "sourceExcerpt": "\"The reality is always there, and it is preceded by vision. And if one keeps looking steadily the vision crystallizes into fact or deed. There is no escaping it.",
+      "translations": {
+        "zh": {
+          "title": "亨利·米勒谈艺术与人生的成长秘诀",
+          "highlight": "现实始终存在，而它先于愿景；若你持续凝视，愿景便会凝结为事实或行动，无论如何都无法逃避。",
+          "summary": "文章围绕亨利·米勒关于艺术与人生成长的思考展开。其核心观点是：现实一直存在，但愿景走在现实之前；持续而稳定地注视，会让愿景结晶为事实或行动。值得读在于它把“成长”落回到耐心的观看与实际的行动，而非空泛励志。",
+          "failureAnalysis": "关键不在于选择哪条路，而在于能否持续凝视愿景，并让它最终落成事实或行动。"
+        },
+        "en": {
+          "highlight": "The reality is always there, and it is preceded by vision. And if one keeps looking steadily the vision crystallizes into fact or deed.",
+          "summary": "The article reflects on Henry Miller's thinking about growth in art and life. Its core point is that reality is always present but is preceded by vision, and steady looking lets that vision crystallize into fact or deed. It is worth reading because it grounds growth in patient attention and action rather than vague inspiration.",
+          "failureAnalysis": "The key is not which route you take, but whether you can keep looking steadily until vision becomes fact or deed.",
+          "title": "Henry Miller on the Secret to Growth, in Art and in Life"
+        }
+      }
+    },
+    {
+      "id": "paper-2612.46144",
+      "category": "paper",
+      "title": "One-Step Latent-free EEG Generation with Mean-Field Flow",
+      "source": "arXiv",
+      "url": "https://arxiv.org/pdf/2612.46144v1.pdf",
+      "abstractUrl": "https://arxiv.org/abs/2612.46144",
+      "publishedAt": "2026-12-29T07:54:51.0000000Z",
+      "scoreLabel": "Quality 28/100 + topic fit 30/30",
+      "recommendationScore": 83,
+      "selectionReason": "Open full-text paper; topic brain_computer_interface; quality signal passed; application scenario is clear.",
+      "paperTopic": "brain_computer_interface",
+      "qualityScore": 28,
+      "readabilityStatus": "open",
+      "paperCard": {
+        "problem": "解决的问题：这篇论文试图把 brain_computer_interface 方向的研究推进到更可用的场景。",
+        "method": "解决方式：基于完整可读内容，概括它用什么模型、材料或系统流程解决问题。",
+        "difference": "不同之处：重点看它是否比旧方法更稳定、更便宜、更准确或更容易部署。",
+        "innovation": "创新点：把技术改进和真实应用目标连接起来，而不是只停留在理论指标。",
+        "implementation": "具体实现：先看输入数据，再看核心模型或装置，最后看实验验证结果。",
+        "applications": "应用途径：优先关注医疗辅助、工业系统、智能硬件、能源设备等可落地方向。",
+        "technicalTerms": [
+          "EEG：把大脑电信号当作输入数据。"
+        ],
+        "whySelected": "Open full-text paper; topic brain_computer_interface; quality signal passed; application scenario is clear."
+      },
+      "highlight": "脑电数据在规模与多样性上仍有限，受试者、会话和记录条件之间的波形差异难以在训练中充分体现。",
+      "summary": "该论文提出基于平均场流的一步、无潜变量脑电生成方法，旨在缓解脑电数据规模与多样性不足。作者指出，不同受试者、会话和记录条件下的波形差异在训练数据中代表性不足，而生成建模可作为应对途径。所给摘录未包含实验设置与量化结果，因而只能确认其问题动机。",
+      "failureAnalysis": "所给文本未报告生成质量、跨受试者泛化或临床验证结果，部署前需补充这些证据。若生成波形被用于扩充训练数据，受试者、会话与记录条件分布偏移可能带来偏差放大或误用风险，应进行外部验证与质量控制。",
+      "summarySource": "deepseek",
+      "sourceExcerpt": "Published as a conference paper at ICLR 2027 ONE-STEPLATENT-FREEEEG GENERATION WITH MEAN-FIELDFLOW Yifan Wang1 Yijia Ma2 Yiwei Xu3 Zhice Tang1,4 Wen Li2 Chenyu You1∗ 1 Stony Brook University 2 UTHealth Houston 3 UCLA 4 UC Berkeley ABSTRACT EEG datasets remain limited in size and diversity, leaving substantial waveform variation across subjects, sessions, and recording conditions underrepresented in training. Generative modeling offers a way to address this limitation, but the standard approaches for image or language generation may not transfer directly to EEG. Latent compression may discard amplitude structure, phase relationships, and transient events.",
+      "translations": {
+        "zh": {
+          "title": "基于平均场流的一步无潜变量脑电生成",
+          "highlight": "脑电数据在规模与多样性上仍有限，受试者、会话和记录条件之间的波形差异难以在训练中充分体现。",
+          "summary": "该论文提出基于平均场流的一步、无潜变量脑电生成方法，旨在缓解脑电数据规模与多样性不足。作者指出，不同受试者、会话和记录条件下的波形差异在训练数据中代表性不足，而生成建模可作为应对途径。所给摘录未包含实验设置与量化结果，因而只能确认其问题动机。",
+          "failureAnalysis": "所给文本未报告生成质量、跨受试者泛化或临床验证结果，部署前需补充这些证据。若生成波形被用于扩充训练数据，受试者、会话与记录条件分布偏移可能带来偏差放大或误用风险，应进行外部验证与质量控制。",
+          "paperCard": {
+            "problem": "解决的问题：这篇论文试图把 brain_computer_interface 方向的研究推进到更可用的场景。",
+            "method": "解决方式：基于完整可读内容，概括它用什么模型、材料或系统流程解决问题。",
+            "difference": "不同之处：重点看它是否比旧方法更稳定、更便宜、更准确或更容易部署。",
+            "innovation": "创新点：把技术改进和真实应用目标连接起来，而不是只停留在理论指标。",
+            "implementation": "具体实现：先看输入数据，再看核心模型或装置，最后看实验验证结果。",
+            "applications": "应用途径：优先关注医疗辅助、工业系统、智能硬件、能源设备等可落地方向。",
+            "technicalTerms": [
+              "EEG：把大脑电信号当作输入数据。"
+            ],
+            "whySelected": "Open full-text paper; topic brain_computer_interface; quality signal passed; application scenario is clear."
+          }
+        },
+        "en": {
+          "title": "One-Step Latent-Free EEG Generation with Mean-Field Flow",
+          "highlight": "EEG datasets remain limited in size and diversity, so waveform variation across subjects, sessions, and recording conditions is underrepresented in training.",
+          "summary": "The paper presents a one-step, latent-free EEG generation method based on mean-field flow to address limited EEG data size and diversity. It notes that waveform variation across subjects, sessions, and recording conditions is underrepresented in training, making generative modeling a potential remedy. The supplied excerpt does not include experimental setup or quantitative results, so only the problem motivation is verifiable.",
+          "failureAnalysis": "The supplied text reports no generation quality, cross-subject generalization, or clinical validation results, so deployment evidence is missing. If generated waveforms are used to augment training data, distribution shifts across subjects, sessions, and recording conditions could amplify bias or enable misuse, requiring external validation and quality control.",
+          "paperCard": {
+            "problem": "Problem: use the paper card to identify the practical problem before judging the technique.",
+            "method": "Method: read the model, material, device, or system workflow as the proposed solution.",
+            "difference": "Difference: compare whether it is more stable, cheaper, more accurate, or easier to deploy than older methods.",
+            "innovation": "Innovation: focus on the link between the technical change and a real application goal.",
+            "implementation": "Implementation: check the input data, core model or device, and validation results.",
+            "applications": "Applications: look for realistic use in healthcare, industrial systems, smart hardware, or energy devices.",
+            "technicalTerms": [
+              "EEG：把大脑电信号当作输入数据。"
+            ],
+            "whySelected": "Open full-text paper; topic brain_computer_interface; quality signal passed; application scenario is clear."
+          }
+        }
+      }
+    },
+    {
+      "id": "ai-github-1460452633",
+      "category": "ai",
+      "title": "pierridotite/mobile-agent-testers",
+      "source": "GitHub Search",
+      "url": "https://github.com/pierridotite/mobile-agent-testers",
+      "abstractUrl": null,
+      "publishedAt": "2026-11-16T19:11:44.0000000Z",
+      "scoreLabel": "GitHub 5970 stars",
+      "aiArticleType": "application_innovation",
+      "evidenceAnchors": [
+        {
+          "label": "GitHub",
+          "kind": "primary"
+        },
+        {
+          "label": "Case study",
+          "kind": "primary"
+        },
+        {
+          "label": "Community signal",
+          "kind": "secondary"
+        }
+      ],
+      "evidenceLabel": "GitHub + Case study + Community signal",
+      "hasPrimaryAnchor": true,
+      "requiresRiskAnalysis": true,
+      "selectionReason": "AI source passed freshness and evidence-chain gate: GitHub + Case study + Community signal",
+      "summary": "这个 GitHub 项目（约 5970 星）实现了让 AI 智能体模拟真实用户操作移动应用：20 个 Claude Code 智能体分别在 20 台手机上并行运行，通过 GitHub Actions 调度，自动产出流程中断、翻译、布局和无障碍问题报告。它值得关注的地方在于把 LLM 智能体从“生成代码”推进到“替人做端到端回归验证”，直接面向企业 QA 成本高、手工探索测试覆盖不全的痛点。",
+      "failureAnalysis": "最大风险在于成本与稳定性：20 台真实设备或云真机环境，加上 20 个智能体反复调用模型，再把运行时间放到 GitHub Actions 上，单次运行费用和耗时都很难被普通团队接受，而且智能体行为是非确定性的，容易产生大量误报并让团队不再信任它。其次是工程约束：需要稳定的设备管理、应用状态重置和用例结果判定标准；否则报告里“看起来坏了”的结论无法支撑发布决策。最后是市场与合规：这个赛道已有 Appium、Maestro、BrowserStack 等成熟方案，企业还要考虑把生产环境附近的真实设备和账号交给第三方智能体带来的安全与数据风险，5970 星更多说明关注度高，并不等于有人愿意付钱。",
+      "aiSelectionScore": 5970,
+      "highlight": "20 个 Claude Code 智能体分别在 20 台 iOS 和 Android 手机上并行操作，然后报告流程中断、翻译、布局和无障碍方面的缺陷",
+      "summarySource": "deepseek",
+      "sourceExcerpt": "GitHub repository with 5970 stars and recent public activity. Description: AI testers that use your mobile app like real users. 20 Claude Code agents on 20 iOS and Android phones, in parallel, on GitHub Actions.",
+      "translations": {
+        "zh": {
+          "title": "用 20 个 Claude Code 智能体在 20 台手机上并行测试移动应用",
+          "highlight": "20 个 Claude Code 智能体分别在 20 台 iOS 和 Android 手机上并行操作，然后报告流程中断、翻译、布局和无障碍方面的缺陷",
+          "summary": "这个 GitHub 项目（约 5970 星）实现了让 AI 智能体模拟真实用户操作移动应用：20 个 Claude Code 智能体分别在 20 台手机上并行运行，通过 GitHub Actions 调度，自动产出流程中断、翻译、布局和无障碍问题报告。它值得关注的地方在于把 LLM 智能体从“生成代码”推进到“替人做端到端回归验证”，直接面向企业 QA 成本高、手工探索测试覆盖不全的痛点。",
+          "failureAnalysis": "最大风险在于成本与稳定性：20 台真实设备或云真机环境，加上 20 个智能体反复调用模型，再把运行时间放到 GitHub Actions 上，单次运行费用和耗时都很难被普通团队接受，而且智能体行为是非确定性的，容易产生大量误报并让团队不再信任它。其次是工程约束：需要稳定的设备管理、应用状态重置和用例结果判定标准；否则报告里“看起来坏了”的结论无法支撑发布决策。最后是市场与合规：这个赛道已有 Appium、Maestro、BrowserStack 等成熟方案，企业还要考虑把生产环境附近的真实设备和账号交给第三方智能体带来的安全与数据风险，5970 星更多说明关注度高，并不等于有人愿意付钱。"
+        },
+        "en": {
+          "highlight": "20 Claude Code agents run in parallel on 20 iOS and Android phones, reporting broken flows, translation, layout and accessibility bugs.",
+          "summary": "This GitHub repository (about 5,970 stars) lets AI agents use a mobile app like real users: 20 Claude Code agents drive 20 iOS and Android devices in parallel via GitHub Actions and report broken flows, translation, layout and accessibility defects. It is worth reading because it moves LLM agents from writing code to doing end-to-end exploratory QA, targeting a real pain point in manual regression testing cost and coverage.",
+          "failureAnalysis": "The core risks are cost and trust: real or cloud device farms plus repeated model calls make runs expensive and slow, and non-deterministic agents produce false positives that erode team confidence. It also competes with established tooling (Appium, Maestro, BrowserStack) and raises security questions about handing real devices and accounts to autonomous agents.",
+          "title": "20 Claude Code agents test mobile apps in parallel on 20 phones"
+        }
+      }
+    }
+  ]
+}
