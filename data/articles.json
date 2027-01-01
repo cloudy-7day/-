@@ -1,7 +1,7 @@
 {
-  "issueDate": "2026-12-31",
+  "issueDate": "2027-01-01",
   "updateStatus": "complete",
-  "contentFingerprint": "cf9a3945a39f14a66370bcab930e8620dcd2026594ed8409d1fe02aae1bc4350",
+  "contentFingerprint": "408d0cad81139bbbbb6533614e453972d08fb67500d4cea1e3f1b9f6f07c39d6",
   "notes": [
     "Real news view counts are usually not public; this version uses open RSS sources and avoids paywalled links.",
     "Add comma-separated RSS URLs to NEWS_FEED_URLS in .env.local to include TLDR-style newsletters or other readable feeds.",
@@ -10,216 +10,216 @@
   ],
   "articles": [
     {
-      "id": "news-a9b99b5a0027435c971520709a394c81",
+      "id": "news-eea7bc4e87cf45a28ed95a8a263be701",
       "category": "domestic",
-      "title": "（近观中国）习近平新年贺词里的中国科技创新“长跑”",
-      "source": "中国新闻网国内",
-      "url": "https://www.chinanews.com.cn/gn/2027/01-01/10758277.shtml",
-      "publishedAt": "2026-12-31T16:01:33.0000000+00:00",
-      "scoreLabel": "Official RSS source",
-      "selectionReason": "Domestic priority: 3",
-      "highlight": "中新社北京12月31日电 题：习近平新年贺词里的中国科技创新“长跑”",
-      "summary": "这是中国新闻网国内频道发布的中新社稿件，以“长跑”为线索，解读习近平新年贺词中关于中国科技创新的表述。稿件来自官方 RSS 源，属于官方口径的时政科技报道，可用于观察政策叙事如何为长期科技投入定调。目前可核实的信息只包括标题和电头（报道开头的发布信息），具体论述、案例与数据仍需阅读全文确认。",
-      "failureAnalysis": "目前可核实的公共影响主要在官方叙事定调：将科技创新定位为需要长期持续投入的“长跑”。对读者的实际提醒是，应继续关注后续的具体政策安排与投入数据，不要只停留在标题层面的表述。",
-      "summarySource": "deepseek",
-      "sourceExcerpt": "中新社北京12月31日电 题：习近平新年贺词里的中国科技创新“长跑”",
-      "translations": {
-        "zh": {
-          "title": "习近平新年贺词中的中国科技创新“长跑”",
-          "highlight": "中新社北京12月31日电 题：习近平新年贺词里的中国科技创新“长跑”",
-          "summary": "这是中国新闻网国内频道发布的中新社稿件，以“长跑”为线索，解读习近平新年贺词中关于中国科技创新的表述。稿件来自官方 RSS 源，属于官方口径的时政科技报道，可用于观察政策叙事如何为长期科技投入定调。目前可核实的信息只包括标题和电头（报道开头的发布信息），具体论述、案例与数据仍需阅读全文确认。",
-          "failureAnalysis": "目前可核实的公共影响主要在官方叙事定调：将科技创新定位为需要长期持续投入的“长跑”。对读者的实际提醒是，应继续关注后续的具体政策安排与投入数据，不要只停留在标题层面的表述。"
-        },
-        "en": {
-          "highlight": "China News Service, Beijing, Dec 31 — Xi Jinping's New Year address frames China's sci-tech innovation as a 'long run.'",
-          "summary": "This is a China News Service piece carried on China News Network's domestic channel that reads Xi Jinping's New Year address through the lens of a 'long run' in science and technology innovation. Coming from an official RSS source, it is an official-voice current-affairs and technology report useful for seeing how policy narrative sets the tone for long-term investment in science and technology. Only the headline and the dateline are verifiable here; specific arguments, cases and figures would need the full text.",
-          "failureAnalysis": "The verifiable public impact so far is a framing signal: innovation is positioned as a long-distance effort requiring sustained investment. The practical reminder is to watch the concrete policy arrangements and funding figures that follow, rather than the headline wording alone.",
-          "title": "China's Sci-Tech Innovation 'Long Run' in Xi Jinping's New Year Address"
-        }
-      }
-    },
-    {
-      "id": "news-de1711751a3d4c1083886c9a4e8cf540",
-      "category": "domestic",
-      "title": "国产商用飞机C909和C919载客超5000万人次",
+      "title": "福建平潭税收新政实施 首票入区退税货物、保税进口货物通关",
       "source": "中国新闻网财经",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-31/10758273.shtml",
-      "publishedAt": "2026-12-31T15:21:27.0000000+00:00",
+      "url": "https://www.chinanews.com.cn/cj/2027/01-01/10758772.shtml",
+      "publishedAt": "2027-01-01T13:31:38.0000000+00:00",
       "scoreLabel": "Official RSS source",
-      "selectionReason": "Domestic priority: 2",
-      "highlight": "2026年，我国国产商用飞机迎来多个重要里程碑。大飞机C919累计承运旅客突破千万人次，首次执飞国际商业航线。",
-      "summary": "截至2026年，C909与C919累计载客已超过5000万人次，其中C919累计承运旅客突破千万人次并首次执飞国际商业航线，C909则迎来商业运营十周年，成为国内支线航空市场主力机型。这组数据表明国产商用飞机已从交付投产阶段进入规模化载客运营阶段，正在成为越来越多普通旅客的出行选择，值得关注其对国内航线供给格局的实际影响。",
-      "failureAnalysis": "关键观察点是这5000万人次来自可核验的商业客运量，而非规划或订单数字，说明国产民机的市场验证路径正在逐步走实。后续仍需跟踪其航线覆盖密度、运营可靠性与国际市场的进一步拓展。",
+      "selectionReason": "Domestic priority: 5",
+      "highlight": "2027年1月1日起，平潭主岛实施货物“一线”放开、“二线”管住的税收政策。",
+      "summary": "中新社报道，福建平潭税收新政于2027年1月1日起实施，平潭主岛对货物实行“一线”放开、“二线”管住的税收政策，首票入区退税货物和保税进口货物已通关。这值得关注，因为它提供了政策落地后通关操作的公开可核验信号；具体影响仍需看后续公开信息。",
+      "failureAnalysis": "关键点是政策已进入通关实操，首票业务是观察执行情况的公开信号。具体成效仍需以后续公开数据判断。",
       "summarySource": "deepseek",
-      "sourceExcerpt": "2026年，我国国产商用飞机迎来多个重要里程碑。大飞机C919累计承运旅客突破千万人次，首次执飞国际商业航线。支线客机C909迎来商业运营十周年，已成为我国支线航空运输市场的主力机型。国产商用飞机C909和C919累计载客已超5000万人次，正在走进越来越多普通人的出行清单。",
+      "sourceExcerpt": "中新社平潭1月1日电 (记者 闫旭)2027年1月1日起，平潭主岛实施货物“一线”放开、“二线”管住的税收政策。",
       "translations": {
         "zh": {
-          "title": "国产商用飞机C909和C919累计载客超5000万人次",
-          "highlight": "2026年，我国国产商用飞机迎来多个重要里程碑。大飞机C919累计承运旅客突破千万人次，首次执飞国际商业航线。",
-          "summary": "截至2026年，C909与C919累计载客已超过5000万人次，其中C919累计承运旅客突破千万人次并首次执飞国际商业航线，C909则迎来商业运营十周年，成为国内支线航空市场主力机型。这组数据表明国产商用飞机已从交付投产阶段进入规模化载客运营阶段，正在成为越来越多普通旅客的出行选择，值得关注其对国内航线供给格局的实际影响。",
-          "failureAnalysis": "关键观察点是这5000万人次来自可核验的商业客运量，而非规划或订单数字，说明国产民机的市场验证路径正在逐步走实。后续仍需跟踪其航线覆盖密度、运营可靠性与国际市场的进一步拓展。"
+          "title": "福建平潭税收新政实施：首票入区退税货物、保税进口货物通关",
+          "highlight": "2027年1月1日起，平潭主岛实施货物“一线”放开、“二线”管住的税收政策。",
+          "summary": "中新社报道，福建平潭税收新政于2027年1月1日起实施，平潭主岛对货物实行“一线”放开、“二线”管住的税收政策，首票入区退税货物和保税进口货物已通关。这值得关注，因为它提供了政策落地后通关操作的公开可核验信号；具体影响仍需看后续公开信息。",
+          "failureAnalysis": "关键点是政策已进入通关实操，首票业务是观察执行情况的公开信号。具体成效仍需以后续公开数据判断。"
         },
         "en": {
-          "highlight": "In 2026, China's domestically produced commercial aircraft reached several important milestones, with the C919 exceeding 10 million passengers carried and making its first international commercial flight.",
-          "summary": "By 2026, the C909 and C919 had carried more than 50 million passengers in total; the C919 passed 10 million cumulative passengers and performed its first international commercial route, while the C909 marked ten years of commercial operation as the mainstay of China's regional aviation market. The figures indicate that China's homegrown commercial aircraft have moved from delivery into scaled passenger service, making them worth watching for their real effect on domestic route supply.",
-          "failureAnalysis": "The key signal is that the 50 million figure reflects verified commercial passenger traffic rather than plans or order books, showing the aircraft are steadily gaining market validation. Route density, operational reliability, and further international expansion remain the metrics to track.",
-          "title": "China's C909 and C919 Commercial Aircraft Carry Over 50 Million Passengers"
+          "highlight": "Starting January 1, 2027, Pingtan's main island implements a tax policy of opening the first line and controlling the second line for goods.",
+          "summary": "China News Service reports that Fujian Pingtan's new tax policy took effect on January 1, 2027, applying first-line opening and second-line control tax treatment to goods on the main island, with the first tax-refunded goods entering the zone and bonded imports clearing customs. This is worth reading because it provides a verifiable public signal of customs operations after the policy took effect; the concrete impact still needs to be judged from later public information.",
+          "failureAnalysis": "The key takeaway is that the policy has moved into customs practice, with the first shipments serving as a public signal of implementation. The concrete effect still needs to be judged from later disclosed data.",
+          "title": "Fujian Pingtan Tax Policy Takes Effect: First Tax-Refunded Goods and Bonded Imports Clear Customs"
         }
       }
     },
     {
-      "id": "news-a4e2f7edf8e947dbb48eefb5aa3614f4",
+      "id": "news-87ef02333202437689f87258c8d407ff",
       "category": "domestic",
-      "title": "从秀场到工厂 山东机器人加速“打卡上班”",
+      "title": "平台：大批外国游客将中国选为新年旅行首站",
       "source": "中国新闻网财经",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-31/10758228.shtml",
-      "publishedAt": "2026-12-31T13:56:01.0000000+00:00",
+      "url": "https://www.chinanews.com.cn/cj/2027/01-01/10758683.shtml",
+      "publishedAt": "2027-01-01T11:42:50.0000000+00:00",
       "scoreLabel": "Official RSS source",
-      "selectionReason": "Domestic priority: 2",
-      "highlight": "2026年，山东机器人产业的关键词，从“炫技”转向“干活”，从“能演示”转向“能作业”。",
-      "summary": "文章报道山东机器人在泰山石阶、钢厂高炉、港口码头、高铁工地和电力巡检等真实场景承担作业任务，检验运动控制、环境感知与负载能力。2026年产业关键词由“炫技”转向“干活”、由“能演示”转向“能作业”，显示机器人正从展示走向实际岗位。对非技术读者而言，这是观察中国机器人产业化落地路径的一个具体窗口。",
-      "failureAnalysis": "关键看点是机器人已在真实岗位承担重复性、危险性、高强度作业，而非停留在演示；判断产业化进展应关注其能否持续稳定作业并形成可复制的岗位价值。",
+      "selectionReason": "Domestic priority: 5",
+      "highlight": "随着入境政策更加便利，大批外国游客将中国选为新年旅行第一站，多座举办热门演唱会的城市也迎来酒店预订热潮。",
+      "summary": "中国在线旅游平台去哪儿1月1日公布的数据显示，元旦当天中国各大景区迎来客流高峰。随着入境政策更加便利，大批外国游客把中国作为新年旅行的首站，举办热门演唱会的城市酒店预订也随之升温。这组数据可用于观察入境便利化政策对旅游消费的实际拉动效果。",
+      "failureAnalysis": "可直接核验的要点是景区客流高峰、演唱会城市酒店预订热潮与外国游客首站选择三项并行出现；具体客流与预订增幅未在这段内容中给出，需查原文数据。",
       "summarySource": "deepseek",
-      "sourceExcerpt": "中新网济南12月31日电 (记者 孙婷婷)在泰山不规则石阶上，足式机器人挑战陡峭台阶，模拟泰山挑山工负重转运物资，在真实山地环境中检验运动控制、环境感知和负载能力；在钢厂高炉、港口码头、高铁工地、电力巡检现场，一批机器人正承担真实岗位上的重复性、危险性、高强度作业……2026年，山东机器人产业的关键词，从“炫技”转向“干活”，从“能演示”转向“能作业”。",
+      "sourceExcerpt": "中新社北京1月1日电 (记者 刘亮)中国在线旅游平台去哪儿1月1日公布的数据显示，当天，中国各大景区迎来客流高峰；多座举办热门演唱会的城市迎来酒店预订热潮；随着入境政策更加便利，大批外国游客将中国选为新年旅行第一站。",
       "translations": {
         "zh": {
-          "title": "从秀场到工厂：山东机器人加速“打卡上班”",
-          "highlight": "2026年，山东机器人产业的关键词，从“炫技”转向“干活”，从“能演示”转向“能作业”。",
-          "summary": "文章报道山东机器人在泰山石阶、钢厂高炉、港口码头、高铁工地和电力巡检等真实场景承担作业任务，检验运动控制、环境感知与负载能力。2026年产业关键词由“炫技”转向“干活”、由“能演示”转向“能作业”，显示机器人正从展示走向实际岗位。对非技术读者而言，这是观察中国机器人产业化落地路径的一个具体窗口。",
-          "failureAnalysis": "关键看点是机器人已在真实岗位承担重复性、危险性、高强度作业，而非停留在演示；判断产业化进展应关注其能否持续稳定作业并形成可复制的岗位价值。"
+          "title": "平台：大批外国游客将中国选为新年旅行首站",
+          "highlight": "随着入境政策更加便利，大批外国游客将中国选为新年旅行第一站，多座举办热门演唱会的城市也迎来酒店预订热潮。",
+          "summary": "中国在线旅游平台去哪儿1月1日公布的数据显示，元旦当天中国各大景区迎来客流高峰。随着入境政策更加便利，大批外国游客把中国作为新年旅行的首站，举办热门演唱会的城市酒店预订也随之升温。这组数据可用于观察入境便利化政策对旅游消费的实际拉动效果。",
+          "failureAnalysis": "可直接核验的要点是景区客流高峰、演唱会城市酒店预订热潮与外国游客首站选择三项并行出现；具体客流与预订增幅未在这段内容中给出，需查原文数据。"
         },
         "en": {
-          "highlight": "In 2026, the keyword for Shandong's robotics industry shifted from 'showing off' to 'doing work,' and from 'can demonstrate' to 'can operate.'",
-          "summary": "The article reports that Shandong robots are taking on real tasks on Mount Tai's stone steps, at steel-mill blast furnaces, port terminals, high-speed rail construction sites and power-inspection sites, testing motion control, environmental perception and load capacity. It says the 2026 industry keywords have moved from 'showing off' to 'doing work' and from 'can demonstrate' to 'can operate,' marking a shift from display to actual jobs. For non-technical readers, it offers a concrete window into how robotics industrialization is being deployed in China.",
-          "failureAnalysis": "The key takeaway is that robots are already handling repetitive, dangerous and high-intensity work in real posts, not just demonstrations; progress should be judged by sustained, reliable operation and replicable job value.",
-          "title": "From Showcase to Factory Floor: Shandong Robots Accelerate Their 'Clock-In' at Work"
+          "highlight": "As entry policies become more convenient, large numbers of foreign tourists are choosing China as their first New Year travel destination, while cities hosting popular concerts see hotel booking surges.",
+          "summary": "Data released on January 1 by Chinese online travel platform Qunar shows that major scenic areas across China saw peak visitor flows on New Year's Day. With more convenient entry policies, many foreign tourists chose China as their first New Year travel stop, and hotel bookings heated up in cities hosting popular concerts. The figures are useful for gauging how entry facilitation is translating into tourism consumption.",
+          "failureAnalysis": "The verifiable points are the simultaneous scenic-area visitor peak, hotel booking surge in concert cities, and foreign tourists choosing China as a first stop; specific growth rates are not given in this excerpt and would need the original article.",
+          "title": "Platform: Large numbers of foreign tourists choose China as their first New Year travel stop"
         }
       }
     },
     {
-      "id": "news-81078c13280142a094e38136a6d698de",
+      "id": "news-c29826b44db1413f8f7e5b8afc609307",
+      "category": "domestic",
+      "title": "会宁5.8级地震灾区群众热热乎乎迎新年",
+      "source": "中国新闻网社会",
+      "url": "https://www.chinanews.com.cn/sh/2027/01-01/10758725.shtml",
+      "publishedAt": "2027-01-01T12:34:01.0000000+00:00",
+      "scoreLabel": "Official RSS source",
+      "selectionReason": "Domestic priority: 4",
+      "highlight": "2026年最后一天，会宁5.8级地震灾区群众热热乎乎迎新年。",
+      "summary": "这是中国新闻网社会频道发布的一条国内新闻报道，来自官方RSS信源。报道的时间点是2026年最后一天，主题是会宁5.8级地震灾区群众热热乎乎迎新年。它值得读的原因在于：这是官方渠道对灾后群众过冬与迎新年的直接记录，可作为观察灾后民生恢复的公开线索。",
+      "failureAnalysis": "这条新闻用于了解公开信息，并非AI应用项目，因此无需做失败分析。关键提醒是：目前只看到标题与时间点，具体安置数据和灾后恢复进度仍需打开原文或对照官方通报核实。",
+      "summarySource": "deepseek",
+      "sourceExcerpt": "2026年最后一天",
+      "translations": {
+        "zh": {
+          "title": "会宁5.8级地震灾区群众热热乎乎迎新年",
+          "highlight": "2026年最后一天，会宁5.8级地震灾区群众热热乎乎迎新年。",
+          "summary": "这是中国新闻网社会频道发布的一条国内新闻报道，来自官方RSS信源。报道的时间点是2026年最后一天，主题是会宁5.8级地震灾区群众热热乎乎迎新年。它值得读的原因在于：这是官方渠道对灾后群众过冬与迎新年的直接记录，可作为观察灾后民生恢复的公开线索。",
+          "failureAnalysis": "这条新闻用于了解公开信息，并非AI应用项目，因此无需做失败分析。关键提醒是：目前只看到标题与时间点，具体安置数据和灾后恢复进度仍需打开原文或对照官方通报核实。"
+        },
+        "en": {
+          "highlight": "On the last day of 2026, residents in the area hit by the magnitude 5.8 earthquake in Huining welcomed the New Year warmly.",
+          "summary": "This is a domestic news report from China News Service's society channel, distributed through an official RSS source. It is dated the last day of 2026 and focuses on people in the earthquake-affected area of Huining welcoming the New Year. It is worth reading as an official-channel record of winter relief and New Year conditions in a disaster-hit community.",
+          "failureAnalysis": "This is a news item for public awareness rather than an AI project, so no failure analysis applies. The practical constraint is that only the headline and date are available here, so specific resettlement figures and recovery progress should be verified in the original article or official briefings.",
+          "title": "Residents of the Huining 5.8-magnitude earthquake zone welcome the New Year in warm conditions"
+        }
+      }
+    },
+    {
+      "id": "news-3bc6ebdf87ac42c3893c7212a1c7e99c",
       "category": "international",
-      "title": "Cuba releases dissident arrested shortly after US attack on Havana base",
+      "title": "DR Congo agrees one-month ‘humanitarian’ ceasefire with rebel groups",
       "source": "The Guardian World",
-      "url": "https://www.theguardian.com/world/2026/dec/31/cuban-authorities-release-activist-manuel-cuesta-morua",
-      "publishedAt": "2026-12-31T18:24:38.0000000+00:00",
+      "url": "https://www.theguardian.com/world/2027/jan/01/dr-congo-ceasefire-rebel-groups",
+      "publishedAt": "2027-01-01T15:49:49.0000000+00:00",
       "scoreLabel": "Official RSS source",
       "selectionReason": "International class: politics",
-      "highlight": "反对派组织古巴民主过渡委员会称，64岁的曼努埃尔·奎斯塔·莫鲁阿被罚款后获释，改为软禁在家。",
-      "summary": "古巴当局释放了知名政治活动人士曼努埃尔·奎斯塔·莫鲁阿；他本周早些时候被捕，引发外界对古巴加强镇压异议人士的担忧。反对派组织古巴民主过渡委员会表示，这名64岁的活动人士被罚款，随后在软禁状态下获释。这条消息值得关注，因为它显示当局可能以罚款和软禁代替正式关押，从而控制涉案人员并施压。",
-      "failureAnalysis": "关键判断：这里的“获释”并非自由，罚款加软禁仍是一种控制手段；阅读此类新闻时，需要区分司法结果与行政性约束。",
+      "highlight": "刚果（金）政府与叛军联盟“国家重建阵线”达成为期一个月的人道主义停火，覆盖北基伍省和南基伍省部分地区。",
+      "summary": "刚果（金）政府与叛军联盟“国家重建阵线”在东部达成一个月的“人道主义暂停”，覆盖北基伍省和南基伍省部分地区。文章指出，当地冲突使埃博拉疫情更难控制，因此停火不仅是政治进展，也直接关系到公共卫生应对。值得关注的是，这类短期停火能否真正转化为可持续的疫情控制窗口。",
+      "failureAnalysis": "关键看点：在冲突地区，公共卫生危机往往与安全局势绑定，短期停火只是人道救援和疫情防控的必要前提，而非问题的最终解决。",
       "summarySource": "deepseek",
-      "sourceExcerpt": "Detention of Manuel Cuesta Morúa, who is now under house arrest, had raised fears of crackdown on activists Authorities in Cuba have released a prominent political activist whose arrest earlier this week sparked fears of an intensified crackdown on dissidents. Manuel Cuesta Morúa, 64, was fined and released under house arrest, the Council for a Democratic Transition in Cuba (CDTC), an opposition group, said on Thursday.",
+      "sourceExcerpt": "Agreement covers areas of country’s east where conflict has made it harder to contain deadly outbreak of Ebola The Democratic Republic of the Congo government and rebel groups have agreed to a one-month ceasefire in the country’s east, where conflict has made it harder to contain an outbreak of Ebola. The ceasefire, described as a “humanitarian pause”, between the government and the Front for the Refoundation of the Nation (FRN), a rebel alliance, came into force late on Thursday and covers areas of North Kivu and South Kivu provinces.",
       "translations": {
         "zh": {
-          "title": "古巴释放一名异议人士，其在美国袭击哈瓦那基地后不久被捕",
-          "highlight": "反对派组织古巴民主过渡委员会称，64岁的曼努埃尔·奎斯塔·莫鲁阿被罚款后获释，改为软禁在家。",
-          "summary": "古巴当局释放了知名政治活动人士曼努埃尔·奎斯塔·莫鲁阿；他本周早些时候被捕，引发外界对古巴加强镇压异议人士的担忧。反对派组织古巴民主过渡委员会表示，这名64岁的活动人士被罚款，随后在软禁状态下获释。这条消息值得关注，因为它显示当局可能以罚款和软禁代替正式关押，从而控制涉案人员并施压。",
-          "failureAnalysis": "关键判断：这里的“获释”并非自由，罚款加软禁仍是一种控制手段；阅读此类新闻时，需要区分司法结果与行政性约束。"
+          "title": "刚果（金）政府与叛军达成一个月“人道主义”停火",
+          "highlight": "刚果（金）政府与叛军联盟“国家重建阵线”达成为期一个月的人道主义停火，覆盖北基伍省和南基伍省部分地区。",
+          "summary": "刚果（金）政府与叛军联盟“国家重建阵线”在东部达成一个月的“人道主义暂停”，覆盖北基伍省和南基伍省部分地区。文章指出，当地冲突使埃博拉疫情更难控制，因此停火不仅是政治进展，也直接关系到公共卫生应对。值得关注的是，这类短期停火能否真正转化为可持续的疫情控制窗口。",
+          "failureAnalysis": "关键看点：在冲突地区，公共卫生危机往往与安全局势绑定，短期停火只是人道救援和疫情防控的必要前提，而非问题的最终解决。"
         },
         "en": {
-          "highlight": "Manuel Cuesta Morúa, 64, was fined and released under house arrest, the opposition Council for a Democratic Transition in Cuba said on Thursday.",
-          "summary": "Cuban authorities released prominent political activist Manuel Cuesta Morúa, whose arrest earlier this week had raised fears of an intensified crackdown on dissent. The opposition Council for a Democratic Transition in Cuba said the 64-year-old was fined and released under house arrest. It is worth reading because the case shows how fines and house arrest can replace formal detention as a means of control and pressure.",
-          "failureAnalysis": "Key takeaway: \"released\" here does not mean free; a fine plus house arrest remains a form of control, so readers should distinguish a judicial outcome from an administrative restriction.",
-          "title": "Cuba releases dissident arrested shortly after US attack on Havana base"
+          "highlight": "The Democratic Republic of the Congo government and the rebel alliance Front for the Refoundation of the Nation agreed a one-month humanitarian ceasefire covering parts of North Kivu and South Kivu.",
+          "summary": "The Congolese government and the rebel alliance Front for the Refoundation of the Nation agreed a one-month 'humanitarian pause' in eastern DR Congo, covering parts of North Kivu and South Kivu provinces. The article notes that conflict there has made it harder to contain an Ebola outbreak, so the ceasefire matters for public health as well as politics. It is worth watching whether such a short pause can create a durable window for outbreak control.",
+          "failureAnalysis": "Key takeaway: in conflict zones, public health crises are tied to security conditions; a short ceasefire is a necessary precondition for aid and outbreak response, not a final solution.",
+          "title": "DR Congo government and rebels agree one-month 'humanitarian' ceasefire"
         }
       }
     },
     {
-      "id": "news-7e504d5ae258479e8e2526a191dbe93a",
+      "id": "news-2dbb528febe14f5eaead80d4b0f7c249",
       "category": "international",
-      "title": "Household energy bills forecast to fall in spring - but by just 1%",
+      "title": "Energy bills rise for millions as price cap jumps by 26%",
       "source": "BBC Business",
-      "url": "https://www.bbc.co.uk/news/articles/cr1eegddg6ewo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-31T09:21:59.0000000+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2027-01-01T10:43:50.0000000+00:00",
       "scoreLabel": "Official RSS source",
       "selectionReason": "International class: finance",
-      "highlight": "能源咨询机构Cornwall Insight预测，继1月大幅上涨后，家庭能源成本仍将居高不下。",
-      "summary": "BBC Business报道称，能源咨询机构Cornwall Insight预测，英国家庭能源账单将在春季下降，但降幅仅为1%。由于1月账单已大幅上涨，成本预计仍将保持在较高水平，因此这一小幅回落对家庭支出压力的缓解有限。",
-      "failureAnalysis": "关键点在于：即便账单预计下降，1月大幅上涨后的高基数仍意味着家庭能源成本居高不下，1%的降幅难以显著减轻支出压力。",
+      "highlight": "随着天气转冷，燃气和电力成本上升；不过，2000万户家庭将获得100英镑补贴。",
+      "summary": "BBC Business报道称，能源价格上限上调26%，导致数百万家庭的燃气和电力账单上涨。随着天气转冷，能源成本进一步上升，但约2000万户家庭将获得100英镑补贴。这有助于理解国际能源价格变动与家庭账单、定向补贴之间的关系。",
+      "failureAnalysis": "关键看点：价格上限上调会直接推高家庭能源账单，而定向补贴只能部分缓冲影响。",
       "summarySource": "deepseek",
-      "sourceExcerpt": "Costs will remain high following a sharp rise in January, energy consultancy Cornwall Insight predicts.",
+      "sourceExcerpt": "Gas and electricity costs rise as the weather turns colder but 20 million homes will get a £100 payment.",
       "translations": {
         "zh": {
-          "title": "英国家庭能源账单预计春季下降，但仅降1%",
-          "highlight": "能源咨询机构Cornwall Insight预测，继1月大幅上涨后，家庭能源成本仍将居高不下。",
-          "summary": "BBC Business报道称，能源咨询机构Cornwall Insight预测，英国家庭能源账单将在春季下降，但降幅仅为1%。由于1月账单已大幅上涨，成本预计仍将保持在较高水平，因此这一小幅回落对家庭支出压力的缓解有限。",
-          "failureAnalysis": "关键点在于：即便账单预计下降，1月大幅上涨后的高基数仍意味着家庭能源成本居高不下，1%的降幅难以显著减轻支出压力。"
+          "title": "能源价格上限上调26%，数百万家庭能源账单上涨",
+          "highlight": "随着天气转冷，燃气和电力成本上升；不过，2000万户家庭将获得100英镑补贴。",
+          "summary": "BBC Business报道称，能源价格上限上调26%，导致数百万家庭的燃气和电力账单上涨。随着天气转冷，能源成本进一步上升，但约2000万户家庭将获得100英镑补贴。这有助于理解国际能源价格变动与家庭账单、定向补贴之间的关系。",
+          "failureAnalysis": "关键看点：价格上限上调会直接推高家庭能源账单，而定向补贴只能部分缓冲影响。"
         },
         "en": {
-          "highlight": "Costs will remain high following a sharp rise in January, energy consultancy Cornwall Insight predicts.",
-          "summary": "BBC Business reports that energy consultancy Cornwall Insight predicts household energy bills will fall in spring, but by only 1%. Because bills rose sharply in January, costs are expected to remain high, so the small decline is unlikely to ease household spending pressure much.",
-          "failureAnalysis": "Key takeaway: even with a forecast spring decline, the sharp January rise means household energy costs remain high, and a 1% fall is unlikely to significantly ease spending pressure.",
-          "title": "Household energy bills forecast to fall in spring - but by just 1%"
+          "highlight": "Gas and electricity costs rise as the weather turns colder, but 20 million homes will get a £100 payment.",
+          "summary": "BBC Business reports that a 26% jump in the energy price cap will raise gas and electricity bills for millions of households. Costs rise as the weather turns colder, but around 20 million homes will receive a £100 payment. It is worth reading to understand how energy prices and targeted payments affect household bills.",
+          "failureAnalysis": "Key takeaway: a higher price cap directly pushes up household energy bills, while targeted payments can only partially offset the impact.",
+          "title": "Energy bills rise for millions as price cap jumps 26%"
         }
       }
     },
     {
-      "id": "life-abc142091be64a899a102ad592767ed1",
+      "id": "life-e1747df3ff8f4f8fbb025475f2057ccf",
       "category": "international",
-      "title": "New Year’s Eve: Astronomer and Poet Rebecca Elson’s Spare, Stunning Meditation on the Mystery of Being",
+      "title": "A Spell Against Stagnation: John O’Donohue on Beginnings",
       "source": "The Marginalian",
-      "url": "https://www.themarginalian.org/2026/12/30/new-years-eve-rebecca-elson/",
-      "publishedAt": "2026-12-31T00:39:07.0000000+00:00",
+      "url": "https://www.themarginalian.org/2026/12/31/john-odonohue-blessings-beginnings/",
+      "publishedAt": "2026-12-31T23:50:55.0000000+00:00",
       "scoreLabel": "Life-skills RSS source",
       "selectionReason": "Life-skills match score: 0",
-      "highlight": "涉水走入那因光亮而沸腾的黑色湖泊，感受存在之谜的惊异。",
-      "summary": "《The Marginalian》的新年夜文章聚焦天文学家兼诗人丽贝卡·埃尔森，呈现她对存在之谜的凝练而惊艳的沉思。文章以“涉入沸腾着光亮的黑色湖泊”的意象传达惊奇感，值得在新年之际重读，以重新体会存在的奥妙。",
-      "failureAnalysis": "关键启示：新年夜不只是庆祝时刻，也可以成为重新感受存在之谜与惊奇感的契机。",
+      "highlight": "我们此处的生命，直接仰赖于持续不断、一次又一次的开端之举。",
+      "summary": "这篇文章借约翰·奥多诺休关于“开端”的祝福，提醒人生命并非一次性的启动，而是由持续不断的开始维系。文章来自The Marginalian，适合在停滞或转折时阅读，重新理解“重新开始”的日常价值。",
+      "failureAnalysis": "关键启示：生命力来自持续不断的“开始”，而不是等待一次性的巨大转折；把重新开始变成日常动作，是对抗停滞的可行方法。",
       "summarySource": "deepseek",
-      "sourceExcerpt": "The wonder of wading into the black lake boiling with light.",
+      "sourceExcerpt": "\"Our very life here depends directly on continuous acts of beginning.\"",
       "translations": {
         "zh": {
-          "title": "新年夜：天文学家兼诗人丽贝卡·埃尔森对存在之谜的凝练而惊艳的沉思",
-          "highlight": "涉水走入那因光亮而沸腾的黑色湖泊，感受存在之谜的惊异。",
-          "summary": "《The Marginalian》的新年夜文章聚焦天文学家兼诗人丽贝卡·埃尔森，呈现她对存在之谜的凝练而惊艳的沉思。文章以“涉入沸腾着光亮的黑色湖泊”的意象传达惊奇感，值得在新年之际重读，以重新体会存在的奥妙。",
-          "failureAnalysis": "关键启示：新年夜不只是庆祝时刻，也可以成为重新感受存在之谜与惊奇感的契机。"
+          "title": "对抗停滞的咒语：约翰·奥多诺休谈“开端”",
+          "highlight": "我们此处的生命，直接仰赖于持续不断、一次又一次的开端之举。",
+          "summary": "这篇文章借约翰·奥多诺休关于“开端”的祝福，提醒人生命并非一次性的启动，而是由持续不断的开始维系。文章来自The Marginalian，适合在停滞或转折时阅读，重新理解“重新开始”的日常价值。",
+          "failureAnalysis": "关键启示：生命力来自持续不断的“开始”，而不是等待一次性的巨大转折；把重新开始变成日常动作，是对抗停滞的可行方法。"
         },
         "en": {
-          "highlight": "The wonder of wading into the black lake boiling with light.",
-          "summary": "The Marginalian’s New Year’s Eve piece centers on astronomer and poet Rebecca Elson and her spare, stunning meditation on the mystery of being. It is worth reading as a reminder to recover a sense of wonder at existence at the turn of the year.",
-          "failureAnalysis": "Key takeaway: New Year’s Eve can be a moment to recover wonder at the mystery of being, not only to celebrate.",
-          "title": "New Year’s Eve: Astronomer and Poet Rebecca Elson’s Spare, Stunning Meditation on the Mystery of Being"
+          "highlight": "John O’Donohue writes: “Our very life here depends directly on continuous acts of beginning.”",
+          "summary": "This Marginalian piece draws on John O’Donohue’s blessing on beginnings to suggest that life is sustained not by one grand start but by repeated acts of beginning. It is worth reading when you feel stuck or face a transition, as a reminder that starting again can be a daily practice.",
+          "failureAnalysis": "The key takeaway is that vitality comes from continuous beginnings rather than waiting for a single dramatic turning point; making restart a daily practice is a practical way to counter stagnation.",
+          "title": "A Spell Against Stagnation: John O’Donohue on Beginnings"
         }
       }
     },
     {
-      "id": "life-f34d7e74c3804e9e9906006e18a6de9c",
+      "id": "life-a88d96b4bdb544d0991f24bc0f860cb3",
       "category": "international",
-      "title": "Henry Miller on the Secret to Growth, in Art and in Life",
+      "title": "A Divination for Deeper Living: How to Bless Your Own Life for a New Year or a New Day",
       "source": "The Marginalian",
-      "url": "https://www.themarginalian.org/2026/12/26/henry-miller-watercolor/",
-      "publishedAt": "2026-12-26T17:29:49.0000000+00:00",
+      "url": "https://www.themarginalian.org/2026/12/31/hummingbird-divination/",
+      "publishedAt": "2026-12-31T17:27:32.0000000+00:00",
       "scoreLabel": "Life-skills RSS source",
       "selectionReason": "Life-skills match score: 0",
-      "highlight": "现实始终存在，而它先于愿景；若你持续凝视，愿景便会凝结为事实或行动，无论如何都无法逃避。",
-      "summary": "文章围绕亨利·米勒关于艺术与人生成长的思考展开。其核心观点是：现实一直存在，但愿景走在现实之前；持续而稳定地注视，会让愿景结晶为事实或行动。值得读在于它把“成长”落回到耐心的观看与实际的行动，而非空泛励志。",
-      "failureAnalysis": "关键不在于选择哪条路，而在于能否持续凝视愿景，并让它最终落成事实或行动。",
+      "highlight": "但这一点我们可以选择：我们对待每一天的姿态，它引导着我们人生的方向。",
+      "summary": "这篇来自 The Marginalian 的短文指出，机缘给予我们很多，也夺走很多，我们在大格局中几乎没有选择权；但我们可以选择自己面对每一天的姿态。文章从《鸟类年鉴：为不确定之日准备的100则占卜》（An Almanac of Birds: 100 Divinations for Uncertain Days）中摘出一则占卜，邀请读者在新的一年或新的一天开始时，祝福自己的生活。适合在新年或新阶段前读，它提醒读者：注意力投向何处，生活便朝何处生长。",
+      "failureAnalysis": "关键要点是：外部环境难以掌控，但我们可以选择自己的注意力与态度，这是低成本且可自主的起点。文中附有支持该刊物的募捐提示，属于节选导读而非完整篇章。",
       "summarySource": "deepseek",
-      "sourceExcerpt": "\"The reality is always there, and it is preceded by vision. And if one keeps looking steadily the vision crystallizes into fact or deed. There is no escaping it.",
+      "sourceExcerpt": "So much is given us by the impartial hand of chance and so much taken, leaving us so little choice in the operations of the grand scheme. But this we can choose: our orientation to our days, which steers the direction of our lives. And so, drawn from An Almanac of Birds: 100 Divinations for Uncertain Days, a divination, an invitation, a beckoning to bless your own life as it turns a new leaf: If The Marginalian has brought you any joy or solace this year, know that it takes thousands of hours and thousands of dollars to exist, and… read article",
       "translations": {
         "zh": {
-          "title": "亨利·米勒谈艺术与人生的成长秘诀",
-          "highlight": "现实始终存在，而它先于愿景；若你持续凝视，愿景便会凝结为事实或行动，无论如何都无法逃避。",
-          "summary": "文章围绕亨利·米勒关于艺术与人生成长的思考展开。其核心观点是：现实一直存在，但愿景走在现实之前；持续而稳定地注视，会让愿景结晶为事实或行动。值得读在于它把“成长”落回到耐心的观看与实际的行动，而非空泛励志。",
-          "failureAnalysis": "关键不在于选择哪条路，而在于能否持续凝视愿景，并让它最终落成事实或行动。"
+          "title": "为更深入的生活占卜：如何为新的一年或新的一天祝福自己的人生",
+          "highlight": "但这一点我们可以选择：我们对待每一天的姿态，它引导着我们人生的方向。",
+          "summary": "这篇来自 The Marginalian 的短文指出，机缘给予我们很多，也夺走很多，我们在大格局中几乎没有选择权；但我们可以选择自己面对每一天的姿态。文章从《鸟类年鉴：为不确定之日准备的100则占卜》（An Almanac of Birds: 100 Divinations for Uncertain Days）中摘出一则占卜，邀请读者在新的一年或新的一天开始时，祝福自己的生活。适合在新年或新阶段前读，它提醒读者：注意力投向何处，生活便朝何处生长。",
+          "failureAnalysis": "关键要点是：外部环境难以掌控，但我们可以选择自己的注意力与态度，这是低成本且可自主的起点。文中附有支持该刊物的募捐提示，属于节选导读而非完整篇章。"
         },
         "en": {
-          "highlight": "The reality is always there, and it is preceded by vision. And if one keeps looking steadily the vision crystallizes into fact or deed.",
-          "summary": "The article reflects on Henry Miller's thinking about growth in art and life. Its core point is that reality is always present but is preceded by vision, and steady looking lets that vision crystallize into fact or deed. It is worth reading because it grounds growth in patient attention and action rather than vague inspiration.",
-          "failureAnalysis": "The key is not which route you take, but whether you can keep looking steadily until vision becomes fact or deed.",
-          "title": "Henry Miller on the Secret to Growth, in Art and in Life"
+          "highlight": "But this we can choose: our orientation to our days, which steers the direction of our lives.",
+          "summary": "This short piece from The Marginalian observes that chance gives and takes much, leaving us little say in the grand scheme, yet we can still choose our orientation to each day. It draws a divination from An Almanac of Birds: 100 Divinations for Uncertain Days, inviting readers to bless their own lives as a new year or a new day turns. Worth reading before a new year or a fresh start, as it reminds us that where attention goes, life grows.",
+          "failureAnalysis": "The key takeaway: external circumstances are largely out of our hands, but our attention and attitude are a low-cost, self-directed starting point. The excerpt also includes a fundraising appeal and is a teaser rather than a full essay.",
+          "title": "A Divination for Deeper Living: How to Bless Your Own Life for a New Year or a New Day"
         }
       }
     },
     {
-      "id": "paper-2612.46144",
+      "id": "paper-2612.43729",
       "category": "paper",
-      "title": "One-Step Latent-free EEG Generation with Mean-Field Flow",
+      "title": "FreqGen: Online Continual EEG Decoding with Frequency Guided Generative Replay",
       "source": "arXiv",
-      "url": "https://arxiv.org/pdf/2612.46144v1.pdf",
-      "abstractUrl": "https://arxiv.org/abs/2612.46144",
-      "publishedAt": "2026-12-29T07:54:51.0000000Z",
+      "url": "https://arxiv.org/pdf/2612.43729v1.pdf",
+      "abstractUrl": "https://arxiv.org/abs/2612.43729",
+      "publishedAt": "2026-12-27T16:03:02.0000000Z",
       "scoreLabel": "Quality 28/100 + topic fit 30/30",
       "recommendationScore": 83,
       "selectionReason": "Open full-text paper; topic brain_computer_interface; quality signal passed; application scenario is clear.",
@@ -238,17 +238,17 @@
         ],
         "whySelected": "Open full-text paper; topic brain_computer_interface; quality signal passed; application scenario is clear."
       },
-      "highlight": "脑电数据在规模与多样性上仍有限，受试者、会话和记录条件之间的波形差异难以在训练中充分体现。",
-      "summary": "该论文提出基于平均场流的一步、无潜变量脑电生成方法，旨在缓解脑电数据规模与多样性不足。作者指出，不同受试者、会话和记录条件下的波形差异在训练数据中代表性不足，而生成建模可作为应对途径。所给摘录未包含实验设置与量化结果，因而只能确认其问题动机。",
-      "failureAnalysis": "所给文本未报告生成质量、跨受试者泛化或临床验证结果，部署前需补充这些证据。若生成波形被用于扩充训练数据，受试者、会话与记录条件分布偏移可能带来偏差放大或误用风险，应进行外部验证与质量控制。",
+      "highlight": "FreqGen面向运动想象脑电解码，用频率引导的生成式回放替代原始信号存储，以避免临床部署中的数据留存问题。",
+      "summary": "该工作研究基于运动想象脑电的脑机接口，要求模型在不断适应新受试者的同时不遗忘既有知识。已有回放方法需保存原始信号记录，在临床部署中带来数据留存顾虑，并随受试者数量增加出现缓冲区稀释。作者提出以频率引导的生成式回放应对这些问题。",
+      "failureAnalysis": "所提供文本在摘要处被截断，未给出实验设置、基线或遗忘率等结果，无法核验该方法的实际效果。其动机主要来自数据留存与缓冲区稀释两项部署约束，仍需完整证据支持。",
       "summarySource": "deepseek",
-      "sourceExcerpt": "Published as a conference paper at ICLR 2027 ONE-STEPLATENT-FREEEEG GENERATION WITH MEAN-FIELDFLOW Yifan Wang1 Yijia Ma2 Yiwei Xu3 Zhice Tang1,4 Wen Li2 Chenyu You1∗ 1 Stony Brook University 2 UTHealth Houston 3 UCLA 4 UC Berkeley ABSTRACT EEG datasets remain limited in size and diversity, leaving substantial waveform variation across subjects, sessions, and recording conditions underrepresented in training. Generative modeling offers a way to address this limitation, but the standard approaches for image or language generation may not transfer directly to EEG. Latent compression may discard amplitude structure, phase relationships, and transient events.",
+      "sourceExcerpt": "FreqGen: Online Continual EEG Decoding with Frequency Guided Generative Replay Rahma Aroua 1, Leila Ben Othman 2, Zhongling Ji 3, Tiehang Duan 1 Abstract Brain–computer interfaces based on motor-imagery EEG decoding require models to adapt continuously to new subjects without forgetting prior knowledge. Existing replay-based methods that store raw signal recordings raise data-retention concerns in clinical de- ploymentsandsufferfrombufferdilutionasthenumber of subjects grows. Generative-replay methods avoid storing raw samples but remain vulnerable to genera- tor forgetting, i.e., the generative model itself forgets past subjects as new ones arrive.",
       "translations": {
         "zh": {
-          "title": "基于平均场流的一步无潜变量脑电生成",
-          "highlight": "脑电数据在规模与多样性上仍有限，受试者、会话和记录条件之间的波形差异难以在训练中充分体现。",
-          "summary": "该论文提出基于平均场流的一步、无潜变量脑电生成方法，旨在缓解脑电数据规模与多样性不足。作者指出，不同受试者、会话和记录条件下的波形差异在训练数据中代表性不足，而生成建模可作为应对途径。所给摘录未包含实验设置与量化结果，因而只能确认其问题动机。",
-          "failureAnalysis": "所给文本未报告生成质量、跨受试者泛化或临床验证结果，部署前需补充这些证据。若生成波形被用于扩充训练数据，受试者、会话与记录条件分布偏移可能带来偏差放大或误用风险，应进行外部验证与质量控制。",
+          "title": "FreqGen：频率引导生成式回放的在线持续脑电解码",
+          "highlight": "FreqGen面向运动想象脑电解码，用频率引导的生成式回放替代原始信号存储，以避免临床部署中的数据留存问题。",
+          "summary": "该工作研究基于运动想象脑电的脑机接口，要求模型在不断适应新受试者的同时不遗忘既有知识。已有回放方法需保存原始信号记录，在临床部署中带来数据留存顾虑，并随受试者数量增加出现缓冲区稀释。作者提出以频率引导的生成式回放应对这些问题。",
+          "failureAnalysis": "所提供文本在摘要处被截断，未给出实验设置、基线或遗忘率等结果，无法核验该方法的实际效果。其动机主要来自数据留存与缓冲区稀释两项部署约束，仍需完整证据支持。",
           "paperCard": {
             "problem": "解决的问题：这篇论文试图把 brain_computer_interface 方向的研究推进到更可用的场景。",
             "method": "解决方式：基于完整可读内容，概括它用什么模型、材料或系统流程解决问题。",
@@ -263,10 +263,10 @@
           }
         },
         "en": {
-          "title": "One-Step Latent-Free EEG Generation with Mean-Field Flow",
-          "highlight": "EEG datasets remain limited in size and diversity, so waveform variation across subjects, sessions, and recording conditions is underrepresented in training.",
-          "summary": "The paper presents a one-step, latent-free EEG generation method based on mean-field flow to address limited EEG data size and diversity. It notes that waveform variation across subjects, sessions, and recording conditions is underrepresented in training, making generative modeling a potential remedy. The supplied excerpt does not include experimental setup or quantitative results, so only the problem motivation is verifiable.",
-          "failureAnalysis": "The supplied text reports no generation quality, cross-subject generalization, or clinical validation results, so deployment evidence is missing. If generated waveforms are used to augment training data, distribution shifts across subjects, sessions, and recording conditions could amplify bias or enable misuse, requiring external validation and quality control.",
+          "title": "FreqGen: Online Continual EEG Decoding with Frequency Guided Generative Replay",
+          "highlight": "FreqGen targets motor-imagery EEG decoding, replacing storage of raw recordings with frequency-guided generative replay to avoid clinical data-retention concerns.",
+          "summary": "The work addresses motor-imagery EEG brain–computer interfaces, where models must continuously adapt to new subjects without forgetting prior knowledge. Existing replay methods store raw recordings, raising data-retention concerns in clinical deployment and suffering buffer dilution as the number of subjects grows. The authors propose frequency-guided generative replay to address these issues.",
+          "failureAnalysis": "The supplied abstract is truncated before any experimental setup, baselines, or forgetting results, so the method's effectiveness cannot be verified. Its motivation rests on data-retention and buffer-dilution constraints, which still need full supporting evidence.",
           "paperCard": {
             "problem": "Problem: use the paper card to identify the practical problem before judging the technique.",
             "method": "Method: read the model, material, device, or system workflow as the proposed solution.",
@@ -283,14 +283,14 @@
       }
     },
     {
-      "id": "ai-github-1460452633",
+      "id": "ai-github-1419708427",
       "category": "ai",
-      "title": "pierridotite/mobile-agent-testers",
+      "title": "EL4CTEO/blender-skills",
       "source": "GitHub Search",
-      "url": "https://github.com/pierridotite/mobile-agent-testers",
+      "url": "https://github.com/EL4CTEO/blender-skills",
       "abstractUrl": null,
-      "publishedAt": "2026-11-16T19:11:44.0000000Z",
-      "scoreLabel": "GitHub 5970 stars",
+      "publishedAt": "2026-10-14T19:08:14.0000000Z",
+      "scoreLabel": "GitHub 8853 stars",
       "aiArticleType": "application_innovation",
       "evidenceAnchors": [
         {
@@ -298,36 +298,32 @@
           "kind": "primary"
         },
         {
-          "label": "Case study",
-          "kind": "primary"
-        },
-        {
           "label": "Community signal",
           "kind": "secondary"
         }
       ],
-      "evidenceLabel": "GitHub + Case study + Community signal",
+      "evidenceLabel": "GitHub + Community signal",
       "hasPrimaryAnchor": true,
       "requiresRiskAnalysis": true,
-      "selectionReason": "AI source passed freshness and evidence-chain gate: GitHub + Case study + Community signal",
-      "summary": "这个 GitHub 项目（约 5970 星）实现了让 AI 智能体模拟真实用户操作移动应用：20 个 Claude Code 智能体分别在 20 台手机上并行运行，通过 GitHub Actions 调度，自动产出流程中断、翻译、布局和无障碍问题报告。它值得关注的地方在于把 LLM 智能体从“生成代码”推进到“替人做端到端回归验证”，直接面向企业 QA 成本高、手工探索测试覆盖不全的痛点。",
-      "failureAnalysis": "最大风险在于成本与稳定性：20 台真实设备或云真机环境，加上 20 个智能体反复调用模型，再把运行时间放到 GitHub Actions 上，单次运行费用和耗时都很难被普通团队接受，而且智能体行为是非确定性的，容易产生大量误报并让团队不再信任它。其次是工程约束：需要稳定的设备管理、应用状态重置和用例结果判定标准；否则报告里“看起来坏了”的结论无法支撑发布决策。最后是市场与合规：这个赛道已有 Appium、Maestro、BrowserStack 等成熟方案，企业还要考虑把生产环境附近的真实设备和账号交给第三方智能体带来的安全与数据风险，5970 星更多说明关注度高，并不等于有人愿意付钱。",
-      "aiSelectionScore": 5970,
-      "highlight": "20 个 Claude Code 智能体分别在 20 台 iOS 和 Android 手机上并行操作，然后报告流程中断、翻译、布局和无障碍方面的缺陷",
+      "selectionReason": "AI source passed freshness and evidence-chain gate: GitHub + Community signal",
+      "summary": "这是一个GitHub上的AI应用项目，定位为给AI智能体提供专业Blender 5.3操作技能，并获得8853星及近期公开活动。它值得关注，因为把专业创作软件能力封装给智能体，可能降低自动化3D工作流的接入门槛。现有信息只覆盖项目定位和热度，尚未展示具体技能清单、效果评测或部署案例。",
+      "failureAnalysis": "最大风险是需求与价值验证不足：8853星和近期活动不能证明智能体真的能稳定完成Blender任务，现有信息也未展示技能清单、评测或客户案例。工程上，Blender版本升级、渲染资源消耗和视觉结果校验都会抬高部署成本。若只能靠GitHub分发且缺少持续维护，项目可能停留在“技能集合”而非可复用的生产工具。",
+      "aiSelectionScore": 8853,
+      "highlight": "该仓库提供面向AI智能体的专业Blender 5.3技能，已获8853星并保持近期公开活动。",
       "summarySource": "deepseek",
-      "sourceExcerpt": "GitHub repository with 5970 stars and recent public activity. Description: AI testers that use your mobile app like real users. 20 Claude Code agents on 20 iOS and Android phones, in parallel, on GitHub Actions.",
+      "sourceExcerpt": "GitHub repository with 8853 stars and recent public activity. Description: Professional Blender 5.3 skills for AI agents",
       "translations": {
         "zh": {
-          "title": "用 20 个 Claude Code 智能体在 20 台手机上并行测试移动应用",
-          "highlight": "20 个 Claude Code 智能体分别在 20 台 iOS 和 Android 手机上并行操作，然后报告流程中断、翻译、布局和无障碍方面的缺陷",
-          "summary": "这个 GitHub 项目（约 5970 星）实现了让 AI 智能体模拟真实用户操作移动应用：20 个 Claude Code 智能体分别在 20 台手机上并行运行，通过 GitHub Actions 调度，自动产出流程中断、翻译、布局和无障碍问题报告。它值得关注的地方在于把 LLM 智能体从“生成代码”推进到“替人做端到端回归验证”，直接面向企业 QA 成本高、手工探索测试覆盖不全的痛点。",
-          "failureAnalysis": "最大风险在于成本与稳定性：20 台真实设备或云真机环境，加上 20 个智能体反复调用模型，再把运行时间放到 GitHub Actions 上，单次运行费用和耗时都很难被普通团队接受，而且智能体行为是非确定性的，容易产生大量误报并让团队不再信任它。其次是工程约束：需要稳定的设备管理、应用状态重置和用例结果判定标准；否则报告里“看起来坏了”的结论无法支撑发布决策。最后是市场与合规：这个赛道已有 Appium、Maestro、BrowserStack 等成熟方案，企业还要考虑把生产环境附近的真实设备和账号交给第三方智能体带来的安全与数据风险，5970 星更多说明关注度高，并不等于有人愿意付钱。"
+          "title": "面向AI智能体的专业Blender 5.3技能库",
+          "highlight": "该仓库提供面向AI智能体的专业Blender 5.3技能，已获8853星并保持近期公开活动。",
+          "summary": "这是一个GitHub上的AI应用项目，定位为给AI智能体提供专业Blender 5.3操作技能，并获得8853星及近期公开活动。它值得关注，因为把专业创作软件能力封装给智能体，可能降低自动化3D工作流的接入门槛。现有信息只覆盖项目定位和热度，尚未展示具体技能清单、效果评测或部署案例。",
+          "failureAnalysis": "最大风险是需求与价值验证不足：8853星和近期活动不能证明智能体真的能稳定完成Blender任务，现有信息也未展示技能清单、评测或客户案例。工程上，Blender版本升级、渲染资源消耗和视觉结果校验都会抬高部署成本。若只能靠GitHub分发且缺少持续维护，项目可能停留在“技能集合”而非可复用的生产工具。"
         },
         "en": {
-          "highlight": "20 Claude Code agents run in parallel on 20 iOS and Android phones, reporting broken flows, translation, layout and accessibility bugs.",
-          "summary": "This GitHub repository (about 5,970 stars) lets AI agents use a mobile app like real users: 20 Claude Code agents drive 20 iOS and Android devices in parallel via GitHub Actions and report broken flows, translation, layout and accessibility defects. It is worth reading because it moves LLM agents from writing code to doing end-to-end exploratory QA, targeting a real pain point in manual regression testing cost and coverage.",
-          "failureAnalysis": "The core risks are cost and trust: real or cloud device farms plus repeated model calls make runs expensive and slow, and non-deterministic agents produce false positives that erode team confidence. It also competes with established tooling (Appium, Maestro, BrowserStack) and raises security questions about handing real devices and accounts to autonomous agents.",
-          "title": "20 Claude Code agents test mobile apps in parallel on 20 phones"
+          "highlight": "The repository offers professional Blender 5.3 skills for AI agents and has 8853 stars with recent public activity.",
+          "summary": "This is an AI application project on GitHub positioned to provide professional Blender 5.3 operation skills for AI agents, with 8853 stars and recent public activity. It is worth reading because packaging professional creative-software capabilities for agents could lower the barrier to automated 3D workflows. However, the available information covers only positioning and popularity, not the skill list, evaluation results, or deployment cases.",
+          "failureAnalysis": "The main risk is weak validation of demand and value: stars and recent activity do not prove that agents can reliably complete Blender tasks, and no skill inventory, benchmark, or customer case is shown. Engineering constraints such as Blender version changes, rendering costs, visual-result verification, and ongoing maintenance may also limit production deployment.",
+          "title": "Professional Blender 5.3 Skills for AI Agents"
         }
       }
     }

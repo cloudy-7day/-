@@ -1,0 +1,331 @@
+{
+  "issueDate": "2027-01-01",
+  "updateStatus": "complete",
+  "contentFingerprint": "408d0cad81139bbbbb6533614e453972d08fb67500d4cea1e3f1b9f6f07c39d6",
+  "notes": [
+    "Real news view counts are usually not public; this version uses open RSS sources and avoids paywalled links.",
+    "Add comma-separated RSS URLs to NEWS_FEED_URLS in .env.local to include TLDR-style newsletters or other readable feeds.",
+    "AI items must pass freshness and evidence-chain gates; application items need at least two anchors with one primary anchor.",
+    "First-read summaries and AI application risk analysis use DeepSeek only, not GPT; traceable source extracts are used when DeepSeek is unavailable."
+  ],
+  "articles": [
+    {
+      "id": "news-eea7bc4e87cf45a28ed95a8a263be701",
+      "category": "domestic",
+      "title": "福建平潭税收新政实施 首票入区退税货物、保税进口货物通关",
+      "source": "中国新闻网财经",
+      "url": "https://www.chinanews.com.cn/cj/2027/01-01/10758772.shtml",
+      "publishedAt": "2027-01-01T13:31:38.0000000+00:00",
+      "scoreLabel": "Official RSS source",
+      "selectionReason": "Domestic priority: 5",
+      "highlight": "2027年1月1日起，平潭主岛实施货物“一线”放开、“二线”管住的税收政策。",
+      "summary": "中新社报道，福建平潭税收新政于2027年1月1日起实施，平潭主岛对货物实行“一线”放开、“二线”管住的税收政策，首票入区退税货物和保税进口货物已通关。这值得关注，因为它提供了政策落地后通关操作的公开可核验信号；具体影响仍需看后续公开信息。",
+      "failureAnalysis": "关键点是政策已进入通关实操，首票业务是观察执行情况的公开信号。具体成效仍需以后续公开数据判断。",
+      "summarySource": "deepseek",
+      "sourceExcerpt": "中新社平潭1月1日电 (记者 闫旭)2027年1月1日起，平潭主岛实施货物“一线”放开、“二线”管住的税收政策。",
+      "translations": {
+        "zh": {
+          "title": "福建平潭税收新政实施：首票入区退税货物、保税进口货物通关",
+          "highlight": "2027年1月1日起，平潭主岛实施货物“一线”放开、“二线”管住的税收政策。",
+          "summary": "中新社报道，福建平潭税收新政于2027年1月1日起实施，平潭主岛对货物实行“一线”放开、“二线”管住的税收政策，首票入区退税货物和保税进口货物已通关。这值得关注，因为它提供了政策落地后通关操作的公开可核验信号；具体影响仍需看后续公开信息。",
+          "failureAnalysis": "关键点是政策已进入通关实操，首票业务是观察执行情况的公开信号。具体成效仍需以后续公开数据判断。"
+        },
+        "en": {
+          "highlight": "Starting January 1, 2027, Pingtan's main island implements a tax policy of opening the first line and controlling the second line for goods.",
+          "summary": "China News Service reports that Fujian Pingtan's new tax policy took effect on January 1, 2027, applying first-line opening and second-line control tax treatment to goods on the main island, with the first tax-refunded goods entering the zone and bonded imports clearing customs. This is worth reading because it provides a verifiable public signal of customs operations after the policy took effect; the concrete impact still needs to be judged from later public information.",
+          "failureAnalysis": "The key takeaway is that the policy has moved into customs practice, with the first shipments serving as a public signal of implementation. The concrete effect still needs to be judged from later disclosed data.",
+          "title": "Fujian Pingtan Tax Policy Takes Effect: First Tax-Refunded Goods and Bonded Imports Clear Customs"
+        }
+      }
+    },
+    {
+      "id": "news-87ef02333202437689f87258c8d407ff",
+      "category": "domestic",
+      "title": "平台：大批外国游客将中国选为新年旅行首站",
+      "source": "中国新闻网财经",
+      "url": "https://www.chinanews.com.cn/cj/2027/01-01/10758683.shtml",
+      "publishedAt": "2027-01-01T11:42:50.0000000+00:00",
+      "scoreLabel": "Official RSS source",
+      "selectionReason": "Domestic priority: 5",
+      "highlight": "随着入境政策更加便利，大批外国游客将中国选为新年旅行第一站，多座举办热门演唱会的城市也迎来酒店预订热潮。",
+      "summary": "中国在线旅游平台去哪儿1月1日公布的数据显示，元旦当天中国各大景区迎来客流高峰。随着入境政策更加便利，大批外国游客把中国作为新年旅行的首站，举办热门演唱会的城市酒店预订也随之升温。这组数据可用于观察入境便利化政策对旅游消费的实际拉动效果。",
+      "failureAnalysis": "可直接核验的要点是景区客流高峰、演唱会城市酒店预订热潮与外国游客首站选择三项并行出现；具体客流与预订增幅未在这段内容中给出，需查原文数据。",
+      "summarySource": "deepseek",
+      "sourceExcerpt": "中新社北京1月1日电 (记者 刘亮)中国在线旅游平台去哪儿1月1日公布的数据显示，当天，中国各大景区迎来客流高峰；多座举办热门演唱会的城市迎来酒店预订热潮；随着入境政策更加便利，大批外国游客将中国选为新年旅行第一站。",
+      "translations": {
+        "zh": {
+          "title": "平台：大批外国游客将中国选为新年旅行首站",
+          "highlight": "随着入境政策更加便利，大批外国游客将中国选为新年旅行第一站，多座举办热门演唱会的城市也迎来酒店预订热潮。",
+          "summary": "中国在线旅游平台去哪儿1月1日公布的数据显示，元旦当天中国各大景区迎来客流高峰。随着入境政策更加便利，大批外国游客把中国作为新年旅行的首站，举办热门演唱会的城市酒店预订也随之升温。这组数据可用于观察入境便利化政策对旅游消费的实际拉动效果。",
+          "failureAnalysis": "可直接核验的要点是景区客流高峰、演唱会城市酒店预订热潮与外国游客首站选择三项并行出现；具体客流与预订增幅未在这段内容中给出，需查原文数据。"
+        },
+        "en": {
+          "highlight": "As entry policies become more convenient, large numbers of foreign tourists are choosing China as their first New Year travel destination, while cities hosting popular concerts see hotel booking surges.",
+          "summary": "Data released on January 1 by Chinese online travel platform Qunar shows that major scenic areas across China saw peak visitor flows on New Year's Day. With more convenient entry policies, many foreign tourists chose China as their first New Year travel stop, and hotel bookings heated up in cities hosting popular concerts. The figures are useful for gauging how entry facilitation is translating into tourism consumption.",
+          "failureAnalysis": "The verifiable points are the simultaneous scenic-area visitor peak, hotel booking surge in concert cities, and foreign tourists choosing China as a first stop; specific growth rates are not given in this excerpt and would need the original article.",
+          "title": "Platform: Large numbers of foreign tourists choose China as their first New Year travel stop"
+        }
+      }
+    },
+    {
+      "id": "news-c29826b44db1413f8f7e5b8afc609307",
+      "category": "domestic",
+      "title": "会宁5.8级地震灾区群众热热乎乎迎新年",
+      "source": "中国新闻网社会",
+      "url": "https://www.chinanews.com.cn/sh/2027/01-01/10758725.shtml",
+      "publishedAt": "2027-01-01T12:34:01.0000000+00:00",
+      "scoreLabel": "Official RSS source",
+      "selectionReason": "Domestic priority: 4",
+      "highlight": "2026年最后一天，会宁5.8级地震灾区群众热热乎乎迎新年。",
+      "summary": "这是中国新闻网社会频道发布的一条国内新闻报道，来自官方RSS信源。报道的时间点是2026年最后一天，主题是会宁5.8级地震灾区群众热热乎乎迎新年。它值得读的原因在于：这是官方渠道对灾后群众过冬与迎新年的直接记录，可作为观察灾后民生恢复的公开线索。",
+      "failureAnalysis": "这条新闻用于了解公开信息，并非AI应用项目，因此无需做失败分析。关键提醒是：目前只看到标题与时间点，具体安置数据和灾后恢复进度仍需打开原文或对照官方通报核实。",
+      "summarySource": "deepseek",
+      "sourceExcerpt": "2026年最后一天",
+      "translations": {
+        "zh": {
+          "title": "会宁5.8级地震灾区群众热热乎乎迎新年",
+          "highlight": "2026年最后一天，会宁5.8级地震灾区群众热热乎乎迎新年。",
+          "summary": "这是中国新闻网社会频道发布的一条国内新闻报道，来自官方RSS信源。报道的时间点是2026年最后一天，主题是会宁5.8级地震灾区群众热热乎乎迎新年。它值得读的原因在于：这是官方渠道对灾后群众过冬与迎新年的直接记录，可作为观察灾后民生恢复的公开线索。",
+          "failureAnalysis": "这条新闻用于了解公开信息，并非AI应用项目，因此无需做失败分析。关键提醒是：目前只看到标题与时间点，具体安置数据和灾后恢复进度仍需打开原文或对照官方通报核实。"
+        },
+        "en": {
+          "highlight": "On the last day of 2026, residents in the area hit by the magnitude 5.8 earthquake in Huining welcomed the New Year warmly.",
+          "summary": "This is a domestic news report from China News Service's society channel, distributed through an official RSS source. It is dated the last day of 2026 and focuses on people in the earthquake-affected area of Huining welcoming the New Year. It is worth reading as an official-channel record of winter relief and New Year conditions in a disaster-hit community.",
+          "failureAnalysis": "This is a news item for public awareness rather than an AI project, so no failure analysis applies. The practical constraint is that only the headline and date are available here, so specific resettlement figures and recovery progress should be verified in the original article or official briefings.",
+          "title": "Residents of the Huining 5.8-magnitude earthquake zone welcome the New Year in warm conditions"
+        }
+      }
+    },
+    {
+      "id": "news-3bc6ebdf87ac42c3893c7212a1c7e99c",
+      "category": "international",
+      "title": "DR Congo agrees one-month ‘humanitarian’ ceasefire with rebel groups",
+      "source": "The Guardian World",
+      "url": "https://www.theguardian.com/world/2027/jan/01/dr-congo-ceasefire-rebel-groups",
+      "publishedAt": "2027-01-01T15:49:49.0000000+00:00",
+      "scoreLabel": "Official RSS source",
+      "selectionReason": "International class: politics",
+      "highlight": "刚果（金）政府与叛军联盟“国家重建阵线”达成为期一个月的人道主义停火，覆盖北基伍省和南基伍省部分地区。",
+      "summary": "刚果（金）政府与叛军联盟“国家重建阵线”在东部达成一个月的“人道主义暂停”，覆盖北基伍省和南基伍省部分地区。文章指出，当地冲突使埃博拉疫情更难控制，因此停火不仅是政治进展，也直接关系到公共卫生应对。值得关注的是，这类短期停火能否真正转化为可持续的疫情控制窗口。",
+      "failureAnalysis": "关键看点：在冲突地区，公共卫生危机往往与安全局势绑定，短期停火只是人道救援和疫情防控的必要前提，而非问题的最终解决。",
+      "summarySource": "deepseek",
+      "sourceExcerpt": "Agreement covers areas of country’s east where conflict has made it harder to contain deadly outbreak of Ebola The Democratic Republic of the Congo government and rebel groups have agreed to a one-month ceasefire in the country’s east, where conflict has made it harder to contain an outbreak of Ebola. The ceasefire, described as a “humanitarian pause”, between the government and the Front for the Refoundation of the Nation (FRN), a rebel alliance, came into force late on Thursday and covers areas of North Kivu and South Kivu provinces.",
+      "translations": {
+        "zh": {
+          "title": "刚果（金）政府与叛军达成一个月“人道主义”停火",
+          "highlight": "刚果（金）政府与叛军联盟“国家重建阵线”达成为期一个月的人道主义停火，覆盖北基伍省和南基伍省部分地区。",
+          "summary": "刚果（金）政府与叛军联盟“国家重建阵线”在东部达成一个月的“人道主义暂停”，覆盖北基伍省和南基伍省部分地区。文章指出，当地冲突使埃博拉疫情更难控制，因此停火不仅是政治进展，也直接关系到公共卫生应对。值得关注的是，这类短期停火能否真正转化为可持续的疫情控制窗口。",
+          "failureAnalysis": "关键看点：在冲突地区，公共卫生危机往往与安全局势绑定，短期停火只是人道救援和疫情防控的必要前提，而非问题的最终解决。"
+        },
+        "en": {
+          "highlight": "The Democratic Republic of the Congo government and the rebel alliance Front for the Refoundation of the Nation agreed a one-month humanitarian ceasefire covering parts of North Kivu and South Kivu.",
+          "summary": "The Congolese government and the rebel alliance Front for the Refoundation of the Nation agreed a one-month 'humanitarian pause' in eastern DR Congo, covering parts of North Kivu and South Kivu provinces. The article notes that conflict there has made it harder to contain an Ebola outbreak, so the ceasefire matters for public health as well as politics. It is worth watching whether such a short pause can create a durable window for outbreak control.",
+          "failureAnalysis": "Key takeaway: in conflict zones, public health crises are tied to security conditions; a short ceasefire is a necessary precondition for aid and outbreak response, not a final solution.",
+          "title": "DR Congo government and rebels agree one-month 'humanitarian' ceasefire"
+        }
+      }
+    },
+    {
+      "id": "news-2dbb528febe14f5eaead80d4b0f7c249",
+      "category": "international",
+      "title": "Energy bills rise for millions as price cap jumps by 26%",
+      "source": "BBC Business",
+      "url": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2027-01-01T10:43:50.0000000+00:00",
+      "scoreLabel": "Official RSS source",
+      "selectionReason": "International class: finance",
+      "highlight": "随着天气转冷，燃气和电力成本上升；不过，2000万户家庭将获得100英镑补贴。",
+      "summary": "BBC Business报道称，能源价格上限上调26%，导致数百万家庭的燃气和电力账单上涨。随着天气转冷，能源成本进一步上升，但约2000万户家庭将获得100英镑补贴。这有助于理解国际能源价格变动与家庭账单、定向补贴之间的关系。",
+      "failureAnalysis": "关键看点：价格上限上调会直接推高家庭能源账单，而定向补贴只能部分缓冲影响。",
+      "summarySource": "deepseek",
+      "sourceExcerpt": "Gas and electricity costs rise as the weather turns colder but 20 million homes will get a £100 payment.",
+      "translations": {
+        "zh": {
+          "title": "能源价格上限上调26%，数百万家庭能源账单上涨",
+          "highlight": "随着天气转冷，燃气和电力成本上升；不过，2000万户家庭将获得100英镑补贴。",
+          "summary": "BBC Business报道称，能源价格上限上调26%，导致数百万家庭的燃气和电力账单上涨。随着天气转冷，能源成本进一步上升，但约2000万户家庭将获得100英镑补贴。这有助于理解国际能源价格变动与家庭账单、定向补贴之间的关系。",
+          "failureAnalysis": "关键看点：价格上限上调会直接推高家庭能源账单，而定向补贴只能部分缓冲影响。"
+        },
+        "en": {
+          "highlight": "Gas and electricity costs rise as the weather turns colder, but 20 million homes will get a £100 payment.",
+          "summary": "BBC Business reports that a 26% jump in the energy price cap will raise gas and electricity bills for millions of households. Costs rise as the weather turns colder, but around 20 million homes will receive a £100 payment. It is worth reading to understand how energy prices and targeted payments affect household bills.",
+          "failureAnalysis": "Key takeaway: a higher price cap directly pushes up household energy bills, while targeted payments can only partially offset the impact.",
+          "title": "Energy bills rise for millions as price cap jumps 26%"
+        }
+      }
+    },
+    {
+      "id": "life-e1747df3ff8f4f8fbb025475f2057ccf",
+      "category": "international",
+      "title": "A Spell Against Stagnation: John O’Donohue on Beginnings",
+      "source": "The Marginalian",
+      "url": "https://www.themarginalian.org/2026/12/31/john-odonohue-blessings-beginnings/",
+      "publishedAt": "2026-12-31T23:50:55.0000000+00:00",
+      "scoreLabel": "Life-skills RSS source",
+      "selectionReason": "Life-skills match score: 0",
+      "highlight": "我们此处的生命，直接仰赖于持续不断、一次又一次的开端之举。",
+      "summary": "这篇文章借约翰·奥多诺休关于“开端”的祝福，提醒人生命并非一次性的启动，而是由持续不断的开始维系。文章来自The Marginalian，适合在停滞或转折时阅读，重新理解“重新开始”的日常价值。",
+      "failureAnalysis": "关键启示：生命力来自持续不断的“开始”，而不是等待一次性的巨大转折；把重新开始变成日常动作，是对抗停滞的可行方法。",
+      "summarySource": "deepseek",
+      "sourceExcerpt": "\"Our very life here depends directly on continuous acts of beginning.\"",
+      "translations": {
+        "zh": {
+          "title": "对抗停滞的咒语：约翰·奥多诺休谈“开端”",
+          "highlight": "我们此处的生命，直接仰赖于持续不断、一次又一次的开端之举。",
+          "summary": "这篇文章借约翰·奥多诺休关于“开端”的祝福，提醒人生命并非一次性的启动，而是由持续不断的开始维系。文章来自The Marginalian，适合在停滞或转折时阅读，重新理解“重新开始”的日常价值。",
+          "failureAnalysis": "关键启示：生命力来自持续不断的“开始”，而不是等待一次性的巨大转折；把重新开始变成日常动作，是对抗停滞的可行方法。"
+        },
+        "en": {
+          "highlight": "John O’Donohue writes: “Our very life here depends directly on continuous acts of beginning.”",
+          "summary": "This Marginalian piece draws on John O’Donohue’s blessing on beginnings to suggest that life is sustained not by one grand start but by repeated acts of beginning. It is worth reading when you feel stuck or face a transition, as a reminder that starting again can be a daily practice.",
+          "failureAnalysis": "The key takeaway is that vitality comes from continuous beginnings rather than waiting for a single dramatic turning point; making restart a daily practice is a practical way to counter stagnation.",
+          "title": "A Spell Against Stagnation: John O’Donohue on Beginnings"
+        }
+      }
+    },
+    {
+      "id": "life-a88d96b4bdb544d0991f24bc0f860cb3",
+      "category": "international",
+      "title": "A Divination for Deeper Living: How to Bless Your Own Life for a New Year or a New Day",
+      "source": "The Marginalian",
+      "url": "https://www.themarginalian.org/2026/12/31/hummingbird-divination/",
+      "publishedAt": "2026-12-31T17:27:32.0000000+00:00",
+      "scoreLabel": "Life-skills RSS source",
+      "selectionReason": "Life-skills match score: 0",
+      "highlight": "但这一点我们可以选择：我们对待每一天的姿态，它引导着我们人生的方向。",
+      "summary": "这篇来自 The Marginalian 的短文指出，机缘给予我们很多，也夺走很多，我们在大格局中几乎没有选择权；但我们可以选择自己面对每一天的姿态。文章从《鸟类年鉴：为不确定之日准备的100则占卜》（An Almanac of Birds: 100 Divinations for Uncertain Days）中摘出一则占卜，邀请读者在新的一年或新的一天开始时，祝福自己的生活。适合在新年或新阶段前读，它提醒读者：注意力投向何处，生活便朝何处生长。",
+      "failureAnalysis": "关键要点是：外部环境难以掌控，但我们可以选择自己的注意力与态度，这是低成本且可自主的起点。文中附有支持该刊物的募捐提示，属于节选导读而非完整篇章。",
+      "summarySource": "deepseek",
+      "sourceExcerpt": "So much is given us by the impartial hand of chance and so much taken, leaving us so little choice in the operations of the grand scheme. But this we can choose: our orientation to our days, which steers the direction of our lives. And so, drawn from An Almanac of Birds: 100 Divinations for Uncertain Days, a divination, an invitation, a beckoning to bless your own life as it turns a new leaf: If The Marginalian has brought you any joy or solace this year, know that it takes thousands of hours and thousands of dollars to exist, and… read article",
+      "translations": {
+        "zh": {
+          "title": "为更深入的生活占卜：如何为新的一年或新的一天祝福自己的人生",
+          "highlight": "但这一点我们可以选择：我们对待每一天的姿态，它引导着我们人生的方向。",
+          "summary": "这篇来自 The Marginalian 的短文指出，机缘给予我们很多，也夺走很多，我们在大格局中几乎没有选择权；但我们可以选择自己面对每一天的姿态。文章从《鸟类年鉴：为不确定之日准备的100则占卜》（An Almanac of Birds: 100 Divinations for Uncertain Days）中摘出一则占卜，邀请读者在新的一年或新的一天开始时，祝福自己的生活。适合在新年或新阶段前读，它提醒读者：注意力投向何处，生活便朝何处生长。",
+          "failureAnalysis": "关键要点是：外部环境难以掌控，但我们可以选择自己的注意力与态度，这是低成本且可自主的起点。文中附有支持该刊物的募捐提示，属于节选导读而非完整篇章。"
+        },
+        "en": {
+          "highlight": "But this we can choose: our orientation to our days, which steers the direction of our lives.",
+          "summary": "This short piece from The Marginalian observes that chance gives and takes much, leaving us little say in the grand scheme, yet we can still choose our orientation to each day. It draws a divination from An Almanac of Birds: 100 Divinations for Uncertain Days, inviting readers to bless their own lives as a new year or a new day turns. Worth reading before a new year or a fresh start, as it reminds us that where attention goes, life grows.",
+          "failureAnalysis": "The key takeaway: external circumstances are largely out of our hands, but our attention and attitude are a low-cost, self-directed starting point. The excerpt also includes a fundraising appeal and is a teaser rather than a full essay.",
+          "title": "A Divination for Deeper Living: How to Bless Your Own Life for a New Year or a New Day"
+        }
+      }
+    },
+    {
+      "id": "paper-2612.43729",
+      "category": "paper",
+      "title": "FreqGen: Online Continual EEG Decoding with Frequency Guided Generative Replay",
+      "source": "arXiv",
+      "url": "https://arxiv.org/pdf/2612.43729v1.pdf",
+      "abstractUrl": "https://arxiv.org/abs/2612.43729",
+      "publishedAt": "2026-12-27T16:03:02.0000000Z",
+      "scoreLabel": "Quality 28/100 + topic fit 30/30",
+      "recommendationScore": 83,
+      "selectionReason": "Open full-text paper; topic brain_computer_interface; quality signal passed; application scenario is clear.",
+      "paperTopic": "brain_computer_interface",
+      "qualityScore": 28,
+      "readabilityStatus": "open",
+      "paperCard": {
+        "problem": "解决的问题：这篇论文试图把 brain_computer_interface 方向的研究推进到更可用的场景。",
+        "method": "解决方式：基于完整可读内容，概括它用什么模型、材料或系统流程解决问题。",
+        "difference": "不同之处：重点看它是否比旧方法更稳定、更便宜、更准确或更容易部署。",
+        "innovation": "创新点：把技术改进和真实应用目标连接起来，而不是只停留在理论指标。",
+        "implementation": "具体实现：先看输入数据，再看核心模型或装置，最后看实验验证结果。",
+        "applications": "应用途径：优先关注医疗辅助、工业系统、智能硬件、能源设备等可落地方向。",
+        "technicalTerms": [
+          "EEG：把大脑电信号当作输入数据。"
+        ],
+        "whySelected": "Open full-text paper; topic brain_computer_interface; quality signal passed; application scenario is clear."
+      },
+      "highlight": "FreqGen面向运动想象脑电解码，用频率引导的生成式回放替代原始信号存储，以避免临床部署中的数据留存问题。",
+      "summary": "该工作研究基于运动想象脑电的脑机接口，要求模型在不断适应新受试者的同时不遗忘既有知识。已有回放方法需保存原始信号记录，在临床部署中带来数据留存顾虑，并随受试者数量增加出现缓冲区稀释。作者提出以频率引导的生成式回放应对这些问题。",
+      "failureAnalysis": "所提供文本在摘要处被截断，未给出实验设置、基线或遗忘率等结果，无法核验该方法的实际效果。其动机主要来自数据留存与缓冲区稀释两项部署约束，仍需完整证据支持。",
+      "summarySource": "deepseek",
+      "sourceExcerpt": "FreqGen: Online Continual EEG Decoding with Frequency Guided Generative Replay Rahma Aroua 1, Leila Ben Othman 2, Zhongling Ji 3, Tiehang Duan 1 Abstract Brain–computer interfaces based on motor-imagery EEG decoding require models to adapt continuously to new subjects without forgetting prior knowledge. Existing replay-based methods that store raw signal recordings raise data-retention concerns in clinical de- ploymentsandsufferfrombufferdilutionasthenumber of subjects grows. Generative-replay methods avoid storing raw samples but remain vulnerable to genera- tor forgetting, i.e., the generative model itself forgets past subjects as new ones arrive.",
+      "translations": {
+        "zh": {
+          "title": "FreqGen：频率引导生成式回放的在线持续脑电解码",
+          "highlight": "FreqGen面向运动想象脑电解码，用频率引导的生成式回放替代原始信号存储，以避免临床部署中的数据留存问题。",
+          "summary": "该工作研究基于运动想象脑电的脑机接口，要求模型在不断适应新受试者的同时不遗忘既有知识。已有回放方法需保存原始信号记录，在临床部署中带来数据留存顾虑，并随受试者数量增加出现缓冲区稀释。作者提出以频率引导的生成式回放应对这些问题。",
+          "failureAnalysis": "所提供文本在摘要处被截断，未给出实验设置、基线或遗忘率等结果，无法核验该方法的实际效果。其动机主要来自数据留存与缓冲区稀释两项部署约束，仍需完整证据支持。",
+          "paperCard": {
+            "problem": "解决的问题：这篇论文试图把 brain_computer_interface 方向的研究推进到更可用的场景。",
+            "method": "解决方式：基于完整可读内容，概括它用什么模型、材料或系统流程解决问题。",
+            "difference": "不同之处：重点看它是否比旧方法更稳定、更便宜、更准确或更容易部署。",
+            "innovation": "创新点：把技术改进和真实应用目标连接起来，而不是只停留在理论指标。",
+            "implementation": "具体实现：先看输入数据，再看核心模型或装置，最后看实验验证结果。",
+            "applications": "应用途径：优先关注医疗辅助、工业系统、智能硬件、能源设备等可落地方向。",
+            "technicalTerms": [
+              "EEG：把大脑电信号当作输入数据。"
+            ],
+            "whySelected": "Open full-text paper; topic brain_computer_interface; quality signal passed; application scenario is clear."
+          }
+        },
+        "en": {
+          "title": "FreqGen: Online Continual EEG Decoding with Frequency Guided Generative Replay",
+          "highlight": "FreqGen targets motor-imagery EEG decoding, replacing storage of raw recordings with frequency-guided generative replay to avoid clinical data-retention concerns.",
+          "summary": "The work addresses motor-imagery EEG brain–computer interfaces, where models must continuously adapt to new subjects without forgetting prior knowledge. Existing replay methods store raw recordings, raising data-retention concerns in clinical deployment and suffering buffer dilution as the number of subjects grows. The authors propose frequency-guided generative replay to address these issues.",
+          "failureAnalysis": "The supplied abstract is truncated before any experimental setup, baselines, or forgetting results, so the method's effectiveness cannot be verified. Its motivation rests on data-retention and buffer-dilution constraints, which still need full supporting evidence.",
+          "paperCard": {
+            "problem": "Problem: use the paper card to identify the practical problem before judging the technique.",
+            "method": "Method: read the model, material, device, or system workflow as the proposed solution.",
+            "difference": "Difference: compare whether it is more stable, cheaper, more accurate, or easier to deploy than older methods.",
+            "innovation": "Innovation: focus on the link between the technical change and a real application goal.",
+            "implementation": "Implementation: check the input data, core model or device, and validation results.",
+            "applications": "Applications: look for realistic use in healthcare, industrial systems, smart hardware, or energy devices.",
+            "technicalTerms": [
+              "EEG：把大脑电信号当作输入数据。"
+            ],
+            "whySelected": "Open full-text paper; topic brain_computer_interface; quality signal passed; application scenario is clear."
+          }
+        }
+      }
+    },
+    {
+      "id": "ai-github-1419708427",
+      "category": "ai",
+      "title": "EL4CTEO/blender-skills",
+      "source": "GitHub Search",
+      "url": "https://github.com/EL4CTEO/blender-skills",
+      "abstractUrl": null,
+      "publishedAt": "2026-10-14T19:08:14.0000000Z",
+      "scoreLabel": "GitHub 8853 stars",
+      "aiArticleType": "application_innovation",
+      "evidenceAnchors": [
+        {
+          "label": "GitHub",
+          "kind": "primary"
+        },
+        {
+          "label": "Community signal",
+          "kind": "secondary"
+        }
+      ],
+      "evidenceLabel": "GitHub + Community signal",
+      "hasPrimaryAnchor": true,
+      "requiresRiskAnalysis": true,
+      "selectionReason": "AI source passed freshness and evidence-chain gate: GitHub + Community signal",
+      "summary": "这是一个GitHub上的AI应用项目，定位为给AI智能体提供专业Blender 5.3操作技能，并获得8853星及近期公开活动。它值得关注，因为把专业创作软件能力封装给智能体，可能降低自动化3D工作流的接入门槛。现有信息只覆盖项目定位和热度，尚未展示具体技能清单、效果评测或部署案例。",
+      "failureAnalysis": "最大风险是需求与价值验证不足：8853星和近期活动不能证明智能体真的能稳定完成Blender任务，现有信息也未展示技能清单、评测或客户案例。工程上，Blender版本升级、渲染资源消耗和视觉结果校验都会抬高部署成本。若只能靠GitHub分发且缺少持续维护，项目可能停留在“技能集合”而非可复用的生产工具。",
+      "aiSelectionScore": 8853,
+      "highlight": "该仓库提供面向AI智能体的专业Blender 5.3技能，已获8853星并保持近期公开活动。",
+      "summarySource": "deepseek",
+      "sourceExcerpt": "GitHub repository with 8853 stars and recent public activity. Description: Professional Blender 5.3 skills for AI agents",
+      "translations": {
+        "zh": {
+          "title": "面向AI智能体的专业Blender 5.3技能库",
+          "highlight": "该仓库提供面向AI智能体的专业Blender 5.3技能，已获8853星并保持近期公开活动。",
+          "summary": "这是一个GitHub上的AI应用项目，定位为给AI智能体提供专业Blender 5.3操作技能，并获得8853星及近期公开活动。它值得关注，因为把专业创作软件能力封装给智能体，可能降低自动化3D工作流的接入门槛。现有信息只覆盖项目定位和热度，尚未展示具体技能清单、效果评测或部署案例。",
+          "failureAnalysis": "最大风险是需求与价值验证不足：8853星和近期活动不能证明智能体真的能稳定完成Blender任务，现有信息也未展示技能清单、评测或客户案例。工程上，Blender版本升级、渲染资源消耗和视觉结果校验都会抬高部署成本。若只能靠GitHub分发且缺少持续维护，项目可能停留在“技能集合”而非可复用的生产工具。"
+        },
+        "en": {
+          "highlight": "The repository offers professional Blender 5.3 skills for AI agents and has 8853 stars with recent public activity.",
+          "summary": "This is an AI application project on GitHub positioned to provide professional Blender 5.3 operation skills for AI agents, with 8853 stars and recent public activity. It is worth reading because packaging professional creative-software capabilities for agents could lower the barrier to automated 3D workflows. However, the available information covers only positioning and popularity, not the skill list, evaluation results, or deployment cases.",
+          "failureAnalysis": "The main risk is weak validation of demand and value: stars and recent activity do not prove that agents can reliably complete Blender tasks, and no skill inventory, benchmark, or customer case is shown. Engineering constraints such as Blender version changes, rendering costs, visual-result verification, and ongoing maintenance may also limit production deployment.",
+          "title": "Professional Blender 5.3 Skills for AI Agents"
+        }
+      }
+    }
+  ]
+}
